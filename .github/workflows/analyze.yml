@@ -8,10 +8,12 @@ on:
 permissions:
   contents: write
 
+concurrency: results-branch-analyze
+
 jobs:
   analyze:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,25 +22,21 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q yt-dlp faster-whisper numpy gdown
-      - name: Analyze newest VOD
+          pip install -q yt-dlp faster-whisper numpy
+      - name: Analyze newest VOD of each channel
         run: |
-          set -o pipefail
-          export CHANNEL=$(grep -oP 'channel=\K\S+' triggers/analyze.txt || echo brettliftsxp)
-          python scripts/analyze.py 2>&1 | tee out_log.txt || true
-          mkdir -p out && mv out_log.txt out/analyze_log.txt
-      - name: Download campaign assets
-        run: |
-          URL=$(grep -oP 'assets=\K\S+' triggers/analyze.txt || true)
-          if [ -n "$URL" ]; then gdown --folder "$URL" -O out/assets 2>&1 | tail -20 > out/assets_log.txt || true; fi
-          ls -la out/assets >> out/assets_log.txt 2>&1 || true
-      - name: Publish results to results branch
+          export CHANNELS=$(grep -oP 'channels=\K\S+' triggers/analyze.txt || echo brettliftsxp)
+          export MAX_SECONDS=$(grep -oP 'max_seconds=\K\d+' triggers/analyze.txt || echo 5400)
+          python scripts/analyze.py 2>&1 | tee analyze_log.txt || true
+          mkdir -p out && mv analyze_log.txt out/
+      - name: Publish to results branch
         run: |
           git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
-          git fetch origin results || true
-          git checkout -B results
-          git rm -r -q --cached . || true
-          mkdir -p results/analyze && cp -r out/* results/analyze/
-          git add -f results
-          git commit -q -m "analyze $(date -u +%FT%TZ)"
-          git push -f origin results
+          BATCH=$(grep -oP 'batch=\K\S+' triggers/analyze.txt || date -u +%Y%m%d)
+          DIR=results/analyze/$BATCH
+          cp -r out /tmp/out_analyze
+          git fetch -q origin results
+          git checkout -q -f -B results origin/results
+          mkdir -p "$DIR" && cp -r /tmp/out_analyze/* "$DIR"/
+          git add -f "$DIR" && git commit -q -m "analyze $BATCH"
+          for i in 1 2 3; do git push origin results && break; git pull -q --rebase origin results; done

@@ -1,18 +1,27 @@
 """Stage 2: cut vertical clips with burned-in captions, hook text and campaign banner.
 
 Reads triggers/render.json:
-{"vod_url": "...", "banner": "results/analyze/assets/<file>.png" or null,
- "clips": [{"id": "c1", "start": 1234.0, "end": 1262.0, "hook": "HOOK TEXT"}]}
+{"clips": [{
+   "id": "c1", "vod_url": "...",
+   "segments": [[1234.0, 1236.0], [1210.0, 1240.0]],   # cut list in VOD seconds, played in order
+                                                       # (first one can be a 1-2 s cold open of the payoff)
+   "hook": "LINE ONE\\nLINE TWO",
+   "layout": "split" | "full",                         # split = facecam top + gameplay bottom
+   "facecam": {"x":0,"y":0,"w":0.28,"h":0.29},          # optional, fractions of the source frame
+   "game": {"x":0.30,"w":0.60},                         # optional
+   "banner": "path/to/banner.png" | null}]}
 Writes out/<id>.mp4 and out/<id>.json.
 """
 import json
 import os
+import re
 import subprocess
 
 cfg = json.load(open("triggers/render.json"))
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+SWEARS = ["fuck", "shit", "bitch", "nigga", "nigger", "cunt", "dick", "pussy", "hoe", "whore", "slut"]
 
 
 def run(cmd):
@@ -21,23 +30,16 @@ def run(cmd):
 
 
 def ts(t):
+    t = max(t, 0)
     h, r = divmod(t, 3600)
     m, s = divmod(r, 60)
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-SWEARS = ["fuck", "shit", "bitch", "nigga", "cunt", "dick", "pussy", "hoe"]
-
-
 def censor(text):
-    import re
     for w in SWEARS:
         text = re.sub(w, lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), text, flags=re.I)
     return text
-
-
-def esc(text):
-    return text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
 
 
 from faster_whisper import WhisperModel  # noqa: E402
@@ -45,63 +47,95 @@ from faster_whisper import WhisperModel  # noqa: E402
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 
 for c in cfg["clips"]:
-    cid, start, end = c["id"], float(c["start"]), float(c["end"])
-    src = f"{OUT}/{cid}_src.mp4"
-    run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections",
-         f"*{start}-{end}", "--force-keyframes-at-cuts", "-o", src, cfg["vod_url"]])
+    cid = c["id"]
+    try:
+        segs_in = c.get("segments") or [[c["start"], c["end"]]]
+        lo = max(min(s for s, _ in segs_in) - 1, 0)
+        hi = max(e for _, e in segs_in) + 1
+        raw = f"{OUT}/{cid}_raw.mp4"
+        run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections", f"*{lo}-{hi}",
+             "--force-keyframes-at-cuts", "-o", raw, c["vod_url"]])
 
-    # word-level captions, 2-3 words per line, ASS file
-    segs, _ = model.transcribe(src, word_timestamps=True, vad_filter=True)
-    words = [w for s in segs for w in (s.words or [])]
-    events, chunk = [], []
-    for w in words:
-        chunk.append(w)
-        if len(chunk) == 3 or w.word.strip().endswith((".", "!", "?", ",")):
-            events.append((chunk[0].start, chunk[-1].end, " ".join(x.word.strip() for x in chunk)))
-            chunk = []
-    if chunk:
-        events.append((chunk[0].start, chunk[-1].end, " ".join(x.word.strip() for x in chunk)))
-    ass = f"{OUT}/{cid}.ass"
-    with open(ass, "w") as f:
-        f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n"
-                "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, "
-                "Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-                "Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960\n\n"
-                "[Events]\nFormat: Layer, Start, End, Style, Text\n")
-        for s, e, t in events:
-            f.write(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,{censor(t).upper()}\n")
+        # 1. cut list -> one continuous source
+        parts = []
+        for i, (s, e) in enumerate(segs_in):
+            parts.append(f"[0:v]trim=start={s - lo}:end={e - lo},setpts=PTS-STARTPTS[v{i}];"
+                         f"[0:a]atrim=start={s - lo}:end={e - lo},asetpts=PTS-STARTPTS[a{i}];")
+        concat = "".join(f"[v{i}][a{i}]" for i in range(len(segs_in))) + \
+            f"concat=n={len(segs_in)}:v=1:a=1[v][a]"
+        src = f"{OUT}/{cid}_src.mp4"
+        run(["ffmpeg", "-y", "-i", raw, "-filter_complex", "".join(parts) + concat, "-map", "[v]", "-map", "[a]",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", src])
+        os.remove(raw)
 
-    # layout (streamer split): hook on top, facecam crop, gameplay crop, captions on the seam
-    lines = [l.strip().upper() for l in c.get("hook", "").split("\n") if l.strip()]
-    hook_filters = []
-    for i, line in enumerate(lines):
-        hf = f"{OUT}/{cid}_hook{i}.txt"
-        open(hf, "w").write(line)
-        hook_filters.append(
-            f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
-            f"bordercolor=black:x=(w-text_w)/2:y={70 + i * 86}")
-    cam = cfg.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
-    game = cfg.get("game", {"x": 0.30, "w": 0.60})
-    fc = (
-        "[0:v]split=3[a][b][g];"
-        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.25[bg];"
-        f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=1080:-2[cam];"
-        f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2[gm];"
-        "[bg][cam]overlay=0:260[v0];"
-        "[v0][gm]overlay=0:H-h[v1];"
-        f"[v1]{','.join(hook_filters) or 'null'}[v2];"
-        f"[v2]subtitles={ass}[v3]"
-    )
-    inputs = ["-i", src]
-    last = "[v3]"
-    if cfg.get("banner"):
-        inputs += ["-i", cfg["banner"]]
-        fc += ";[1:v]scale=560:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-60[v4]"
-        last = "[v4]"
-    out = f"{OUT}/{cid}.mp4"
-    run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", last, "-map", "0:a?",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k",
-         "-r", "30", "-movflags", "+faststart", out])
-    os.remove(src)
-    json.dump({**c, "captions": [e[2] for e in events]}, open(f"{OUT}/{cid}.json", "w"), indent=1)
-print("rendered", [c["id"] for c in cfg["clips"]])
+        # 2. word-by-word captions: 3-word chunks, the spoken word highlighted yellow
+        segs, _ = model.transcribe(src, word_timestamps=True, vad_filter=True)
+        words = [w for s in segs for w in (s.words or [])]
+        chunks, cur = [], []
+        for w in words:
+            cur.append(w)
+            if len(cur) == 3 or w.word.strip().endswith((".", "!", "?", ",")):
+                chunks.append(cur)
+                cur = []
+        if cur:
+            chunks.append(cur)
+        layout = c.get("layout", "split")
+        caption_y = 960 if layout == "split" else 700
+        ass = f"{OUT}/{cid}.ass"
+        with open(ass, "w") as f:
+            f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n"
+                    "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, "
+                    "Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
+                    f"Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,{caption_y}\n\n"
+                    "[Events]\nFormat: Layer, Start, End, Style, Text\n")
+            for ch in chunks:
+                for j, w in enumerate(ch):
+                    end = ch[j + 1].start if j + 1 < len(ch) else w.end
+                    txt = " ".join(("{\\c&H00E5FF&}" + censor(x.word.strip()).upper() + "{\\c&HFFFFFF&}")
+                                   if k == j else censor(x.word.strip()).upper() for k, x in enumerate(ch))
+                    f.write(f"Dialogue: 0,{ts(w.start)},{ts(end)},Cap,{txt}\n")
+
+        # 3. layout
+        lines = [l.strip().upper() for l in c.get("hook", "").split("\n") if l.strip()]
+        hook_filters = []
+        for i, line in enumerate(lines):
+            hf = f"{OUT}/{cid}_hook{i}.txt"
+            open(hf, "w").write(line)
+            hook_filters.append(
+                f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
+                f"bordercolor=black:x=(w-text_w)/2:y={70 + i * 86}")
+        hooks = ",".join(hook_filters) or "null"
+        if layout == "split":
+            cam = c.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
+            game = c.get("game", {"x": 0.30, "w": 0.60})
+            fc = (
+                "[0:v]split=3[a][b][g];"
+                "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+                "boxblur=30:5,eq=brightness=-0.25[bg];"
+                f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=1080:-2[cam];"
+                f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2[gm];"
+                "[bg][cam]overlay=0:260[v0];[v0][gm]overlay=0:H-h[v1];"
+            )
+        else:
+            fc = ("[0:v]scale=-2:1920,crop=1080:1920[v0];"
+                  "[v0]drawbox=x=0:y=0:w=iw:h=260:color=black@0.55:t=fill[v1];")
+        fc += f"[v1]{hooks}[v2];[v2]subtitles={ass}[v3]"
+        inputs = ["-i", src]
+        last = "[v3]"
+        banner = c.get("banner")
+        if banner and os.path.exists(banner):
+            inputs += ["-i", banner]
+            fc += ";[1:v]scale=560:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-60[v4]"
+            last = "[v4]"
+        out = f"{OUT}/{cid}.mp4"
+        run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", last, "-map", "0:a?",
+             "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
+             "-r", "30", "-movflags", "+faststart", out])
+        os.remove(src)
+        json.dump({**c, "captions": [" ".join(w.word.strip() for w in ch) for ch in chunks]},
+                  open(f"{OUT}/{cid}.json", "w"), indent=1)
+    except Exception as exc:  # keep going with the other clips
+        print("FAILED", cid, exc, flush=True)
+        json.dump({**c, "error": str(exc)}, open(f"{OUT}/{cid}.json", "w"), indent=1)
+print("done", [c["id"] for c in cfg["clips"]])

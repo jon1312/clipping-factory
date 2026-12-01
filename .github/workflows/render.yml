@@ -8,6 +8,8 @@ on:
 permissions:
   contents: write
 
+concurrency: results-branch-render
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -21,20 +23,18 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -q yt-dlp faster-whisper
-      - name: Fetch banner from results branch
-        run: |
-          git fetch -q origin results && git checkout origin/results -- results/analyze/assets || true
       - name: Render clips
         run: |
           python scripts/render.py 2>&1 | tee render_log.txt || true
-          mkdir -p out && mv render_log.txt out/
+          mkdir -p out && mv render_log.txt out/ && rm -f out/*_raw.mp4 out/*_src.mp4
       - name: Publish clips to results branch
         run: |
           git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
-          RUN_DIR=results/render/$(date -u +%Y%m%dT%H%M%S)
+          BATCH=$(python3 -c "import json;print(json.load(open('triggers/render.json')).get('batch','manual'))")
+          DIR=results/render/$BATCH
+          cp -r out /tmp/out_render
           git fetch -q origin results
-          git checkout -q -B results origin/results
-          mkdir -p "$RUN_DIR" && cp -r out/* "$RUN_DIR"/
-          git add -f "$RUN_DIR"
-          git commit -q -m "render $RUN_DIR"
-          git push origin results
+          git checkout -q -f -B results origin/results
+          rm -rf "$DIR" && mkdir -p "$DIR" && cp -r /tmp/out_render/* "$DIR"/
+          git add -f "$DIR" && git commit -q -m "render $BATCH"
+          for i in 1 2 3; do git push origin results && break; git pull -q --rebase origin results; done

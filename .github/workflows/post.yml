@@ -1,0 +1,33 @@
+name: post
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["triggers/post.json"]
+
+permissions:
+  contents: write
+
+concurrency: results-branch-post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish through Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 scripts/post.py 2>&1 | tee post_log.txt || true
+      - name: Save result to results branch
+        run: |
+          git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
+          BATCH=$(python3 -c "import json;print(json.load(open('triggers/post.json')).get('batch','manual'))")
+          CID=$(python3 -c "import json;print(json.load(open('triggers/post.json'))['clip_id'])")
+          mkdir -p /tmp/o && cp out/*.json /tmp/o/ 2>/dev/null; cp post_log.txt /tmp/o/post_log_$CID.txt
+          git fetch -q origin results
+          git checkout -q -f -B results origin/results
+          mkdir -p results/posts/$BATCH && cp /tmp/o/* results/posts/$BATCH/
+          git add -f results/posts && git commit -q -m "post $BATCH $CID"
+          for i in 1 2 3; do git push origin results && break; git pull -q --rebase origin results; done
