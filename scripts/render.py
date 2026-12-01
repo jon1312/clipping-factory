@@ -26,6 +26,16 @@ def ts(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
+SWEARS = ["fuck", "shit", "bitch", "nigga", "cunt", "dick", "pussy", "hoe"]
+
+
+def censor(text):
+    import re
+    for w in SWEARS:
+        text = re.sub(w, lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), text, flags=re.I)
+    return text
+
+
 def esc(text):
     return text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
 
@@ -56,28 +66,37 @@ for c in cfg["clips"]:
         f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n"
                 "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, "
                 "Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-                "Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,6,2,2,60,60,560\n\n"
+                "Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960\n\n"
                 "[Events]\nFormat: Layer, Start, End, Style, Text\n")
         for s, e, t in events:
-            f.write(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,{t.upper()}\n")
+            f.write(f"Dialogue: 0,{ts(s)},{ts(e)},Cap,{censor(t).upper()}\n")
 
-    # layout: blurred fill background + full 16:9 frame in the middle, hook on top, banner at bottom
-    hookfile = f"{OUT}/{cid}_hook.txt"
-    open(hookfile, "w").write(c.get("hook", "").upper())
+    # layout (streamer split): hook on top, facecam crop, gameplay crop, captions on the seam
+    lines = [l.strip().upper() for l in c.get("hook", "").split("\n") if l.strip()]
+    hook_filters = []
+    for i, line in enumerate(lines):
+        hf = f"{OUT}/{cid}_hook{i}.txt"
+        open(hf, "w").write(line)
+        hook_filters.append(
+            f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
+            f"bordercolor=black:x=(w-text_w)/2:y={70 + i * 86}")
+    cam = cfg.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
+    game = cfg.get("game", {"x": 0.30, "w": 0.60})
     fc = (
-        "[0:v]split=2[a][b];"
-        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.15[bg];"
-        "[b]scale=1080:-2[fg];"
-        "[bg][fg]overlay=(W-w)/2:(H-h)/2-40[v1];"
-        f"[v1]drawtext=fontfile={FONT}:textfile={hookfile}:fontsize=64:fontcolor=white:borderw=6:bordercolor=black:"
-        f"x=(w-text_w)/2:y=300:line_spacing=12[v2];"
+        "[0:v]split=3[a][b][g];"
+        "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.25[bg];"
+        f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=1080:-2[cam];"
+        f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2[gm];"
+        "[bg][cam]overlay=0:260[v0];"
+        "[v0][gm]overlay=0:H-h[v1];"
+        f"[v1]{','.join(hook_filters) or 'null'}[v2];"
         f"[v2]subtitles={ass}[v3]"
     )
     inputs = ["-i", src]
     last = "[v3]"
     if cfg.get("banner"):
         inputs += ["-i", cfg["banner"]]
-        fc += ";[1:v]scale=900:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-170[v4]"
+        fc += ";[1:v]scale=560:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-60[v4]"
         last = "[v4]"
     out = f"{OUT}/{cid}.mp4"
     run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", last, "-map", "0:a?",
