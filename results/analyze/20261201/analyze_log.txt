@@ -1,0 +1,84 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2942868012",
+  "title": "\ud83d\udd34GTA 6 STRIP CLUB HOLYYYYY WITH GIRLFRIEND!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2942868012",
+  "duration": 9726.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2940720219",
+  "title": "\ud83d\udd34GTA 6 STRIP CLUB HOLYYYYY WITH GIRLFRIEND!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2940720219",
+  "duration": 4346.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2939739226",
+  "title": "\ud83d\udd34GTA 6 WITH MY GIRLFRIEND!\ud83d\udd34 GTA6 GIVEAWAY!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2939739226",
+  "duration": 12901.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2938597230",
+  "title": "\ud83d\udd34GTA 6 WITH MY GIRLFRIEND!\ud83d\udd34 GTA6 GIVEAWAY!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2938597230",
+  "duration": 12811.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2937965193",
+  "title": "\ud83d\udd34HOTTUB LIVE W GF\ud83d\udd34 TUNE IN AND TALK TO US!\ud83d\udd34",
+  "url": "https://www.twitch.tv/videos/2937965193",
+  "duration": 6286.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2942868012
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-01 20:50:47.957762448 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
++ yt-dlp --flat-playlist -J --playlist-end 20 https://www.twitch.tv/brettliftsxp/clips?filter=clips&range=7d
+done 1338 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/darealboeshi/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2945981026",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2945981026",
+  "duration": 11402.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2945080971",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2945080971",
+  "duration": 10423.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2943083400",
+  "title": "Streaming GTA 6 (gone right)",
+  "url": "https://www.twitch.tv/videos/2943083400",
+  "duration": 8519.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2942044564",
+  "title": "Streaming GTA 6 (gone right)",
+  "url": "https://www.twitch.tv/videos/2942044564",
+  "duration": 10919.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2941120302",
+  "title": "Streaming GTA 6 (gone right)",
+  "url": "https://www.twitch.tv/videos/2941120302",
+  "duration": 16875.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2945981026
++ yt-dlp --flat-playlist -J --playlist-end 20 https://www.twitch.tv/darealboeshi/clips?filter=clips&range=7d
+done 1312 segments
