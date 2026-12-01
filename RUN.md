@@ -44,7 +44,7 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns.
 
-## Mode POST (slots: 00:2x = slot 1, 01:5x = slot 2, 03:2x = slot 3)
+## Mode POST (slots: 00:23 = slot 1, 02:23 = slot 2, 03:23 = slot 3, Europe/Ljubljana)
 
 Batch = yesterday's date (the PREP run started before midnight).
 1. Fetch the results branch, read `results/plan/<batch>.json`, take the clip with this run's slot and
