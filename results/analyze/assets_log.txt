@@ -1,0 +1,15 @@
+warning: `--folder` is no longer required for folder URLs and will be removed in a future release
+Retrieving folder contents
+Retrieving folder contents completed
+Building directory structure
+Building directory structure completed
+Downloading...
+From: https://drive.google.com/uc?id=1qNYpYbfDYH_I82ACb4F2NYxspvWrqMRg
+To: /home/runner/work/clipping-factory/clipping-factory/out/assets/Twitch-Style BrettLiftsXp Stream Logo.png
+Processing file 1qNYpYbfDYH_I82ACb4F2NYxspvWrqMRg Twitch-Style BrettLiftsXp Stream Logo.png
+  0%|          | 0.00/815k [00:00<?, ?B/s] 64%|██████▍   | 524k/815k [00:00<00:00, 2.97MB/s]100%|██████████| 815k/815k [00:00<00:00, 4.05MB/s]
+Download completed
+total 808
+drwxr-xr-x 2 runner runner   4096 Dec  1 16:48 .
+drwxr-xr-x 3 runner runner   4096 Dec  1 16:48 ..
+-rw------- 1 runner runner 815330 Oct 18 04:41 Twitch-Style BrettLiftsXp Stream Logo.png
