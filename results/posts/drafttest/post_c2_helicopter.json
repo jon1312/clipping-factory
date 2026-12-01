@@ -1,0 +1,20 @@
+{
+ "clip_id": "c2_helicopter",
+ "results": [
+  {
+   "service": "tiktok",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b0f147c89c8f313a52be642",
+       "status": "draft",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b0f147c89c8f313a52be642"
+  }
+ ]
+}

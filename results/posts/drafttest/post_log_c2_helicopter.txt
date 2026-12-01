@@ -1,0 +1,18 @@
+tiktok {"data": {"createPost": {"post": {"id": "6b0f147c89c8f313a52be642", "status": "draft", "externalLink": null}}}}
+[
+ {
+  "service": "tiktok",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b0f147c89c8f313a52be642",
+      "status": "draft",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b0f147c89c8f313a52be642"
+ }
+]
