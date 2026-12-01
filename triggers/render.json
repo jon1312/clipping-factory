@@ -1,7 +1,16 @@
-{"batch": "test3",
+{"batch": "20261201",
  "clips": [
-  {"id": "t1_best_driver", "vod_url": "https://www.twitch.tv/videos/2942868012",
-   "segments": [[196.0, 197.8], [157.0, 176.0], [181.0, 199.5]],
-   "hook": "HE SAID HE'S THE BEST\nDRIVER IN GTA 6...", "layout": "split",
-   "banner": "assets/brett_banner.png"}
+  {"id": "b1_brett_helicopter", "vod_url": "https://www.twitch.tv/videos/2942868012",
+   "segments": [[1237.2, 1239.2], [1229.0, 1262.0]],
+   "hook": "HE TRIED FLYING\nA HELICOPTER IN GTA 6", "layout": "split",
+   "banner": "assets/brett_banner.png"},
+  {"id": "probe_boeshi", "vod_url": "https://www.twitch.tv/videos/2945981026",
+   "segments": [[3962.0, 3966.0]], "hook": "PROBE", "layout": "split",
+   "facecam": {"x": 0, "y": 0, "w": 1, "h": 1}, "game": {"x": 0, "w": 1}, "banner": null},
+  {"id": "d1_boeshi_wrong_way", "vod_url": "https://www.twitch.tv/videos/2945981026",
+   "segments": [[3962.0, 3993.0]],
+   "hook": "HE HAD ONE JOB\nIN THIS GTA 6 HEIST", "layout": "split", "banner": null},
+  {"id": "d2_boeshi_sandwich", "vod_url": "https://www.twitch.tv/videos/2945981026",
+   "segments": [[2541.0, 2559.5], [2568.5, 2585.0]],
+   "hook": "HE JUST WANTED\nTO PUT DOWN A SANDWICH", "layout": "split", "banner": null}
  ]}
