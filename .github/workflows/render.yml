@@ -1,0 +1,40 @@
+name: render
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["triggers/render.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q yt-dlp faster-whisper
+      - name: Fetch banner from results branch
+        run: |
+          git fetch -q origin results && git checkout origin/results -- results/analyze/assets || true
+      - name: Render clips
+        run: |
+          python scripts/render.py 2>&1 | tee render_log.txt || true
+          mkdir -p out && mv render_log.txt out/
+      - name: Publish clips to results branch
+        run: |
+          git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
+          RUN_DIR=results/render/$(date -u +%Y%m%dT%H%M%S)
+          git fetch -q origin results
+          git checkout -q -B results origin/results
+          mkdir -p "$RUN_DIR" && cp -r out/* "$RUN_DIR"/
+          git add -f "$RUN_DIR"
+          git commit -q -m "render $RUN_DIR"
+          git push origin results

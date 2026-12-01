@@ -1,0 +1,9 @@
+{
+  "vod_url": "https://www.twitch.tv/videos/2942868012",
+  "banner": "results/analyze/assets/Twitch-Style BrettLiftsXp Stream Logo.png",
+  "clips": [
+    {"id": "c1_best_driver", "start": 156.5, "end": 200.5, "hook": "HE SAID HE'S THE BEST\nDRIVER IN GTA 6..."},
+    {"id": "c2_helicopter", "start": 1228.0, "end": 1262.5, "hook": "GTA 6 HELICOPTERS\nARE NO JOKE"},
+    {"id": "c3_plate_club", "start": 3340.0, "end": 3374.5, "hook": "HE FINALLY JOINED\nTHE 3 PLATE CLUB"}
+  ]
+}
