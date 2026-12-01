@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.37,0:00:01.27,Cap,YOU GOT THIS.
+Dialogue: 0,0:00:01.79,0:00:02.51,Cap,NEVER SAY NEVER.
+Dialogue: 0,0:00:02.85,0:00:03.25,Cap,I WANT YOU
+Dialogue: 0,0:00:03.25,0:00:04.17,Cap,TO DIG IN,
+Dialogue: 0,0:00:04.43,0:00:05.35,Cap,BIG DOG S***.
+Dialogue: 0,0:00:06.69,0:00:07.09,Cap,WOAH,
+Dialogue: 0,0:00:07.09,0:00:07.31,Cap,WOAH,
+Dialogue: 0,0:00:07.49,0:00:07.55,Cap,WOAH,
+Dialogue: 0,0:00:07.55,0:00:07.83,Cap,WOAH,
+Dialogue: 0,0:00:07.83,0:00:07.91,Cap,WOAH,
+Dialogue: 0,0:00:07.91,0:00:08.05,Cap,WOAH,
+Dialogue: 0,0:00:08.05,0:00:08.11,Cap,WOAH,
+Dialogue: 0,0:00:08.11,0:00:08.21,Cap,WOAH!
+Dialogue: 0,0:00:08.41,0:00:08.81,Cap,COACH,
+Dialogue: 0,0:00:08.81,0:00:09.25,Cap,YOU GOT THAT
+Dialogue: 0,0:00:09.25,0:00:10.03,Cap,F***ING DOG IN
+Dialogue: 0,0:00:10.03,0:00:10.49,Cap,A...
+Dialogue: 0,0:00:10.49,0:00:10.87,Cap,COME ON!
+Dialogue: 0,0:00:11.23,0:00:11.63,Cap,HOLY S***!
+Dialogue: 0,0:00:12.17,0:00:12.69,Cap,YOU DID IT,
+Dialogue: 0,0:00:12.87,0:00:13.15,Cap,YOU KNOW,
+Dialogue: 0,0:00:13.41,0:00:13.47,Cap,MAN!
+Dialogue: 0,0:00:13.95,0:00:14.91,Cap,THE DOGS UNITE
+Dialogue: 0,0:00:14.91,0:00:15.39,Cap,LIKE THAT,
+Dialogue: 0,0:00:15.49,0:00:15.67,Cap,BRUH.
+Dialogue: 0,0:00:15.95,0:00:16.41,Cap,THE DOGS UNITE
+Dialogue: 0,0:00:16.41,0:00:16.85,Cap,LIKE THAT.
+Dialogue: 0,0:00:17.03,0:00:17.05,Cap,HOW DO YOU
+Dialogue: 0,0:00:17.05,0:00:17.63,Cap,FEED THOSE DOGS,
+Dialogue: 0,0:00:17.81,0:00:18.09,Cap,YOU KNOW?
+Dialogue: 0,0:00:18.55,0:00:19.09,Cap,WHAT'S YOUR MANAGEMENT
+Dialogue: 0,0:00:19.09,0:00:19.55,Cap,315?
+Dialogue: 0,0:00:19.83,0:00:20.21,Cap,I REP THAT
+Dialogue: 0,0:00:20.21,0:00:20.41,Cap,S***.
+Dialogue: 0,0:00:20.65,0:00:20.99,Cap,MY BENCH IS
+Dialogue: 0,0:00:20.99,0:00:21.37,Cap,LIKE 385.
+Dialogue: 0,0:00:21.91,0:00:22.19,Cap,NOW THIS HAS
+Dialogue: 0,0:00:22.19,0:00:22.69,Cap,BEEN A LONG
+Dialogue: 0,0:00:22.69,0:00:23.39,Cap,TIME COMING.
+Dialogue: 0,0:00:23.65,0:00:24.07,Cap,BUT YOU MADE
+Dialogue: 0,0:00:24.07,0:00:24.23,Cap,IT,
+Dialogue: 0,0:00:24.33,0:00:24.41,Cap,BRO.
+Dialogue: 0,0:00:24.67,0:00:25.17,Cap,YOU DID IT.
+Dialogue: 0,0:00:25.53,0:00:25.93,Cap,THIS IS A
+Dialogue: 0,0:00:25.93,0:00:27.05,Cap,CLOSED MEMBERSHIP YOU'RE
+Dialogue: 0,0:00:27.05,0:00:27.53,Cap,ABOUT TO WALK
+Dialogue: 0,0:00:27.53,0:00:27.73,Cap,INTO.
+Dialogue: 0,0:00:27.73,0:00:27.91,Cap,OH.
+Dialogue: 0,0:00:27.91,0:00:29.11,Cap,THE THREE PLATE
+Dialogue: 0,0:00:29.11,0:00:29.51,Cap,CLUB.
+Dialogue: 0,0:00:30.05,0:00:30.55,Cap,THE THREE PLATE
+Dialogue: 0,0:00:30.55,0:00:30.89,Cap,CLUB?
+Dialogue: 0,0:00:31.51,0:00:32.29,Cap,THAT B**** AIN'T
+Dialogue: 0,0:00:32.29,0:00:32.83,Cap,BEEN TO 315.

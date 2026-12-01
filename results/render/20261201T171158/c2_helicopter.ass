@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:09.44,0:00:12.40,Cap,OH OH,
+Dialogue: 0,0:00:12.40,0:00:13.02,Cap,OH S***,
+Dialogue: 0,0:00:13.02,0:00:19.58,Cap,THEY HIT THAT
+Dialogue: 0,0:00:19.58,0:00:26.34,Cap,HARD -ASS THE
+Dialogue: 0,0:00:28.33,0:00:29.45,Cap,HELICOPTER SO MUCH
+Dialogue: 0,0:00:29.45,0:00:30.19,Cap,HARDER THAN THE
+Dialogue: 0,0:00:30.19,0:00:32.49,Cap,BIKE ROW HELICOPTER
+Dialogue: 0,0:00:32.49,0:00:33.37,Cap,SO MUCH HARDER
+Dialogue: 0,0:00:33.37,0:00:33.95,Cap,THAN THE BIKE
