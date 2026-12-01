@@ -100,7 +100,7 @@ for c in cfg["clips"]:
         last = "[v4]"
     out = f"{OUT}/{cid}.mp4"
     run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", last, "-map", "0:a?",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "160k",
          "-r", "30", "-movflags", "+faststart", out])
     os.remove(src)
     json.dump({**c, "captions": [e[2] for e in events]}, open(f"{OUT}/{cid}.json", "w"), indent=1)

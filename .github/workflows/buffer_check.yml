@@ -1,0 +1,34 @@
+name: buffer-check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["triggers/buffer_check.txt"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Buffer (no key is printed)
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          mkdir -p out
+          if [ -z "$BUFFER_API_KEY" ]; then echo "SECRET_MISSING" > out/buffer_check.txt; else
+          curl -sS -m 30 -X POST https://api.buffer.com/graphql \
+            -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
+            -d '{"query":"query { account { organizations { id name } } }"}' > out/buffer_account.json 2>&1 || true
+          ORG=$(python3 -c "import json;print(json.load(open('out/buffer_account.json'))['data']['account']['organizations'][0]['id'])" 2>/dev/null || true)
+          if [ -n "$ORG" ]; then
+          curl -sS -m 30 -X POST https://api.buffer.com/graphql \
+            -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
+            -d "{\"query\":\"query { channels(input: {organizationId: \\\"$ORG\\\"}) { id name service type isDisconnected } }\"}" > out/buffer_channels.json 2>&1 || true
+          fi; fi
+      - name: Publish result
+        run: |
+          git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
+          git fetch -q origin results && git checkout -q -B results origin/results
+          mkdir -p results/buffer_check && cp out/* results/buffer_check/
+          git add -f results/buffer_check && git commit -q -m "buffer check" && git push origin results
