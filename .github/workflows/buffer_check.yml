@@ -25,10 +25,13 @@ jobs:
           curl -sS -m 30 -X POST https://api.buffer.com/graphql \
             -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
             -d "{\"query\":\"query { channels(input: {organizationId: \\\"$ORG\\\"}) { id name service type isDisconnected } }\"}" > out/buffer_channels.json 2>&1 || true
-          fi; fi
+          fi
+          curl -sS -m 30 -X POST https://api.buffer.com/graphql -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
+            -d '{"query":"{ p: __type(name:\"Post\") { fields { name type { name kind ofType { name } } } } q: __type(name:\"Query\") { fields { name args { name type { name ofType { name } } } } } i: __type(name:\"CreatePostInput\") { inputFields { name type { name kind ofType { name } } } } m: __type(name:\"PostInputMetaData\") { inputFields { name type { name ofType { name } } } } }"}' > out/buffer_schema.json 2>&1 || true
+          fi
       - name: Publish result
         run: |
           git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
           git fetch -q origin results && git checkout -q -B results origin/results
-          mkdir -p results/buffer_check && cp out/* results/buffer_check/
+          rm -rf results/buffer_check && mkdir -p results/buffer_check && cp out/* results/buffer_check/
           git add -f results/buffer_check && git commit -q -m "buffer check" && git push origin results
