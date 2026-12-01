@@ -1,3 +1,18 @@
-{"batch": "drafttest", "clip_id": "c2_helicopter", "draft": true,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261201T171158/c2_helicopter.mp4",
- "posts": [{"service": "tiktok", "channelId": "6b0ef3238541f09ecb0b724f", "text": "DRAFT TEST - not for publishing"}]}
+{
+ "batch": "20261201",
+ "clip_id": "b1_brett_helicopter",
+ "draft": false,
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261201/b1_brett_helicopter.mp4",
+ "posts": [
+  {
+   "service": "tiktok",
+   "channelId": "6b0ef3238541f09ecb0b724f",
+   "text": "@BrettLiftsXP\nHe thought flying a helicopter in GTA 6 would be easy...\n#gta6 #gta6clips #brettliftsxp #gaming #fyp"
+  },
+  {
+   "service": "instagram",
+   "channelId": "6b0ef1ea8541f09ecb0b5fb8",
+   "text": "@BrettLiftsXP\nHe thought flying a helicopter in GTA 6 would be easy...\n#gta6 #gta6clips #brettliftsxp #gaming #fyp"
+  }
+ ]
+}
