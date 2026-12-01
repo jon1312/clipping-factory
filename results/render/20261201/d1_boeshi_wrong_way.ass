@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.62,0:00:02.24,Cap,{\c&H00E5FF&}THERE'S{\c&HFFFFFF&} A TRAIN
+Dialogue: 0,0:00:02.24,0:00:02.30,Cap,THERE'S {\c&H00E5FF&}A{\c&HFFFFFF&} TRAIN
+Dialogue: 0,0:00:02.30,0:00:02.86,Cap,THERE'S A {\c&H00E5FF&}TRAIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.34,0:00:11.80,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.23,0:00:14.69,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} OH AM
+Dialogue: 0,0:00:14.69,0:00:14.97,Cap,WHAT {\c&H00E5FF&}OH{\c&HFFFFFF&} AM
+Dialogue: 0,0:00:14.97,0:00:15.23,Cap,WHAT OH {\c&H00E5FF&}AM{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.23,0:00:15.35,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOING THE
+Dialogue: 0,0:00:15.35,0:00:15.49,Cap,I {\c&H00E5FF&}GOING{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:15.49,0:00:15.65,Cap,I GOING {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.65,0:00:15.85,Cap,{\c&H00E5FF&}WRONG{\c&HFFFFFF&} WAY?
+Dialogue: 0,0:00:15.85,0:00:16.08,Cap,WRONG {\c&H00E5FF&}WAY?{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.15,0:00:25.69,Cap,{\c&H00E5FF&}FRICK{\c&HFFFFFF&} I'M SORRY.
+Dialogue: 0,0:00:25.69,0:00:26.15,Cap,FRICK {\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY.
+Dialogue: 0,0:00:26.15,0:00:26.45,Cap,FRICK I'M {\c&H00E5FF&}SORRY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.63,0:00:26.79,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WENT THE
+Dialogue: 0,0:00:26.79,0:00:26.93,Cap,I {\c&H00E5FF&}WENT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:26.93,0:00:27.05,Cap,I WENT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.05,0:00:27.27,Cap,{\c&H00E5FF&}WRONG{\c&HFFFFFF&} WAY.
+Dialogue: 0,0:00:27.27,0:00:27.65,Cap,WRONG {\c&H00E5FF&}WAY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.71,0:00:27.85,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WENT THE
+Dialogue: 0,0:00:27.85,0:00:27.97,Cap,I {\c&H00E5FF&}WENT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:27.97,0:00:28.09,Cap,I WENT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.09,0:00:28.29,Cap,{\c&H00E5FF&}WRONG{\c&HFFFFFF&} WAY.
+Dialogue: 0,0:00:28.29,0:00:28.73,Cap,WRONG {\c&H00E5FF&}WAY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.35,0:00:29.81,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WANT THE
+Dialogue: 0,0:00:29.81,0:00:29.91,Cap,I {\c&H00E5FF&}WANT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:29.91,0:00:30.01,Cap,I WANT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.01,0:00:30.25,Cap,{\c&H00E5FF&}WRONG{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:30.25,0:00:30.61,Cap,WRONG {\c&H00E5FF&}WAY{\c&HFFFFFF&}

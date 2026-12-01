@@ -1,0 +1,26 @@
+{
+ "id": "probe_boeshi",
+ "vod_url": "https://www.twitch.tv/videos/2945981026",
+ "segments": [
+  [
+   3962.0,
+   3966.0
+  ]
+ ],
+ "hook": "PROBE",
+ "layout": "split",
+ "facecam": {
+  "x": 0,
+  "y": 0,
+  "w": 1,
+  "h": 1
+ },
+ "game": {
+  "x": 0,
+  "w": 1
+ },
+ "banner": null,
+ "captions": [
+  "There's a train!"
+ ]
+}
