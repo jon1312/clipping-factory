@@ -1,0 +1,65 @@
+{
+ "batch": "20261201",
+ "clips": [
+  {
+   "id": "b1_brett_helicopter",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261201/b1_brett_helicopter.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe thought flying a helicopter in GTA 6 would be easy...\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "instagram": "@BrettLiftsXP\nHe thought flying a helicopter in GTA 6 would be easy...\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "youtube_title": "He Tried Flying a Helicopter in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2942868012",
+    "range": [
+     1235.5,
+     1263.5
+    ]
+   }
+  },
+  {
+   "id": "d2_boeshi_sandwich",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261201/d2_boeshi_sandwich.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nAll he wanted was to share his sandwich in GTA 6.\n#gta6 #gta6clips #boeshi #gaming #fyp",
+    "instagram": "twitch.tv/darealboeshi\nAll he wanted was to share his sandwich in GTA 6.\n#gta6 #gta6clips #boeshi #gaming #fyp",
+    "youtube_title": "He Just Wanted to Share His Sandwich in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2945981026",
+    "range": [
+     2546.0,
+     2585.0
+    ]
+   }
+  },
+  {
+   "id": "d1_boeshi_wrong_way",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261201/d1_boeshi_wrong_way.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nTwo months of planning and he picked the wrong turn.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "instagram": "twitch.tv/darealboeshi\nTwo months of planning and he picked the wrong turn.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "youtube_title": "He Had ONE Job in This GTA 6 Heist #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2945981026",
+    "range": [
+     3966.0,
+     3993.0
+    ]
+   }
+  }
+ ]
+}
