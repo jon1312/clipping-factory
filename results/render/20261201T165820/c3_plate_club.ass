@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00000000,&H64000000,1,1,6,2,2,60,60,560
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.37,0:00:01.27,Cap,YOU GOT THIS
+Dialogue: 0,0:00:01.27,0:00:02.57,Cap,NEVER SAY NEVER
+Dialogue: 0,0:00:02.57,0:00:03.23,Cap,I WANT YOU
+Dialogue: 0,0:00:03.23,0:00:04.13,Cap,TO DIG IN
+Dialogue: 0,0:00:18.57,0:00:19.15,Cap,DON'T YOU GOT
+Dialogue: 0,0:00:19.15,0:00:19.57,Cap,THAT FUCKING DOG?
+Dialogue: 0,0:00:19.67,0:00:22.29,Cap,THIS HAS BEEN
+Dialogue: 0,0:00:22.29,0:00:23.01,Cap,A LONG TIME
+Dialogue: 0,0:00:23.01,0:00:23.89,Cap,COMING BUT YOU
+Dialogue: 0,0:00:23.89,0:00:24.43,Cap,MADE IT BRO,
+Dialogue: 0,0:00:24.43,0:00:25.33,Cap,YOU DID IT
+Dialogue: 0,0:00:25.33,0:00:25.93,Cap,THIS IS A
+Dialogue: 0,0:00:25.93,0:00:27.03,Cap,CLOSED MEMBERSHIP YOU'RE
+Dialogue: 0,0:00:27.03,0:00:27.53,Cap,ABOUT TO WALK.
+Dialogue: 0,0:00:27.69,0:00:28.69,Cap,OH THE THREE
+Dialogue: 0,0:00:28.69,0:00:30.29,Cap,-PLATE CLUB THREE
+Dialogue: 0,0:00:30.29,0:00:30.87,Cap,-PLATE CLUB,
+Dialogue: 0,0:00:30.87,0:00:31.67,Cap,BUT THERE IS
+Dialogue: 0,0:00:31.67,0:00:32.37,Cap,A BITCH AIN'T
+Dialogue: 0,0:00:32.37,0:00:32.95,Cap,BEEN HERE 315
+Dialogue: 0,0:00:32.95,0:00:33.81,Cap,YOU SAY IN
+Dialogue: 0,0:00:33.81,0:00:34.31,Cap,THERE ANYTHING?
