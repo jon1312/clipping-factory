@@ -3,23 +3,22 @@
  "vod_url": "https://www.twitch.tv/videos/2942868012",
  "segments": [
   [
-   1237.2,
-   1239.2
-  ],
-  [
-   1229.0,
-   1262.0
+   1235.5,
+   1263.5
   ]
  ],
  "hook": "HE TRIED FLYING\nA HELICOPTER IN GTA 6",
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "Oh Oh,",
-  "oh shit The",
-  "helicopter so much",
-  "harder than the",
-  "bike helicopter so",
+  "Oh,",
+  "oh shit,",
+  "they hit that",
+  "hard ass turn",
+  "boy The helicopter",
+  "so much harder",
+  "than the bike",
+  "row helicopters so",
   "much harder than",
   "the bike"
  ]

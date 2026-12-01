@@ -3,25 +3,56 @@
  "vod_url": "https://www.twitch.tv/videos/2945981026",
  "segments": [
   [
-   3962.0,
+   3966.0,
    3993.0
   ]
  ],
  "hook": "HE HAD ONE JOB\nIN THIS GTA 6 HEIST",
  "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
  "banner": null,
  "captions": [
-  "There's a train",
+  "Oh,",
+  "god.",
+  "Alright,",
+  "let's go.",
+  "Quick,",
+  "quick,",
+  "quick.",
+  "Can't see him.",
+  "We close him.",
   "Wait,",
-  "what oh am",
-  "I going the",
-  "wrong way?",
-  "Frick I'm sorry.",
+  "what?",
+  "Oh,",
+  "am I going",
+  "the wrong way?",
+  "Yeah,",
+  "we lost him.",
+  "Yeah.",
+  "Oh.",
+  "That's it.",
+  "We need to",
+  "talk about what",
+  "went wrong.",
+  "Frank.",
+  "Two months of",
+  "work down the",
+  "fucking drain.",
+  "I'm sorry.",
   "I went the",
   "wrong way.",
   "I went the",
   "wrong way.",
-  "I want the",
-  "wrong way"
+  "I went the",
+  "wrong way."
  ]
 }
