@@ -1,0 +1,38 @@
+tiktok {"data": {"createPost": {"post": {"id": "6b0f816c4d8d8b8a7356dded", "status": "sending", "externalLink": null}}}}
+instagram {"data": {"createPost": {"post": {"id": "6b0f8177c64318af525d82de", "status": "sending", "externalLink": null}}}}
+[
+ {
+  "service": "tiktok",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b0f816c4d8d8b8a7356dded",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b0f816c4d8d8b8a7356dded",
+  "status": "sent",
+  "externalLink": "https://tiktok.com/@bestclips.4you/video/7714526936407493921"
+ },
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b0f8177c64318af525d82de",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b0f8177c64318af525d82de",
+  "status": "sent",
+  "externalLink": "https://www.instagram.com/reel/Dgbedr0hHot/"
+ }
+]
