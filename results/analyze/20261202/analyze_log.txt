@@ -1,0 +1,46 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2947169562",
+  "title": "\ud83d\udd34GTA6 ELITE GAMEPLAY \ud83d\udd34CHAPTER 5 BEGINS! \ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2947169562",
+  "duration": 7599.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2946576044",
+  "title": "\ud83d\udd34GTA6 ELITE GAMEPLAY \ud83d\udd34CHAPTER 5 BEGINS! \ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2946576044",
+  "duration": 10814.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2942868012",
+  "title": "\ud83d\udd34GTA 6 STRIP CLUB HOLYYYYY WITH GIRLFRIEND!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2942868012",
+  "duration": 9726.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2940720219",
+  "title": "\ud83d\udd34GTA 6 STRIP CLUB HOLYYYYY WITH GIRLFRIEND!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2940720219",
+  "duration": 4346.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2939739226",
+  "title": "\ud83d\udd34GTA 6 WITH MY GIRLFRIEND!\ud83d\udd34 GTA6 GIVEAWAY!\ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2939739226",
+  "duration": 12901.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2947169562
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-02 20:50:32.964923845 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
++ yt-dlp --flat-playlist -J --playlist-end 20 https://www.twitch.tv/brettliftsxp/clips?filter=clips&range=7d
+done 703 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/darealboeshi/videos?filter=archives&sort=time
+[]
+FAILED darealboeshi no VODs found
