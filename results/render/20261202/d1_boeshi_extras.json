@@ -1,0 +1,44 @@
+{
+ "id": "d1_boeshi_extras",
+ "vod_url": "https://www.twitch.tv/videos/2945981026",
+ "segments": [
+  [
+   4305.0,
+   4340.0
+  ]
+ ],
+ "hook": "HE TRIED NOT TO\nGET DISTRACTED",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "banner": null,
+ "captions": [
+  "oh go it",
+  "in oh damn",
+  "i'm hitting all",
+  "these head shots",
+  "right now rick",
+  "come on come",
+  "on oh wait",
+  "that was a",
+  "driver i'm about",
+  "to lose it",
+  "i don't have",
+  "any heals it's",
+  "over all right",
+  "come on headshot",
+  "headshot headshot dude",
+  "i'm going crazy",
+  "i can't get",
+  "distracted damn i'm",
+  "one shot"
+ ]
+}

@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,Cap,{\c&H00E5FF&}AKA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.48,0:00:00.68,Cap,{\c&H00E5FF&}WHAT'S{\c&HFFFFFF&} GOOD,
+Dialogue: 0,0:00:00.68,0:00:00.88,Cap,WHAT'S {\c&H00E5FF&}GOOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.96,0:00:01.16,Cap,{\c&H00E5FF&}BROTHER?{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.38,0:00:02.62,Cap,{\c&H00E5FF&}HELLO?{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.46,0:00:04.78,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} JUST HAPPENED?
+Dialogue: 0,0:00:04.78,0:00:04.90,Cap,WHAT {\c&H00E5FF&}JUST{\c&HFFFFFF&} HAPPENED?
+Dialogue: 0,0:00:04.90,0:00:05.20,Cap,WHAT JUST {\c&H00E5FF&}HAPPENED?{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.13,0:00:21.53,Cap,{\c&H00E5FF&}AKA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.55,0:00:21.67,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} BULK?
+Dialogue: 0,0:00:21.67,0:00:21.99,Cap,THE {\c&H00E5FF&}BULK?{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.91,0:00:23.31,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} BULK'S BEEN
+Dialogue: 0,0:00:23.31,0:00:23.65,Cap,THE {\c&H00E5FF&}BULK'S{\c&HFFFFFF&} BEEN
+Dialogue: 0,0:00:23.65,0:00:23.79,Cap,THE BULK'S {\c&H00E5FF&}BEEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.79,0:00:24.27,Cap,{\c&H00E5FF&}BULKING,{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.27,0:00:24.59,Cap,{\c&H00E5FF&}DUDE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.19,0:00:26.33,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} ME TELL
+Dialogue: 0,0:00:26.33,0:00:26.37,Cap,LET {\c&H00E5FF&}ME{\c&HFFFFFF&} TELL
+Dialogue: 0,0:00:26.37,0:00:26.59,Cap,LET ME {\c&H00E5FF&}TELL{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.59,0:00:26.79,Cap,{\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.62,0:00:29.88,Cap,{\c&H00E5FF&}BEFORE{\c&HFFFFFF&} YOU DRIVE
+Dialogue: 0,0:00:29.88,0:00:29.96,Cap,BEFORE {\c&H00E5FF&}YOU{\c&HFFFFFF&} DRIVE
+Dialogue: 0,0:00:29.96,0:00:30.16,Cap,BEFORE YOU {\c&H00E5FF&}DRIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.16,0:00:30.32,Cap,{\c&H00E5FF&}LIKE{\c&HFFFFFF&} ME,
+Dialogue: 0,0:00:30.32,0:00:30.50,Cap,LIKE {\c&H00E5FF&}ME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.56,0:00:30.62,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} THE BEST
+Dialogue: 0,0:00:30.62,0:00:30.70,Cap,I'M {\c&H00E5FF&}THE{\c&HFFFFFF&} BEST
+Dialogue: 0,0:00:30.70,0:00:30.86,Cap,I'M THE {\c&H00E5FF&}BEST{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.86,0:00:31.14,Cap,{\c&H00E5FF&}DRIVER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.26,0:00:31.40,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.88,0:00:31.90,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOTTA,
+Dialogue: 0,0:00:31.90,0:00:32.06,Cap,I {\c&H00E5FF&}GOTTA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.54,0:00:33.02,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOTTA JUST,
+Dialogue: 0,0:00:33.02,0:00:33.10,Cap,I {\c&H00E5FF&}GOTTA{\c&HFFFFFF&} JUST,
+Dialogue: 0,0:00:33.10,0:00:33.28,Cap,I GOTTA {\c&H00E5FF&}JUST,{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.44,0:00:33.44,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DON'T.
+Dialogue: 0,0:00:33.44,0:00:33.52,Cap,I {\c&H00E5FF&}DON'T.{\c&HFFFFFF&}

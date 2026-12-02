@@ -1,0 +1,24 @@
+{
+ "id": "b4_brett_easy_way",
+ "vod_url": "https://www.twitch.tv/videos/2947169562",
+ "segments": [
+  [
+   2336.0,
+   2370.0
+  ]
+ ],
+ "hook": "THERE WAS AN\nEASY WAY TO DO THIS",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "Okay,",
+  "they might see",
+  "me all right,",
+  "hold on we",
+  "can do this",
+  "the easy way",
+  "we can do",
+  "the easy way",
+  "How many oh?"
+ ]
+}

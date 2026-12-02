@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:07.13,0:00:07.49,Cap,{\c&H00E5FF&}OKAY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.55,0:00:07.67,Cap,{\c&H00E5FF&}THEY{\c&HFFFFFF&} MIGHT SEE
+Dialogue: 0,0:00:07.67,0:00:07.81,Cap,THEY {\c&H00E5FF&}MIGHT{\c&HFFFFFF&} SEE
+Dialogue: 0,0:00:07.81,0:00:08.03,Cap,THEY MIGHT {\c&H00E5FF&}SEE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.03,0:00:09.45,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} ALL RIGHT,
+Dialogue: 0,0:00:09.45,0:00:09.99,Cap,ME {\c&H00E5FF&}ALL{\c&HFFFFFF&} RIGHT,
+Dialogue: 0,0:00:09.99,0:00:10.51,Cap,ME ALL {\c&H00E5FF&}RIGHT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.51,0:00:11.61,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON WE
+Dialogue: 0,0:00:11.61,0:00:11.87,Cap,HOLD {\c&H00E5FF&}ON{\c&HFFFFFF&} WE
+Dialogue: 0,0:00:11.87,0:00:12.01,Cap,HOLD ON {\c&H00E5FF&}WE{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.01,0:00:12.11,Cap,{\c&H00E5FF&}CAN{\c&HFFFFFF&} DO THIS
+Dialogue: 0,0:00:12.11,0:00:12.21,Cap,CAN {\c&H00E5FF&}DO{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:12.21,0:00:12.31,Cap,CAN DO {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.31,0:00:12.43,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} EASY WAY
+Dialogue: 0,0:00:12.43,0:00:12.57,Cap,THE {\c&H00E5FF&}EASY{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:12.57,0:00:12.81,Cap,THE EASY {\c&H00E5FF&}WAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.81,0:00:12.93,Cap,{\c&H00E5FF&}WE{\c&HFFFFFF&} CAN DO
+Dialogue: 0,0:00:12.93,0:00:13.05,Cap,WE {\c&H00E5FF&}CAN{\c&HFFFFFF&} DO
+Dialogue: 0,0:00:13.05,0:00:13.13,Cap,WE CAN {\c&H00E5FF&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.13,0:00:13.25,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} EASY WAY
+Dialogue: 0,0:00:13.25,0:00:13.43,Cap,THE {\c&H00E5FF&}EASY{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:13.43,0:00:13.73,Cap,THE EASY {\c&H00E5FF&}WAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.87,0:00:15.23,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} MANY OH?
+Dialogue: 0,0:00:15.23,0:00:15.51,Cap,HOW {\c&H00E5FF&}MANY{\c&HFFFFFF&} OH?
+Dialogue: 0,0:00:15.51,0:00:16.71,Cap,HOW MANY {\c&H00E5FF&}OH?{\c&HFFFFFF&}

@@ -1,0 +1,35 @@
+{
+ "id": "b2_brett_best_driver",
+ "vod_url": "https://www.twitch.tv/videos/2947169562",
+ "segments": [
+  [
+   3858.0,
+   3892.0
+  ]
+ ],
+ "hook": "HE CALLS HIMSELF\nTHE BEST DRIVER",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "AKA,",
+  "what's good,",
+  "brother?",
+  "Hello?",
+  "What just happened?",
+  "AKA,",
+  "the bulk?",
+  "The bulk's been",
+  "bulking,",
+  "dude.",
+  "Let me tell",
+  "you.",
+  "Before you drive",
+  "like me,",
+  "I'm the best",
+  "driver,",
+  "bro.",
+  "I gotta,",
+  "I gotta just,",
+  "I don't."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "b1_brett_out_of_bullets",
+ "vod_url": "https://www.twitch.tv/videos/2947169562",
+ "segments": [
+  [
+   3303.0,
+   3338.0
+  ]
+ ],
+ "hook": "OUT OF BULLETS\nAT THE WORST TIME",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "I'm out of",
+  "bullets,",
+  "I'm out of",
+  "bullets,",
+  "I need bullets,",
+  "oh got bullets"
+ ]
+}
