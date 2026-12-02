@@ -1,0 +1,65 @@
+{
+ "batch": "20261202",
+ "clips": [
+  {
+   "id": "b1_brett_out_of_bullets",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261202/b1_brett_out_of_bullets.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nMid shootout in GTA 6 and the ammo just runs out.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "instagram": "@BrettLiftsXP\nMid shootout in GTA 6 and the ammo just runs out.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "youtube_title": "Out of Bullets at the Worst Time in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2947169562",
+    "range": [
+     3303.0,
+     3338.0
+    ]
+   }
+  },
+  {
+   "id": "d1_boeshi_extras",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261202/d1_boeshi_extras.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nA GTA 6 boat chase where he swore he would stay focused.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "instagram": "twitch.tv/darealboeshi\nA GTA 6 boat chase where he swore he would stay focused.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "youtube_title": "He Tried Not to Get Distracted in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2945981026",
+    "range": [
+     4305.0,
+     4340.0
+    ]
+   }
+  },
+  {
+   "id": "b3_brett_no_barbell",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261202/b3_brett_no_barbell.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nThe GTA 6 gym has a bench but something important is missing.\n#gta6 #gta6clips #brettliftsxp #gym #fyp",
+    "instagram": "@BrettLiftsXP\nThe GTA 6 gym has a bench but something important is missing.\n#gta6 #gta6clips #brettliftsxp #gym #fyp",
+    "youtube_title": "The GTA 6 Gym Is Missing Something #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2947169562",
+    "range": [
+     2105.5,
+     2125.0
+    ]
+   }
+  }
+ ]
+}
