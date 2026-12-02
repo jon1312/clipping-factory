@@ -40,14 +40,22 @@
     "instagram": "twitch.tv/darealboeshi\nAll he wanted was to share his sandwich in GTA 6.\n#gta6 #gta6clips #boeshi #gaming #fyp",
     "youtube_title": "He Just Wanted to Share His Sandwich in GTA 6 #shorts"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "vod": "v2945981026",
     "range": [
      2546.0,
      2585.0
     ]
-   }
+   },
+   "posted_at": "2026-12-02T01:25Z",
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7714511723335634215",
+    "instagram": null
+   },
+   "submitted": true,
+   "submitted_at": "2026-12-02T01:31Z",
+   "submit_note": "Buffer reported Instagram error (no externalLink), but the Content Rewards panel listed both the new TikTok and Instagram posts of this clip; both submitted, confirmed '2 clips submitted'. Instagram NOT retried (avoid double post)."
   },
   {
    "id": "d1_boeshi_wrong_way",
