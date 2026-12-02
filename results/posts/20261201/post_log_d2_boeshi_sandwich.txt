@@ -1,0 +1,41 @@
+tiktok {"data": {"createPost": {"post": {"id": "6b0f73874d8d8b8a735189bb", "status": "sending", "externalLink": null}}}}
+instagram {"data": {"createPost": {"post": {"id": "6b0f73925cc14d2c86b3d7e1", "status": "sending", "externalLink": null}}}}
+[
+ {
+  "service": "tiktok",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b0f73874d8d8b8a735189bb",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b0f73874d8d8b8a735189bb",
+  "status": "sent",
+  "externalLink": "https://tiktok.com/@bestclips.4you/video/7714511723335634215"
+ },
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b0f73925cc14d2c86b3d7e1",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b0f73925cc14d2c86b3d7e1",
+  "status": "error",
+  "externalLink": null,
+  "final_error": {
+   "message": "An unknown error has occurred. Please retry the post again, and get in touch if this persists."
+  }
+ }
+]
