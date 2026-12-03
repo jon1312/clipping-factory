@@ -56,10 +56,10 @@
     "instagram": "https://www.instagram.com/reel/Dgd8eZdqPiy/"
    },
    "submitted": {
-    "tiktok": false,
-    "instagram": false
+    "tiktok": true,
+    "instagram": true
    },
-   "submit_note": "built-in browser tools unavailable (remote-devices failed to load); Ale\u0161 notified to submit manually by 02:57"
+   "submitted_at": "2026-12-03T02:33+01:00"
   },
   {
    "id": "b3_brett_no_barbell",
