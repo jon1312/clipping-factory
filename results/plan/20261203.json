@@ -1,0 +1,81 @@
+{
+ "batch": "20261203",
+ "clips": [
+  {
+   "id": "b1_brett_camouflage",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261203/b1_brett_camouflage.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe was sure nobody could see him in GTA 6.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "instagram": "@BrettLiftsXP\nHe was sure nobody could see him in GTA 6.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "youtube_title": "He Thought He Blended In (GTA 6) #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2947169562",
+    "segments": [
+     [
+      2299.5,
+      2305.5
+     ],
+     [
+      2337.0,
+      2366.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d1_boeshi_one_task",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261203/d1_boeshi_one_task.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nOne shot was all this GTA 6 mission needed.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "instagram": "twitch.tv/darealboeshi\nOne shot was all this GTA 6 mission needed.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "youtube_title": "He Had One Simple Task in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2947773233",
+    "segments": [
+     [
+      4939.0,
+      4956.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d3_boeshi_wrong_car",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261203/d3_boeshi_wrong_car.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nHe rushed this GTA 6 mission a little too fast.\n#gta6 #gta6clips #darealboeshi #gtavi #fyp",
+    "instagram": "twitch.tv/darealboeshi\nHe rushed this GTA 6 mission a little too fast.\n#gta6 #gta6clips #darealboeshi #gtavi #fyp",
+    "youtube_title": "How Did He Fail This GTA 6 Mission? #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2947773233",
+    "segments": [
+     [
+      4552.7,
+      4576.0
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": [
+  "Campaign page checks skipped (no browser in cloud run).",
+  "Brett latest VOD v2947666474 is Fortnite token/wager stream - excluded (not GTA, betting); Brett clip taken from GTA VOD v2947169562.",
+  "Backup render d2_boeshi_driving not used (weak payoff, garbled captions).",
+  "b1 captions mis-hear 'blend' as 'blame' (minor)."
+ ]
+}
