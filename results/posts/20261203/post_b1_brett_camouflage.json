@@ -1,0 +1,39 @@
+{
+ "clip_id": "b1_brett_camouflage",
+ "results": [
+  {
+   "service": "tiktok",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b11fa2e85b86586cc2d49df",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b11fa2e85b86586cc2d49df",
+   "status": "sent",
+   "externalLink": "https://tiktok.com/@bestclips.4you/video/7715222749978971425"
+  },
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b11fa397afdbbee147b95ca",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b11fa397afdbbee147b95ca",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DggTcOKBB6Q/"
+  }
+ ]
+}
