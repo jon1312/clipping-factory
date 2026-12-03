@@ -1,0 +1,39 @@
+{
+ "clip_id": "d1_boeshi_extras",
+ "results": [
+  {
+   "service": "tiktok",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b10c508d3dcc50e9502b1d1",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b10c508d3dcc50e9502b1d1",
+   "status": "sent",
+   "externalLink": "https://tiktok.com/@bestclips.4you/video/7714882774737440033"
+  },
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b10c5126393f7b525cb225a",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b10c5126393f7b525cb225a",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/Dgd8eZdqPiy/"
+  }
+ ]
+}
