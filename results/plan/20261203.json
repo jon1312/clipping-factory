@@ -12,7 +12,7 @@
     "instagram": "@BrettLiftsXP\nHe was sure nobody could see him in GTA 6.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
     "youtube_title": "He Thought He Blended In (GTA 6) #shorts"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "vod": "v2947169562",
     "segments": [
@@ -25,7 +25,16 @@
       2366.0
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7715222749978971425",
+    "instagram": "https://www.instagram.com/reel/DggTcOKBB6Q/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "posted_at": "2026-12-03T23:27Z"
   },
   {
    "id": "d1_boeshi_one_task",
@@ -76,6 +85,7 @@
   "Campaign page checks skipped (no browser in cloud run).",
   "Brett latest VOD v2947666474 is Fortnite token/wager stream - excluded (not GTA, betting); Brett clip taken from GTA VOD v2947169562.",
   "Backup render d2_boeshi_driving not used (weak payoff, garbled captions).",
-  "b1 captions mis-hear 'blend' as 'blame' (minor)."
+  "b1 captions mis-hear 'blend' as 'blame' (minor).",
+  "Slot 1: b1 posted TT+IG, both submitted on CR ~23:29Z. Declined (Skip) a 'Join Funnel Clips Discord' prompt in the submit flow."
  ]
 }
