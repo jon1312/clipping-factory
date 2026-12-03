@@ -1,0 +1,48 @@
+{
+ "id": "d3_boeshi_wrong_car",
+ "vod_url": "https://www.twitch.tv/videos/2947773233",
+ "segments": [
+  [
+   4550.0,
+   4579.5
+  ]
+ ],
+ "hook": "HOW DID HE\nFAIL THIS?",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "banner": null,
+ "captions": [
+  "I wanted more",
+  "adrenaline Come on",
+  "quick Am I",
+  "not in which",
+  "which car this",
+  "car we're going",
+  "we're going in",
+  "here Come on,",
+  "let's go.",
+  "Okay.",
+  "I was in",
+  "the wrong car",
+  "What how did",
+  "I fail?",
+  "Did I take",
+  "too long?",
+  "I failed wrong",
+  "car my bad",
+  "Yeah,",
+  "can you can",
+  "you not get",
+  "the gold on",
+  "which gold gun?"
+ ]
+}

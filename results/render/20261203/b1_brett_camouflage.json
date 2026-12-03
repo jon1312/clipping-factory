@@ -1,0 +1,35 @@
+{
+ "id": "b1_brett_camouflage",
+ "vod_url": "https://www.twitch.tv/videos/2947169562",
+ "segments": [
+  [
+   2299.5,
+   2305.5
+  ],
+  [
+   2337.0,
+   2366.0
+  ]
+ ],
+ "hook": "HE THOUGHT HE\nBLENDED IN",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "White man on",
+  "white wall.",
+  "We blame right",
+  "in camouflage Okay,",
+  "they might see",
+  "me.",
+  "All right.",
+  "We're out.",
+  "Hold on.",
+  "We can do",
+  "this the easy",
+  "way.",
+  "We do the",
+  "easy way How",
+  "me?",
+  "Oh"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "d1_boeshi_one_task",
+ "vod_url": "https://www.twitch.tv/videos/2947773233",
+ "segments": [
+  [
+   4933.0,
+   4962.0
+  ]
+ ],
+ "hook": "HE HAD ONE\nSIMPLE TASK",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "banner": null,
+ "captions": [
+  "He's looking at",
+  "the entire military",
+  "after us,",
+  "bro.",
+  "Motherfucking fucks.",
+  "Watch that language,",
+  "bro.",
+  "Should I shoot",
+  "his foot?",
+  "Let me shoot",
+  "his foot.",
+  "I'm gonna shoot",
+  "his foot.",
+  "They won't even",
+  "come after you.",
+  "They'd come for",
+  "you.",
+  "I shot the",
+  "ground!",
+  "I didn't even",
+  "shoot him!",
+  "I shot the",
+  "ground!",
+  "What?",
+  "I did not...",
+  "What the frick?",
+  "I shot the",
+  "ground!"
+ ]
+}

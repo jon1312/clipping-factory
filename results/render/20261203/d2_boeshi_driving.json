@@ -1,0 +1,48 @@
+{
+ "id": "d2_boeshi_driving",
+ "vod_url": "https://www.twitch.tv/videos/2947773233",
+ "segments": [
+  [
+   1403.0,
+   1438.0
+  ]
+ ],
+ "hook": "DRIVING IN GTA 6\nIS PURE RAGE",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "banner": null,
+ "captions": [
+  "Pika leak Pika",
+  "leak is does",
+  "not chase me,",
+  "but it's okay",
+  "Dude why there's",
+  "so many things",
+  "in the back",
+  "ah Dude,",
+  "I swear driving",
+  "in this game.",
+  "It's got to",
+  "be the most",
+  "rage -weight thing",
+  "of all time.",
+  "Yo,",
+  "what's good?",
+  "I am how",
+  "are you to",
+  "win?",
+  "right I Got",
+  "a lock in",
+  "come on lock",
+  "in you"
+ ]
+}
