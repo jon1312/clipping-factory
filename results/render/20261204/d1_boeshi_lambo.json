@@ -1,0 +1,58 @@
+{
+ "id": "d1_boeshi_lambo",
+ "vod_url": "https://www.twitch.tv/videos/2948712868",
+ "segments": [
+  [
+   3380,
+   3440
+  ]
+ ],
+ "hook": "DRAFT\nREVIEW",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "banner": null,
+ "captions": [
+  "Oh Shoot not",
+  "that guy damn.",
+  "How do you",
+  "get off?",
+  "I'm taking his",
+  "car back 16",
+  "all right.",
+  "Let's go.",
+  "We got a",
+  "Lambo Oh Vehicle",
+  "water.",
+  "Oh I'm so",
+  "pissed I'm giving",
+  "this to Randy.",
+  "I'm so upset.",
+  "I'm so freaking",
+  "up best a",
+  "tiger.",
+  "You ever say",
+  "I wanted to",
+  "get the frickin",
+  "No damage from",
+  "Randy.",
+  "Oh,",
+  "dude.",
+  "That pisses me",
+  "on dude.",
+  "That can get",
+  "me another like",
+  "7 ,000 bro",
+  "from Randy Oh",
+  "Well that pisses",
+  "me off"
+ ]
+}
