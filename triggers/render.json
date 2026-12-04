@@ -1,79 +1,68 @@
 {
- "batch": "20261203",
+ "batch": "20261204",
  "clips": [
   {
-   "id": "b1_brett_camouflage",
-   "vod_url": "https://www.twitch.tv/videos/2947169562",
+   "id": "b1_brett_rooftop",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/DependableSneakySageYee-wLufLdjomRLLgQyv",
    "segments": [
     [
-     2299.5,
-     2305.5
-    ],
-    [
-     2337.0,
-     2366.0
+     0,
+     40
     ]
    ],
-   "hook": "HE THOUGHT HE\nBLENDED IN",
+   "hook": "DRAFT\nREVIEW",
    "layout": "split",
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "d1_boeshi_one_task",
-   "vod_url": "https://www.twitch.tv/videos/2947773233",
+   "id": "b2_brett_plane",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/ScrumptiousSparklingReubenPJSugar-jdU9pt_ra4gAG6oC",
    "segments": [
     [
-     4939.0,
-     4956.5
+     0,
+     45
     ]
    ],
-   "hook": "HE HAD ONE\nSIMPLE TASK",
+   "hook": "DRAFT\nREVIEW",
    "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.14,
-    "w": 0.218,
-    "h": 0.24
-   },
-   "game": {
-    "x": 0.25,
-    "w": 0.6
-   },
-   "banner": null
+   "banner": "assets/brett_banner.png"
   },
   {
-   "id": "d2_boeshi_driving",
-   "vod_url": "https://www.twitch.tv/videos/2947773233",
+   "id": "b3_brett_best_driver",
+   "vod_url": "https://www.twitch.tv/videos/2947169562",
    "segments": [
     [
-     1403.0,
-     1438.0
+     3850,
+     3895
     ]
    ],
-   "hook": "DRIVING IN GTA 6\nIS PURE RAGE",
+   "hook": "DRAFT\nREVIEW",
    "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.14,
-    "w": 0.218,
-    "h": 0.24
-   },
-   "game": {
-    "x": 0.25,
-    "w": 0.6
-   },
-   "banner": null
+   "banner": "assets/brett_banner.png"
   },
   {
-   "id": "d3_boeshi_wrong_car",
-   "vod_url": "https://www.twitch.tv/videos/2947773233",
+   "id": "b4_brett_baggage",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/AdorableApatheticCakeShazBotstix-1sYpPlDBh5l95zmJ",
    "segments": [
     [
-     4552.7,
-     4576.0
+     0,
+     47
     ]
    ],
-   "hook": "HOW DID HE\nFAIL THIS?",
+   "hook": "DRAFT\nREVIEW",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "d1_boeshi_lambo",
+   "vod_url": "https://www.twitch.tv/videos/2948712868",
+   "segments": [
+    [
+     3380,
+     3440
+    ]
+   ],
+   "hook": "DRAFT\nREVIEW",
    "layout": "split",
    "facecam": {
     "x": 0.0,
