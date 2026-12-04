@@ -47,7 +47,7 @@
     "instagram": "twitch.tv/darealboeshi\nOne shot was all this GTA 6 mission needed.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
     "youtube_title": "He Had One Simple Task in GTA 6 #shorts"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "vod": "v2947773233",
     "segments": [
@@ -56,7 +56,16 @@
       4956.5
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7715253626826018087",
+    "instagram": "https://www.instagram.com/reel/DgghLMqiz1X/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "posted_at": "2026-12-04T01:26Z"
   },
   {
    "id": "d3_boeshi_wrong_car",
@@ -86,6 +95,7 @@
   "Brett latest VOD v2947666474 is Fortnite token/wager stream - excluded (not GTA, betting); Brett clip taken from GTA VOD v2947169562.",
   "Backup render d2_boeshi_driving not used (weak payoff, garbled captions).",
   "b1 captions mis-hear 'blend' as 'blame' (minor).",
-  "Slot 1: b1 posted TT+IG, both submitted on CR ~23:29Z. Declined (Skip) a 'Join Funnel Clips Discord' prompt in the submit flow."
+  "Slot 1: b1 posted TT+IG, both submitted on CR ~23:29Z. Declined (Skip) a 'Join Funnel Clips Discord' prompt in the submit flow.",
+  "Slot 2: d1 posted TT+IG (~01:26Z), both submitted on CR ~01:30Z. Boeshi campaign almost full (~$156 of $1,750 left) at 01:23Z."
  ]
 }
