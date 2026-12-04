@@ -1,0 +1,39 @@
+{
+ "clip_id": "d3_boeshi_wrong_car",
+ "results": [
+  {
+   "service": "tiktok",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b12246e714919c4a85d0c02",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b12246e714919c4a85d0c02",
+   "status": "sent",
+   "externalLink": "https://tiktok.com/@bestclips.4you/video/7715269028171861287"
+  },
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b122479bc85def9b19d0b93",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b122479bc85def9b19d0b93",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DggoDyTPxft/"
+  }
+ ]
+}
