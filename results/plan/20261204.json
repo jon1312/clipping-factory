@@ -1,0 +1,84 @@
+{
+ "batch": "20261204",
+ "clips": [
+  {
+   "id": "b1_brett_plane",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261204/b1_brett_plane.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nEscaping the cops by plane seemed like a genius plan in GTA 6.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "instagram": "@BrettLiftsXP\nEscaping the cops by plane seemed like a genius plan in GTA 6.\n#gta6 #gta6clips #brettliftsxp #gaming #fyp",
+    "youtube_title": "He Tried to Lose the Cops in a Plane (GTA 6) #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/ScrumptiousSparklingReubenPJSugar-jdU9pt_ra4gAG6oC",
+    "segments": [
+     [
+      0,
+      5.5
+     ],
+     [
+      23,
+      40.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d1_boeshi_lambo",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261204/d1_boeshi_lambo.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nHe finally got his dream car in GTA 6. It lasted seconds.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "instagram": "twitch.tv/darealboeshi\nHe finally got his dream car in GTA 6. It lasted seconds.\n#gta6 #gta6clips #darealboeshi #gaming #fyp",
+    "youtube_title": "He Finally Got a Lambo in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2948712868",
+    "segments": [
+     [
+      3409.5,
+      3412
+     ],
+     [
+      3390.5,
+      3419
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b2_brett_rooftop",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261204/b2_brett_rooftop.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nWhy take the ramp when there is a faster way down in GTA 6?\n#gta6 #gta6clips #brettliftsxp #gtavi #fyp",
+    "instagram": "@BrettLiftsXP\nWhy take the ramp when there is a faster way down in GTA 6?\n#gta6 #gta6clips #brettliftsxp #gtavi #fyp",
+    "youtube_title": "He Found a Shortcut in GTA 6 #shorts"
+   },
+   "status": "ready",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/DependableSneakySageYee-wLufLdjomRLLgQyv",
+    "segments": [
+     [
+      8,
+      10
+     ],
+     [
+      0,
+      17
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": "PREP auto: Brett newest VOD (hot tub stream) skipped as off-topic/risky; Brett moments taken from 7d Twitch clips (top viewer clips). Boeshi budget ~$151 left -> 1 clip only."
+}
