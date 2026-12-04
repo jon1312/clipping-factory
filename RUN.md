@@ -17,7 +17,14 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    `max_seconds=5400`, `batch=<batch>` and push to main. Twitch only (YouTube sources such as Foltyn are
    skipped until YouTube download is verified). Wait for `results/analyze/<batch>/analysis_<channel>.json`
    (poll every 60 s, up to 90 min).
+   In the same push (or right after), also write `triggers/buffer_check.txt` = `run=<batch> metrics` — this runs the
+   read-only buffer-check workflow, which writes `results/buffer_check/buffer_metrics.json` (views, likes, avg watch
+   time per published post; never posts or changes anything). Buffer's TikTok numbers are usually 0 (Buffer gets no
+   TikTok analytics) — ignore TikTok, use Instagram. If the file does not arrive, carry on without it.
 4. Pick the **3 best moments** across all channels, like a professional clipper:
+   - Past performance (`buffer_metrics.json`) is only a **light hint**, never the main criterion: the moment's own
+     quality (reaction, action, payoff) always decides. Use it at most as a tie-breaker between equally good moments
+     (e.g. which creator/type of moment holds viewers longer). Never drop a campaign or a strong moment because of it.
    - Prefer moments that also appear in `top_clips_7d` (viewer-made Twitch clips, by views), then loudness
      peaks with a strong reaction in the transcript (laughs, shouting, crash, fail, chase, insane outcome).
    - Each moment must be from a stream inside the campaign's allowed date range, never already in `used.json`.
@@ -42,7 +49,8 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
      line 2 = a short hook sentence in English, then 3–5 hashtags (#gta6 #gta6clips #<creator> #gaming #fyp).
      Unique caption per clip. No emojis spam, no links.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
-10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns.
+10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
+    (optionally one short line with total Instagram views so far).
 
 ## Mode POST (slots: 00:23 = slot 1, 02:23 = slot 2, 03:23 = slot 3, Europe/Ljubljana)
 
