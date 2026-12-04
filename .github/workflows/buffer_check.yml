@@ -29,6 +29,13 @@ jobs:
           curl -sS -m 30 -X POST https://api.buffer.com/graphql -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
             -d '{"query":"{ p: __type(name:\"Post\") { fields { name type { name kind ofType { name } } } } q: __type(name:\"Query\") { fields { name args { name type { name ofType { name } } } } } i: __type(name:\"CreatePostInput\") { inputFields { name type { name kind ofType { name } } } } m: __type(name:\"PostInputMetaData\") { inputFields { name type { name ofType { name } } } } }"}' > out/buffer_schema.json 2>&1 || true
           fi
+      - name: Post metrics (read-only)
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          git fetch -q origin results && git checkout -q origin/results -- results/posts || true
+          [ -n "$BUFFER_API_KEY" ] && python3 scripts/buffer_metrics.py || true
+          rm -rf results/posts
       - name: Publish result
         run: |
           git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
