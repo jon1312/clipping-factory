@@ -78,7 +78,7 @@
     "instagram": "twitch.tv/darealboeshi\nHe rushed this GTA 6 mission a little too fast.\n#gta6 #gta6clips #darealboeshi #gtavi #fyp",
     "youtube_title": "How Did He Fail This GTA 6 Mission? #shorts"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "vod": "v2947773233",
     "segments": [
@@ -87,7 +87,16 @@
       4576.0
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7715269028171861287",
+    "instagram": "https://www.instagram.com/reel/DggoDyTPxft/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "posted_at": "2026-12-04T02:27Z"
   }
  ],
  "notes": [
@@ -96,6 +105,7 @@
   "Backup render d2_boeshi_driving not used (weak payoff, garbled captions).",
   "b1 captions mis-hear 'blend' as 'blame' (minor).",
   "Slot 1: b1 posted TT+IG, both submitted on CR ~23:29Z. Declined (Skip) a 'Join Funnel Clips Discord' prompt in the submit flow.",
-  "Slot 2: d1 posted TT+IG (~01:26Z), both submitted on CR ~01:30Z. Boeshi campaign almost full (~$156 of $1,750 left) at 01:23Z."
+  "Slot 2: d1 posted TT+IG (~01:26Z), both submitted on CR ~01:30Z. Boeshi campaign almost full (~$156 of $1,750 left) at 01:23Z.",
+  "Slot 3: d3 posted TT+IG (~02:27Z), both submitted on CR ~02:30Z (picked from panel list; confirmation '2 clips submitted'). Boeshi still accepting, ~$156 of $1,750 left at 02:24Z."
  ]
 }
