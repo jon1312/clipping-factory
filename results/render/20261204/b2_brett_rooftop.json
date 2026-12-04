@@ -1,23 +1,23 @@
 {
- "id": "b1_brett_rooftop",
+ "id": "b2_brett_rooftop",
  "vod_url": "https://www.twitch.tv/brettliftsxp/clip/DependableSneakySageYee-wLufLdjomRLLgQyv",
  "segments": [
   [
+   8,
+   10
+  ],
+  [
    0,
-   40
+   17
   ]
  ],
- "hook": "DRAFT\nREVIEW",
+ "hook": "HE FOUND A\nSHORTCUT",
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
   "Fuck it.",
   "Oh shit.",
-  "We're taking it,",
-  "right?",
-  "I lost the",
-  "game with you",
-  "Bro,",
-  "it's his car"
+  "We're taking a",
+  "right"
  ]
 }

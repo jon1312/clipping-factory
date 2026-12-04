@@ -3,11 +3,15 @@
  "vod_url": "https://www.twitch.tv/videos/2948712868",
  "segments": [
   [
-   3380,
-   3440
+   3409.5,
+   3412
+  ],
+  [
+   3390.5,
+   3419
   ]
  ],
- "hook": "DRAFT\nREVIEW",
+ "hook": "HE FINALLY GOT\nA LAMBO",
  "layout": "split",
  "facecam": {
   "x": 0.0,
@@ -21,38 +25,13 @@
  },
  "banner": null,
  "captions": [
-  "Oh Shoot not",
-  "that guy damn.",
-  "How do you",
-  "get off?",
-  "I'm taking his",
+  "I'm taking this",
   "car back 16",
-  "all right.",
-  "Let's go.",
-  "We got a",
-  "Lambo Oh Vehicle",
-  "water.",
-  "Oh I'm so",
-  "pissed I'm giving",
-  "this to Randy.",
-  "I'm so upset.",
-  "I'm so freaking",
-  "up best a",
-  "tiger.",
-  "You ever say",
-  "I wanted to",
-  "get the frickin",
-  "No damage from",
-  "Randy.",
-  "Oh,",
-  "dude.",
-  "That pisses me",
-  "on dude.",
-  "That can get",
-  "me another like",
-  "7 ,000 bro",
-  "from Randy Oh",
-  "Well that pisses",
-  "me off"
+  "all right let's",
+  "go we got",
+  "a Lambo Oh",
+  "vehicle liner ah",
+  "no I'm so",
+  "pissed"
  ]
 }

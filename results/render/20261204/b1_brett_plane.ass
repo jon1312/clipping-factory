@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.18,0:00:00.76,Cap,{\c&H00E5FF&}THEY'RE{\c&HFFFFFF&} GONNA DO
+Dialogue: 0,0:00:00.76,0:00:00.86,Cap,THEY'RE {\c&H00E5FF&}GONNA{\c&HFFFFFF&} DO
+Dialogue: 0,0:00:00.86,0:00:01.06,Cap,THEY'RE GONNA {\c&H00E5FF&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.06,0:00:01.24,Cap,{\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.30,0:00:01.44,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} IS THIS
+Dialogue: 0,0:00:01.44,0:00:01.58,Cap,WHAT {\c&H00E5FF&}IS{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:01.58,0:00:01.82,Cap,WHAT IS {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.82,0:00:02.04,Cap,{\c&H00E5FF&}SHOT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.15,0:00:04.51,Cap,{\c&H00E5FF&}WELL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.51,0:00:04.65,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DO I
+Dialogue: 0,0:00:04.65,0:00:04.77,Cap,HOW {\c&H00E5FF&}DO{\c&HFFFFFF&} I
+Dialogue: 0,0:00:04.77,0:00:04.85,Cap,HOW DO {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.85,0:00:05.07,Cap,{\c&H00E5FF&}LOSE{\c&HFFFFFF&} IT?
+Dialogue: 0,0:00:05.07,0:00:05.27,Cap,LOSE {\c&H00E5FF&}IT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.22,0:00:09.58,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.60,0:00:09.74,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} NOT MY
+Dialogue: 0,0:00:09.74,0:00:09.84,Cap,IT'S {\c&H00E5FF&}NOT{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:09.84,0:00:10.02,Cap,IT'S NOT {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.02,0:00:10.24,Cap,{\c&H00E5FF&}FAULT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.26,0:00:10.44,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} HARD TO
+Dialogue: 0,0:00:10.44,0:00:10.58,Cap,IT'S {\c&H00E5FF&}HARD{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:10.58,0:00:10.72,Cap,IT'S HARD {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.72,0:00:10.96,Cap,{\c&H00E5FF&}DRIVE{\c&HFFFFFF&} THIS PLANE,
+Dialogue: 0,0:00:10.96,0:00:11.18,Cap,DRIVE {\c&H00E5FF&}THIS{\c&HFFFFFF&} PLANE,
+Dialogue: 0,0:00:11.18,0:00:11.64,Cap,DRIVE THIS {\c&H00E5FF&}PLANE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.64,0:00:15.33,Cap,{\c&H00E5FF&}BRO{\c&HFFFFFF&} NO,
+Dialogue: 0,0:00:15.33,0:00:15.69,Cap,BRO {\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.69,0:00:16.05,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY.
+Dialogue: 0,0:00:16.05,0:00:16.23,Cap,I'M {\c&H00E5FF&}SORRY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.25,0:00:16.33,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY.
+Dialogue: 0,0:00:16.33,0:00:16.69,Cap,I'M {\c&H00E5FF&}SORRY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.69,0:00:16.85,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY.
+Dialogue: 0,0:00:16.85,0:00:16.97,Cap,I'M {\c&H00E5FF&}SORRY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.97,0:00:17.11,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY.
+Dialogue: 0,0:00:17.11,0:00:17.25,Cap,I'M {\c&H00E5FF&}SORRY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.51,0:00:18.87,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SORRY
+Dialogue: 0,0:00:18.87,0:00:18.87,Cap,I'M {\c&H00E5FF&}SORRY{\c&HFFFFFF&}

@@ -1,13 +1,17 @@
 {
- "id": "b2_brett_plane",
+ "id": "b1_brett_plane",
  "vod_url": "https://www.twitch.tv/brettliftsxp/clip/ScrumptiousSparklingReubenPJSugar-jdU9pt_ra4gAG6oC",
  "segments": [
   [
    0,
-   45
+   5.5
+  ],
+  [
+   23,
+   40.5
   ]
  ],
- "hook": "DRAFT\nREVIEW",
+ "hook": "HE TRIED TO LOSE\nCOPS IN A PLANE",
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
@@ -17,17 +21,17 @@
   "shot?",
   "Well,",
   "how do I",
-  "lose?",
-  "Oh?",
-  "My god No,",
+  "lose it?",
+  "Oh,",
   "it's not my",
-  "fault it's hard",
-  "to drive this",
-  "plane,",
+  "fault.",
+  "It's hard to",
+  "drive this plane,",
   "bro No,",
   "I'm sorry.",
   "I'm sorry.",
   "I'm sorry.",
-  "I'm sorry You"
+  "I'm sorry.",
+  "I'm sorry"
  ]
 }
