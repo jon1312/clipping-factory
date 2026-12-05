@@ -133,6 +133,13 @@ for c in cfg["clips"]:
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "aac", "-b:a", "160k",
              "-r", "30", "-movflags", "+faststart", out])
         os.remove(src)
+        # small copy for TikTok web upload through Claude in Chrome (limit 3.8 MB per upload)
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
+                                   capture_output=True, text=True).stdout.strip() or 30)
+        vbr = max(int((3.4 * 8 * 1024 * 1024 / dur - 96000) / 1000), 300)
+        run(["ffmpeg", "-y", "-i", out, "-vf", "scale=720:1280", "-c:v", "libx264", "-preset", "slow",
+             "-b:v", f"{vbr}k", "-maxrate", f"{vbr}k", "-bufsize", f"{vbr * 2}k", "-c:a", "aac", "-b:a", "96k",
+             "-movflags", "+faststart", f"{OUT}/{cid}_tt.mp4"])
         json.dump({**c, "captions": [" ".join(w.word.strip() for w in ch) for ch in chunks]},
                   open(f"{OUT}/{cid}.json", "w"), indent=1)
     except Exception as exc:  # keep going with the other clips

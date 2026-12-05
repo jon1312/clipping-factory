@@ -90,10 +90,6 @@
    ]
   }
  ],
- "platforms_paused": {
-  "tiktok": {
-   "until": "2026-12-08",
-   "reason": "all 12 TikTok posts had 0 views (new account in 0-view state); Ale\u0161 warms the account up and posts natively first"
-  }
- }
+ "platforms_paused": {},
+ "tiktok_posting": "native via Claude in Chrome (TikTok Studio web upload + trending sound at low volume), see RUN.md Mode POST 3b"
 }

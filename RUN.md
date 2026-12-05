@@ -75,6 +75,20 @@ Batch: see the slot table above.
    Only post to platforms the campaign pays for (`campaigns.json` → platforms).
 3. Write `triggers/post.json` (`draft: false`, `batch`, `clip_id`, `video_url`, `posts` with service,
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).
+3b. TIKTOK is posted NATIVELY through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you), not Buffer
+   (leave TikTok out of post.json). Load the chrome-browser skill, then the Claude in Chrome tools in one ToolSearch.
+   - Download `results/render/<batch>/<id>_tt.mp4` (≤ 3.8 MB copy) into the session's start folder (e.g. /home/claude).
+   - tabs_context_mcp(createIfEmpty) → new tab → https://www.tiktok.com/tiktokstudio/upload → `find` the hidden
+     file input → `file_upload` with origin https://www.tiktok.com.
+   - Popups: "automatic content check" → Prekliči/Cancel; tips ("Phone mode") → Razumem/Got it.
+   - Click **Zvoki / Sounds** (editor opens). From the "Zate / For you" or popular list pick a trending sound that fits
+     gaming/GTA (instrumental beats preferred; never a sound with lyrics that would drown the streamer). Add it with +,
+     set the added sound volume to ~10–15 % and keep the original audio at 100 %, then **Shrani / Save**.
+   - Description: the plan's TikTok caption (tag line, hook sentence, hashtags). "Kdo lahko vidi / Who can watch" = Vsi/Everyone.
+     Leave all other settings as they are (do not enable content check or change account settings).
+   - Click **Objavi / Post**, wait for success, then open https://www.tiktok.com/@bestclips.4you, take the newest
+     video's URL as the TikTok link. Close the tabs you opened.
+   - If a CAPTCHA, login or anything unexpected appears: stop TikTok for this slot, report it, continue with the rest.
 4. As soon as each `externalLink` is there, submit it to Content Rewards **within 30 minutes of publishing**,
    in the built-in browser (Claude_Browser tools; Aleš is signed in with Google):
    open `https://contentrewards.com/c/campaigns/<cr_id>`, click **Submit clip**, paste the link (or pick the
