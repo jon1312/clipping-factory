@@ -1,6 +1,6 @@
 # Clipping factory – nightly run book
 
-Owner: Aleš (reports in Slovenian). Posting account: **@bestclips.4you** (TikTok + Instagram; YouTube once connected).
+Owner: Aleš (reports in Slovenian). Posting account: **@bestclips.4you** (TikTok + Instagram) and YouTube channel **peak moments gt6** (Shorts).
 Niche: GTA 6 streamer clips. Campaigns and their rules: `campaigns.json` (read it every run).
 All heavy work runs on GitHub Actions; outputs land on the `results` branch (this session cannot read the
 Actions API, so always poll `git ls-remote origin results` and fetch with
@@ -43,7 +43,7 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    seam and readable, no dead air, nothing banned, audio present. Fix + re-render at most 2 times; drop a clip
    that still fails. Never ship a clip you are not sure about.
 8. Write `results/plan/<batch>.json` on the results branch:
-   `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1|2|3, "texts": {"tiktok", "instagram", "youtube_title"}, "status": "ready"}]}`
+   `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1|2|3, "texts": {"tiktok", "instagram", "youtube", "youtube_title"}, "status": "ready"}]}`
    - `video_url` = `https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/<batch>/<id>.mp4`
    - Caption: line 1 = the campaign's required tag (`tag_first_line`, per platform if it is an object),
      line 2 = a short hook sentence in English, then 3–5 hashtags (#gta6 #gta6clips #<creator> #gaming #fyp).
@@ -58,7 +58,8 @@ Batch = yesterday's date (the PREP run started before midnight).
 1. Fetch the results branch, read `results/plan/<batch>.json`, take the clip with this run's slot and
    `status: ready`. If none, report and stop.
 2. Channel ids (second Buffer account, key is GitHub secret BUFFER_API_KEY):
-   TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8` (YouTube: add when connected).
+   TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8`, YouTube `6b142df48541f09ecb576ba4`.
+   YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and "GTA 6">}` (published as a public Short, category Gaming).
    Only post to platforms the campaign pays for (`campaigns.json` → platforms).
 3. Write `triggers/post.json` (`draft: false`, `batch`, `clip_id`, `video_url`, `posts` with service,
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).
