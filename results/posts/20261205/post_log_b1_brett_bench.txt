@@ -1,0 +1,32 @@
+instagram {"data": {"createPost": {"message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."}}}
+youtube {"data": {"createPost": {"post": {"id": "6b149d436f7991d6c5f19354", "status": "sent", "externalLink": "https://www.youtube.com/watch?v=SRTGEZIutXY"}}}}
+[
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."
+    }
+   }
+  },
+  "post_id": null
+ },
+ {
+  "service": "youtube",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b149d436f7991d6c5f19354",
+      "status": "sent",
+      "externalLink": "https://www.youtube.com/watch?v=SRTGEZIutXY"
+     }
+    }
+   }
+  },
+  "post_id": "6b149d436f7991d6c5f19354",
+  "status": "sent",
+  "externalLink": "https://www.youtube.com/watch?v=SRTGEZIutXY"
+ }
+]
