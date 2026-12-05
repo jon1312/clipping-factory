@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.12,0:00:07.97,Cap,{\c&H00E5FF&}TWIN{\c&HFFFFFF&} ON LET'S
+Dialogue: 0,0:00:07.97,0:00:09.31,Cap,TWIN {\c&H00E5FF&}ON{\c&HFFFFFF&} LET'S
+Dialogue: 0,0:00:09.31,0:00:09.89,Cap,TWIN ON {\c&H00E5FF&}LET'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.89,0:00:10.03,Cap,{\c&H00E5FF&}NOT{\c&HFFFFFF&} BREAK ANYTHING
+Dialogue: 0,0:00:10.03,0:00:10.29,Cap,NOT {\c&H00E5FF&}BREAK{\c&HFFFFFF&} ANYTHING
+Dialogue: 0,0:00:10.29,0:00:11.37,Cap,NOT BREAK {\c&H00E5FF&}ANYTHING{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.61,0:00:18.93,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} HAPPY OH
+Dialogue: 0,0:00:18.93,0:00:19.25,Cap,I'M {\c&H00E5FF&}HAPPY{\c&HFFFFFF&} OH
+Dialogue: 0,0:00:19.25,0:00:19.47,Cap,I'M HAPPY {\c&H00E5FF&}OH{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.47,0:00:19.67,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} HAPPY WE
+Dialogue: 0,0:00:19.67,0:00:19.91,Cap,I'M {\c&H00E5FF&}HAPPY{\c&HFFFFFF&} WE
+Dialogue: 0,0:00:19.91,0:00:20.07,Cap,I'M HAPPY {\c&H00E5FF&}WE{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.07,0:00:20.99,Cap,{\c&H00E5FF&}DID{\c&HFFFFFF&} SCRATCH I
+Dialogue: 0,0:00:20.99,0:00:21.61,Cap,DID {\c&H00E5FF&}SCRATCH{\c&HFFFFFF&} I
+Dialogue: 0,0:00:21.61,0:00:24.39,Cap,DID SCRATCH {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.39,0:00:24.71,Cap,{\c&H00E5FF&}SURVIVED{\c&HFFFFFF&}

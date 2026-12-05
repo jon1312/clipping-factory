@@ -1,17 +1,17 @@
 {
- "id": "d1_boeshi_tiger",
+ "id": "d2_boeshi_noscratch",
  "vod_url": "https://www.twitch.tv/videos/2949717602",
  "segments": [
   [
-   3518.2,
-   3526.0
+   1731.0,
+   1736.0
   ],
   [
-   3548.6,
-   3566.5
+   1756.0,
+   1777.0
   ]
  ],
- "hook": "HE TRIED TO FIGHT\nA TIGER BAREHANDED",
+ "hook": "30,000 ON THE LINE\nDON'T SCRATCH IT",
  "campaign": "Boeshi GTA 6",
  "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
  "layout": "split",
@@ -26,15 +26,11 @@
   "w": 0.6
  },
  "captions": [
-  "Engage fighting protocol.",
-  "Come on him",
-  "hit him get",
-  "his spam click",
-  "No,",
-  "I got I",
-  "should get him.",
-  "Come on.",
-  "Come on.",
-  "Come on"
+  "twin on let's",
+  "not break anything",
+  "I'm happy oh",
+  "I'm happy we",
+  "did scratch I",
+  "survived"
  ]
 }

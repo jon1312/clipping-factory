@@ -1,13 +1,17 @@
 {
- "id": "p_brett_bench",
+ "id": "b1_brett_bench",
  "vod_url": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
  "segments": [
   [
-   0,
-   60
+   0.5,
+   18.2
+  ],
+  [
+   48.5,
+   56.5
   ]
  ],
- "hook": "PROBE",
+ "hook": "HE RATED HER GTA 6\nBENCH PRESS",
  "campaign": "BrettLiftsXP GTA VI",
  "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
  "layout": "split",
@@ -15,8 +19,7 @@
  "captions": [
   "There's a slow",
   "eccentric there's a",
-  "slowly centric.",
-  "There we go",
+  "centric we go",
   "She's benching 65",
   "pounds 45 the",
   "bar 10 on",
@@ -27,28 +30,11 @@
   "pounds.",
   "I could fart",
   "and that shit",
-  "go up But",
-  "of course she",
-  "is struggling hit",
-  "the ball button",
-  "if you are",
-  "new to the",
-  "stream he you",
-  "can be if",
-  "I keep seeing",
-  "you in my",
-  "but you be",
-  "in my stream",
-  "gotta be here",
-  "for me.",
-  "Oh good,",
-  "It's I cracked",
-  "that thing for",
-  "follow you're gonna",
-  "lose you're so",
-  "bad you're supposed",
-  "to spot me",
-  "one,",
-  "right"
+  "go up.",
+  "But of course",
+  "you're gonna lose",
+  "you're so bad",
+  "supposed to spot",
+  "me"
  ]
 }
