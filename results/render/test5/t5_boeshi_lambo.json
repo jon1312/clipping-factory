@@ -1,0 +1,28 @@
+{
+ "id": "t5_boeshi_lambo",
+ "campaign": "Boeshi GTA 6",
+ "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+ "vod_url": "https://www.twitch.tv/videos/2948712868",
+ "segments": [
+  [
+   3409.5,
+   3412
+  ],
+  [
+   3392,
+   3412
+  ]
+ ],
+ "hook": "HE FINALLY GOT\nA LAMBO...",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "Facts.",
+  "16.",
+  "right,",
+  "let's go.",
+  "We got a",
+  "Lambo.",
+  "No!"
+ ]
+}

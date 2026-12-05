@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:02.75,0:00:03.41,Cap,{\c&H00E5FF&}FACTS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.34,0:00:07.66,Cap,{\c&H00E5FF&}16.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.62,0:00:08.74,Cap,{\c&H00E5FF&}RIGHT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.80,0:00:08.94,Cap,{\c&H00E5FF&}LET'S{\c&HFFFFFF&} GO.
+Dialogue: 0,0:00:08.94,0:00:09.10,Cap,LET'S {\c&H00E5FF&}GO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.62,0:00:09.72,Cap,{\c&H00E5FF&}WE{\c&HFFFFFF&} GOT A
+Dialogue: 0,0:00:09.72,0:00:09.92,Cap,WE {\c&H00E5FF&}GOT{\c&HFFFFFF&} A
+Dialogue: 0,0:00:09.92,0:00:10.14,Cap,WE GOT {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.14,0:00:10.72,Cap,{\c&H00E5FF&}LAMBO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.06,0:00:19.60,Cap,{\c&H00E5FF&}NO!{\c&HFFFFFF&}
