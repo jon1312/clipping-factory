@@ -9,3 +9,4 @@ Week of 2026-12-01 (first week, 24 posts):
 - 2026-12-05: Boeshi clip carried Brett's banner (bug, fixed: banners now only from campaigns.json).
 - 2026-12-05: Captions sometimes showed misheard words ("CAR BACK 16") -> medium.en model + unsure words hidden.
 - 2026-12-05: Instagram: Brett clips (66 clippers) got 0 views while Boeshi clips got ~130 -> likely duplicate suppression on crowded campaigns; avoid the most-clipped moments, prefer less crowded campaigns.
+- 2026-12-06: Buffer rejects Instagram first_comment ("requires a paid plan") -> leave first_comment OUT of post.json until Aleš upgrades Buffer.
