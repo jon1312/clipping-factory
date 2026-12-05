@@ -14,7 +14,7 @@
     "youtube": "@BrettLiftsXP\nBrett rates Payton's bench press in the GTA 6 gym.\n#gta6 #brettliftsxp #gta6clips #benchpress #shorts",
     "youtube_title": "BrettLiftsXP Rates Payton's GTA 6 Bench Press"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "clip": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
     "vod": "v2942868012",
@@ -30,7 +30,20 @@
      ]
     ]
    },
-   "length_s": 25.8
+   "length_s": 25.8,
+   "posted_at": "2026-12-06T00:24-00:35 CET",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7715965332325764375",
+    "instagram": "https://www.instagram.com/reel/DgldQvXTbcF/",
+    "youtube": "https://www.youtube.com/watch?v=SRTGEZIutXY"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true
+   },
+   "tiktok_sound": "Elevator - Trap Beat (808THUNAAY), -18 dB",
+   "post_notes": "Instagram first_comment rejected by Buffer (needs paid plan) -> reposted IG without first comment (first attempt never published)."
   },
   {
    "id": "d1_boeshi_fight",
