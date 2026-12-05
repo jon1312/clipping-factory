@@ -1,0 +1,32 @@
+name: metrics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["triggers/metrics.txt"]
+
+permissions:
+  contents: write
+
+concurrency: results-branch-metrics
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull Buffer metrics
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 scripts/metrics.py 2>&1 | tee metrics_log.txt || true
+      - name: Save to results branch
+        run: |
+          git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
+          D=$(date -u +%Y%m%d)
+          mkdir -p /tmp/m && cp out/metrics.json /tmp/m/ 2>/dev/null; cp metrics_log.txt /tmp/m/
+          git fetch -q origin results
+          git checkout -q -f -B results origin/results
+          mkdir -p results/metrics/$D && cp /tmp/m/* results/metrics/$D/
+          git add -f results/metrics && git commit -q -m "metrics $D"
+          for i in 1 2 3; do git push origin results && break; git pull -q --rebase origin results; done

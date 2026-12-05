@@ -43,6 +43,8 @@ for p in cfg["posts"]:
         inp["mode"] = "addToQueue"
     if p["service"] == "instagram":
         inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
+        if p.get("first_comment"):
+            inp["metadata"]["instagram"]["firstComment"] = p["first_comment"]
     elif p["service"] == "youtube":
         inp["metadata"] = {"youtube": {"type": "short", "title": p.get("title", p["text"][:90]),
                                        "categoryId": "20", "privacy": "public"}}
