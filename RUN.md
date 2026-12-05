@@ -8,7 +8,19 @@ Actions API, so always poll `git ls-remote origin results` and fetch with
 
 Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 
-## Mode PREP (21:00)
+## Growth rules (read every run; goal = maximum views)
+- Read `insights.md` (weekly learnings from real metrics) and follow it; it overrides the defaults below.
+- Length 15–25 s (max 30). Open on the action (cold open of the payoff 1–2 s), cut every dead second
+  (menus, loading, silence, pause screens), end on a frame that flows back into the first one (loop).
+- Freshness first: prefer the newest stream; a moment from the last 24 h beats a better one from 4 days ago.
+- Search keywords everywhere: on-screen hook, caption and YouTube title contain "GTA 6" (or the game
+  actually played), the creator name and what happens ("police chase", "fail", "crash", "rage").
+- Instagram gets a first comment that invites replies (a short question about the clip, e.g.
+  "Would you survive that chase? 👇"); put it in the post as `first_comment`.
+- Respect `platforms_paused` in campaigns.json: do not post to a paused platform before its `until` date.
+- Never repost or recycle a clip; never delete posts.
+
+## Mode PREP (21:47 evening = 3 clips for slots 1–3, batch YYYYMMDD; 14:47 afternoon = 2 clips for slots 4–5, batch YYYYMMDD-a)
 
 1. Read `campaigns.json`, `results/state/used.json` (on results branch; may not exist) and the last `results/plan/*` files.
 2. Check each campaign page on Content Rewards is still accepting clips and has budget (public page
@@ -52,9 +64,9 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
     (optionally one short line with total Instagram views so far).
 
-## Mode POST (slots: 00:23 = slot 1, 02:23 = slot 2, 03:23 = slot 3, Europe/Ljubljana)
+## Mode POST (slots: 00:23 = 1, 02:23 = 2, 03:23 = 3 → batch = yesterday YYYYMMDD; 17:23 = 4, 19:23 = 5 → batch = today YYYYMMDD-a; Europe/Ljubljana)
 
-Batch = yesterday's date (the PREP run started before midnight).
+Batch: see the slot table above.
 1. Fetch the results branch, read `results/plan/<batch>.json`, take the clip with this run's slot and
    `status: ready`. If none, report and stop.
 2. Channel ids (second Buffer account, key is GitHub secret BUFFER_API_KEY):
@@ -72,6 +84,15 @@ Batch = yesterday's date (the PREP run started before midnight).
 5. Update the plan entry (`status: posted`, links, submitted true/false) on the results branch.
 6. Short report (SendUserMessage + PushNotification), in Slovenian: what was posted, links, submitted or not.
    Slot 3 also summarises the whole night.
+
+## Mode REVIEW (weekly, Sunday)
+1. Push `triggers/metrics.txt` (any new content) → wait for `results/metrics/<UTC date>/metrics.json`.
+2. Join it with `results/plan/*.json` (by externalLink) and Content Rewards status (approved / rejected,
+   with the reasons, from https://contentrewards.com/c/submissions in the built-in browser if available).
+3. Find what works: by platform, creator/campaign, clip length, hook style, posting slot, layout.
+   Also flag platforms stuck at 0 views and campaigns that rejected clips (and why).
+4. Rewrite `insights.md` (max ~40 lines: concrete do/don't rules for PREP) and commit to main.
+5. Report to Aleš in Slovenian: views per platform, best clip, what changes next week, anything he must do.
 
 ## Hard rules
 - Never delete or edit a published post (campaigns claw back payouts). Never repost the same clip.

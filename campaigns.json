@@ -1,17 +1,99 @@
 {
-  "_note": "Active campaigns for @bestclips.4you (GTA 6 streamer niche). Factory picks the best 3 moments across these each night.",
-  "campaigns": [
-    {"name": "BrettLiftsXP GTA VI", "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219", "source": "twitch", "channel": "brettliftsxp",
-     "platforms": {"tiktok": {"cpm": 2.0, "min": 2.0}, "instagram": {"cpm": 0.5, "min": 1.0}, "youtube": {"cpm": 0.5, "min": 1.0}},
-     "tag_first_line": "@BrettLiftsXP", "banner": "brett_banner.png", "layout": "facecam_split",
-     "rules": ["clips only from streams since 2026-10-20", "show Brett's face + banner", "no fake reactions", "no deleting posts", "Tier 1 >=50% (US/CA/EU)", "analytics screen recording when min views reached", "must be in whop.com/clips-by-jai", "Brett Twitch + YouTube links in bio"]},
-    {"name": "GTA 6 x Foltyn", "cr_id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388", "source": "youtube", "channel": "@FoltynFamily",
-     "platforms": {"tiktok": {"cpm": 1.5, "min": 6.0}},
-     "tag_first_line": {"tiktok": "@klfoltyn", "instagram": "@realfoltyn", "youtube": "@FoltynFamily"}, "layout": "full_frame",
-     "rules": ["only new GTA 6 videos from Foltyn's YouTube", "tag Foltyn in first caption line", "min 0.75% engagement", "no external logos (stake, rainbet...)", "no negativity", "unique caption per clip", "Tier 1 audience", "YouTube budget nearly empty -> TikTok only"]},
-    {"name": "Boeshi GTA 6", "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69", "source": "twitch", "channel": "darealboeshi",
-     "platforms": {"tiktok": {"cpm": 1.0, "min": 3.0}, "instagram": {"cpm": 1.0, "min": 3.0}, "youtube": {"cpm": 1.0, "min": 3.0}},
-     "tag_first_line": "twitch.tv/darealboeshi", "layout": "facecam_split",
-     "rules": ["funny/crazy GTA 6 Twitch moments: reactions, police chases, chaos", "drive viewers to twitch.tv/darealboeshi", "small budget left (~$516) -> check before each run"]}
-  ]
+ "_note": "Active campaigns for @bestclips.4you (GTA 6 streamer niche). Factory picks the best 3 moments across these each night. Brett campaign was renamed on CR to \"BrettLiftsXP Fortnite Infinite Clipping Campaign\" (category Fortnite) - clip his most recent streams whatever the game.",
+ "campaigns": [
+  {
+   "name": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "source": "twitch",
+   "channel": "brettliftsxp",
+   "platforms": {
+    "tiktok": {
+     "cpm": 2.0,
+     "min": 2.0
+    },
+    "instagram": {
+     "cpm": 0.5,
+     "min": 1.0
+    },
+    "youtube": {
+     "cpm": 0.5,
+     "min": 1.0
+    }
+   },
+   "tag_first_line": "@BrettLiftsXP",
+   "banner": "brett_banner.png",
+   "layout": "facecam_split",
+   "rules": [
+    "clips only from streams since 2026-10-20",
+    "show Brett's face + banner",
+    "no fake reactions",
+    "no deleting posts",
+    "Tier 1 >=50% (US/CA/EU)",
+    "analytics screen recording when min views reached",
+    "must be in whop.com/clips-by-jai",
+    "Brett Twitch + YouTube links in bio"
+   ]
+  },
+  {
+   "name": "GTA 6 x Foltyn",
+   "cr_id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
+   "source": "youtube",
+   "channel": "@FoltynFamily",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.5,
+     "min": 6.0
+    }
+   },
+   "tag_first_line": {
+    "tiktok": "@klfoltyn",
+    "instagram": "@realfoltyn",
+    "youtube": "@FoltynFamily"
+   },
+   "layout": "full_frame",
+   "rules": [
+    "only new GTA 6 videos from Foltyn's YouTube",
+    "tag Foltyn in first caption line",
+    "min 0.75% engagement",
+    "no external logos (stake, rainbet...)",
+    "no negativity",
+    "unique caption per clip",
+    "Tier 1 audience",
+    "YouTube budget nearly empty -> TikTok only"
+   ]
+  },
+  {
+   "name": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "source": "twitch",
+   "channel": "darealboeshi",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 3.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 3.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 3.0
+    }
+   },
+   "tag_first_line": "twitch.tv/darealboeshi",
+   "layout": "facecam_split",
+   "rules": [
+    "funny/crazy GTA 6 Twitch moments: reactions, police chases, chaos",
+    "drive viewers to twitch.tv/darealboeshi",
+    "small budget left (~$516) -> check before each run"
+   ]
+  }
+ ],
+ "platforms_paused": {
+  "tiktok": {
+   "until": "2026-12-08",
+   "reason": "all 12 TikTok posts had 0 views (new account in 0-view state); Ale\u0161 warms the account up and posts natively first"
+  }
+ }
 }
