@@ -1,0 +1,82 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2950222615",
+  "title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2950222615",
+  "duration": 2857.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2949604829",
+  "title": "\ud83d\udd34ASK TO TOKEN! PRO TOKENS! \ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2949604829",
+  "duration": 19775.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2949342540",
+  "title": "\ud83d\udd34TOKEN HUNTING 3X CHANCE! \ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2949342540",
+  "duration": 12619.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2948465880",
+  "title": "\ud83d\udd34HOTTUB LIVE W GF\ud83d\udd34 TUNE IN AND TALK TO US!\ud83d\udd34",
+  "url": "https://www.twitch.tv/videos/2948465880",
+  "duration": 5171.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2947666474",
+  "title": "\ud83d\udd34COME ASK TO TOKENS! \ud83d\udd34FORTNITE TOKENS! \ud83d\udd34 COME CHILL !discord !socials",
+  "url": "https://www.twitch.tv/videos/2947666474",
+  "duration": 26750.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2950222615
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-05 20:49:08.667313224 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 214 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/darealboeshi/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2949717602",
+  "title": "Streaming GTA 6 (Going To Aldi 6)",
+  "url": "https://www.twitch.tv/videos/2949717602",
+  "duration": 14598.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2948712868",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2948712868",
+  "duration": 13701.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2947773233",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2947773233",
+  "duration": 17077.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2946899875",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2946899875",
+  "duration": 13338.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2945981026",
+  "title": "Streaming GTA 6 (gone wrong)",
+  "url": "https://www.twitch.tv/videos/2945981026",
+  "duration": 11402.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2949717602
+done 772 segments
