@@ -27,7 +27,7 @@ jobs:
             -d "{\"query\":\"query { channels(input: {organizationId: \\\"$ORG\\\"}) { id name service type isDisconnected } }\"}" > out/buffer_channels.json 2>&1 || true
           fi
           curl -sS -m 30 -X POST https://api.buffer.com/graphql -H "Authorization: Bearer $BUFFER_API_KEY" -H 'Content-Type: application/json' \
-            -d '{"query":"{ p: __type(name:\"Post\") { fields { name type { name kind ofType { name } } } } q: __type(name:\"Query\") { fields { name args { name type { name ofType { name } } } } } i: __type(name:\"CreatePostInput\") { inputFields { name type { name kind ofType { name } } } } m: __type(name:\"PostInputMetaData\") { inputFields { name type { name ofType { name } } } } }"}' > out/buffer_schema.json 2>&1 || true
+            -d '{"query":"{ p: __type(name:\"Post\") { fields { name type { name kind ofType { name } } } } q: __type(name:\"Query\") { fields { name args { name type { name ofType { name } } } } } pi: __type(name:\"PostsInput\") { inputFields { name type { name kind ofType { name kind ofType { name } } } } } pm: __type(name:\"PostMetric\") { fields { name type { name kind ofType { name } } } } pf: __type(name:\"PostsFiltersInput\") { inputFields { name type { name kind ofType { name } } } } i: __type(name:\"CreatePostInput\") { inputFields { name type { name kind ofType { name } } } } m: __type(name:\"PostInputMetaData\") { inputFields { name type { name ofType { name } } } } }"}' > out/buffer_schema.json 2>&1 || true
           fi
       - name: Post metrics (read-only)
         env:
