@@ -1,0 +1,46 @@
+{
+ "id": "d2_boeshi_goku",
+ "vod_url": "https://www.twitch.tv/videos/2949717602",
+ "segments": [
+  [
+   3300.5,
+   3308.0
+  ],
+  [
+   3320.5,
+   3335.5
+  ]
+ ],
+ "hook": "A GTA 6 BUG TURNED\nHIM INTO GOKU",
+ "campaign": "Boeshi GTA 6",
+ "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "captions": [
+  "phasing through the",
+  "wall.",
+  "That's hard I",
+  "What happened?",
+  "What the hell",
+  "is happening?",
+  "I become like",
+  "Goku?",
+  "I'm levitating these",
+  "mugs,",
+  "bro I'm phasing",
+  "them through walls.",
+  "I have no",
+  "zombies.",
+  "No heals.",
+  "No nothing"
+ ]
+}

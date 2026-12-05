@@ -1,0 +1,40 @@
+{
+ "id": "d1_boeshi_tiger",
+ "vod_url": "https://www.twitch.tv/videos/2949717602",
+ "segments": [
+  [
+   3518.2,
+   3526.0
+  ],
+  [
+   3548.6,
+   3566.5
+  ]
+ ],
+ "hook": "HE TRIED TO FIGHT\nA TIGER BAREHANDED",
+ "campaign": "Boeshi GTA 6",
+ "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "captions": [
+  "Engage fighting protocol.",
+  "Come on him",
+  "hit him get",
+  "his spam click",
+  "No,",
+  "I got I",
+  "should get him.",
+  "Come on.",
+  "Come on.",
+  "Come on"
+ ]
+}
