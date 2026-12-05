@@ -1,18 +1,20 @@
 {
- "batch": "20261204",
- "clip_id": "b2_brett_rooftop",
+ "batch": "20261205",
+ "clip_id": "b1_brett_bench",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261204/b2_brett_rooftop.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261205/b1_brett_bench.mp4",
  "posts": [
-  {
-   "service": "tiktok",
-   "channelId": "6b0ef3238541f09ecb0b724f",
-   "text": "@BrettLiftsXP\nWhy take the ramp when there is a faster way down in GTA 6?\n#gta6 #gta6clips #brettliftsxp #gtavi #fyp"
-  },
   {
    "service": "instagram",
    "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@BrettLiftsXP\nWhy take the ramp when there is a faster way down in GTA 6?\n#gta6 #gta6clips #brettliftsxp #gtavi #fyp"
+   "text": "@BrettLiftsXP\nPayton hit the GTA 6 gym and Brett had to rate her bench press. 65 pounds... light or not?\n#gta6 #gtavi #brettliftsxp #gta6clips #gym",
+   "first_comment": "What would you bench in GTA 6? 👇"
+  },
+  {
+   "service": "youtube",
+   "channelId": "6b142df48541f09ecb576ba4",
+   "text": "@BrettLiftsXP\nBrett rates Payton's bench press in the GTA 6 gym.\n#gta6 #brettliftsxp #gta6clips #benchpress #shorts",
+   "title": "BrettLiftsXP Rates Payton's GTA 6 Bench Press"
   }
  ]
 }
