@@ -1,0 +1,22 @@
+{
+ "clip_id": "b1_brett_bench_ig",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b149dbb1835e1e9e9f76b40",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b149dbb1835e1e9e9f76b40",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DgldQvXTbcF/"
+  }
+ ]
+}
