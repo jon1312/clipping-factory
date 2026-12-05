@@ -1,4 +1,138 @@
-{"batch": "test5", "clips": [
- {"id": "t5_boeshi_lambo", "campaign": "Boeshi GTA 6", "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
-  "vod_url": "https://www.twitch.tv/videos/2948712868", "segments": [[3409.5, 3412], [3392, 3412]],
-  "hook": "HE FINALLY GOT\nA LAMBO...", "layout": "split", "banner": "assets/brett_banner.png"}]}
+{
+ "batch": "20261205",
+ "clips": [
+  {
+   "id": "d1_boeshi_tiger",
+   "vod_url": "https://www.twitch.tv/videos/2949717602",
+   "segments": [
+    [
+     3518.2,
+     3526.0
+    ],
+    [
+     3548.6,
+     3566.5
+    ]
+   ],
+   "hook": "HE TRIED TO FIGHT\nA TIGER BAREHANDED",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.14,
+    "w": 0.218,
+    "h": 0.24
+   },
+   "game": {
+    "x": 0.25,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "d2_boeshi_goku",
+   "vod_url": "https://www.twitch.tv/videos/2949717602",
+   "segments": [
+    [
+     3300.5,
+     3308.0
+    ],
+    [
+     3320.5,
+     3335.5
+    ]
+   ],
+   "hook": "A GTA 6 BUG TURNED\nHIM INTO GOKU",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.14,
+    "w": 0.218,
+    "h": 0.24
+   },
+   "game": {
+    "x": 0.25,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "d3_boeshi_noscratch",
+   "vod_url": "https://www.twitch.tv/videos/2949717602",
+   "segments": [
+    [
+     1755.0,
+     1758.0
+    ],
+    [
+     1729.0,
+     1736.0
+    ],
+    [
+     1748.0,
+     1781.0
+    ]
+   ],
+   "hook": "30,000 ON THE LINE\nDON'T SCRATCH IT",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.14,
+    "w": 0.218,
+    "h": 0.24
+   },
+   "game": {
+    "x": 0.25,
+    "w": 0.6
+   }
+  },
+  {
+   "id": "p_brett_landinggear",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/NeighborlyTalentedDiscTebowing-X3msb9YgEIpc3T9E",
+   "segments": [
+    [
+     0,
+     53
+    ]
+   ],
+   "hook": "PROBE",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "p_brett_wth",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "PROBE",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "p_brett_bench",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "PROBE",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  }
+ ]
+}
