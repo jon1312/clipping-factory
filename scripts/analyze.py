@@ -20,6 +20,29 @@ def run(cmd):
     return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
 
 
+def top_clips(channel):
+    """Most viewed viewer-made Twitch clips of the last week, with the VOD id and offset they come from."""
+    import urllib.request
+    q = {"query": 'query { user(login: "%s") { clips(first: 30, criteria: {period: LAST_WEEK, sort: VIEWS_DESC}) '
+                  '{ edges { node { title viewCount durationSeconds videoOffsetSeconds url createdAt '
+                  'video { id } } } } } }' % channel}
+    try:
+        req = urllib.request.Request("https://gql.twitch.tv/gql", data=json.dumps(q).encode(),
+                                     headers={"Client-Id": "kimne78kx3ncx6brgo4mv6wki5h1ko",
+                                              "Content-Type": "application/json"})
+        d = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        out = []
+        for e in d["data"]["user"]["clips"]["edges"]:
+            n = e["node"]
+            out.append({"title": n["title"], "views": n["viewCount"], "duration": n["durationSeconds"],
+                        "vod_id": (n.get("video") or {}).get("id"), "vod_offset": n.get("videoOffsetSeconds"),
+                        "url": n["url"], "created": n["createdAt"]})
+        return out
+    except Exception as exc:
+        print("top clips failed", exc)
+        return []
+
+
 def analyze(CHANNEL):
     # 1. newest VODs
     listing = run([
@@ -64,12 +87,7 @@ def analyze(CHANNEL):
     segments, _ = model.transcribe(wav, vad_filter=True, word_timestamps=False)
     transcript = [{"s": round(s.start, 1), "e": round(s.end, 1), "t": s.text.strip()} for s in segments]
     
-    clips = []
-    try:
-        cj = json.loads(run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "20", f"https://www.twitch.tv/{CHANNEL}/clips?filter=clips&range=7d"]))
-        clips = [{"title": e.get("title"), "views": e.get("view_count"), "url": e.get("url"), "duration": e.get("duration")} for e in cj.get("entries", [])]
-    except Exception as exc:
-        print("clips failed", exc)
+    clips = top_clips(CHANNEL)
     json.dump({"channel": CHANNEL, "vod": vod, "vods": vods, "peaks": peaks, "top_clips_7d": clips,
                "transcript": transcript}, open(f"{OUT}/analysis_{CHANNEL}.json", "w"), indent=0)
     os.remove(wav)

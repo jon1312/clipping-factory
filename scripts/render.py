@@ -18,6 +18,16 @@ import re
 import subprocess
 
 cfg = json.load(open("triggers/render.json"))
+CAMPAIGNS = json.load(open("campaigns.json"))["campaigns"]
+
+
+def campaign_banner(c):
+    """Banner comes only from campaigns.json (never trust the clip spec): a wrong creator's banner gets clips rejected."""
+    for camp in CAMPAIGNS:
+        if c.get("cr_id") == camp["cr_id"] or c.get("campaign") == camp["name"]:
+            b = camp.get("banner")
+            return f"assets/{b}" if b else None
+    return None
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -44,7 +54,7 @@ def censor(text):
 
 from faster_whisper import WhisperModel  # noqa: E402
 
-model = WhisperModel("small.en", device="cpu", compute_type="int8")
+model = WhisperModel("medium.en", device="cpu", compute_type="int8")
 
 for c in cfg["clips"]:
     cid = c["id"]
@@ -70,7 +80,8 @@ for c in cfg["clips"]:
 
         # 2. word-by-word captions: 3-word chunks, the spoken word highlighted yellow
         segs, _ = model.transcribe(src, word_timestamps=True, vad_filter=True)
-        words = [w for s in segs for w in (s.words or [])]
+        words = [w for s in segs for w in (s.words or [])
+                 if (w.probability or 0) >= 0.55 and w.word.strip()]  # unsure words (game noise) are not shown
         chunks, cur = [], []
         for w in words:
             cur.append(w)
@@ -79,6 +90,7 @@ for c in cfg["clips"]:
                 cur = []
         if cur:
             chunks.append(cur)
+        chunks = [ch for ch in chunks if sum(w.probability for w in ch) / len(ch) >= 0.65]
         layout = c.get("layout", "split")
         caption_y = 960 if layout == "split" else 700
         ass = f"{OUT}/{cid}.ass"
@@ -122,7 +134,7 @@ for c in cfg["clips"]:
         fc += f"[v1]{hooks}[v2];[v2]subtitles={ass}[v3]"
         inputs = ["-i", src]
         last = "[v3]"
-        banner = c.get("banner")
+        banner = campaign_banner(c)
         if banner and os.path.exists(banner):
             inputs += ["-i", banner]
             fc += ";[1:v]scale=560:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-60[v4]"

@@ -19,6 +19,14 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
   "Would you survive that chase? 👇"); put it in the post as `first_comment`.
 - Respect `platforms_paused` in campaigns.json: do not post to a paused platform before its `until` date.
 - Never repost or recycle a clip; never delete posts.
+- Banners come ONLY from campaigns.json (render.py enforces it) — never put one creator's banner on another creator's clip.
+- `top_clips_7d` has `vod_id` + `vod_offset` (exact second in the VOD). Use them to locate proven moments, but on
+  crowded campaigns (many clippers, e.g. Brett) skip the top 3 most-viewed moments — dozens of clippers post the same
+  ones and Instagram/TikTok suppress near-duplicates. Prefer strong moments others are unlikely to have cut.
+- Make every clip visibly transformed (own hook, captions, split layout, cut list) so it is not a duplicate.
+- Hashtags: 3–5 specific ones (#gta6 #gtavi #gta6clips #<creator> #<what happens, e.g. #policechase>); no #fyp/#viral.
+- Captions differ per platform: TikTok short and punchy (hook question + tags), Instagram one more sentence + the
+  first_comment question, YouTube title ≤ 70 chars with "GTA 6" + creator name + what happens.
 
 ## Mode PREP (21:47 evening = 3 clips for slots 1–3, batch YYYYMMDD; 14:47 afternoon = 2 clips for slots 4–5, batch YYYYMMDD-a)
 
@@ -93,7 +101,9 @@ Batch: see the slot table above.
    in the built-in browser (Claude_Browser tools; Aleš is signed in with Google):
    open `https://contentrewards.com/c/campaigns/<cr_id>`, click **Submit clip**, paste the link (or pick the
    new post from the list the panel shows), tick "I've read the requirements…", click **Submit clip**,
-   confirm it shows as submitted. If `externalLink` stays empty, open the panel anyway — it lists new posts
+   confirm it shows as submitted. If the built-in browser is unreachable, do the same in Claude in Chrome
+   (Aleš's Chrome is signed in to Content Rewards too; sign-in with Google if asked and the account picker shows
+   zupancic.jonnn@gmail.com — never type a password). If `externalLink` stays empty, open the panel anyway — it lists new posts
    from the linked accounts; pick the one just published.
 5. Update the plan entry (`status: posted`, links, submitted true/false) on the results branch.
 6. Short report (SendUserMessage + PushNotification), in Slovenian: what was posted, links, submitted or not.
@@ -106,6 +116,8 @@ Batch: see the slot table above.
 3. Find what works: by platform, creator/campaign, clip length, hook style, posting slot, layout.
    Also flag platforms stuck at 0 views and campaigns that rejected clips (and why).
 4. Rewrite `insights.md` (max ~40 lines: concrete do/don't rules for PREP) and commit to main.
+4b. TikTok numbers: Buffer reports 0 for TikTok, so read real views per video in Claude in Chrome at
+   https://www.tiktok.com/tiktokstudio/content (Aleš's Chrome is signed in) when the extension is reachable.
 5. Report to Aleš in Slovenian: views per platform, best clip, what changes next week, anything he must do.
 
 ## Hard rules
