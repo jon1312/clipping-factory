@@ -1,0 +1,95 @@
+{
+ "batch": "20261205",
+ "clips": [
+  {
+   "id": "b1_brett_bench",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261205/b1_brett_bench.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett rates Payton's bench press in the GTA 6 gym.\n#gta6 #brettliftsxp #gta6clips #benchpress",
+    "instagram": "@BrettLiftsXP\nPayton hit the GTA 6 gym and Brett had to rate her bench press. 65 pounds... light or not?\n#gta6 #gtavi #brettliftsxp #gta6clips #gym",
+    "first_comment": "What would you bench in GTA 6? 👇",
+    "youtube": "@BrettLiftsXP\nBrett rates Payton's bench press in the GTA 6 gym.\n#gta6 #brettliftsxp #gta6clips #benchpress #shorts",
+    "youtube_title": "BrettLiftsXP Rates Payton's GTA 6 Bench Press"
+   },
+   "status": "ready",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
+    "vod": "v2942868012",
+    "vod_offset": 2885,
+    "segments": [
+     [
+      0.5,
+      18.2
+     ],
+     [
+      48.5,
+      56.5
+     ]
+    ]
+   },
+   "length_s": 25.8
+  },
+  {
+   "id": "d1_boeshi_fight",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261205/d1_boeshi_fight.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nBoeshi engaged fighting protocol in GTA 6... did it work?\n#gta6 #gta6clips #darealboeshi #fistfight",
+    "instagram": "twitch.tv/darealboeshi\nNo gun, no plan, just spam click. Boeshi turned this GTA 6 mission into a full fist fight.\n#gta6 #gtavi #darealboeshi #gta6clips #fight",
+    "first_comment": "Would you win this fight? 👇",
+    "youtube": "twitch.tv/darealboeshi\nBoeshi engaged fighting protocol in GTA 6... did it work?\n#gta6 #gta6clips #darealboeshi #fistfight #shorts",
+    "youtube_title": "Boeshi's GTA 6 Fist Fight Turns Into Pure Button Mashing"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2949717602",
+    "segments": [
+     [
+      3518.2,
+      3526.0
+     ],
+     [
+      3548.6,
+      3566.5
+     ]
+    ]
+   },
+   "length_s": 25.8
+  },
+  {
+   "id": "d2_boeshi_noscratch",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261205/d2_boeshi_noscratch.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nA $30,000 car delivery in GTA 6. One scratch and the money is gone.\n#gta6 #gta6clips #darealboeshi #gta6cars",
+    "instagram": "twitch.tv/darealboeshi\nBoeshi had to deliver a $30,000 car in GTA 6 without a single scratch. The tension was real.\n#gta6 #gtavi #darealboeshi #gta6clips #cardelivery",
+    "first_comment": "Could you deliver it without a scratch? 👇",
+    "youtube": "twitch.tv/darealboeshi\nA $30,000 car delivery in GTA 6. One scratch and the money is gone.\n#gta6 #gta6clips #darealboeshi #gta6cars #shorts",
+    "youtube_title": "Boeshi Delivers a $30K Car in GTA 6 Without a Scratch?"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2949717602",
+    "segments": [
+     [
+      1731.0,
+      1736.0
+     ],
+     [
+      1756.0,
+      1770.9
+     ]
+    ]
+   },
+   "length_s": 20.0
+  }
+ ],
+ "notes": "PREP auto 2026-12-05 evening. Brett's newest streams are Fortnite (live event with Drake music = copyright risk; token streams) -> Brett moment from his GTA 6 VOD via a viewer clip outside the top 3 (crowded campaign). Boeshi: 2 moments from newest VOD v2949717602 (Dec 5). Dropped: Boeshi 'Goku' glitch (too dark, bug not visible), Brett crash/plane probes (weak reaction). Noscratch trimmed in round 3 because Whisper misheard 'did not scratch' as 'did scratch'. CR budget check skipped (no browser in cloud run) - Boeshi budget was ~$151 on 12-04; check before posting."
+}
