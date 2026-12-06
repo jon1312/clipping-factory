@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.92,0:00:01.96,Cap,{\c&H00E5FF&}DROP{\c&HFFFFFF&} THAT OUT
+Dialogue: 0,0:00:01.96,0:00:05.26,Cap,DROP {\c&H00E5FF&}THAT{\c&HFFFFFF&} OUT
+Dialogue: 0,0:00:05.26,0:00:05.68,Cap,DROP THAT {\c&H00E5FF&}OUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.68,0:00:05.84,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} GUY IN
+Dialogue: 0,0:00:05.84,0:00:06.02,Cap,THE {\c&H00E5FF&}GUY{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:06.02,0:00:06.12,Cap,THE GUY {\c&H00E5FF&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.12,0:00:06.48,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} I AM
+Dialogue: 0,0:00:06.48,0:00:06.80,Cap,THE {\c&H00E5FF&}I{\c&HFFFFFF&} AM
+Dialogue: 0,0:00:06.80,0:00:07.08,Cap,THE I {\c&H00E5FF&}AM{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.88,0:00:09.70,Cap,{\c&H00E5FF&}THEM{\c&HFFFFFF&} THEM 33
+Dialogue: 0,0:00:09.70,0:00:10.00,Cap,THEM {\c&H00E5FF&}THEM{\c&HFFFFFF&} 33
+Dialogue: 0,0:00:10.00,0:00:10.88,Cap,THEM THEM {\c&H00E5FF&}33{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.88,0:00:11.42,Cap,{\c&H00E5FF&}33{\c&HFFFFFF&} WHAT THE
+Dialogue: 0,0:00:11.42,0:00:15.93,Cap,33 {\c&H00E5FF&}WHAT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:15.93,0:00:16.15,Cap,33 WHAT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.15,0:00:16.63,Cap,{\c&H00E5FF&}F***{\c&HFFFFFF&} IS TRIPLE
+Dialogue: 0,0:00:16.63,0:00:16.77,Cap,F*** {\c&H00E5FF&}IS{\c&HFFFFFF&} TRIPLE
+Dialogue: 0,0:00:16.77,0:00:17.11,Cap,F*** IS {\c&H00E5FF&}TRIPLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.11,0:00:17.71,Cap,{\c&H00E5FF&}HEADSHOT{\c&HFFFFFF&} IN ME
+Dialogue: 0,0:00:17.71,0:00:17.87,Cap,HEADSHOT {\c&H00E5FF&}IN{\c&HFFFFFF&} ME
+Dialogue: 0,0:00:17.87,0:00:18.37,Cap,HEADSHOT IN {\c&H00E5FF&}ME{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.84,0:00:51.90,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DON'T EVEN
+Dialogue: 0,0:00:51.90,0:00:51.94,Cap,HOW {\c&H00E5FF&}DON'T{\c&HFFFFFF&} EVEN
+Dialogue: 0,0:00:51.94,0:00:52.10,Cap,HOW DON'T {\c&H00E5FF&}EVEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.10,0:00:52.34,Cap,{\c&H00E5FF&}SEE{\c&HFFFFFF&} MINE ON
+Dialogue: 0,0:00:52.34,0:00:54.92,Cap,SEE {\c&H00E5FF&}MINE{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:54.92,0:00:55.50,Cap,SEE MINE {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.50,0:00:55.60,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} GOOD ONE.
+Dialogue: 0,0:00:55.60,0:00:55.70,Cap,THE {\c&H00E5FF&}GOOD{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:55.70,0:00:56.00,Cap,THE GOOD {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.30,0:00:58.98,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} PUSHING
+Dialogue: 0,0:00:58.98,0:00:59.22,Cap,HE'S {\c&H00E5FF&}PUSHING{\c&HFFFFFF&}

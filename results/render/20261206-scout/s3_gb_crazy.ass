@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.46,0:00:01.14,Cap,{\c&H00E5FF&}150{\c&HFFFFFF&} ON THE
+Dialogue: 0,0:00:01.14,0:00:01.74,Cap,150 {\c&H00E5FF&}ON{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:01.74,0:00:01.86,Cap,150 ON {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.86,0:00:01.98,Cap,{\c&H00E5FF&}BLUE{\c&HFFFFFF&} ONE YOU
+Dialogue: 0,0:00:01.98,0:00:02.22,Cap,BLUE {\c&H00E5FF&}ONE{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:02.22,0:00:02.60,Cap,BLUE ONE {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.60,0:00:02.78,Cap,{\c&H00E5FF&}TAUGHT{\c&HFFFFFF&} ME 150
+Dialogue: 0,0:00:02.78,0:00:04.34,Cap,TAUGHT {\c&H00E5FF&}ME{\c&HFFFFFF&} 150
+Dialogue: 0,0:00:04.34,0:00:04.70,Cap,TAUGHT ME {\c&H00E5FF&}150{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.70,0:00:04.90,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THE BLUE
+Dialogue: 0,0:00:04.90,0:00:04.98,Cap,ON {\c&H00E5FF&}THE{\c&HFFFFFF&} BLUE
+Dialogue: 0,0:00:04.98,0:00:05.12,Cap,ON THE {\c&H00E5FF&}BLUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.12,0:00:05.48,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} BE ON
+Dialogue: 0,0:00:05.48,0:00:05.56,Cap,ONE {\c&H00E5FF&}BE{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:05.56,0:00:05.64,Cap,ONE BE {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.64,0:00:05.72,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} BLUE ONE
+Dialogue: 0,0:00:05.72,0:00:05.84,Cap,THE {\c&H00E5FF&}BLUE{\c&HFFFFFF&} ONE
+Dialogue: 0,0:00:05.84,0:00:06.36,Cap,THE BLUE {\c&H00E5FF&}ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.90,0:00:09.04,Cap,{\c&H00E5FF&}UP{\c&HFFFFFF&} GET UP
+Dialogue: 0,0:00:09.04,0:00:09.14,Cap,UP {\c&H00E5FF&}GET{\c&HFFFFFF&} UP
+Dialogue: 0,0:00:09.14,0:00:09.72,Cap,UP GET {\c&H00E5FF&}UP{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.72,0:00:10.26,Cap,{\c&H00E5FF&}WATCH{\c&HFFFFFF&} YOUR BACK,
+Dialogue: 0,0:00:10.26,0:00:10.38,Cap,WATCH {\c&H00E5FF&}YOUR{\c&HFFFFFF&} BACK,
+Dialogue: 0,0:00:10.38,0:00:10.68,Cap,WATCH YOUR {\c&H00E5FF&}BACK,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.68,0:00:11.70,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.72,0:00:11.86,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} JUST BANG
+Dialogue: 0,0:00:11.86,0:00:12.34,Cap,I'M {\c&H00E5FF&}JUST{\c&HFFFFFF&} BANG
+Dialogue: 0,0:00:12.34,0:00:12.54,Cap,I'M JUST {\c&H00E5FF&}BANG{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.88,0:00:16.66,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} I'M HEALING
+Dialogue: 0,0:00:16.66,0:00:17.02,Cap,ON {\c&H00E5FF&}I'M{\c&HFFFFFF&} HEALING
+Dialogue: 0,0:00:17.02,0:00:17.24,Cap,ON I'M {\c&H00E5FF&}HEALING{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.24,0:00:17.56,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} ON YOUR
+Dialogue: 0,0:00:17.56,0:00:17.64,Cap,YOU'RE {\c&H00E5FF&}ON{\c&HFFFFFF&} YOUR
+Dialogue: 0,0:00:17.64,0:00:17.72,Cap,YOU'RE ON {\c&H00E5FF&}YOUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.72,0:00:17.90,Cap,{\c&H00E5FF&}OWN{\c&HFFFFFF&} DON'T KNOW
+Dialogue: 0,0:00:17.90,0:00:18.14,Cap,OWN {\c&H00E5FF&}DON'T{\c&HFFFFFF&} KNOW
+Dialogue: 0,0:00:18.14,0:00:18.22,Cap,OWN DON'T {\c&H00E5FF&}KNOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.22,0:00:18.34,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} HE'S ON
+Dialogue: 0,0:00:18.34,0:00:19.30,Cap,THAT {\c&H00E5FF&}HE'S{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:19.30,0:00:19.40,Cap,THAT HE'S {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.40,0:00:19.68,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.84,0:00:20.20,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} S***.
+Dialogue: 0,0:00:20.20,0:00:20.50,Cap,OH {\c&H00E5FF&}S***.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.50,0:00:20.70,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} AIN'T GONNA
+Dialogue: 0,0:00:20.70,0:00:20.86,Cap,I {\c&H00E5FF&}AIN'T{\c&HFFFFFF&} GONNA
+Dialogue: 0,0:00:20.86,0:00:21.02,Cap,I AIN'T {\c&H00E5FF&}GONNA{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.02,0:00:21.20,Cap,{\c&H00E5FF&}PUSH{\c&HFFFFFF&} HIM I
+Dialogue: 0,0:00:21.20,0:00:21.36,Cap,PUSH {\c&H00E5FF&}HIM{\c&HFFFFFF&} I
+Dialogue: 0,0:00:21.36,0:00:21.64,Cap,PUSH HIM {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.64,0:00:21.98,Cap,{\c&H00E5FF&}AIN'T{\c&HFFFFFF&} GONNA PUSH
+Dialogue: 0,0:00:21.98,0:00:22.12,Cap,AIN'T {\c&H00E5FF&}GONNA{\c&HFFFFFF&} PUSH
+Dialogue: 0,0:00:22.12,0:00:22.32,Cap,AIN'T GONNA {\c&H00E5FF&}PUSH{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.32,0:00:22.82,Cap,{\c&H00E5FF&}HIM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.16,0:00:23.84,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} YOUR BOX.
+Dialogue: 0,0:00:23.84,0:00:23.92,Cap,HE'S {\c&H00E5FF&}YOUR{\c&HFFFFFF&} BOX.
+Dialogue: 0,0:00:23.92,0:00:24.24,Cap,HE'S YOUR {\c&H00E5FF&}BOX.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.76,0:00:25.22,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} YOU 15
+Dialogue: 0,0:00:25.22,0:00:27.20,Cap,HE'S {\c&H00E5FF&}YOU{\c&HFFFFFF&} 15
+Dialogue: 0,0:00:27.20,0:00:27.56,Cap,HE'S YOU {\c&H00E5FF&}15{\c&HFFFFFF&}
