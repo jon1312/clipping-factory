@@ -14,7 +14,7 @@
     "youtube": "@BrettLiftsXP\nHe said he'd make this turn in GTA 6... did he?\n#gta6 #gta6clips #brettliftsxp #carcrash #shorts",
     "youtube_title": "BrettLiftsXP Swore He'd Make This Turn in GTA 6 (Crash)"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "clip": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
     "vod": "v2946576044",
@@ -30,7 +30,20 @@
      ]
     ]
    },
-   "length_s": 23.1
+   "length_s": 23.1,
+   "posted_at": "2026-12-06T17:31Z",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7716244759152495894",
+    "instagram": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
+    "youtube": "https://www.youtube.com/watch?v=81mRyK3o9X4"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true
+   },
+   "tiktok_sound": "Final Game Showdown (ProdByLucK), -18 dB under original audio",
+   "notes_post": "IG first_comment omitted (Buffer free plan rejects it). YT submitted on CR as /shorts/ URL."
   },
   {
    "id": "e5_boeshi_titanium",
