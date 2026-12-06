@@ -12,17 +12,16 @@ Format: Layer, Start, End, Style, Text
 Dialogue: 0,0:00:03.07,0:00:03.23,Cap,{\c&H00E5FF&}IF{\c&HFFFFFF&} HE HOLLERS,
 Dialogue: 0,0:00:03.23,0:00:03.43,Cap,IF {\c&H00E5FF&}HE{\c&HFFFFFF&} HOLLERS,
 Dialogue: 0,0:00:03.43,0:00:03.81,Cap,IF HE {\c&H00E5FF&}HOLLERS,{\c&HFFFFFF&}
-Dialogue: 0,0:00:03.95,0:00:04.03,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} HIM GO,
+Dialogue: 0,0:00:03.93,0:00:04.03,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} HIM GO,
 Dialogue: 0,0:00:04.03,0:00:04.19,Cap,LET {\c&H00E5FF&}HIM{\c&HFFFFFF&} GO,
 Dialogue: 0,0:00:04.19,0:00:04.87,Cap,LET HIM {\c&H00E5FF&}GO,{\c&HFFFFFF&}
-Dialogue: 0,0:00:06.27,0:00:06.39,Cap,{\c&H00E5FF&}EENY,{\c&HFFFFFF&}
-Dialogue: 0,0:00:06.53,0:00:06.81,Cap,{\c&H00E5FF&}MEENY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.53,0:00:06.83,Cap,{\c&H00E5FF&}MEENY,{\c&HFFFFFF&}
 Dialogue: 0,0:00:07.05,0:00:07.29,Cap,{\c&H00E5FF&}MINY,{\c&HFFFFFF&}
 Dialogue: 0,0:00:07.37,0:00:07.67,Cap,{\c&H00E5FF&}MOE,{\c&HFFFFFF&}
-Dialogue: 0,0:00:08.03,0:00:08.35,Cap,{\c&H00E5FF&}EENY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.01,0:00:08.37,Cap,{\c&H00E5FF&}EENY,{\c&HFFFFFF&}
 Dialogue: 0,0:00:08.47,0:00:08.79,Cap,{\c&H00E5FF&}MEENY,{\c&HFFFFFF&}
-Dialogue: 0,0:00:08.93,0:00:09.35,Cap,{\c&H00E5FF&}MINY,{\c&HFFFFFF&}
-Dialogue: 0,0:00:09.45,0:00:09.75,Cap,{\c&H00E5FF&}MOE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.95,0:00:09.35,Cap,{\c&H00E5FF&}MINY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.53,0:00:09.75,Cap,{\c&H00E5FF&}MOE,{\c&HFFFFFF&}
 Dialogue: 0,0:00:09.95,0:00:10.03,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} NEED A
 Dialogue: 0,0:00:10.03,0:00:10.27,Cap,I {\c&H00E5FF&}NEED{\c&HFFFFFF&} A
 Dialogue: 0,0:00:10.27,0:00:10.47,Cap,I NEED {\c&H00E5FF&}A{\c&HFFFFFF&}
@@ -38,16 +37,15 @@ Dialogue: 0,0:00:16.87,0:00:17.49,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
 Dialogue: 0,0:00:17.55,0:00:18.23,Cap,{\c&H00E5FF&}S***,{\c&HFFFFFF&}
 Dialogue: 0,0:00:20.41,0:00:20.45,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HATE TO
 Dialogue: 0,0:00:20.45,0:00:20.61,Cap,I {\c&H00E5FF&}HATE{\c&HFFFFFF&} TO
-Dialogue: 0,0:00:20.61,0:00:20.75,Cap,I HATE {\c&H00E5FF&}TO{\c&HFFFFFF&}
-Dialogue: 0,0:00:20.75,0:00:21.19,Cap,{\c&H00E5FF&}BE{\c&HFFFFFF&} I HATE
-Dialogue: 0,0:00:21.19,0:00:23.26,Cap,BE {\c&H00E5FF&}I{\c&HFFFFFF&} HATE
-Dialogue: 0,0:00:23.26,0:00:24.00,Cap,BE I {\c&H00E5FF&}HATE{\c&HFFFFFF&}
-Dialogue: 0,0:00:24.00,0:00:24.22,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} BE THERE,
+Dialogue: 0,0:00:20.61,0:00:20.73,Cap,I HATE {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.73,0:00:21.21,Cap,{\c&H00E5FF&}BE{\c&HFFFFFF&} I HATE
+Dialogue: 0,0:00:21.21,0:00:23.28,Cap,BE {\c&H00E5FF&}I{\c&HFFFFFF&} HATE
+Dialogue: 0,0:00:23.28,0:00:24.02,Cap,BE I {\c&H00E5FF&}HATE{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.02,0:00:24.22,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} BE THERE,
 Dialogue: 0,0:00:24.22,0:00:24.30,Cap,TO {\c&H00E5FF&}BE{\c&HFFFFFF&} THERE,
 Dialogue: 0,0:00:24.30,0:00:24.46,Cap,TO BE {\c&H00E5FF&}THERE,{\c&HFFFFFF&}
 Dialogue: 0,0:00:24.54,0:00:24.76,Cap,{\c&H00E5FF&}DAMN,{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.70,0:00:26.78,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.74,0:00:26.78,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
 Dialogue: 0,0:00:26.88,0:00:26.98,Cap,{\c&H00E5FF&}YEAH,{\c&HFFFFFF&}
-Dialogue: 0,0:00:27.08,0:00:27.14,Cap,{\c&H00E5FF&}DID{\c&HFFFFFF&} THAT QUICK.
-Dialogue: 0,0:00:27.14,0:00:27.26,Cap,DID {\c&H00E5FF&}THAT{\c&HFFFFFF&} QUICK.
-Dialogue: 0,0:00:27.26,0:00:27.44,Cap,DID THAT {\c&H00E5FF&}QUICK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.08,0:00:27.26,Cap,{\c&H00E5FF&}DID{\c&HFFFFFF&} QUICK.
+Dialogue: 0,0:00:27.26,0:00:27.44,Cap,DID {\c&H00E5FF&}QUICK.{\c&HFFFFFF&}

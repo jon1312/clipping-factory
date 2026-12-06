@@ -19,7 +19,7 @@
   "h": 0.3
  },
  "game": {
-  "x": 0.15,
+  "x": 0.3,
   "w": 0.6
  },
  "campaign": "BrettLiftsXP GTA VI",
@@ -29,7 +29,6 @@
  "captions": [
   "if he hollers,",
   "let him go,",
-  "eeny,",
   "meeny,",
   "miny,",
   "moe,",
@@ -50,6 +49,6 @@
   "damn,",
   "oh,",
   "yeah,",
-  "did that quick."
+  "did quick."
  ]
 }

@@ -11,7 +11,7 @@
    26.0
   ]
  ],
- "hook": "HIT BY 3 HEADSHOTS\nIN ONE SECOND",
+ "hook": "TRIPLE HEADSHOT\nOUT OF NOWHERE",
  "facecam": {
   "x": 0.0,
   "y": 0.0,
@@ -19,7 +19,7 @@
   "h": 0.29
  },
  "game": {
-  "x": 0.2,
+  "x": 0.3,
   "w": 0.6
  },
  "campaign": "BrettLiftsXP GTA VI",
@@ -28,12 +28,12 @@
  "banner": "assets/brett_banner.png",
  "captions": [
   "What the fuck",
-  "is trip out",
-  "the guy in",
-  "the I am",
-  "them them 33",
-  "33 what the",
-  "fuck is triple",
-  "headshot in me"
+  "is trip the",
+  "guy in the",
+  "am them them",
+  "33 33 what",
+  "the fuck is",
+  "triple headshot in",
+  "me"
  ]
 }
