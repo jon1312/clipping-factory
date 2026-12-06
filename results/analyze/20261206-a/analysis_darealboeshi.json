@@ -1,0 +1,5684 @@
+{
+"channel": "darealboeshi",
+"vod": {
+"id": "v2950808440",
+"title": "Streaming GTA 6 (Going To Aldi 6)",
+"url": "https://www.twitch.tv/videos/2950808440",
+"duration": 11058.0,
+"timestamp": null
+},
+"vods": [
+{
+"id": "v2950808440",
+"title": "Streaming GTA 6 (Going To Aldi 6)",
+"url": "https://www.twitch.tv/videos/2950808440",
+"duration": 11058.0,
+"timestamp": null
+},
+{
+"id": "v2949717602",
+"title": "Streaming GTA 6 (Going To Aldi 6)",
+"url": "https://www.twitch.tv/videos/2949717602",
+"duration": 14598.0,
+"timestamp": null
+},
+{
+"id": "v2948712868",
+"title": "Streaming GTA 6 (gone wrong)",
+"url": "https://www.twitch.tv/videos/2948712868",
+"duration": 13701.0,
+"timestamp": null
+},
+{
+"id": "v2947773233",
+"title": "Streaming GTA 6 (gone wrong)",
+"url": "https://www.twitch.tv/videos/2947773233",
+"duration": 17077.0,
+"timestamp": null
+},
+{
+"id": "v2946899875",
+"title": "Streaming GTA 6 (gone wrong)",
+"url": "https://www.twitch.tv/videos/2946899875",
+"duration": 13338.0,
+"timestamp": null
+}
+],
+"peaks": [
+{
+"t": 2934,
+"db_over_median": 20.4
+},
+{
+"t": 4073,
+"db_over_median": 20.2
+},
+{
+"t": 4291,
+"db_over_median": 20.0
+},
+{
+"t": 1311,
+"db_over_median": 18.8
+},
+{
+"t": 2569,
+"db_over_median": 18.4
+},
+{
+"t": 1097,
+"db_over_median": 18.2
+},
+{
+"t": 2187,
+"db_over_median": 18.2
+},
+{
+"t": 3829,
+"db_over_median": 18.2
+},
+{
+"t": 1926,
+"db_over_median": 18.2
+},
+{
+"t": 2695,
+"db_over_median": 18.1
+},
+{
+"t": 2354,
+"db_over_median": 18.0
+},
+{
+"t": 2621,
+"db_over_median": 17.9
+},
+{
+"t": 1546,
+"db_over_median": 17.9
+},
+{
+"t": 5161,
+"db_over_median": 17.8
+},
+{
+"t": 4150,
+"db_over_median": 17.7
+},
+{
+"t": 3768,
+"db_over_median": 17.6
+},
+{
+"t": 1792,
+"db_over_median": 17.6
+},
+{
+"t": 4696,
+"db_over_median": 17.5
+},
+{
+"t": 4770,
+"db_over_median": 17.4
+},
+{
+"t": 670,
+"db_over_median": 17.4
+},
+{
+"t": 1656,
+"db_over_median": 17.2
+},
+{
+"t": 3407,
+"db_over_median": 16.9
+},
+{
+"t": 1243,
+"db_over_median": 16.9
+},
+{
+"t": 2269,
+"db_over_median": 16.7
+},
+{
+"t": 333,
+"db_over_median": 16.5
+}
+],
+"top_clips_7d": [
+{
+"title": "GTA 6 | Lucya goes flying out of the car \ud83d\ude2d",
+"views": 247,
+"duration": 30,
+"vod_id": "2938193982",
+"vod_offset": 2120,
+"url": "https://www.twitch.tv/darealboeshi/clip/CourteousSavageWoodcockYouDontSay-e0oI2v19XXS7SjMs",
+"created": "2026-11-30T00:03:39Z"
+},
+{
+"title": "Streaming GTA 6 (gone wrong)",
+"views": 160,
+"duration": 30,
+"vod_id": "2945080971",
+"vod_offset": 4847,
+"url": "https://www.twitch.tv/darealboeshi/clip/DistinctOilyStarlingDansGame-4MXUZeuVRO5Ljxp1",
+"created": "2026-11-30T08:26:50Z"
+},
+{
+"title": "Boeshi got killed by a Dog \ud83e\udd23",
+"views": 147,
+"duration": 38,
+"vod_id": "2945981026",
+"vod_offset": 2450,
+"url": "https://www.twitch.tv/darealboeshi/clip/ThirstySuaveAlfalfaYee-33ptZqAuNMD7T7QW",
+"created": "2026-12-02T08:47:16Z"
+},
+{
+"title": "Tf",
+"views": 97,
+"duration": 55,
+"vod_id": null,
+"vod_offset": null,
+"url": "https://www.twitch.tv/darealboeshi/clip/SmellyCoweringChoughCmonBruh-9M0YWjkoDMsAiFCF",
+"created": "2026-12-01T10:01:07Z"
+},
+{
+"title": "bro is stressed out",
+"views": 93,
+"duration": 24,
+"vod_id": "2945080971",
+"vod_offset": 4487,
+"url": "https://www.twitch.tv/darealboeshi/clip/RefinedEnthusiasticChimpanzeeThisIsSparta-uVqnk0Dv0NQ7ffCC",
+"created": "2026-11-30T08:21:47Z"
+},
+{
+"title": "Streaming GTA 6 (gone wrong)",
+"views": 90,
+"duration": 30,
+"vod_id": "2945981026",
+"vod_offset": 3481,
+"url": "https://www.twitch.tv/darealboeshi/clip/ChillyKathishMinkPeanutButterJellyTime-GIH3bZXHoOg6Jpjl",
+"created": "2026-12-01T07:57:39Z"
+},
+{
+"title": "Lol",
+"views": 67,
+"duration": 30,
+"vod_id": "2945080971",
+"vod_offset": 2350,
+"url": "https://www.twitch.tv/darealboeshi/clip/BlueCleanSangMcaT-_uBqQoybBD8RCQ7J",
+"created": "2026-11-30T11:29:01Z"
+},
+{
+"title": "the ladder incident",
+"views": 65,
+"duration": 42,
+"vod_id": "2947773233",
+"vod_offset": 9088,
+"url": "https://www.twitch.tv/darealboeshi/clip/SlipperyRefinedBaconKeyboardCat-f0F--6u_p7DI_xeK",
+"created": "2026-12-03T07:51:50Z"
+},
+{
+"title": "habibi flew",
+"views": 63,
+"duration": 59,
+"vod_id": "2945981026",
+"vod_offset": 5725,
+"url": "https://www.twitch.tv/darealboeshi/clip/TalentedPiercingTortoiseOSkomodo-D-bdbV6sQ-4f7bE3",
+"created": "2026-12-01T08:36:10Z"
+},
+{
+"title": "Boeshi's GTA 6 Drive Turns Into a Rollover",
+"views": 59,
+"duration": 30,
+"vod_id": "2938193982",
+"vod_offset": 2140,
+"url": "https://www.twitch.tv/darealboeshi/clip/FancySuaveNightingaleWholeWheat-pOv4_cTb0SZlixhW",
+"created": "2026-12-02T10:02:38Z"
+},
+{
+"title": "Streaming GTA 6 (gone wrong)",
+"views": 57,
+"duration": 60,
+"vod_id": "2946899875",
+"vod_offset": 1764,
+"url": "https://www.twitch.tv/darealboeshi/clip/BlazingFilthyTermiteBrokeBack-KQLEJ4MiFRg4S84h",
+"created": "2026-12-02T07:16:28Z"
+},
+{
+"title": "poor lucia bro :sob",
+"views": 57,
+"duration": 59,
+"vod_id": "2945981026",
+"vod_offset": 7840,
+"url": "https://www.twitch.tv/darealboeshi/clip/PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67",
+"created": "2026-12-01T11:02:03Z"
+},
+{
+"title": "I'm not the best gamer",
+"views": 51,
+"duration": 18,
+"vod_id": "2947773233",
+"vod_offset": 10700,
+"url": "https://www.twitch.tv/darealboeshi/clip/SavoryTrustworthyPlumberBibleThump-Fovs5-5prnMEoybo",
+"created": "2026-12-03T10:50:26Z"
+},
+{
+"title": "Streaming GTA 6 (gone wrong)",
+"views": 47,
+"duration": 30,
+"vod_id": "2945080971",
+"vod_offset": 4997,
+"url": "https://www.twitch.tv/darealboeshi/clip/CrypticSassyMangoDAESuppy-0sDwz94WgXxts562",
+"created": "2026-11-30T08:29:20Z"
+},
+{
+"title": "hum",
+"views": 44,
+"duration": 13,
+"vod_id": "2943083400",
+"vod_offset": 7418,
+"url": "https://www.twitch.tv/darealboeshi/clip/SingleResoluteMonkeyBatChest-m6OkUYi7qby1eCW9",
+"created": "2026-11-30T14:35:56Z"
+},
+{
+"title": "car on fire",
+"views": 43,
+"duration": 60,
+"vod_id": "2939185858",
+"vod_offset": 6460,
+"url": "https://www.twitch.tv/darealboeshi/clip/SourRelatedDootHeyGirl-kFKtu3vGiS0g-Vsu",
+"created": "2026-12-04T06:35:19Z"
+},
+{
+"title": "Boeshi\u2019s CRAZIEST GTA 6 Bike Chase! \ud83d\ude31\ud83d\udd25",
+"views": 41,
+"duration": 24,
+"vod_id": "2942044564",
+"vod_offset": 3734,
+"url": "https://www.twitch.tv/darealboeshi/clip/SneakyBlatantApplePoooound-vSGMI6T-IWmWgDJk",
+"created": "2026-11-30T12:51:43Z"
+},
+{
+"title": "Bro's acting like a cop \ud83e\udd23\ud83e\udd23",
+"views": 39,
+"duration": 53,
+"vod_id": "2948712868",
+"vod_offset": 3279,
+"url": "https://www.twitch.tv/darealboeshi/clip/PunchyKitschyEelNerfRedBlaster-snwCngC4RkRLSSo3",
+"created": "2026-12-04T09:52:48Z"
+},
+{
+"title": "He Thought He Got Him... \ud83d\udc80",
+"views": 37,
+"duration": 30,
+"vod_id": "2945080971",
+"vod_offset": 4537,
+"url": "https://www.twitch.tv/darealboeshi/clip/FreezingSmellyStinkbugTheTarFu-UkajCYR7dVs9AHII",
+"created": "2026-12-01T14:49:28Z"
+},
+{
+"title": "Boeshi drives the van off the bridge into the bay",
+"views": 36,
+"duration": 30,
+"vod_id": "2945981026",
+"vod_offset": 8540,
+"url": "https://www.twitch.tv/darealboeshi/clip/MoistAbstemiousSkunkDeIlluminati-30Boo7z2XESEVfjT",
+"created": "2026-12-01T20:58:55Z"
+},
+{
+"title": "collecting boeshi's screams atp",
+"views": 31,
+"duration": 13,
+"vod_id": "2947773233",
+"vod_offset": 5612,
+"url": "https://www.twitch.tv/darealboeshi/clip/BlatantTenderSnoodBibleThump-A6meTSmh7RqlybDU",
+"created": "2026-12-03T06:52:55Z"
+},
+{
+"title": "no way he just did that bruh \ud83d\ude2d",
+"views": 31,
+"duration": 18,
+"vod_id": "2945981026",
+"vod_offset": 1970,
+"url": "https://www.twitch.tv/darealboeshi/clip/SarcasticGoodIguanaMau5-uEsixAmnqiEY4uwZ",
+"created": "2026-12-01T11:38:38Z"
+},
+{
+"title": "Boeshi sells to Yasmani for $13,500",
+"views": 29,
+"duration": 60,
+"vod_id": "2945080971",
+"vod_offset": 9230,
+"url": "https://www.twitch.tv/darealboeshi/clip/HotBoredArmadilloFloof-aT_MObLeu9r2eEFb",
+"created": "2026-11-30T17:47:15Z"
+},
+{
+"title": "Boeshi GTA 6 nitro run",
+"views": 29,
+"duration": 60,
+"vod_id": "2943083400",
+"vod_offset": 4030,
+"url": "https://www.twitch.tv/darealboeshi/clip/GrotesqueDrabHippoMikeHogu-WMovM_p7qnNw_fqn",
+"created": "2026-11-29T18:23:32Z"
+},
+{
+"title": "gta6",
+"views": 28,
+"duration": 60,
+"vod_id": null,
+"vod_offset": null,
+"url": "https://www.twitch.tv/darealboeshi/clip/DarlingFaintOryxCmonBruh-rMIjAzbDimTT750s",
+"created": "2026-11-30T06:56:41Z"
+},
+{
+"title": "Bro acts like a boat driver \ud83e\udd23\ud83e\udd23",
+"views": 28,
+"duration": 56,
+"vod_id": "2945981026",
+"vod_offset": 4100,
+"url": "https://www.twitch.tv/darealboeshi/clip/LittleAttractiveZebraMau5-selVswGI2_3yY_zM",
+"created": "2026-12-03T10:07:57Z"
+},
+{
+"title": "Streaming GTA 6 (gone wrong)",
+"views": 27,
+"duration": 60,
+"vod_id": "2946899875",
+"vod_offset": 797,
+"url": "https://www.twitch.tv/darealboeshi/clip/CleanShakingSamosaKappa-BGVUQwDyHfkIIGJO",
+"created": "2026-12-02T07:00:21Z"
+},
+{
+"title": "HOTHING HARAM",
+"views": 27,
+"duration": 47,
+"vod_id": "2943083400",
+"vod_offset": 6682,
+"url": "https://www.twitch.tv/darealboeshi/clip/LuckyAffluentTurtleTF2John-Dn33LM9NAmgryd57",
+"created": "2026-12-01T21:30:35Z"
+},
+{
+"title": ".",
+"views": 27,
+"duration": 52,
+"vod_id": null,
+"vod_offset": null,
+"url": "https://www.twitch.tv/darealboeshi/clip/BreakableWealthyLapwingWOOP-aokWlYYFkkDjrWSP",
+"created": "2026-12-01T08:31:30Z"
+}
+],
+"transcript": [
+{
+"s": 0.1,
+"e": 4.7,
+"t": "All right, are we are we all good is everyone is everyone here is anyone here?"
+},
+{
+"s": 6.4,
+"e": 9.3,
+"t": "My thing like completely crashed for"
+},
+{
+"s": 10.6,
+"e": 15.5,
+"t": "All right, we're good. We're good. I have a piece. How are you guys doing? How are you happy?"
+},
+{
+"s": 15.5,
+"e": 18.3,
+"t": "He's doing"
+},
+{
+"s": 18.3,
+"e": 23.9,
+"t": "Miss okay. I think we're good. I think we're live again. I think we're live. Yeah. Happy piece. How you guys doing?"
+},
+{
+"s": 23.9,
+"e": 26.2,
+"t": "All right, we're good now. We're good now geez, bro"
+},
+{
+"s": 26.2,
+"e": 31.1,
+"t": "I was like I was scared like I just completely y'all pull up the twist right now. You're freaking go user"
+},
+{
+"s": 32.0,
+"e": 35.2,
+"t": "XMTC MT however, you pronounce a that name"
+},
+{
+"s": 35.8,
+"e": 38.0,
+"t": "Why user because frickin tiktok"
+},
+{
+"s": 39.7,
+"e": 42.0,
+"t": "Tiktok thinks the Singaporean government"
+},
+{
+"s": 42.7,
+"e": 46.3,
+"t": "I'm making things tiktok things. I'm impersonating myself"
+},
+{
+"s": 47.7,
+"e": 50.6,
+"t": "Yeah, I just call me user X. I got you Perez"
+},
+{
+"s": 51.2,
+"e": 57.1,
+"t": "How are you all how are you guys? I got here as soon as you saw the notification you're a goat, bro. You're a goat"
+},
+{
+"s": 58.4,
+"e": 60.9,
+"t": "Yeah, I think we're I think we're good now. I think we're good now"
+},
+{
+"s": 61.7,
+"e": 66.8,
+"t": "Man my my my frickin. I'm running quad in the back. So it kind of"
+},
+{
+"s": 67.5,
+"e": 74.8,
+"t": "Pause the I had to pause my stuff because it was making my computer flip and lag like hell, bro"
+},
+{
+"s": 75.6,
+"e": 77.6,
+"t": "But okay, let's"
+},
+{
+"s": 77.8,
+"e": 83.0,
+"t": "Let me let me do something really quick because I want I need to go on the Boshi"
+},
+{
+"s": 83.7,
+"e": 86.0,
+"t": "Live so I can see damn"
+},
+{
+"s": 86.6,
+"e": 89.6,
+"t": "There's eight hundred people of you eight hundred people on"
+},
+{
+"s": 90.3,
+"e": 98.7,
+"t": "I'm frickin tiktok right now. What the flip turn on my microphone. My microphone is on you liar. Why are you lying to me?"
+},
+{
+"s": 99.3,
+"e": 105.4,
+"t": "Why is your account user Singaporean government Singaporean government thinks I'm impersonating myself, which is weird"
+},
+{
+"s": 106.5,
+"e": 113.6,
+"t": "But how are you all doing? What's good? Okay, Said Said. How are you happy be? All right, okay, okay?"
+},
+{
+"s": 113.7,
+"e": 115.7,
+"t": "Let us do this right"
+},
+{
+"s": 116.6,
+"e": 118.2,
+"t": "Okay"
+},
+{
+"s": 118.2,
+"e": 124.6,
+"t": "They didn't affect my viewership the what I what happened good and you I've been good happy be I've been good"
+},
+{
+"s": 126.2,
+"e": 131.6,
+"t": "What's good a gourd? How are you? How are you? I hope I hope everything's all good now"
+},
+{
+"s": 131.6,
+"e": 138.4,
+"t": "I need my need my mains here. What's good Zion XC? How are you guys? How are how is my twitch? How is my?"
+},
+{
+"s": 138.9,
+"e": 143.2,
+"t": "Take talk. I think my YouTube did my YouTube start the stream"
+},
+{
+"s": 143.4,
+"e": 149.0,
+"t": "My YouTube didn't start I think I think it's man. This is a horrible start to the stream Wow"
+},
+{
+"s": 149.8,
+"e": 156.0,
+"t": "Horrible a kind of messed up a lot of things by hopefully it slowly goes up hopefully"
+},
+{
+"s": 156.4,
+"e": 161.1,
+"t": "We'll see because my YouTube is being goofy right now"
+},
+{
+"s": 163.6,
+"e": 168.2,
+"t": "Man I hate when this technical difficulties, bro. I hate it. It's so annoying"
+},
+{
+"s": 168.4,
+"e": 174.3,
+"t": "Let me stop the YouTube stream and then start it again because otherwise it's gonna be it's not gonna work right"
+},
+{
+"s": 175.6,
+"e": 178.3,
+"t": "Okay, let me just wait for this to stop"
+},
+{
+"s": 179.1,
+"e": 183.3,
+"t": "It's saying it's preparing a stream, but what stream is it preparing?"
+},
+{
+"s": 183.7,
+"e": 190.3,
+"t": "There's nothing there. Okay, there you go, and then let's make it go live again. All right. I think I should be good now"
+},
+{
+"s": 191.2,
+"e": 198.9,
+"t": "Uh, Pup, pup, pup, pup. Alright, okay. YouTube is up to now. I have no idea"
+},
+{
+"s": 199.8,
+"e": 205.7,
+"t": "But your good noon mubusher how are you a leafy, you know? However you pronounce that"
+},
+{
+"s": 207.3,
+"e": 209.3,
+"t": "But yeah, oh my gosh"
+},
+{
+"s": 209.9,
+"e": 217.1,
+"t": "Too much too much is happening right now. Alright. How are you all doing? I hope you guys are doing good. Thank you for the rose twin"
+},
+{
+"s": 217.1,
+"e": 226.0,
+"t": "Um, anyone on TikTok, you know the deal, go to the, um, go to the, uh, the Twitch here."
+},
+{
+"s": 226.0,
+"e": 232.9,
+"t": "I think I really do think, um, this mishap, mishap messed up the, uh, streamer viewers"
+},
+{
+"s": 232.9,
+"e": 236.3,
+"t": "or whatever, but, um, whatever."
+},
+{
+"s": 236.3,
+"e": 237.5,
+"t": "It's okay."
+},
+{
+"s": 237.5,
+"e": 240.1,
+"t": "Hopefully everything will go back to normal."
+},
+{
+"s": 240.1,
+"e": 241.5,
+"t": "I don't know."
+},
+{
+"s": 241.5,
+"e": 243.9,
+"t": "Um, green is from El Salvador."
+},
+{
+"s": 243.9,
+"e": 244.9,
+"t": "How are you?"
+},
+{
+"s": 244.9,
+"e": 247.2,
+"t": "Happy B's from El Salvador."
+},
+{
+"s": 247.2,
+"e": 250.8,
+"t": "Um, I don't know if everyone got the notification though now."
+},
+{
+"s": 250.8,
+"e": 251.8,
+"t": "That's a thing."
+},
+{
+"s": 251.8,
+"e": 257.0,
+"t": "Let me, um, I have to, I have to tell the channels that I'm live to."
+},
+{
+"s": 257.0,
+"e": 258.8,
+"t": "Let me tell them."
+},
+{
+"s": 258.8,
+"e": 260.4,
+"t": "Let me tell you guys."
+},
+{
+"s": 260.4,
+"e": 261.2,
+"t": "All right."
+},
+{
+"s": 261.2,
+"e": 262.5,
+"t": "Let's do this."
+},
+{
+"s": 262.5,
+"e": 265.4,
+"t": "Let's do this, let's do this, let's do this."
+},
+{
+"s": 265.4,
+"e": 266.1,
+"t": "All right."
+},
+{
+"s": 266.1,
+"e": 267.4,
+"t": "Okay."
+},
+{
+"s": 267.4,
+"e": 268.2,
+"t": "Happy B's."
+},
+{
+"s": 268.2,
+"e": 271.0,
+"t": "Today, we got more Jata."
+},
+{
+"s": 271.0,
+"e": 273.3,
+"t": "I don't know how long I'm going to stream."
+},
+{
+"s": 273.3,
+"e": 274.3,
+"t": "We'll see."
+},
+{
+"s": 274.3,
+"e": 275.3,
+"t": "Can you leave?"
+},
+{
+"s": 275.3,
+"e": 276.3,
+"t": "Why do you?"
+},
+{
+"s": 276.3,
+"e": 277.3,
+"t": "No shadow."
+},
+{
+"s": 277.3,
+"e": 278.3,
+"t": "You're not allowed."
+},
+{
+"s": 278.3,
+"e": 280.2,
+"t": "You stay."
+},
+{
+"s": 280.2,
+"e": 281.2,
+"t": "You stay the entire stream."
+},
+{
+"s": 281.2,
+"e": 283.6,
+"t": "Bro, what happened with their eyes and lips?"
+},
+{
+"s": 283.6,
+"e": 284.6,
+"t": "Nothing happened with my eyes."
+},
+{
+"s": 284.6,
+"e": 286.5,
+"t": "What are you, what are you talking about?"
+},
+{
+"s": 286.5,
+"e": 289.9,
+"t": "Do I look the, what, what happened?"
+},
+{
+"s": 289.9,
+"e": 290.9,
+"t": "What do you mean?"
+},
+{
+"s": 290.9,
+"e": 291.9,
+"t": "What happened with my eyes or live?"
+},
+{
+"s": 291.9,
+"e": 292.9,
+"t": "I don't understand."
+},
+{
+"s": 292.9,
+"e": 294.4,
+"t": "What, what do you want me to say to that?"
+},
+{
+"s": 294.4,
+"e": 296.1,
+"t": "How, what kind of question is that?"
+},
+{
+"s": 296.1,
+"e": 297.1,
+"t": "A 26 GFR HHB."
+},
+{
+"s": 297.1,
+"e": 302.5,
+"t": "My lips have always been like this."
+},
+{
+"s": 302.5,
+"e": 308.4,
+"t": "My eyes, I mean, I mean, I changed as I was a content creator, something is wrong with"
+},
+{
+"s": 308.4,
+"e": 309.4,
+"t": "my account."
+},
+{
+"s": 309.4,
+"e": 310.4,
+"t": "Yes."
+},
+{
+"s": 310.4,
+"e": 311.4,
+"t": "I know."
+},
+{
+"s": 311.4,
+"e": 312.4,
+"t": "Happy B."
+},
+{
+"s": 312.4,
+"e": 313.4,
+"t": "Singapore in government twin."
+},
+{
+"s": 313.4,
+"e": 314.4,
+"t": "Mod you."
+},
+{
+"s": 314.4,
+"e": 316.2,
+"t": "Nya boggles."
+},
+{
+"s": 316.2,
+"e": 317.2,
+"t": "Not yet."
+},
+{
+"s": 317.2,
+"e": 322.2,
+"t": "You're, you're still a foot, you're, you've been a chud from every single stream."
+},
+{
+"s": 322.2,
+"e": 326.0,
+"t": "You've all, bros always had BBL left insane work, egg arc insane, insane."
+},
+{
+"s": 326.0,
+"e": 331.0,
+"t": "Now, how are we looking though, are we looking fine?"
+},
+{
+"s": 332.0,
+"e": 333.0,
+"t": "All right."
+},
+{
+"s": 333.0,
+"e": 334.0,
+"t": "Tyrane."
+},
+{
+"s": 334.0,
+"e": 335.0,
+"t": "Go."
+},
+{
+"s": 335.0,
+"e": 336.0,
+"t": "Tyrane is back."
+},
+{
+"s": 336.0,
+"e": 337.0,
+"t": "How are you?"
+},
+{
+"s": 337.0,
+"e": 338.0,
+"t": "Happy B."
+},
+{
+"s": 338.0,
+"e": 339.0,
+"t": "I missed you."
+},
+{
+"s": 339.0,
+"e": 340.0,
+"t": "How's your, how are you doing?"
+},
+{
+"s": 340.0,
+"e": 344.8,
+"t": "Are you, are you ready for me to keep you away from your, from your wife?"
+},
+{
+"s": 344.8,
+"e": 345.8,
+"t": "I'm joking."
+},
+{
+"s": 345.8,
+"e": 347.5,
+"t": "You guys better watch all the stream together."
+},
+{
+"s": 347.5,
+"e": 349.2,
+"t": "Give me two more viewers."
+},
+{
+"s": 349.2,
+"e": 350.2,
+"t": "W Tyrane."
+},
+{
+"s": 350.2,
+"e": 351.7,
+"t": "W Tyrane with the bits."
+},
+{
+"s": 351.7,
+"e": 352.7,
+"t": "Love you twin."
+},
+{
+"s": 352.7,
+"e": 353.7,
+"t": "Okay."
+},
+{
+"s": 353.7,
+"e": 354.7,
+"t": "How are we looking?"
+},
+{
+"s": 354.7,
+"e": 355.7,
+"t": "Are we looking good?"
+},
+{
+"s": 355.7,
+"e": 357.7,
+"t": "The guy who does the Sigma face?"
+},
+{
+"s": 357.7,
+"e": 358.7,
+"t": "There you go."
+},
+{
+"s": 358.7,
+"e": 359.7,
+"t": "Dude."
+},
+{
+"s": 359.7,
+"e": 361.5,
+"t": "You're really good right now."
+},
+{
+"s": 361.5,
+"e": 369.2,
+"t": "Cause six, seven viewers, okay, you know, enough, did he, did he dial in?"
+},
+{
+"s": 369.2,
+"e": 371.7,
+"t": "I had the impression that your eyes and lips were slightly different."
+},
+{
+"s": 371.7,
+"e": 372.7,
+"t": "Yeah."
+},
+{
+"s": 372.7,
+"e": 379.9,
+"t": "In my old videos, cause I was 17, 26, GFR, HHB, mugs, mugs, like, like, I, I, I get that"
+},
+{
+"s": 379.9,
+"e": 380.9,
+"t": "a lot."
+},
+{
+"s": 380.9,
+"e": 386.1,
+"t": "I mean, maybe cause they're pin posts, but dude, all my posts from the, like, older"
+},
+{
+"s": 386.1,
+"e": 392.9,
+"t": "posts, like, like, for example, like when I was like only 17, I'm 22 now."
+},
+{
+"s": 392.9,
+"e": 397.5,
+"t": "Do not think I'm going to look different from 17 to 22."
+},
+{
+"s": 397.5,
+"e": 402.7,
+"t": "Your wife is watching right now, along to with your kid, W, W wife and W kids, they're"
+},
+{
+"s": 402.7,
+"e": 404.1,
+"t": "going to grow up to be extreme."
+},
+{
+"s": 404.1,
+"e": 405.1,
+"t": "No, not your wife."
+},
+{
+"s": 405.1,
+"e": 410.7,
+"t": "Your wife has already grown, your child is going to grow up to be a very high IQ individual."
+},
+{
+"s": 410.7,
+"e": 415.7,
+"t": "I promise you will, he'll be able to, he'll be able to say, um,"
+},
+{
+"s": 415.7,
+"e": 423.4,
+"t": "things before people even think it or something, I don't know, I don't know what a high IQ"
+},
+{
+"s": 423.4,
+"e": 424.4,
+"t": "individual can do."
+},
+{
+"s": 424.4,
+"e": 432.5,
+"t": "No, as you can see, it's not right I have the dark, you cannot see, but the light you can."
+},
+{
+"s": 432.5,
+"e": 437.1,
+"t": "Some guys just dropping some fire quote in my chat, holy moly, I react to Mr. Incredible"
+},
+{
+"s": 437.1,
+"e": 438.1,
+"t": "Uncanny."
+},
+{
+"s": 438.1,
+"e": 439.1,
+"t": "Why?"
+},
+{
+"s": 439.1,
+"e": 440.1,
+"t": "Why up to my eye?"
+},
+{
+"s": 440.1,
+"e": 441.1,
+"t": "I don't know."
+},
+{
+"s": 441.1,
+"e": 442.1,
+"t": "I just had to itch it."
+},
+{
+"s": 442.1,
+"e": 443.9,
+"t": "Man, you guys are always thinking about what happened this?"
+},
+{
+"s": 443.9,
+"e": 444.9,
+"t": "What happened that?"
+},
+{
+"s": 444.9,
+"e": 449.2,
+"t": "Because I was, are you already, are you, are you always Muslim?"
+},
+{
+"s": 449.2,
+"e": 461.4,
+"t": "Look how question is that 26, nah, on Saturdays I take a break, like what?"
+},
+{
+"s": 461.4,
+"e": 467.1,
+"t": "These are some odd questions for us for, um, but okay, happy babies, happy babies."
+},
+{
+"s": 467.1,
+"e": 469.8,
+"t": "Let's, um, take a break on Sabbath day."
+},
+{
+"s": 469.8,
+"e": 478.9,
+"t": "No, I try to be, I try to be atheist on Monday, uh, Christian on, on Tuesday, um, Muslim majority"
+},
+{
+"s": 478.9,
+"e": 484.7,
+"t": "of the week, like maybe three days of the week, but you're just my hands, I'm just so kind."
+},
+{
+"s": 484.7,
+"e": 486.7,
+"t": "Okay, boggle, what is this propaganda?"
+},
+{
+"s": 486.7,
+"e": 489.2,
+"t": "You want to be a mod that bad bro?"
+},
+{
+"s": 489.2,
+"e": 495.8,
+"t": "But she was like a brother figure to me, I was enjoying watching Bochi Street make, make"
+},
+{
+"s": 495.8,
+"e": 501.3,
+"t": "one comment about my nose and during this stream, it will maybe, maybe if you're able"
+},
+{
+"s": 501.3,
+"e": 508.1,
+"t": "to withstand any, any, any rage bait this stream, then I'll, I'll make you, I'll see"
+},
+{
+"s": 508.1,
+"e": 509.1,
+"t": "if I make you mine."
+},
+{
+"s": 509.1,
+"e": 510.9,
+"t": "Because you are here all the time."
+},
+{
+"s": 510.9,
+"e": 511.9,
+"t": "I won't lie."
+},
+{
+"s": 511.9,
+"e": 513.6,
+"t": "Man, I do it."
+},
+{
+"s": 513.6,
+"e": 519.6,
+"t": "I'm so upset with my twitch right now because I think the, uh, whatever, it'll go up, it'll"
+},
+{
+"s": 519.6,
+"e": 520.6,
+"t": "go up hopefully."
+},
+{
+"s": 520.6,
+"e": 526.6,
+"t": "Um, but yeah, no, like what are my origins without indiscretion?"
+},
+{
+"s": 526.6,
+"e": 530.2,
+"t": "The foot does that mean I'm, you know what, I'm just, I'm just start the stream."
+},
+{
+"s": 530.2,
+"e": 532.3,
+"t": "I'm just start, I'm just start the stream."
+},
+{
+"s": 532.3,
+"e": 533.3,
+"t": "What we got today."
+},
+{
+"s": 533.3,
+"e": 534.3,
+"t": "All right."
+},
+{
+"s": 534.3,
+"e": 536.2,
+"t": "You guys want to see what food we have today?"
+},
+{
+"s": 536.2,
+"e": 539.1,
+"t": "I have, I have some yummy food."
+},
+{
+"s": 539.1,
+"e": 540.1,
+"t": "All right."
+},
+{
+"s": 540.1,
+"e": 542.8,
+"t": "Um, but we'll have the other stuff later."
+},
+{
+"s": 542.8,
+"e": 545.6,
+"t": "No, stop spamming mama coco."
+},
+{
+"s": 545.6,
+"e": 548.1,
+"t": "Why are you spamming mama coco?"
+},
+{
+"s": 548.1,
+"e": 549.1,
+"t": "Stop."
+},
+{
+"s": 549.1,
+"e": 551.8,
+"t": "No, no, no, we don't have, we don't have low key bro."
+},
+{
+"s": 551.8,
+"e": 552.8,
+"t": "What low key bro?"
+},
+{
+"s": 552.8,
+"e": 553.8,
+"t": "Low key."
+},
+{
+"s": 553.8,
+"e": 554.8,
+"t": "What?"
+},
+{
+"s": 554.8,
+"e": 559.0,
+"t": "Um, no, no, no, we, we, we have, we have actual food."
+},
+{
+"s": 559.0,
+"e": 560.0,
+"t": "Become German."
+},
+{
+"s": 560.0,
+"e": 561.0,
+"t": "How?"
+},
+{
+"s": 561.0,
+"e": 568.9,
+"t": "My wife was laughing when you shouted them out, uh, she once, she wasn't, she wasn't expecting"
+},
+{
+"s": 568.9,
+"e": 569.9,
+"t": "that."
+},
+{
+"s": 569.9,
+"e": 570.9,
+"t": "Yeah."
+},
+{
+"s": 570.9,
+"e": 571.9,
+"t": "No, bro."
+},
+{
+"s": 571.9,
+"e": 573.4,
+"t": "Shout out to everybody watching, bro."
+},
+{
+"s": 573.4,
+"e": 574.4,
+"t": "All right."
+},
+{
+"s": 574.4,
+"e": 576.8,
+"t": "Okay."
+},
+{
+"s": 576.8,
+"e": 578.2,
+"t": "Listen, I got actual food, right?"
+},
+{
+"s": 578.2,
+"e": 579.7,
+"t": "Because I haven't eaten all day."
+},
+{
+"s": 579.7,
+"e": 580.7,
+"t": "All right."
+},
+{
+"s": 580.7,
+"e": 586.0,
+"t": "We've got some meat and rice and this is like a spinach meat dish."
+},
+{
+"s": 586.0,
+"e": 590.5,
+"t": "This is, um, uh, she's a fan now to W wife."
+},
+{
+"s": 590.5,
+"e": 592.3,
+"t": "And then we got lamb and all that stuff."
+},
+{
+"s": 592.3,
+"e": 594.4,
+"t": "So I'm going to, I'm going to eat some right now."
+},
+{
+"s": 594.4,
+"e": 599.9,
+"t": "It's going to be some boshi ASMR because I need to get my calories in and hopefully I"
+},
+{
+"s": 599.9,
+"e": 605.6,
+"t": "finish all this before we, uh, sorry, we, we before we finish."
+},
+{
+"s": 605.6,
+"e": 606.6,
+"t": "Mm."
+},
+{
+"s": 607.6,
+"e": 608.6,
+"t": "You well?"
+},
+{
+"s": 608.6,
+"e": 609.6,
+"t": "Thank you."
+},
+{
+"s": 609.6,
+"e": 610.6,
+"t": "Made it my bad."
+},
+{
+"s": 610.6,
+"e": 611.6,
+"t": "Hungry."
+},
+{
+"s": 611.6,
+"e": 612.6,
+"t": "Go eat a healthy meal or something."
+},
+{
+"s": 612.6,
+"e": 613.6,
+"t": "Not going to lie."
+},
+{
+"s": 613.6,
+"e": 614.6,
+"t": "I don't like lego blam."
+},
+{
+"s": 614.6,
+"e": 617.6,
+"t": "Bro, if you're cooking, right?"
+},
+{
+"s": 617.6,
+"e": 618.6,
+"t": "Lamb is so good."
+},
+{
+"s": 618.6,
+"e": 620.6,
+"t": "Lamb is always good."
+},
+{
+"s": 620.6,
+"e": 621.6,
+"t": "Bro."
+},
+{
+"s": 621.6,
+"e": 622.6,
+"t": "Oh my God."
+},
+{
+"s": 622.6,
+"e": 623.6,
+"t": "It's so good."
+},
+{
+"s": 623.6,
+"e": 624.6,
+"t": "Mama coca, don't spend, please."
+},
+{
+"s": 624.6,
+"e": 625.6,
+"t": "Why are you spending my makoko?"
+},
+{
+"s": 625.6,
+"e": 626.6,
+"t": "Stop."
+},
+{
+"s": 626.6,
+"e": 627.6,
+"t": "Stop it."
+},
+{
+"s": 627.6,
+"e": 628.6,
+"t": "If you do that."
+},
+{
+"s": 628.6,
+"e": 629.6,
+"t": "No."
+},
+{
+"s": 630.6,
+"e": 631.6,
+"t": "I don't say that."
+},
+{
+"s": 631.6,
+"e": 632.6,
+"t": "I didn't say that."
+},
+{
+"s": 632.6,
+"e": 633.6,
+"t": "Mm."
+},
+{
+"s": 633.6,
+"e": 635.6,
+"t": "We got my broken shake too."
+},
+{
+"s": 635.6,
+"e": 639.6,
+"t": "Man, mama coca, I'm freaking using you."
+},
+{
+"s": 639.6,
+"e": 641.6,
+"t": "Geez, bro."
+},
+{
+"s": 641.6,
+"e": 660.8,
+"t": "Why are there always spammers in my chat, bro?"
+},
+{
+"s": 660.8,
+"e": 662.8,
+"t": "I need my freaking mods on TikTok."
+},
+{
+"s": 662.8,
+"e": 663.8,
+"t": "Hi, Boshi."
+},
+{
+"s": 663.8,
+"e": 666.8,
+"t": "I'm playing Overwatch right now."
+},
+{
+"s": 666.8,
+"e": 667.8,
+"t": "Wsakra."
+},
+{
+"s": 667.8,
+"e": 668.8,
+"t": "Nah, you always swallow."
+},
+{
+"s": 668.8,
+"e": 669.8,
+"t": "What?"
+},
+{
+"s": 669.8,
+"e": 670.8,
+"t": "Ayo, papo."
+},
+{
+"s": 670.8,
+"e": 673.8,
+"t": "What are you saying, bro?"
+},
+{
+"s": 673.8,
+"e": 674.8,
+"t": "Ayo."
+},
+{
+"s": 674.8,
+"e": 676.8,
+"t": "Bomb papo, bro."
+},
+{
+"s": 676.8,
+"e": 691.2,
+"t": "The reason I couldn't mod anyone on TikTok is because I gotta get rid of some mods that don't work or I mean that are inactive."
+},
+{
+"s": 691.2,
+"e": 692.2,
+"t": "I'm sorry."
+},
+{
+"s": 692.2,
+"e": 693.2,
+"t": "Don't make me."
+},
+{
+"s": 693.2,
+"e": 694.2,
+"t": "No, no, no."
+},
+{
+"s": 694.2,
+"e": 695.2,
+"t": "We're not banning you."
+},
+{
+"s": 695.2,
+"e": 696.2,
+"t": "We're bombing you, papo."
+},
+{
+"s": 696.2,
+"e": 697.2,
+"t": "We're bombing you."
+},
+{
+"s": 697.2,
+"e": 698.2,
+"t": "We're not banning you."
+},
+{
+"s": 698.2,
+"e": 699.2,
+"t": "We're bombing you."
+},
+{
+"s": 699.2,
+"e": 700.2,
+"t": "We're bombing you."
+},
+{
+"s": 700.2,
+"e": 704.2,
+"t": "Uh, but not the stream means I need it."
+},
+{
+"s": 704.2,
+"e": 705.2,
+"t": "I wanted a clip."
+},
+{
+"s": 705.2,
+"e": 706.2,
+"t": "Okay."
+},
+{
+"s": 706.2,
+"e": 707.2,
+"t": "Okay."
+},
+{
+"s": 707.2,
+"e": 708.2,
+"t": "Um."
+},
+{
+"s": 708.2,
+"e": 709.2,
+"t": "What else?"
+},
+{
+"s": 709.2,
+"e": 710.2,
+"t": "I'm gonna just take more bites."
+},
+{
+"s": 710.2,
+"e": 711.2,
+"t": "This is delicious."
+},
+{
+"s": 711.2,
+"e": 712.2,
+"t": "God."
+},
+{
+"s": 712.2,
+"e": 713.2,
+"t": "Mm."
+},
+{
+"s": 713.2,
+"e": 714.2,
+"t": "Don't worry about me."
+},
+{
+"s": 714.2,
+"e": 715.2,
+"t": "Enjoy your stream."
+},
+{
+"s": 715.2,
+"e": 716.2,
+"t": "Food."
+},
+{
+"s": 716.2,
+"e": 717.2,
+"t": "Thanks, Boggle."
+},
+{
+"s": 717.2,
+"e": 718.2,
+"t": "Mm."
+},
+{
+"s": 719.2,
+"e": 721.2,
+"t": "Like a goblin from Calclash."
+},
+{
+"s": 721.2,
+"e": 723.2,
+"t": "What a little bit."
+},
+{
+"s": 723.2,
+"e": 726.2,
+"t": "That's a big one."
+},
+{
+"s": 726.2,
+"e": 728.2,
+"t": "A lot of cover."
+},
+{
+"s": 728.2,
+"e": 732.2,
+"t": "But you didn't even spell that right, Boggle."
+},
+{
+"s": 732.2,
+"e": 733.2,
+"t": "Mm."
+},
+{
+"s": 733.2,
+"e": 734.2,
+"t": "Right."
+},
+{
+"s": 734.2,
+"e": 735.2,
+"t": "Wham."
+},
+{
+"s": 735.2,
+"e": 736.2,
+"t": "But."
+},
+{
+"s": 736.2,
+"e": 737.2,
+"t": "It's so good."
+},
+{
+"s": 737.2,
+"e": 740.2,
+"t": "But it's like a different variation."
+},
+{
+"s": 740.2,
+"e": 742.2,
+"t": "What's going on?"
+},
+{
+"s": 742.2,
+"e": 743.2,
+"t": "I'm eating."
+},
+{
+"s": 743.2,
+"e": 747.2,
+"t": "Then I'm gonna play some guitar."
+},
+{
+"s": 748.2,
+"e": 749.2,
+"t": "Mm."
+},
+{
+"s": 749.2,
+"e": 752.1,
+"t": "This is delicious."
+},
+{
+"s": 752.1,
+"e": 754.1,
+"t": "I'm about to be marching to after the gym today."
+},
+{
+"s": 754.1,
+"e": 755.1,
+"t": "W."
+},
+{
+"s": 755.1,
+"e": 756.1,
+"t": "Let me tie rain."
+},
+{
+"s": 756.1,
+"e": 757.1,
+"t": "Let me tie rain."
+},
+{
+"s": 757.1,
+"e": 758.1,
+"t": "Frick!"
+},
+{
+"s": 758.1,
+"e": 759.1,
+"t": "I forgot to eat after the gym."
+},
+{
+"s": 759.1,
+"e": 761.1,
+"t": "I didn't eat after the gym."
+},
+{
+"s": 761.1,
+"e": 762.1,
+"t": "Ugh."
+},
+{
+"s": 762.1,
+"e": 766.1,
+"t": "I'm supposed to get my optimal protein timing."
+},
+{
+"s": 766.1,
+"e": 768.1,
+"t": "I didn't get my optimal protein timing."
+},
+{
+"s": 768.1,
+"e": 769.1,
+"t": "Gosh darn it."
+},
+{
+"s": 769.1,
+"e": 770.1,
+"t": "Oh wow."
+},
+{
+"s": 770.1,
+"e": 772.1,
+"t": "We'll die tomorrow."
+},
+{
+"s": 772.1,
+"e": 774.1,
+"t": "It's a frickin' bone."
+},
+{
+"s": 774.1,
+"e": 778.1,
+"t": "Yo, I'm so frickin' hungry right now."
+},
+{
+"s": 778.1,
+"e": 779.1,
+"t": "This food is so good."
+},
+{
+"s": 779.1,
+"e": 780.1,
+"t": "It's like fulfilling my soul."
+},
+{
+"s": 780.1,
+"e": 781.1,
+"t": "You understand?"
+},
+{
+"s": 781.1,
+"e": 783.1,
+"t": "It's fulfilling my soul."
+},
+{
+"s": 783.1,
+"e": 784.1,
+"t": "Stop!"
+},
+{
+"s": 784.1,
+"e": 786.1,
+"t": "Whoever's going to get on TikTok."
+},
+{
+"s": 786.1,
+"e": 787.1,
+"t": "Do it again!"
+},
+{
+"s": 787.1,
+"e": 789.1,
+"t": "I'm not gonna mend."
+},
+{
+"s": 789.1,
+"e": 796.1,
+"t": "If I'm you calling me game, it's just the other variation of the word happy."
+},
+{
+"s": 796.1,
+"e": 797.1,
+"t": "Alright."
+},
+{
+"s": 797.1,
+"e": 798.1,
+"t": "So I don't take it as an insult."
+},
+{
+"s": 798.1,
+"e": 801.1,
+"t": "You have to be better than that."
+},
+{
+"s": 801.1,
+"e": 804.1,
+"t": "If you know grammar or something."
+},
+{
+"s": 804.1,
+"e": 805.1,
+"t": "I don't know."
+},
+{
+"s": 805.1,
+"e": 806.1,
+"t": "I'm just eating it."
+},
+{
+"s": 806.1,
+"e": 813.0,
+"t": "Let me eat."
+},
+{
+"s": 813.0,
+"e": 814.0,
+"t": "Delicious."
+},
+{
+"s": 814.0,
+"e": 815.0,
+"t": "You're beautiful."
+},
+{
+"s": 815.0,
+"e": 817.0,
+"t": "Thanks for having me."
+},
+{
+"s": 817.0,
+"e": 821.4,
+"t": "Bruh, can I give you my childhood meal and try it?"
+},
+{
+"s": 821.4,
+"e": 824.4,
+"t": "So, if I'm happy, I'm... what?"
+},
+{
+"s": 824.4,
+"e": 826.4,
+"t": "A childhood meal and you try it."
+},
+{
+"s": 826.4,
+"e": 829.4,
+"t": "What is your childhood meal?"
+},
+{
+"s": 829.4,
+"e": 831.4,
+"t": "I'm going to eat food too, to be honest."
+},
+{
+"s": 831.4,
+"e": 832.4,
+"t": "Makes me happy."
+},
+{
+"s": 832.4,
+"e": 833.4,
+"t": "I'm fat bro."
+},
+{
+"s": 833.4,
+"e": 834.4,
+"t": "Fat."
+},
+{
+"s": 834.4,
+"e": 836.4,
+"t": "Kid Chad."
+},
+{
+"s": 836.4,
+"e": 837.4,
+"t": "Man."
+},
+{
+"s": 837.4,
+"e": 840.4,
+"t": "Oh, to be a kid again."
+},
+{
+"s": 840.4,
+"e": 843.4,
+"t": "My life doesn't have..."
+},
+{
+"s": 846.1,
+"e": 848.1,
+"t": "responsibilities."
+},
+{
+"s": 848.1,
+"e": 850.1,
+"t": "I'm not ignoring a crush."
+},
+{
+"s": 850.1,
+"e": 854.1,
+"t": "The chat's just moving pretty fast right now."
+},
+{
+"s": 854.1,
+"e": 856.1,
+"t": "I'm trying to read everyone's chat."
+},
+{
+"s": 856.1,
+"e": 861.1,
+"t": "Mugs think that I don't read their chat once and think I'm ignoring them."
+},
+{
+"s": 861.1,
+"e": 866.1,
+"t": "But you want me to read 5 billion chats at the same time?"
+},
+{
+"s": 866.1,
+"e": 868.1,
+"t": "That's ridiculous."
+},
+{
+"s": 868.1,
+"e": 872.1,
+"t": "I'm about to tear up some talkies."
+},
+{
+"s": 872.1,
+"e": 873.1,
+"t": "Another second in honor of you."
+},
+{
+"s": 873.1,
+"e": 874.1,
+"t": "Here we go."
+},
+{
+"s": 874.1,
+"e": 875.1,
+"t": "Tyrane."
+},
+{
+"s": 875.1,
+"e": 876.1,
+"t": "Here we go."
+},
+{
+"s": 876.1,
+"e": 878.1,
+"t": "I can hear my air fry in the kitchen."
+},
+{
+"s": 878.1,
+"e": 881.5,
+"t": "I'm on the toilet."
+},
+{
+"s": 881.5,
+"e": 882.5,
+"t": "Why do you have..."
+},
+{
+"s": 882.5,
+"e": 883.5,
+"t": "That's all in."
+},
+{
+"s": 883.5,
+"e": 884.5,
+"t": "I'll snipe twice."
+},
+{
+"s": 884.5,
+"e": 885.5,
+"t": "On Overwatch."
+},
+{
+"s": 885.5,
+"e": 886.5,
+"t": "Mmm."
+},
+{
+"s": 886.5,
+"e": 887.5,
+"t": "My God."
+},
+{
+"s": 887.5,
+"e": 888.5,
+"t": "Mmm."
+},
+{
+"s": 888.5,
+"e": 900.4,
+"t": "This is delicious."
+},
+{
+"s": 900.4,
+"e": 901.4,
+"t": "That's so good."
+},
+{
+"s": 901.4,
+"e": 904.4,
+"t": "It's like I walked and I'll be right back."
+},
+{
+"s": 904.4,
+"e": 905.4,
+"t": "All right."
+},
+{
+"s": 905.4,
+"e": 906.4,
+"t": "So I cried."
+},
+{
+"s": 906.4,
+"e": 907.4,
+"t": "Just stay here."
+},
+{
+"s": 907.4,
+"e": 908.4,
+"t": "And I'll live."
+},
+{
+"s": 908.4,
+"e": 910.4,
+"t": "Hear me in the back."
+},
+{
+"s": 910.4,
+"e": 913.4,
+"t": "You better be hearing me while hearing me in your ear while mercy."
+},
+{
+"s": 913.4,
+"e": 916.4,
+"t": "Like, I don't know, gets destroyed or something."
+},
+{
+"s": 916.4,
+"e": 917.4,
+"t": "I don't know."
+},
+{
+"s": 917.4,
+"e": 919.4,
+"t": "What's your quick moment, bro?"
+},
+{
+"s": 919.4,
+"e": 920.4,
+"t": "I can, bro."
+},
+{
+"s": 920.4,
+"e": 921.4,
+"t": "It's so good."
+},
+{
+"s": 921.4,
+"e": 923.4,
+"t": "What am I eating?"
+},
+{
+"s": 923.4,
+"e": 925.4,
+"t": "Interviews and no minds."
+},
+{
+"s": 925.4,
+"e": 926.4,
+"t": "Crazy."
+},
+{
+"s": 926.4,
+"e": 927.4,
+"t": "Yeah, facts, bro."
+},
+{
+"s": 927.4,
+"e": 928.4,
+"t": "What are you guys?"
+},
+{
+"s": 928.4,
+"e": 929.4,
+"t": "Mmm."
+},
+{
+"s": 929.4,
+"e": 931.8,
+"t": "Mmm."
+},
+{
+"s": 931.8,
+"e": 932.8,
+"t": "Mmm."
+},
+{
+"s": 932.8,
+"e": 933.8,
+"t": "Mmm."
+},
+{
+"s": 933.8,
+"e": 934.8,
+"t": "Mmm."
+},
+{
+"s": 934.8,
+"e": 935.8,
+"t": "Mmm."
+},
+{
+"s": 935.8,
+"e": 937.8,
+"t": "What's good asylum?"
+},
+{
+"s": 937.8,
+"e": 940.8,
+"t": "Thank you for following, Twin."
+},
+{
+"s": 940.8,
+"e": 941.8,
+"t": "Um."
+},
+{
+"s": 941.8,
+"e": 942.8,
+"t": "Man."
+},
+{
+"s": 943.8,
+"e": 944.8,
+"t": "Mmm."
+},
+{
+"s": 944.8,
+"e": 951.0,
+"t": "Mmm."
+},
+{
+"s": 951.0,
+"e": 952.0,
+"t": "Delicious."
+},
+{
+"s": 952.0,
+"e": 955.0,
+"t": "I am watching on this, bro."
+},
+{
+"s": 955.0,
+"e": 956.0,
+"t": "Ah."
+},
+{
+"s": 956.0,
+"e": 957.0,
+"t": "Hey."
+},
+{
+"s": 957.0,
+"e": 958.0,
+"t": "Unfollow."
+},
+{
+"s": 958.0,
+"e": 959.0,
+"t": "No!"
+},
+{
+"s": 959.0,
+"e": 960.0,
+"t": "Shadow."
+},
+{
+"s": 960.0,
+"e": 969.1,
+"t": "Shadow, don't make me bomb you."
+},
+{
+"s": 969.1,
+"e": 973.5,
+"t": "We signed into freaking PS5, bro."
+},
+{
+"s": 973.5,
+"e": 974.5,
+"t": "Oh, my God."
+},
+{
+"s": 974.5,
+"e": 985.4,
+"t": "So, is there a congressional Singaporean government thinks I'm impersonating myself?"
+},
+{
+"s": 985.4,
+"e": 987.4,
+"t": "Some food in my teeth."
+},
+{
+"s": 987.4,
+"e": 990.4,
+"t": "They bite me so I don't have dinner."
+},
+{
+"s": 990.4,
+"e": 991.4,
+"t": "What does that mean?"
+},
+{
+"s": 991.4,
+"e": 992.4,
+"t": "Los."
+},
+{
+"s": 992.4,
+"e": 993.4,
+"t": "Call it a cold or whatever."
+},
+{
+"s": 993.4,
+"e": 995.4,
+"t": "How do you pronounce it?"
+},
+{
+"s": 995.4,
+"e": 997.9,
+"t": "Alright."
+},
+{
+"s": 997.9,
+"e": 998.9,
+"t": "My Curtis?"
+},
+{
+"s": 998.9,
+"e": 1000.9,
+"t": "No, I'm not Curtis."
+},
+{
+"s": 1000.9,
+"e": 1001.9,
+"t": "Yo."
+},
+{
+"s": 1001.9,
+"e": 1003.9,
+"t": "Can you flex your biceps?"
+},
+{
+"s": 1003.9,
+"e": 1004.9,
+"t": "Of course."
+},
+{
+"s": 1004.9,
+"e": 1005.9,
+"t": "Here you go, Twin."
+},
+{
+"s": 1005.9,
+"e": 1008.9,
+"t": "This is for you, Twin."
+},
+{
+"s": 1008.9,
+"e": 1011.9,
+"t": "I think I've tried it with a lot of previous stuff."
+},
+{
+"s": 1011.9,
+"e": 1013.9,
+"t": "Not gonna lie in the ice cream as well."
+},
+{
+"s": 1013.9,
+"e": 1014.9,
+"t": "The hot sheet."
+},
+{
+"s": 1014.9,
+"e": 1015.9,
+"t": "Wait, what?"
+},
+{
+"s": 1015.9,
+"e": 1016.9,
+"t": "I don't know."
+},
+{
+"s": 1016.9,
+"e": 1017.9,
+"t": "You're probably responding to something else."
+},
+{
+"s": 1017.9,
+"e": 1019.9,
+"t": "No, did he come?"
+},
+{
+"s": 1019.9,
+"e": 1023.9,
+"t": "But how do you make my girl make me food or come?"
+},
+{
+"s": 1023.9,
+"e": 1025.9,
+"t": "You just find the right girl, bro."
+},
+{
+"s": 1025.9,
+"e": 1027.9,
+"t": "That's all you gotta do."
+},
+{
+"s": 1027.9,
+"e": 1029.9,
+"t": "Just find the right woman."
+},
+{
+"s": 1029.9,
+"e": 1030.9,
+"t": "Can you mock me?"
+},
+{
+"s": 1030.9,
+"e": 1031.9,
+"t": "Of course."
+},
+{
+"s": 1031.9,
+"e": 1033.9,
+"t": "I don't mock anyone."
+},
+{
+"s": 1033.9,
+"e": 1035.9,
+"t": "This is just a mock face."
+},
+{
+"s": 1035.9,
+"e": 1036.9,
+"t": "Okay."
+},
+{
+"s": 1036.9,
+"e": 1039.2,
+"t": "There you go."
+},
+{
+"s": 1039.2,
+"e": 1040.2,
+"t": "Alright."
+},
+{
+"s": 1040.2,
+"e": 1047.2,
+"t": "Dude, that food, like, that food was like literally like lifted my heart."
+},
+{
+"s": 1047.2,
+"e": 1048.2,
+"t": "Like, that soul."
+},
+{
+"s": 1048.2,
+"e": 1051.2,
+"t": "My soul is like in a higher place right now."
+},
+{
+"s": 1051.2,
+"e": 1052.2,
+"t": "Geez."
+},
+{
+"s": 1052.2,
+"e": 1055.2,
+"t": "Like, I don't know what's going on with me."
+},
+{
+"s": 1055.2,
+"e": 1057.2,
+"t": "I'm hitting the thickest clips while you're talking."
+},
+{
+"s": 1057.2,
+"e": 1060.2,
+"t": "I mean, W's awkward."
+},
+{
+"s": 1060.2,
+"e": 1061.2,
+"t": "Make a fall in love with you."
+},
+{
+"s": 1061.2,
+"e": 1062.2,
+"t": "Simple facts."
+},
+{
+"s": 1062.2,
+"e": 1063.2,
+"t": "Facts."
+},
+{
+"s": 1063.2,
+"e": 1066.2,
+"t": "What's your favorite skit you've ever done?"
+},
+{
+"s": 1066.2,
+"e": 1067.2,
+"t": "I don't know."
+},
+{
+"s": 1067.2,
+"e": 1068.2,
+"t": "Let me think."
+},
+{
+"s": 1068.2,
+"e": 1069.2,
+"t": "Mmm."
+},
+{
+"s": 1069.2,
+"e": 1072.2,
+"t": "Some of the Giga Chatskits are definitely my favorite."
+},
+{
+"s": 1072.2,
+"e": 1076.2,
+"t": "I really like the one I really like."
+},
+{
+"s": 1076.2,
+"e": 1081.2,
+"t": "It's probably the, um, what is it called?"
+},
+{
+"s": 1081.2,
+"e": 1084.2,
+"t": "The one where the little girl does the chat face?"
+},
+{
+"s": 1084.2,
+"e": 1085.2,
+"t": "That one was a good video."
+},
+{
+"s": 1085.2,
+"e": 1088.2,
+"t": "I like that one a lot."
+},
+{
+"s": 1088.2,
+"e": 1090.2,
+"t": "Fire almost, Bonda."
+},
+{
+"s": 1090.2,
+"e": 1092.2,
+"t": "Of course, I might have to."
+},
+{
+"s": 1092.2,
+"e": 1093.2,
+"t": "I think it's live."
+},
+{
+"s": 1093.2,
+"e": 1097.2,
+"t": "I gotta definitely, um, I feel your soul, Boshi."
+},
+{
+"s": 1097.2,
+"e": 1099.2,
+"t": "What does that even mean, Shadow Sea?"
+},
+{
+"s": 1099.2,
+"e": 1104.2,
+"t": "What kind of freaking, what kind of request is that?"
+},
+{
+"s": 1104.2,
+"e": 1105.2,
+"t": "I'm gonna follow you because you're the best."
+},
+{
+"s": 1105.2,
+"e": 1106.2,
+"t": "You're a gold Vince."
+},
+{
+"s": 1106.2,
+"e": 1107.2,
+"t": "I love you, Vince."
+},
+{
+"s": 1107.2,
+"e": 1108.2,
+"t": "All right."
+},
+{
+"s": 1108.2,
+"e": 1109.2,
+"t": "Okay."
+},
+{
+"s": 1109.2,
+"e": 1110.2,
+"t": "Habibis on TikTok."
+},
+{
+"s": 1110.2,
+"e": 1113.2,
+"t": "If you guys can hear me, type 1, all right."
+},
+{
+"s": 1113.2,
+"e": 1116.2,
+"t": "Type 1 if you guys can hear me on TikTok."
+},
+{
+"s": 1116.2,
+"e": 1117.2,
+"t": "All right."
+},
+{
+"s": 1117.2,
+"e": 1119.2,
+"t": "Cause I know I know you guys can hear me."
+},
+{
+"s": 1119.2,
+"e": 1120.2,
+"t": "Shouldn't be me."
+},
+{
+"s": 1120.2,
+"e": 1121.2,
+"t": "It was good."
+},
+{
+"s": 1121.2,
+"e": 1122.2,
+"t": "I have to be."
+},
+{
+"s": 1122.2,
+"e": 1123.2,
+"t": "I missed you."
+},
+{
+"s": 1123.2,
+"e": 1124.2,
+"t": "Come on."
+},
+{
+"s": 1124.2,
+"e": 1125.2,
+"t": "All you guys."
+},
+{
+"s": 1125.2,
+"e": 1126.2,
+"t": "All right."
+},
+{
+"s": 1126.2,
+"e": 1127.2,
+"t": "Listen."
+},
+{
+"s": 1127.2,
+"e": 1130.2,
+"t": "You, you love, we, we gotta make it."
+},
+{
+"s": 1130.2,
+"e": 1131.2,
+"t": "All right."
+},
+{
+"s": 1131.2,
+"e": 1132.2,
+"t": "Everyone on TikTok."
+},
+{
+"s": 1132.2,
+"e": 1133.2,
+"t": "We gotta make it."
+},
+{
+"s": 1133.2,
+"e": 1134.2,
+"t": "All right."
+},
+{
+"s": 1134.2,
+"e": 1135.2,
+"t": "Listen."
+},
+{
+"s": 1135.2,
+"e": 1140.2,
+"t": "If you guys love me, you guys wanna, you know, support me in the streaming journey, you gotta"
+},
+{
+"s": 1140.2,
+"e": 1143.3,
+"t": "go to the Twitch, follow the Twitch and stay on the Twitch."
+},
+{
+"s": 1143.3,
+"e": 1145.4,
+"t": "I need to see you guys there."
+},
+{
+"s": 1145.4,
+"e": 1150.2,
+"t": "I need to see you guys there cause like, I need, I want my Twitch, the people that would"
+},
+{
+"s": 1150.2,
+"e": 1156.2,
+"t": "like watching me stream on TikTok, we had the Twitch, you know, it would be goaded."
+},
+{
+"s": 1156.2,
+"e": 1159.8,
+"t": "Soccer, if you can be at both places, that'd be awesome."
+},
+{
+"s": 1159.8,
+"e": 1161.0,
+"t": "But honestly, you can stay here."
+},
+{
+"s": 1161.0,
+"e": 1162.6,
+"t": "I don't really mind."
+},
+{
+"s": 1162.6,
+"e": 1164.7,
+"t": "I do not look like Master Ugly dog."
+},
+{
+"s": 1164.7,
+"e": 1167.3,
+"t": "Me and him look completely different."
+},
+{
+"s": 1167.3,
+"e": 1171.5,
+"t": "Whoever thinks that like genuinely has the awareness of like a goldfish, like that's like"
+},
+{
+"s": 1171.5,
+"e": 1176.7,
+"t": "saying, I look like, like, who's a good example?"
+},
+{
+"s": 1176.7,
+"e": 1177.7,
+"t": "I look like Khabib."
+},
+{
+"s": 1177.7,
+"e": 1178.7,
+"t": "I don't look like Khabib."
+},
+{
+"s": 1178.7,
+"e": 1180.2,
+"t": "You know what I mean?"
+},
+{
+"s": 1180.2,
+"e": 1186.3,
+"t": "Khabib, Khabib looks like him, his own self, Master Ugly, it looks like his own, own self."
+},
+{
+"s": 1186.3,
+"e": 1190.4,
+"t": "But ah, it's almost the same fanboy."
+},
+{
+"s": 1190.4,
+"e": 1193.4,
+"t": "Bro, bro, bro, bro, bro, looks like the Panda."
+},
+{
+"s": 1193.4,
+"e": 1194.4,
+"t": "Who's the Panda?"
+},
+{
+"s": 1194.4,
+"e": 1196.5,
+"t": "Nah, you look, you see it?"
+},
+{
+"s": 1196.5,
+"e": 1197.5,
+"t": "No."
+},
+{
+"s": 1197.5,
+"e": 1198.5,
+"t": "No, Sakura."
+},
+{
+"s": 1198.5,
+"e": 1200.1,
+"t": "Sakura, don't lie to yourself."
+},
+{
+"s": 1200.1,
+"e": 1201.1,
+"t": "Don't lie to yourself."
+},
+{
+"s": 1201.1,
+"e": 1203.0,
+"t": "You're just trying to raise me."
+},
+{
+"s": 1203.0,
+"e": 1205.3,
+"t": "Master Ugly looks so different."
+},
+{
+"s": 1205.3,
+"e": 1206.3,
+"t": "I'm telling you."
+},
+{
+"s": 1206.3,
+"e": 1208.3,
+"t": "Bro, looks like the Mogmaster number one."
+},
+{
+"s": 1208.3,
+"e": 1211.6,
+"t": "I don't even know what that is."
+},
+{
+"s": 1211.6,
+"e": 1215.3,
+"t": "You sound like you've been eating lots of sweets in random marathon."
+},
+{
+"s": 1215.3,
+"e": 1216.7,
+"t": "I just ate a lot."
+},
+{
+"s": 1216.7,
+"e": 1224.6,
+"t": "I kind of say inner piece, inner piece, wait, inner piece, inner piece, what do you want?"
+},
+{
+"s": 1224.6,
+"e": 1226.7,
+"t": "How do you want me to say it?"
+},
+{
+"s": 1226.7,
+"e": 1227.7,
+"t": "Which character?"
+},
+{
+"s": 1227.7,
+"e": 1229.7,
+"t": "There you go."
+},
+{
+"s": 1229.7,
+"e": 1232.0,
+"t": "You want to see the jawline turn?"
+},
+{
+"s": 1232.0,
+"e": 1236.6,
+"t": "Oh, like, you're talking about the actual turtle?"
+},
+{
+"s": 1236.6,
+"e": 1241.8,
+"t": "No, this guy's talking about the freaking creator, Master Ugly."
+},
+{
+"s": 1242.8,
+"e": 1250.3,
+"t": "Oh, shoot, Red's with Dodge, Jay, with the 100 bits, W, Red's, W, Red's, W, Red's in the"
+},
+{
+"s": 1250.3,
+"e": 1254.2,
+"t": "chat for Twitch and TikTok, W, W, W."
+},
+{
+"s": 1254.2,
+"e": 1259.7,
+"t": "Oh, Jeff, don't spam, please push it between you."
+},
+{
+"s": 1259.7,
+"e": 1261.6,
+"t": "You do not, Mog."
+},
+{
+"s": 1261.6,
+"e": 1262.6,
+"t": "Cursed."
+},
+{
+"s": 1262.6,
+"e": 1263.6,
+"t": "Cursed."
+},
+{
+"s": 1263.6,
+"e": 1264.6,
+"t": "You want a mod?"
+},
+{
+"s": 1264.6,
+"e": 1272.2,
+"t": "You want a, you want a mod and you're saying, yo, W, Red's for the W, for the 100 bits, bro,"
+},
+{
+"s": 1272.2,
+"e": 1275.2,
+"t": "bro, it's just lying, lying."
+},
+{
+"s": 1275.2,
+"e": 1277.5,
+"t": "Don't be mean, Cursed."
+},
+{
+"s": 1277.5,
+"e": 1279.7,
+"t": "That just made me not want to mod you, Twin."
+},
+{
+"s": 1279.7,
+"e": 1280.7,
+"t": "All right."
+},
+{
+"s": 1280.7,
+"e": 1281.7,
+"t": "That just made me not want to mod."
+},
+{
+"s": 1281.7,
+"e": 1282.7,
+"t": "Dude, where's the mod?"
+},
+{
+"s": 1282.7,
+"e": 1283.7,
+"t": "I have no idea, bro."
+},
+{
+"s": 1283.7,
+"e": 1284.7,
+"t": "I have no idea."
+},
+{
+"s": 1284.7,
+"e": 1285.7,
+"t": "I don't know where they at."
+},
+{
+"s": 1285.7,
+"e": 1286.7,
+"t": "Oh, geez."
+},
+{
+"s": 1286.7,
+"e": 1287.7,
+"t": "What in game is that?"
+},
+{
+"s": 1287.7,
+"e": 1288.7,
+"t": "Yo, what's good, AJ?"
+},
+{
+"s": 1288.7,
+"e": 1289.7,
+"t": "What's thai rain?"
+},
+{
+"s": 1289.7,
+"e": 1290.7,
+"t": "W, thai rain?"
+},
+{
+"s": 1290.7,
+"e": 1291.7,
+"t": "What the bits?"
+},
+{
+"s": 1291.7,
+"e": 1292.7,
+"t": "Love you, Twin."
+},
+{
+"s": 1292.7,
+"e": 1293.7,
+"t": "Love you, Twin."
+},
+{
+"s": 1293.7,
+"e": 1294.7,
+"t": "Oh, my bad."
+},
+{
+"s": 1294.7,
+"e": 1295.7,
+"t": "Fanboy, boy."
+},
+{
+"s": 1295.7,
+"e": 1296.7,
+"t": "She mugs everyone here."
+},
+{
+"s": 1296.7,
+"e": 1297.7,
+"t": "Man, you lying now, Cursed."
+},
+{
+"s": 1297.7,
+"e": 1300.0,
+"t": "You don't, you don't think anything."
+},
+{
+"s": 1300.0,
+"e": 1301.7,
+"t": "You lying on your name."
+},
+{
+"s": 1301.7,
+"e": 1304.0,
+"t": "Are you really a fan or do you just want to be a mod?"
+},
+{
+"s": 1304.0,
+"e": 1307.3,
+"t": "You want to be a mod on a Twitch stream?"
+},
+{
+"s": 1307.3,
+"e": 1310.7,
+"t": "I mean, on a TikTok stream."
+},
+{
+"s": 1310.7,
+"e": 1317.7,
+"t": "Yo, res dodgy with the frickin' thousand bits, W res, yo, W right now, W everyone in the"
+},
+{
+"s": 1317.7,
+"e": 1323.4,
+"t": "chat right now, for res, wait, we got to, we got to unmute, bro, for not even unmute."
+},
+{
+"s": 1323.4,
+"e": 1328.2,
+"t": "We got to give you guys the ability to hear the, what's going on."
+},
+{
+"s": 1328.2,
+"e": 1336.3,
+"t": "Dude, W res, W, hell yeah, W everybody, everybody, W guys, W, and you've been watching three"
+},
+{
+"s": 1336.3,
+"e": 1340.4,
+"t": "months now, W, Cursed, then why would you insult me, huh?"
+},
+{
+"s": 1340.4,
+"e": 1350.4,
+"t": "If you're truly a fan, W res, love you, bro, res, W, love you, love you, twin, dude, res"
+},
+{
+"s": 1350.4,
+"e": 1355.1,
+"t": "is a frickin' goat for that, res is a frickin' goat, love you guys, man, dude, that res,"
+},
+{
+"s": 1355.1,
+"e": 1363.4,
+"t": "I love you, twin, I love you, but all right, give us the pirate token, we're in play no"
+},
+{
+"s": 1363.4,
+"e": 1371.8,
+"t": "Fortnite, okay, I gotta definitely take away some mods because I need mods in my chat, but"
+},
+{
+"s": 1371.8,
+"e": 1376.2,
+"t": "it's also weird because like, TikTok is like being weird with me recently, I don't know"
+},
+{
+"s": 1376.2,
+"e": 1384.1,
+"t": "if I can edit my mods from, let me, let me see, let me see, how can we do this, how can"
+},
+{
+"s": 1384.1,
+"e": 1388.8,
+"t": "we do this, let's edit some mods onto that, start playing now, I will, I will, I just gotta"
+},
+{
+"s": 1388.8,
+"e": 1394.6,
+"t": "edit, I gotta remove some mods from TikTok because there's no mods in chat right now,"
+},
+{
+"s": 1394.6,
+"e": 1402.9,
+"t": "come on, let's go, let's do this, let's see if there are any mods in the, in the chat right"
+},
+{
+"s": 1402.9,
+"e": 1412.2,
+"t": "now, ba-da-ba-da-ba-da-ba-da-ba-da-ba-da-ba-da-ba-da-ba-da, how to remove mods, I always feel like"
+},
+{
+"s": 1412.2,
+"e": 1417.5,
+"t": "a freaking onk, whenever I'm trying to do something on TikTok, should I go over a mod on TikTok?"
+},
+{
+"s": 1417.5,
+"e": 1422.7,
+"t": "Nah, it's all good, I should definitely, I should just like, delete some mods bro, I gotta,"
+},
+{
+"s": 1422.7,
+"e": 1430.7,
+"t": "I gotta disintegrate some mods, some, just like, just what is it called, like just incinerate"
+},
+{
+"s": 1430.7,
+"e": 1439.8,
+"t": "the mods, who are inactive, I think go on TikTok's video and then go on the live tab right,"
+},
+{
+"s": 1439.8,
+"e": 1451.2,
+"t": "and then settings, no, how do you do this, mods, mods, mods, mods, mmm, mmm, mmm, hmm, mmm,"
+},
+{
+"s": 1451.2,
+"e": 1463.5,
+"t": "how to remove mod on phone, on phone, using the AI YouTube, this bro feels like things,"
+},
+{
+"s": 1463.5,
+"e": 1468.5,
+"t": "what do you mean I feel like things, what do you, what do you, what do you send, I will"
+},
+{
+"s": 1468.5,
+"e": 1472.0,
+"t": "right back to it I'm gonna stay on the stream but be inactive for a minute need"
+},
+{
+"s": 1472.0,
+"e": 1475.1,
+"t": "to make some food alright Tyran that's acceptable but you better be able to"
+},
+{
+"s": 1475.1,
+"e": 1480.9,
+"t": "hear my voice all right yo lama was good happy baby to remove my hair on your"
+},
+{
+"s": 1480.9,
+"e": 1484.8,
+"t": "tickle I've opened the chat comments area bottom of the screen find the"
+},
+{
+"s": 1484.8,
+"e": 1490.0,
+"t": "moderator's username and remove the mod revoke moderator status confirm on"
+},
+{
+"s": 1490.0,
+"e": 1500.5,
+"t": "prompted also settings profile icon or menu settings slash profile icon or dot"
+},
+{
+"s": 1500.5,
+"e": 1509.5,
+"t": "dot dot menu during the stream okay settings profile settings profile where"
+},
+{
+"s": 1509.5,
+"e": 1514.9,
+"t": "the flip is this I don't know where the mods places just freaking sucks the"
+},
+{
+"s": 1514.9,
+"e": 1530.1,
+"t": "always will give extra seasoning to my food W live live man this this sucks this"
+},
+{
+"s": 1530.1,
+"e": 1534.8,
+"t": "is no way to do it all right whatever I don't I don't really care I'll do it"
+},
+{
+"s": 1534.8,
+"e": 1539.7,
+"t": "later this is too this is too much work for now well let me just go on the live"
+},
+{
+"s": 1539.7,
+"e": 1547.7,
+"t": "though so I can like at least see my viewers but yeah how are you all I'm"
+},
+{
+"s": 1547.8,
+"e": 1553.8,
+"t": "just I'm just talking to talk now bro okay let me just start the stream"
+},
+{
+"s": 1553.8,
+"e": 1561.5,
+"t": "uh man I can I can I can't remove any inactive mods right now bro this sucks I"
+},
+{
+"s": 1561.5,
+"e": 1566.4,
+"t": "always have to go through the I hate that tiktok doesn't allow that it's so annoying"
+},
+{
+"s": 1566.4,
+"e": 1570.6,
+"t": "you I'm gonna take two minutes no it doesn't because if I go on my computer"
+},
+{
+"s": 1570.6,
+"e": 1575.8,
+"t": "and go on tiktok live right I get that doesn't allow me to edit the live but"
+},
+{
+"s": 1575.8,
+"e": 1580.2,
+"t": "if I go on my phone there's no flippin there's no flippin option to do that which"
+},
+{
+"s": 1580.2,
+"e": 1587.6,
+"t": "sucks so I can't do anything okay okay dokie dokie dokie dokie dokie the voice"
+},
+{
+"s": 1587.6,
+"e": 1596.0,
+"t": "will give actually welcome back Sakura you go wise tiktok's a download okay let me"
+},
+{
+"s": 1596.0,
+"e": 1604.2,
+"t": "set up everything to do are we all good all right yeah all right we're"
+},
+{
+"s": 1604.2,
+"e": 1610.9,
+"t": "connected to the ps5 all right we're all good we're all good dude face there you"
+},
+{
+"s": 1610.9,
+"e": 1618.1,
+"t": "go there you go there you go are you happy are you happy I did the face that"
+},
+{
+"s": 1618.1,
+"e": 1625.3,
+"t": "make your day all right okay come on I'm gonna see if I found the ghosts and GTA"
+},
+{
+"s": 1625.3,
+"e": 1631.8,
+"t": "I have not just ghosts and GTA what if they tell me Maguire W-twin love you"
+},
+{
+"s": 1631.9,
+"e": 1637.3,
+"t": "you're a cute little guy aren't you I don't know how to feel about that you're"
+},
+{
+"s": 1637.3,
+"e": 1642.1,
+"t": "getting way too old 22 is simply too much say sadly grandpa what would they"
+},
+{
+"s": 1642.1,
+"e": 1647.8,
+"t": "come from off you know what drop water on your head I'm not dropping water on"
+},
+{
+"s": 1647.8,
+"e": 1652.5,
+"t": "my head I'm trying to okay yeah I'm doing this later this is this is telling"
+},
+{
+"s": 1652.5,
+"e": 1656.7,
+"t": "me to log into my tiktok all right we're playing some guitar who's ready for"
+},
+{
+"s": 1657.5,
+"e": 1665.1,
+"t": "pride stop spamming that please all right why's my face red my face is even red my"
+},
+{
+"s": 1665.1,
+"e": 1672.1,
+"t": "lips are red but other than that mom not that red man I'm not more so some more"
+},
+{
+"s": 1672.1,
+"e": 1677.5,
+"t": "was good happy be okay teetah is ready she me me is ready a gark is ready I"
+},
+{
+"s": 1677.5,
+"e": 1680.9,
+"t": "need all of you guys to say you're ready come on come on we gotta see all"
+},
+{
+"s": 1680.9,
+"e": 1685.0,
+"t": "these me's right here in the chat come on and they see all you guys say me"
+},
+{
+"s": 1685.0,
+"e": 1689.1,
+"t": "me me me me me me come on who's really ready"
+},
+{
+"s": 1689.1,
+"e": 1695.2,
+"t": "unk has been so long what would you go come on come on you guys gotta tell me"
+},
+{
+"s": 1695.2,
+"e": 1699.9,
+"t": "you guys are ready all right there you go there you go look at that chat it's"
+},
+{
+"s": 1699.9,
+"e": 1705.3,
+"t": "still low key not the fastest but all good all right let's go let's go to the"
+},
+{
+"s": 1705.3,
+"e": 1711.8,
+"t": "mainstream let's play some guitar all right last time I actually forgot where"
+},
+{
+"s": 1711.9,
+"e": 1716.9,
+"t": "we were last time oh yeah we did the airport scouting oh we got Drake one"
+},
+{
+"s": 1716.9,
+"e": 1722.7,
+"t": "love but don't why am back in high school I used to must it to the dam now I"
+},
+{
+"s": 1722.7,
+"e": 1728.1,
+"t": "didn't tell you I'd be up and duffins in my hands daddy says and I was to La La"
+},
+{
+"s": 1728.1,
+"e": 1732.4,
+"t": "and have me out like a light like a light like a light like a light like a"
+},
+{
+"s": 1732.4,
+"e": 1733.7,
+"t": "light like a light like a light like a light like a light like a light like a"
+},
+{
+"s": 1733.7,
+"e": 1737.4,
+"t": "light like a light that little flight seven six seven wait no that was all"
+},
+{
+"s": 1737.4,
+"e": 1741.8,
+"t": "there it is service level never mention triangle got some shadow man I can't on the"
+},
+{
+"s": 1741.8,
+"e": 1748.6,
+"t": "block almost that there's right everybody's right they're bad but I say"
+},
+{
+"s": 1748.6,
+"e": 1760.6,
+"t": "my time I'm like hi I'm so much talking baby daddy shari I'm excited I don't"
+},
+{
+"s": 1760.6,
+"e": 1768.4,
+"t": "know the lyrics back like I'm broke"
+},
+{
+"s": 1768.4,
+"e": 1776.5,
+"t": "like I'm broke I'm busy and sorry blocks there's a blocks lambdish hey I think we"
+},
+{
+"s": 1776.5,
+"e": 1782.5,
+"t": "have to do more missions as Lucia I do not know for sure where are we yeah we're"
+},
+{
+"s": 1782.5,
+"e": 1788.3,
+"t": "at the Ajax's gym okay let's see hi's planning okay we got a workout all right"
+},
+{
+"s": 1788.3,
+"e": 1795.9,
+"t": "let's let's go let's go to the workout place let's do this let's do this we're"
+},
+{
+"s": 1795.9,
+"e": 1803.8,
+"t": "working out I'm so flipping bloated right now oh shoot we gotta work"
+},
+{
+"s": 1803.8,
+"e": 1820.0,
+"t": "come on come on we took the Roy's as Lucia by the way ha ha come on let's go"
+},
+{
+"s": 1820.5,
+"e": 1827.8,
+"t": "all right let's go hey boogie what's your first video about on tiktok I actually"
+},
+{
+"s": 1827.8,
+"e": 1832.8,
+"t": "don't know I actually completely forgot I have some random little videos I made"
+},
+{
+"s": 1832.8,
+"e": 1840.0,
+"t": "but that like I don't I don't remember I have to look at it again okay Francis"
+},
+{
+"s": 1840.0,
+"e": 1852.3,
+"t": "go look hello Francis or who's laughing are you"
+},
+{
+"s": 1854.2,
+"e": 1860.5,
+"t": "my craft my craft minecraft"
+},
+{
+"s": 1875.5,
+"e": 1884.4,
+"t": "let's go back's w w war w war we'll see ya"
+},
+{
+"s": 1891.0,
+"e": 1895.7,
+"t": "the sweet boy sweeter sounds sweeter than five percent thanks then you promised"
+},
+{
+"s": 1895.7,
+"e": 1901.2,
+"t": "me mine Samuel did I this you know what how were you here yesterday's stream"
+},
+{
+"s": 1901.2,
+"e": 1906.6,
+"t": "Samuel okay get on there and find law school she goes to school she gossoms"
+},
+{
+"s": 1906.6,
+"e": 1913.3,
+"t": "what all right okay I'm at you I think you've been pretty good"
+},
+{
+"s": 1913.3,
+"e": 1920.8,
+"t": "concrete and why not say Samuel you better be a good boy all right"
+},
+{
+"s": 1920.8,
+"e": 1926.8,
+"t": "bocha jacks was good happy oh my god I didn't even I was looking at the chat"
+},
+{
+"s": 1926.8,
+"e": 1932.9,
+"t": "what the flip what was that I got it out of the middle of bro out of the flip"
+},
+{
+"s": 1932.9,
+"e": 1939.0,
+"t": "he's a I what I'm can you he's a I what are you talking about a I I'm not frickin"
+},
+{
+"s": 1939.0,
+"e": 1946.3,
+"t": "a I was call me a eyebrow she could be written can I what um nope what up"
+},
+{
+"s": 1946.3,
+"e": 1950.3,
+"t": "while Sam the guy and I didn't what do you mean Samuel guy and I dog you're not"
+},
+{
+"s": 1950.3,
+"e": 1956.1,
+"t": "frickin twitch cursed you're not twitch I'm frickin tick dog why do you want to be a"
+},
+{
+"s": 1956.1,
+"e": 1963.1,
+"t": "matzo bed regardless this this guy cannot be real what who who who cannot be"
+},
+{
+"s": 1963.1,
+"e": 1969.5,
+"t": "real oh yeah we gotta go into our locker sorry my bad my bad we're focused on chat"
+},
+{
+"s": 1969.5,
+"e": 1973.9,
+"t": "too much all right we change"
+},
+{
+"s": 1974.9,
+"e": 1983.5,
+"t": "break in idiots I can mess with people well guys not a good reason well my"
+},
+{
+"s": 1983.5,
+"e": 1987.6,
+"t": "brother what game you play and stuff for a little lame thing bro I'm just trying"
+},
+{
+"s": 1987.6,
+"e": 1991.7,
+"t": "I'm trying to make it as all like I'm trying to block to all the haram parts as"
+},
+{
+"s": 1991.7,
+"e": 2010.5,
+"t": "I can anytime it's something bad I block it he's just frickin mean as hell bro"
+},
+{
+"s": 2010.5,
+"e": 2016.1,
+"t": "can you meet us in Washington Beach we'll drop you a pin now like right now I am"
+},
+{
+"s": 2016.1,
+"e": 2021.5,
+"t": "bro what are you on about pop popo is being nice what do you thought it probably won't"
+},
+{
+"s": 2022.3,
+"e": 2029.2,
+"t": "me what do I do what do I do popo Samuel don't don't don't get don't get don't get"
+},
+{
+"s": 2029.2,
+"e": 2034.5,
+"t": "too crazy now Samuel Washington Beach Washington Beach your funky bro what do"
+},
+{
+"s": 2034.5,
+"e": 2040.1,
+"t": "you mean I'm funky what are you talking about ah sorry I be a good boy good your"
+},
+{
+"s": 2040.1,
+"e": 2048.0,
+"t": "AI kibuki I am AI guys sometimes I guess being too perfect is it's not it's not"
+},
+{
+"s": 2048.0,
+"e": 2055.4,
+"t": "the great thing because people think you think you're a I let me let me play"
+},
+{
+"s": 2055.4,
+"e": 2064.6,
+"t": "a different song oh this is a good song where oh no round my world around"
+},
+{
+"s": 2064.6,
+"e": 2071.6,
+"t": "my city you at the cloud school it's not funny man it's not funny very serious"
+},
+{
+"s": 2071.6,
+"e": 2085.4,
+"t": "girl what are the songs I want to see I want to see I'm curious yeah I know but we"
+},
+{
+"s": 2085.4,
+"e": 2091.4,
+"t": "keep we keep an eye around the world do you keep it on around the world"
+},
+{
+"s": 2091.4,
+"e": 2100.5,
+"t": "yo what's good six six uh why four seven try how are you happy baby oh shoot can"
+},
+{
+"s": 2100.5,
+"e": 2103.9,
+"t": "you should go to the gun shop any check something what do you need to check see"
+},
+{
+"s": 2103.9,
+"e": 2109.3,
+"t": "if they got the micro daco what's the micro daco all right let's go let us"
+},
+{
+"s": 2109.3,
+"e": 2113.5,
+"t": "stop reading chat cuz otherwise I'm a freaking crash"
+},
+{
+"s": 2113.5,
+"e": 2122.7,
+"t": "round the world around the world around the world around the world around the world"
+},
+{
+"s": 2122.7,
+"e": 2127.2,
+"t": "I'm gonna run up run up run up run up run up run up run up run up run up run up run"
+},
+{
+"s": 2127.2,
+"e": 2142.3,
+"t": "spot right there spot time I know you know let's get out let's get out out out"
+},
+{
+"s": 2142.3,
+"e": 2151.6,
+"t": "out don't you think you should I don't know maybe like hi is GTA six is"
+},
+{
+"s": 2151.6,
+"e": 2157.3,
+"t": "drifting better no I it's it's really hard bro to drift bro and GTA six I"
+},
+{
+"s": 2157.3,
+"e": 2165.9,
+"t": "future son dad who was Boshi he was the goat thank you Bob this is so funny dude"
+},
+{
+"s": 2165.9,
+"e": 2178.7,
+"t": "he's like he's like such a goofy goober bro yeah well can we murder this jude guy"
+},
+{
+"s": 2178.7,
+"e": 2184.9,
+"t": "we're gonna be a lot to murder the jude okay everything is better if Boshi"
+},
+{
+"s": 2184.9,
+"e": 2191.3,
+"t": "does it yo we're gonna follow her goal was freaking go let's go a chat a chat"
+},
+{
+"s": 2191.3,
+"e": 2198.9,
+"t": "with the ou voice thank you lame leader who voices ridiculous what you block them"
+},
+{
+"s": 2198.9,
+"e": 2212.9,
+"t": "bots and chat frick gosh you mute mute mute you entire life"
+},
+{
+"s": 2212.9,
+"e": 2223.1,
+"t": "all right they put my volume up what that wall what come up I think we're about"
+},
+{
+"s": 2223.1,
+"e": 2227.4,
+"t": "to kill this man question rate we'll see a one I can't answer that question just"
+},
+{
+"s": 2227.4,
+"e": 2243.8,
+"t": "the goober I'm not gonna answer that oh let's go let's go let's go let's go let's"
+},
+{
+"s": 2243.8,
+"e": 2258.3,
+"t": "go let's go let's go all right let's go let's go come on come on come on oh god"
+},
+{
+"s": 2258.3,
+"e": 2268.7,
+"t": "yeah god these freaking cars where the car go where the car go god these frickin"
+},
+{
+"s": 2268.7,
+"e": 2276.6,
+"t": "trees do trees raise me so frickin much in this game yeah let's go all right we"
+},
+{
+"s": 2276.6,
+"e": 2285.5,
+"t": "good we got now we're gonna only buy it the way yeah law bro okay I cannot look"
+},
+{
+"s": 2285.5,
+"e": 2289.6,
+"t": "at the chat I cannot look at the chat otherwise I'm gonna I'm gonna lose it"
+},
+{
+"s": 2289.6,
+"e": 2296.5,
+"t": "I'm gonna lose it with the driving plus his car socks bro sorry Cisco but"
+},
+{
+"s": 2296.5,
+"e": 2304.6,
+"t": "your car is trash all right there you go"
+},
+{
+"s": 2304.6,
+"e": 2330.5,
+"t": "all right come on all right let's go let's get them let's get them"
+},
+{
+"s": 2330.5,
+"e": 2341.2,
+"t": "you'll be hearing from my agent all right we've got we're who we're first at"
+},
+{
+"s": 2341.2,
+"e": 2347.2,
+"t": "Francis go to get the money all right let's go they're driving is good you're not"
+},
+{
+"s": 2347.2,
+"e": 2351.9,
+"t": "loser bro thanks boggle I got it boggle give me five reason why you want"
+},
+{
+"s": 2352.8,
+"e": 2359.9,
+"t": "but she a boy I drive no I'm a frickin normal mostly cars are to crash I"
+},
+{
+"s": 2359.9,
+"e": 2367.8,
+"t": "wish I could make all these people my bro we are count entire life walk walk"
+},
+{
+"s": 2367.8,
+"e": 2372.2,
+"t": "walk my friend I need a block all these frickin"
+},
+{
+"s": 2373.2,
+"e": 2379.8,
+"t": "oh these boss bro I did I did"
+},
+{
+"s": 2381.6,
+"e": 2394.3,
+"t": "okay let's go drop Francis back to Ajax gym let's go let's go come on get in the"
+},
+{
+"s": 2394.3,
+"e": 2406.4,
+"t": "car get in the friggin corn Cisco why is this go going in the car yeah whoa go"
+},
+{
+"s": 2406.4,
+"e": 2414.9,
+"t": "the core geez cost you're gonna get freaking get us geez"
+},
+{
+"s": 2414.9,
+"e": 2422.9,
+"t": "bojus I cook noodles why not chicken oh yes definitely cook noodles I could"
+},
+{
+"s": 2422.9,
+"e": 2429.4,
+"t": "go for some ramen right now actually now that you mentioned it go"
+},
+{
+"s": 2429.4,
+"e": 2434.2,
+"t": "bojus could I be a mod yes I'm gonna definitely make you a mod more so gosh I"
+},
+{
+"s": 2434.2,
+"e": 2440.2,
+"t": "gotta stop looking at the frickin chat bro but yeah I'm gonna I have to remove"
+},
+{
+"s": 2440.2,
+"e": 2448.2,
+"t": "some on active mods and make make them mods make you guys much"
+},
+{
+"s": 2448.2,
+"e": 2456.3,
+"t": "would have helped me do something like that see me too she said about my big"
+},
+{
+"s": 2456.3,
+"e": 2463.0,
+"t": "it's not cool man and she's just jealous you don't got one but what what bro why"
+},
+{
+"s": 2463.0,
+"e": 2476.5,
+"t": "did he go in front of me oh yeah let's go okay get in between here there you go"
+},
+{
+"s": 2477.3,
+"e": 2499.0,
+"t": "we've been through worse come on w I try to get into place fast and"
+},
+{
+"s": 2499.0,
+"e": 2505.7,
+"t": "efficiently not everyone peace though let's go backwards backwards backwards"
+},
+{
+"s": 2505.7,
+"e": 2521.0,
+"t": "thank you if we come Ajax okay she well he wants to be dropped off here let's"
+},
+{
+"s": 2521.0,
+"e": 2528.0,
+"t": "go who's this who's that frickin psycho you'll never work in this town again"
+},
+{
+"s": 2528.0,
+"e": 2548.4,
+"t": "dread is a chud dread dread the chud is that one that's very good now free to"
+},
+{
+"s": 2548.4,
+"e": 2553.3,
+"t": "talk okay what is the what are you guys saying the chat"
+},
+{
+"s": 2553.3,
+"e": 2563.7,
+"t": "um let's get let's get funky cuz what get funky in what way what are you talking"
+},
+{
+"s": 2563.7,
+"e": 2570.4,
+"t": "about but do we have a job in this game I do not think so but she goes welcome"
+},
+{
+"s": 2570.4,
+"e": 2575.1,
+"t": "happy beat how are you twin how are you twin welcome to the twitch chat why did"
+},
+{
+"s": 2575.1,
+"e": 2579.0,
+"t": "you take so long to come to the twitch chat twin also says was good happy"
+},
+{
+"s": 2579.0,
+"e": 2584.7,
+"t": "beat she made me he's so cute so did you get your puppy he's so happy dude"
+},
+{
+"s": 2584.7,
+"e": 2591.3,
+"t": "Marcelo w puppy w puppy love your content but your ad driving dude trust me I'm"
+},
+{
+"s": 2591.3,
+"e": 2596.1,
+"t": "I'm better what I'm like walked in I went in certain missions I like to get"
+},
+{
+"s": 2596.1,
+"e": 2601.0,
+"t": "through faster so I just don't really care about crashing into things trust trust"
+},
+{
+"s": 2601.0,
+"e": 2607.5,
+"t": "trust all right ice planning we're still gonna wait bro let me change the"
+},
+{
+"s": 2607.5,
+"e": 2614.6,
+"t": "Jason hey come on six seven why you saying six seven there's"
+},
+{
+"s": 2614.6,
+"e": 2619.5,
+"t": "aren't real bro some people say I'm AI bro you guys are AI bro I swear why"
+},
+{
+"s": 2619.5,
+"e": 2623.5,
+"t": "you sound like that because this is what I was born this is how I was born this is"
+},
+{
+"s": 2623.5,
+"e": 2628.8,
+"t": "what I was born and good job good job being what why am I just like chillin"
+},
+{
+"s": 2628.8,
+"e": 2635.0,
+"t": "bro I'm like I just be chilling for you Jason just be chilling oh all right come"
+},
+{
+"s": 2635.0,
+"e": 2638.8,
+"t": "on meet Drake one all right we gotta meet Drake one now let's go meet Drake"
+},
+{
+"s": 2638.8,
+"e": 2649.3,
+"t": "one brother brother brother brother brother brother brother brother the"
+},
+{
+"s": 2649.3,
+"e": 2658.5,
+"t": "heist is being planned okay let's play a good song brother ignore those guys"
+},
+{
+"s": 2658.5,
+"e": 2662.2,
+"t": "your voice is good thank you like a lame leaf but I think they're just goofing"
+},
+{
+"s": 2662.2,
+"e": 2676.1,
+"t": "around they just they're just joking I guess we're playing some synthetic"
+},
+{
+"s": 2676.1,
+"e": 2682.5,
+"t": "music it's called synthetic music right I don't even know who was calling Abe is"
+},
+{
+"s": 2682.5,
+"e": 2689.7,
+"t": "calling who's Abe again oh that's the that's the lawyer I don't know yeah I know"
+},
+{
+"s": 2689.7,
+"e": 2695.1,
+"t": "it does not wire which is way better call it I but you can never I'm gonna go"
+},
+{
+"s": 2695.1,
+"e": 2703.9,
+"t": "no no alone Pablo Diablo you stay you have to stay there's not a lot of you"
+},
+{
+"s": 2703.9,
+"e": 2708.2,
+"t": "ran out of money go to kill only friends owner I already did that mission to him"
+},
+{
+"s": 2708.2,
+"e": 2716.4,
+"t": "me and my girl is tired dude Pablo it doesn't freaking matter you stay the"
+},
+{
+"s": 2716.4,
+"e": 2720.9,
+"t": "end of the stream"
+},
+{
+"s": 2726.9,
+"e": 2733.7,
+"t": "which one of you's j-dog sassy okay I'll wait she never yeah why are you"
+},
+{
+"s": 2733.7,
+"e": 2738.9,
+"t": "shooting at me huh Pablo totally be in you"
+},
+{
+"s": 2749.7,
+"e": 2760.4,
+"t": "but then we will I think he died let's go symphony music let's go"
+},
+{
+"s": 2760.4,
+"e": 2767.3,
+"t": "guys saw that brother that sound gay what do you mean that sound gay no way"
+},
+{
+"s": 2767.3,
+"e": 2775.3,
+"t": "lama leaf no way I'm not I'm not I'm not he me he my bookie and my girl my babe I"
+},
+{
+"s": 2775.3,
+"e": 2780.9,
+"t": "didn't like that you said that problem I didn't like saying that out loud but"
+},
+{
+"s": 2780.9,
+"e": 2788.4,
+"t": "this is this this T.E.E. what do you mean this T.E.E. go I freaking found freaking"
+},
+{
+"s": 2788.4,
+"e": 2792.9,
+"t": "Arnold had to forgive that son of a B word let's go we got 10,000 from Brian"
+},
+{
+"s": 2792.9,
+"e": 2797.6,
+"t": "don't be Brian we're just getting money without to us here and there sometime"
+},
+{
+"s": 2797.6,
+"e": 2807.2,
+"t": "bucked bucked bucked to us I'm not cheating that sound weird what do you mean that"
+},
+{
+"s": 2807.2,
+"e": 2813.8,
+"t": "sound weird all right we gotta go through that exit I missed it because I was"
+},
+{
+"s": 2813.8,
+"e": 2824.9,
+"t": "looking at chat let's go let go let go let go I didn't use TikTok what do you"
+},
+{
+"s": 2824.9,
+"e": 2831.7,
+"t": "mean blah blah blah blah blah don't smack notes don't spam it please happy"
+},
+{
+"s": 2831.7,
+"e": 2847.0,
+"t": "be I love you though Andreas Andreas Andreas got a Andreas gotta like hang it"
+},
+{
+"s": 2847.0,
+"e": 2854.3,
+"t": "up bro bro bro call me and with fear cuz he's bored"
+},
+{
+"s": 2854.3,
+"e": 2863.6,
+"t": "later do we really got we gotta see Andreas I guess"
+},
+{
+"s": 2864.3,
+"e": 2872.6,
+"t": "on the news fuel is pretty cool though gotta feel now we're just gonna steal"
+},
+{
+"s": 2872.6,
+"e": 2895.4,
+"t": "another guy ha ha ha ha ha ha and your damage la la la la la there you go we"
+},
+{
+"s": 2895.4,
+"e": 2903.9,
+"t": "out this car we don't we don't we don't drink one is it where is this how"
+},
+{
+"s": 2904.9,
+"e": 2914.8,
+"t": "so flipping luxury store I need permission to go to bed yeah Pablo you're not a"
+},
+{
+"s": 2914.8,
+"e": 2925.2,
+"t": "lot you you you stay you stay damn it of course what do you mean damn it of"
+},
+{
+"s": 2925.2,
+"e": 2931.3,
+"t": "course what happened I said slow hi I thought I was serious what do you mean"
+},
+{
+"s": 2931.3,
+"e": 2934.8,
+"t": "I was serious well what was going it was gonna love her boy you're not gonna"
+},
+{
+"s": 2934.8,
+"e": 2942.2,
+"t": "leave none of you here my sunshine all right do I do I go inside okay I can"
+},
+{
+"s": 2942.2,
+"e": 2947.4,
+"t": "go inside I'm just standing there what come on you know what you get that"
+},
+{
+"s": 2947.4,
+"e": 2960.1,
+"t": "from your object big one I don't know what that means as I as you can't mother you"
+},
+{
+"s": 2960.1,
+"e": 2966.3,
+"t": "looking good but beard his heart on you thanks lame love it one my permission"
+},
+{
+"s": 2966.3,
+"e": 2969.7,
+"t": "is enough first who are you to get permission"
+},
+{
+"s": 2977.1,
+"e": 2985.7,
+"t": "back I'm bars bars embarrassing embarrassing there was one guy that's an"
+},
+{
+"s": 2985.7,
+"e": 2992.6,
+"t": "embarrassing very satisfying with I will remember that till this day I was an"
+},
+{
+"s": 2992.6,
+"e": 2999.2,
+"t": "GJ I was in my life wait waiting waiting for the car I guess here we go"
+},
+{
+"s": 2999.2,
+"e": 3014.3,
+"t": "you be in jail oh is it oh wait what are we going oh what are we waiting for"
+},
+{
+"s": 3014.3,
+"e": 3025.4,
+"t": "Drake long what are we waiting for is it oh it's probably this car is it this"
+},
+{
+"s": 3025.4,
+"e": 3035.2,
+"t": "car oh is this car my bad bro I thought I thought I was dude I didn't know"
+},
+{
+"s": 3035.2,
+"e": 3041.5,
+"t": "which car we had to go I thought someone was pulling up on us my bad my bad"
+},
+{
+"s": 3041.5,
+"e": 3050.1,
+"t": "let me play something better hmm what what's up it's getting pretty dark out here"
+},
+{
+"s": 3050.1,
+"e": 3054.9,
+"t": "hoping you would say yes you're not I miss Prime Boshi 1890 side that guy"
+},
+{
+"s": 3054.9,
+"e": 3071.4,
+"t": "white tea for me yeah we're playing symphony music oh I'm good none of them"
+},
+{
+"s": 3071.4,
+"e": 3073.7,
+"t": "good"
+},
+{
+"s": 3073.7,
+"e": 3079.6,
+"t": "a2 but what's up handsome what's good jazz who's how are you to it all right let's"
+},
+{
+"s": 3079.6,
+"e": 3082.1,
+"t": "go let's go"
+},
+{
+"s": 3083.2,
+"e": 3089.7,
+"t": "go what he said twice"
+},
+{
+"s": 3096.6,
+"e": 3102.3,
+"t": "every artist got to do it's like a right-of-pass type shit play it by next thing"
+},
+{
+"s": 3102.3,
+"e": 3109.7,
+"t": "up and why these electricity poles I was trying to go through that gap but it's"
+},
+{
+"s": 3109.7,
+"e": 3116.2,
+"t": "only a hard gap to go through all right okay back on the road"
+},
+{
+"s": 3116.2,
+"e": 3122.3,
+"t": "let's just go your girlfriend and leave her cursed stop promoting people to leave"
+},
+{
+"s": 3122.3,
+"e": 3129.7,
+"t": "my stream this is not allowing you to get this is not allowing you to get mods"
+},
+{
+"s": 3129.7,
+"e": 3134.8,
+"t": "no you're not a lot Pablo Pablo you don't listen to people in chat you listen"
+},
+{
+"s": 3134.8,
+"e": 3143.1,
+"t": "to me you listen to me Pablo who do you think these people you think these"
+},
+{
+"s": 3143.1,
+"e": 3150.3,
+"t": "these people have authority in my chat no it's only me damn rookie I watch"
+},
+{
+"s": 3150.3,
+"e": 3157.5,
+"t": "Boshi since 1414 1403 busy same word"
+},
+{
+"s": 3157.5,
+"e": 3176.4,
+"t": "I'm a freakin time capsule let's go we're almost there how do you do the turn"
+},
+{
+"s": 3176.4,
+"e": 3191.1,
+"t": "quick not that was not a turn quick all right come on come on there you go I'm"
+},
+{
+"s": 3191.1,
+"e": 3201.7,
+"t": "learning I'm not I just want to hit this street lamp guys all right"
+},
+{
+"s": 3201.7,
+"e": 3210.3,
+"t": "let's go where are we going where do we go in here oh okay it's the door right"
+},
+{
+"s": 3210.3,
+"e": 3223.3,
+"t": "here how let's deal out okay now what it's right oh it's here he's over here wait"
+},
+{
+"s": 3223.3,
+"e": 3228.7,
+"t": "what okay okay we got to go up the stairs or something why isn't it giving me"
+},
+{
+"s": 3228.7,
+"e": 3236.8,
+"t": "like good directions bro like jeez gotta go up the stairs I guess I think he's"
+},
+{
+"s": 3236.8,
+"e": 3242.9,
+"t": "up all right he's up the stairs he's up the stairs they tell me he was upstairs"
+},
+{
+"s": 3242.9,
+"e": 3248.1,
+"t": "I don't even know"
+},
+{
+"s": 3250.0,
+"e": 3255.1,
+"t": "the white here let's go chop up that white real quick let's keep it cool this time"
+},
+{
+"s": 3255.1,
+"e": 3264.8,
+"t": "let's do it as me and this hello mr. white cheetah man oh god okay I'll"
+},
+{
+"s": 3264.8,
+"e": 3282.6,
+"t": "company drink home we have to shoot him what's the problem man I'm asleep"
+},
+{
+"s": 3282.6,
+"e": 3289.9,
+"t": "while I slowly leave the stream no you don't leave you stay stay what's good"
+},
+{
+"s": 3289.9,
+"e": 3294.5,
+"t": "marquee why do you gotta be gotta be nice and why not do you gotta be nice"
+},
+{
+"s": 3294.5,
+"e": 3299.1,
+"t": "sometimes you're go you're go jeez hey sous tell us you Adam hello happy"
+},
+{
+"s": 3299.1,
+"e": 3304.0,
+"t": "baby but my name a buster twin"
+},
+{
+"s": 3305.8,
+"e": 3314.1,
+"t": "oh shoot all right are we shooting them or let's just beat them up good old style"
+},
+{
+"s": 3314.1,
+"e": 3320.8,
+"t": "good old style Russian beat the Russian guy come on come on my loot give me the"
+},
+{
+"s": 3320.8,
+"e": 3333.2,
+"t": "loot man don't doubt knocked out knocked out knocked out oh my god give me the"
+},
+{
+"s": 3333.2,
+"e": 3342.2,
+"t": "loot all right 200 not bad all right gotta shoot the head bam and then bam bam"
+},
+{
+"s": 3342.2,
+"e": 3352.7,
+"t": "I'm too good what what how are you surviving"
+},
+{
+"s": 3352.7,
+"e": 3357.2,
+"t": "chess shots bro how many can they survive how many how many how many you're"
+},
+{
+"s": 3357.2,
+"e": 3362.2,
+"t": "gonna survive dog he took six shots to the chest where are these freaking"
+},
+{
+"s": 3362.2,
+"e": 3367.6,
+"t": "NPCs made of freaking titanium in uranium or something like bro these are"
+},
+{
+"s": 3367.6,
+"e": 3373.1,
+"t": "like compressed at condensed Cubans bro assault that ocean"
+},
+{
+"s": 3373.1,
+"e": 3382.6,
+"t": "yeah I know man we gotta go bro yeah but let me let me let me loot"
+},
+{
+"s": 3382.6,
+"e": 3390.3,
+"t": "these months let me let me do give me the loot give me the loot okay well where"
+},
+{
+"s": 3390.3,
+"e": 3398.1,
+"t": "bro all right here we go all right oh there you go"
+},
+{
+"s": 3398.1,
+"e": 3407.6,
+"t": "both of them down by the way god damn okay got him"
+},
+{
+"s": 3407.6,
+"e": 3421.9,
+"t": "test shots it's okay okay okay let's go let's go let's go let's go all right here"
+},
+{
+"s": 3421.9,
+"e": 3431.8,
+"t": "we come damn holy holy moly that was fired man that's all that I mean even though"
+},
+{
+"s": 3431.8,
+"e": 3440.2,
+"t": "something was failed we still we still did it the what store we got a free"
+},
+{
+"s": 3440.2,
+"e": 3448.1,
+"t": "push we got a free push freaking go let's freakin go on that push out of this man"
+},
+{
+"s": 3448.1,
+"e": 3453.5,
+"t": "I promise it's gonna change both though when she's I'm going and I'm tired I'm"
+},
+{
+"s": 3453.5,
+"e": 3458.3,
+"t": "going to sleep since I'm sorry and I'm tired I'm going to sleep you're not"
+},
+{
+"s": 3459.3,
+"e": 3465.8,
+"t": "because I'm freaking leaving you're freaking you're freaking good I don't"
+},
+{
+"s": 3465.8,
+"e": 3470.0,
+"t": "even know you're you're I don't know I don't know I don't I don't have any"
+},
+{
+"s": 3470.0,
+"e": 3473.1,
+"t": "comeback right now I'm too focused on this game what why am I turning why am I"
+},
+{
+"s": 3473.1,
+"e": 3475.1,
+"t": "turning"
+},
+{
+"s": 3483.1,
+"e": 3490.8,
+"t": "wait what's wrong with you all right let's play something better that's a big"
+},
+{
+"s": 3490.8,
+"e": 3502.5,
+"t": "good time okay yeah this is a pretty good song man I freaking like it"
+},
+{
+"s": 3502.5,
+"e": 3509.8,
+"t": "he's in me and break why you be so saucy man what the"
+},
+{
+"s": 3510.8,
+"e": 3518.1,
+"t": "yo fired me on well thank you epsler Vic welcome happy be first time chat"
+},
+{
+"s": 3518.1,
+"e": 3522.5,
+"t": "I'm the go to first I'm the greatest I'm the most good"
+},
+{
+"s": 3522.5,
+"e": 3529.3,
+"t": "man curse curse if you leave in the stream shows how ungo to you are all right"
+},
+{
+"s": 3529.3,
+"e": 3536.7,
+"t": "twin do you you you flipper yo Oscar thank you for the gift happy baby all right"
+},
+{
+"s": 3536.7,
+"e": 3542.7,
+"t": "we're going to the break on just call me a cheap man mom please give me a cut"
+},
+{
+"s": 3542.7,
+"e": 3552.2,
+"t": "seat I need bro okay come on we gotta get into the groove bro all right one of"
+},
+{
+"s": 3552.2,
+"e": 3559.0,
+"t": "the two that's it bro and I guess we were in this I know hell no bro we gotta"
+},
+{
+"s": 3559.0,
+"e": 3564.0,
+"t": "forget we're getting this I guess that's okay I guess that's the best stuff on"
+},
+{
+"s": 3564.0,
+"e": 3571.6,
+"t": "the mannequin best stuff is on the manne man this is this trash bro bro where"
+},
+{
+"s": 3571.6,
+"e": 3576.8,
+"t": "my 100 viewers that on twitch bro I swear half the freaking people haven't been"
+},
+{
+"s": 3576.8,
+"e": 3581.8,
+"t": "notified I'm streaming bro I'm so sad why would I leave to and I got nothing to do"
+},
+{
+"s": 3581.8,
+"e": 3588.0,
+"t": "where I'm on vacation w w curse don't leave then we're getting in the car"
+},
+{
+"s": 3588.0,
+"e": 3593.1,
+"t": "let's get in the car let's get in the car my bad my bad drink one didn't see"
+},
+{
+"s": 3593.1,
+"e": 3595.1,
+"t": "I'm gonna get out of the outfit"
+},
+{
+"s": 3595.1,
+"e": 3600.3,
+"t": "that's all you know then I saw you don't right and it's nigga Royce been a"
+},
+{
+"s": 3600.3,
+"e": 3611.0,
+"t": "little bit deep and nothing impressed me most of the one thing about broken"
+},
+{
+"s": 3611.0,
+"e": 3616.5,
+"t": "artists is showing these people we got the solace the look is one thing but you gotta"
+},
+{
+"s": 3616.5,
+"e": 3624.1,
+"t": "have the salt it's the salt what is what is very quantile about what the"
+},
+{
+"s": 3624.1,
+"e": 3632.5,
+"t": "man even talking about I talked to what you got"
+},
+{
+"s": 3639.3,
+"e": 3646.6,
+"t": "top top 10 worst songs of all time genuinely deserves prison time for that"
+},
+{
+"s": 3654.1,
+"e": 3676.5,
+"t": "no again I might repeat himself go we out by the way your username on tiktok is"
+},
+{
+"s": 3676.5,
+"e": 3681.3,
+"t": "not even on your display name yeah I know yes there freaking just named user yeah"
+},
+{
+"s": 3681.3,
+"e": 3684.3,
+"t": "I know brick and tiktok thing sing a foreign government thing I'm impersonating"
+},
+{
+"s": 3684.3,
+"e": 3692.5,
+"t": "bro I'm saying the whole stream w go have a little ep son what do you what does that"
+},
+{
+"s": 3692.5,
+"e": 3698.6,
+"t": "mean lame move you got surgery no I didn't who I love people that thing I got"
+},
+{
+"s": 3698.6,
+"e": 3704.0,
+"t": "surgery because it makes me that much more confident yeah well I grew up I was"
+},
+{
+"s": 3704.0,
+"e": 3709.6,
+"t": "17 what I've started frickin tiktok fixed flaws it definitely looks max on her"
+},
+{
+"s": 3709.6,
+"e": 3724.0,
+"t": "count what is going on I feel so sickly can I go bush Sakura you got to heal"
+},
+{
+"s": 3724.0,
+"e": 3730.8,
+"t": "yourself there's no excuses if anything watching the Boshi stream heals you I'm"
+},
+{
+"s": 3730.8,
+"e": 3738.0,
+"t": "telling you Sakura watch more you'll be healed you're not leaving Pablo you're"
+},
+{
+"s": 3738.0,
+"e": 3744.7,
+"t": "not flipping leaving why are you kind of like that Singaporean government I"
+},
+{
+"s": 3744.7,
+"e": 3752.9,
+"t": "need my book kitty slot where kitty slot that no you're not who are you to say"
+},
+{
+"s": 3752.9,
+"e": 3766.1,
+"t": "why are you talking back Pablo Pablo are you talking back to me I just kind of"
+},
+{
+"s": 3766.1,
+"e": 3774.9,
+"t": "like that because I'm about to leave no you're not Pablo can't you can she got"
+},
+{
+"s": 3774.9,
+"e": 3779.3,
+"t": "chain can you giga chat is that what you're trying to say bro no you know what"
+},
+{
+"s": 3779.3,
+"e": 3783.8,
+"t": "you're right just need a little food and comfy man you're right Sakura Sakura"
+},
+{
+"s": 3783.8,
+"e": 3787.9,
+"t": "guy bro Sakura no Sakura no what's right bro"
+},
+{
+"s": 3787.9,
+"e": 3799.5,
+"t": "Sakura no bomb him yes sir yes sir you know what right I don't know he's challenging"
+},
+{
+"s": 3799.5,
+"e": 3804.2,
+"t": "your authority bond curse curse I'm liking you now come on curse W curse"
+},
+{
+"s": 3804.2,
+"e": 3809.5,
+"t": "not enough don't spam please please I beg your bro please don't spam 6 7 in my"
+},
+{
+"s": 3809.5,
+"e": 3813.9,
+"t": "chat bro I'm not famous enough for the chat to be covered by other people yeah"
+},
+{
+"s": 3813.9,
+"e": 3825.0,
+"t": "it's bro why they just boss in my man I gotta fucking mute not enough no while"
+},
+{
+"s": 3825.0,
+"e": 3838.8,
+"t": "all these freaking accounts in my damn chat leave me alone wait wait wait wait I"
+},
+{
+"s": 3838.8,
+"e": 3843.1,
+"t": "kind of don't know what the plot is right now I'm not gonna trust I'm from the"
+},
+{
+"s": 3843.1,
+"e": 3854.6,
+"t": "bondroom no no yeah what are you guys talking about this tray in his"
+},
+{
+"s": 3854.6,
+"e": 3860.5,
+"t": "partner from outside introduce y'all now's a good time right I have food on"
+},
+{
+"s": 3864.8,
+"e": 3873.7,
+"t": "give us the room I know what for sure but yeah I'll be around you know I put"
+},
+{
+"s": 3873.7,
+"e": 3880.8,
+"t": "this together so yeah all right for real dog I'm gonna get straight to I mean"
+},
+{
+"s": 3880.8,
+"e": 3887.4,
+"t": "that's part of the club headline you know I managed to die right I don't know"
+},
+{
+"s": 3887.4,
+"e": 3892.6,
+"t": "about all that I see him as a opener in my womb who got the biggest record in"
+},
+{
+"s": 3892.6,
+"e": 3896.9,
+"t": "the city right now though don't matter don't take fresh done fuck the game up"
+},
+{
+"s": 3896.9,
+"e": 3903.5,
+"t": "ain't more vibe to shit blows old when my aim lamb rice was a spinach thing"
+},
+{
+"s": 3903.5,
+"e": 3909.2,
+"t": "in on house arrest chat my balls hurt what do I do rip him off"
+},
+{
+"s": 3909.2,
+"e": 3917.3,
+"t": "that's what you do beats nice and slow"
+},
+{
+"s": 3917.9,
+"e": 3927.6,
+"t": "feel the pain be a man don't boss me around Saint man what are you getting"
+},
+{
+"s": 3927.6,
+"e": 3936.4,
+"t": "done indeed feed me say more feed me what are you talking about can I make a"
+},
+{
+"s": 3936.4,
+"e": 3942.6,
+"t": "bullshit of course you can Bible eat with me twin you with me you with me"
+},
+{
+"s": 3942.6,
+"e": 3950.1,
+"t": "happy baby yes right my mom"
+},
+{
+"s": 3956.3,
+"e": 3962.0,
+"t": "yeah as they call I hit you up you better hey man I appreciate you for coming"
+},
+{
+"s": 3962.9,
+"e": 3971.4,
+"t": "you're a bad girl g9 and be what's gonna have me mean"
+},
+{
+"s": 3971.4,
+"e": 3984.8,
+"t": "first why does it bother to hurt us bro mmm mmm I'm trying to get the bones this"
+},
+{
+"s": 3984.8,
+"e": 3990.4,
+"t": "giant plant that he has to be eating meat from people it's a people people"
+},
+{
+"s": 3990.4,
+"e": 3999.2,
+"t": "eat it he ate them you know what the what the hell you facts we'll see you facts"
+},
+{
+"s": 3999.2,
+"e": 4024.2,
+"t": "look at the seal they can just let me do this is short it's so good I got I got"
+},
+{
+"s": 4024.2,
+"e": 4033.7,
+"t": "I enjoy myself for a second this is delicious mmm I'm gonna get everybody on"
+},
+{
+"s": 4033.7,
+"e": 4039.9,
+"t": "this plate nothing shall be shall be left behind we're going camera mode of"
+},
+{
+"s": 4039.9,
+"e": 4049.6,
+"t": "anything nice like when I eat for someone whoa"
+},
+{
+"s": 4049.6,
+"e": 4055.1,
+"t": "we're streaming for an hour already it's kind of crazy it doesn't feel like an"
+},
+{
+"s": 4055.1,
+"e": 4066.4,
+"t": "hour mmm you was a goat around man you a goat for Shane too that's my damn I guess"
+},
+{
+"s": 4066.4,
+"e": 4073.8,
+"t": "my guess is either eating pork or chicken same Maggie I a Muslim hello man"
+},
+{
+"s": 4073.8,
+"e": 4084.7,
+"t": "what do you do you're ridiculous Matt st. Maggie whatever I'm meeting I'm meeting"
+},
+{
+"s": 4084.7,
+"e": 4095.2,
+"t": "I'm eating frickin lamb breath don't don't even sleep on bed for the pork your"
+},
+{
+"s": 4095.2,
+"e": 4107.1,
+"t": "pork is this right fast I'm a don't click throw it self-aware"
+},
+{
+"s": 4107.2,
+"e": 4117.4,
+"t": "chat I'm on a gun look at this I'm eating so fast I just patted me almost on"
+},
+{
+"s": 4117.4,
+"e": 4121.9,
+"t": "almost done can you recreate the bars are climbing what's the boards are"
+},
+{
+"s": 4121.9,
+"e": 4127.0,
+"t": "climbing again I saw my friend said that they don't eat pork got to respect that"
+},
+{
+"s": 4127.0,
+"e": 4133.1,
+"t": "fast bro Jesus never ate pork so why would I eat pork what does lamb taste like"
+},
+{
+"s": 4133.1,
+"e": 4138.9,
+"t": "Sakura no way you haven't ever had lamb bra come on hold you once next five I got"
+},
+{
+"s": 4138.9,
+"e": 4143.7,
+"t": "weekly school I try to stream every day I'm gonna try to stream earlier tomorrow"
+},
+{
+"s": 4143.7,
+"e": 4147.8,
+"t": "it's been really hard to stream earlier because I have so many things during the"
+},
+{
+"s": 4147.8,
+"e": 4157.5,
+"t": "day but I'm gonna try it was good to meet me how are you happy baby I didn't"
+},
+{
+"s": 4157.5,
+"e": 4163.7,
+"t": "always do that to it to come for a while no but yeah we do hmm you're so funny"
+},
+{
+"s": 4163.7,
+"e": 4167.6,
+"t": "you know you're a goat man I love you but you're funny as hell they you love"
+},
+{
+"s": 4167.6,
+"e": 4173.7,
+"t": "between man I love when you guys say that you know that it's me that because it"
+},
+{
+"s": 4173.7,
+"e": 4182.8,
+"t": "shows me that like you know it's really worth making videos and stuff let me"
+},
+{
+"s": 4182.8,
+"e": 4189.8,
+"t": "speak fast bro what what blusher do you use I don't I don't freaking use blush what"
+},
+{
+"s": 4189.8,
+"e": 4196.3,
+"t": "you know you know let me tell you the trick or two having good red cheeks and"
+},
+{
+"s": 4196.3,
+"e": 4202.4,
+"t": "lips use a lycopene it's like the tomato extract or something I use that"
+},
+{
+"s": 4202.4,
+"e": 4214.6,
+"t": "hmm hmm you take like a few a pill a day or something when you visit box box"
+},
+{
+"s": 4214.6,
+"e": 4218.7,
+"t": "of star comes to my Minecraft home girl guess I'll treat you to some box"
+},
+{
+"s": 4218.7,
+"e": 4222.7,
+"t": "honey food back and show a lot one day mmm"
+},
+{
+"s": 4222.7,
+"e": 4242.7,
+"t": "eight men's oh delicious all done this is all bones oh I delicious oh my god oh my"
+},
+{
+"s": 4242.7,
+"e": 4251.3,
+"t": "god that was delicious but you know to be honest when he comes to visit I have no"
+},
+{
+"s": 4251.3,
+"e": 4253.3,
+"t": "idea"
+},
+{
+"s": 4253.3,
+"e": 4261.4,
+"t": "huh all right let's fix the hair you know we're gonna you know we're gonna have"
+},
+{
+"s": 4261.4,
+"e": 4267.6,
+"t": "on standby though some talking okay okay we're gonna have one talking who wants"
+},
+{
+"s": 4267.6,
+"e": 4274.1,
+"t": "to talk you who wants to talk you who wants a frickin talking who wants a frickin"
+},
+{
+"s": 4274.1,
+"e": 4280.6,
+"t": "talking who wants to talk you say ah you guys have to say ah the only time you"
+},
+{
+"s": 4280.6,
+"e": 4289.2,
+"t": "guys get talking is if you say ah say ah say ah say ah come on come on shut up"
+},
+{
+"s": 4289.2,
+"e": 4295.4,
+"t": "real quick Richard why don't I bomb you first before I shut anything up why"
+},
+{
+"s": 4295.4,
+"e": 4300.5,
+"t": "don't I shut your shut your your life up wait okay that's kind of well a bomb would"
+},
+{
+"s": 4300.5,
+"e": 4306.1,
+"t": "do the same thing so like it's it's equivalent exchange all right"
+},
+{
+"s": 4306.1,
+"e": 4311.3,
+"t": "Mexican talking to Spanish I don't freaking know Abe all right say ah say ah"
+},
+{
+"s": 4311.3,
+"e": 4315.7,
+"t": "Twig talk you need to say ah if you want to talk you I don't just 400 people of"
+},
+{
+"s": 4315.7,
+"e": 4320.8,
+"t": "there of you guys watching right now so if you want a frickin talky you gotta say"
+},
+{
+"s": 4320.8,
+"e": 4341.5,
+"t": "ah same with you guys on on twitch all right here it comes good job guys mmm"
+},
+{
+"s": 4341.5,
+"e": 4356.7,
+"t": "delicious it's too hot but come on don't be a white boy delicious dog the"
+},
+{
+"s": 4356.7,
+"e": 4359.2,
+"t": "stream is delayed I'm I don't even know what's going on right now why is it"
+},
+{
+"s": 4359.2,
+"e": 4366.3,
+"t": "delayed him let's say it's delayed from it doesn't show that's delayed for me"
+},
+{
+"s": 4366.3,
+"e": 4372.2,
+"t": "maybe refresh Sakura Sakura refresher stream man"
+},
+{
+"s": 4372.2,
+"e": 4383.1,
+"t": "yeah delicious delicious delicious you're getting feels like I'm a bot doing"
+},
+{
+"s": 4383.1,
+"e": 4389.2,
+"t": "this shit it's like you're but Chris you're becoming funnier it's like you're"
+},
+{
+"s": 4389.2,
+"e": 4393.5,
+"t": "evolving as you as you talk to me or your voice is not what I expected moose"
+},
+{
+"s": 4393.5,
+"e": 4398.7,
+"t": "you know know what I didn't expect I didn't expect to be bombing another"
+},
+{
+"s": 4398.7,
+"e": 4406.7,
+"t": "person today well guess what I'm going to be and that's you so good luck the"
+},
+{
+"s": 4406.7,
+"e": 4411.1,
+"t": "tweet chat delays the tweet chat to the bus you're gonna leave now no Pablo"
+},
+{
+"s": 4411.1,
+"e": 4417.4,
+"t": "Pablo there isn't any leaving in a boshi stream you have to understand that"
+},
+{
+"s": 4417.4,
+"e": 4428.1,
+"t": "you wait until these stream is done if you go is wanted by Randy or I let's go"
+},
+{
+"s": 4428.1,
+"e": 4434.4,
+"t": "Randy let's go to Randy Randy Randy how much does Randy want for this let's go"
+},
+{
+"s": 4434.4,
+"e": 4440.9,
+"t": "Randy oh here he is 16 that okay yeah we selling this bro this is an easy 20"
+},
+{
+"s": 4440.9,
+"e": 4449.0,
+"t": "cents all right let me let me see what else is on come on come on"
+},
+{
+"s": 4449.0,
+"e": 4458.4,
+"t": "Pablo baby baby please because you do it you hope I like it is the whole it's"
+},
+{
+"s": 4458.4,
+"e": 4469.5,
+"t": "going with a range of home she like the way that goes like the way that goes"
+},
+{
+"s": 4469.5,
+"e": 4492.2,
+"t": "I like a big ball when it rains a hole I can't get anything off this as hard"
+},
+{
+"s": 4492.2,
+"e": 4513.3,
+"t": "messed up I just drive this one fast oh gosh I can prime a quarter"
+},
+{
+"s": 4513.3,
+"e": 4521.6,
+"t": "frick gosh darn it damn it that you have damage I'm not selling this anymore"
+},
+{
+"s": 4521.6,
+"e": 4529.4,
+"t": "gosh damn it I'm not getting this party more it's too far bro it's too far"
+},
+{
+"s": 4529.4,
+"e": 4537.1,
+"t": "freak the TikTok chat not facts bro facts my guy I want I want to only get the"
+},
+{
+"s": 4537.1,
+"e": 4546.2,
+"t": "10,000 bonus bro always you I am so sorry I'm so sorry I'm so sorry I'm so"
+},
+{
+"s": 4546.2,
+"e": 4549.5,
+"t": "sorry I'm so sorry I'm so sorry I'm so sorry I'm so sorry I'm so sorry yeah I didn't see"
+},
+{
+"s": 4549.5,
+"e": 4555.9,
+"t": "my poop driving all right let's let's uh let's see well what do we gotta wait"
+},
+{
+"s": 4555.9,
+"e": 4562.4,
+"t": "for now heist planning work security for and now we gotta work for security as"
+},
+{
+"s": 4562.4,
+"e": 4569.6,
+"t": "Andreas all right let's go yeah yeah I know it's all good no it's all good it's"
+},
+{
+"s": 4569.6,
+"e": 4579.8,
+"t": "all good no it's all good no wait how do you know who I was what how do you know"
+},
+{
+"s": 4579.8,
+"e": 4586.7,
+"t": "who I was that's ridiculous now unrealistic unrealistic good I've been"
+},
+{
+"s": 4586.7,
+"e": 4615.6,
+"t": "no way for this guy to know who I was no gee why did he bone in me what is the"
+},
+{
+"s": 4615.6,
+"e": 4627.7,
+"t": "chats in and he's he's AI I'm not AI bro hello twitch chat told me why why you"
+},
+{
+"s": 4627.7,
+"e": 4632.0,
+"t": "on the why you on the TikTok chat go to twitch then if you need go to the twitch"
+},
+{
+"s": 4632.0,
+"e": 4644.8,
+"t": "chat come on meet me on twitch guys go to the twitch why is it so freaking hard"
+},
+{
+"s": 4645.3,
+"e": 4665.3,
+"t": "drive I'm looking to try taking that motorcycle to be honest damn damn nothing"
+},
+{
+"s": 4665.3,
+"e": 4673.3,
+"t": "I'm gonna fix my different song different song different song different"
+},
+{
+"s": 4673.3,
+"e": 4685.8,
+"t": "song ooh bad bunny I like bad bunny come on let's go trash cops or a trash"
+},
+{
+"s": 4686.3,
+"e": 4702.8,
+"t": "holy trash cops let's go yeah I'm done with this car yeah it has bad luck oh it's"
+},
+{
+"s": 4702.8,
+"e": 4725.2,
+"t": "over all right we're taking a motorcycle instead let's break in gold man he just"
+},
+{
+"s": 4725.2,
+"e": 4730.6,
+"t": "mocked all of us to be honest I don't even look good right now bro I'm not gonna lie"
+},
+{
+"s": 4730.6,
+"e": 4739.4,
+"t": "I'm mad bloated I just ate a bunch of salty food and crap not that as you can"
+},
+{
+"s": 4739.4,
+"e": 4756.1,
+"t": "see I'm not driving them this time fail let's go let's go no you know what else"
+},
+{
+"s": 4756.1,
+"e": 4761.1,
+"t": "is salty don't freaking say it a bar I have no idea what you're gonna say I'm"
+},
+{
+"s": 4761.1,
+"e": 4768.3,
+"t": "still new to football I don't know the jawline though thanks man I hope you had"
+},
+{
+"s": 4768.3,
+"e": 4773.0,
+"t": "some day with it say Mary what are you talking about bro can't get you guys"
+},
+{
+"s": 4773.0,
+"e": 4776.9,
+"t": "on tip-top just start chatting some something so that St. Mary can like be"
+},
+{
+"s": 4776.9,
+"e": 4812.7,
+"t": "washed out W no question oh go security I have a mission"
+},
+{
+"s": 4812.7,
+"e": 4833.9,
+"t": "you got to be dressed up going out okay sure I find her here"
+},
+{
+"s": 4833.9,
+"e": 4840.5,
+"t": "no no no no no no no no no no no no no no no Jason I'm just a leader"
+},
+{
+"s": 4840.5,
+"e": 4847.0,
+"t": "right here I go this way nobody without full security"
+},
+{
+"s": 4847.0,
+"e": 4852.1,
+"t": "clean this is allowed in the house it's followed by the way what are these stickers"
+},
+{
+"s": 4852.1,
+"e": 4858.0,
+"t": "curse I think I'm gonna need clearance bro well hey I can try and talk to"
+},
+{
+"s": 4858.3,
+"e": 4865.8,
+"t": "where'd you get these stickers I these are these twitches tickers yeah this is"
+},
+{
+"s": 4865.8,
+"e": 4870.1,
+"t": "robo-pology cop-in-based what do you tell them my internet so poop"
+},
+{
+"s": 4870.1,
+"e": 4874.7,
+"t": "families are full of lockdown well she made me she made me maybe the switch is a"
+},
+{
+"s": 4874.7,
+"e": 4879.3,
+"t": "twitch better for the internet or no can I taste her question I don't like it"
+},
+{
+"s": 4879.3,
+"e": 4885.8,
+"t": "what are you talking about St. Mary thank you for the rose I guess St. Mary"
+},
+{
+"s": 4885.8,
+"e": 4894.0,
+"t": "back up be a cutscene or something"
+},
+{
+"s": 4894.0,
+"e": 4898.1,
+"t": "you want to be on the breakfast show it's gonna be a bidding war bro savage yeah"
+},
+{
+"s": 4898.1,
+"e": 4902.8,
+"t": "oh hey yeah I gotta go man someone's here yeah 100% it's gonna be up the hook"
+},
+{
+"s": 4902.8,
+"e": 4908.7,
+"t": "the situation you probably are oh you're down now hey what now you want look"
+},
+{
+"s": 4908.7,
+"e": 4914.1,
+"t": "after me come on I'm good I'm good I'm good oh man yo how do you feel oh dude I'm"
+},
+{
+"s": 4914.1,
+"e": 4918.1,
+"t": "a fire bro that video of me hanging from the helicopter over three million"
+},
+{
+"s": 4918.1,
+"e": 4922.5,
+"t": "views ain't counting what what what they wanted action I gave them fucking"
+},
+{
+"s": 4922.5,
+"e": 4928.0,
+"t": "action RRL baby I didn't method acting on crack right near here now seriously"
+},
+{
+"s": 4928.0,
+"e": 4932.3,
+"t": "bro my agent's phone's been ringing up the hook tits all over my DMs marriage"
+},
+{
+"s": 4932.3,
+"e": 4939.2,
+"t": "proposals crazy bro crazy hey wait come in you my son a poor child bro hey what"
+},
+{
+"s": 4939.2,
+"e": 4942.5,
+"t": "are you doing hey I want you to say hi to my friend Jason I knew head of"
+},
+{
+"s": 4942.5,
+"e": 4947.7,
+"t": "security hey yeah yeah that's how you say hi"
+},
+{
+"s": 4948.1,
+"e": 4953.1,
+"t": "what are you watching stuff online yeah he likes to watch videos of people"
+},
+{
+"s": 4953.1,
+"e": 4958.2,
+"t": "watching people play video games oh god hey so I'm gonna pop out for an hour so"
+},
+{
+"s": 4958.2,
+"e": 4970.9,
+"t": "okay make it a snack no wait you guys are doing that I'm watching the stream all"
+},
+{
+"s": 4970.9,
+"e": 4977.1,
+"t": "right go to YouTube then type in the top you cursed hey you're a far him"
+},
+{
+"s": 4977.1,
+"e": 4980.7,
+"t": "raccoon Petra and Cesar are off site somewhere running the optics on this"
+},
+{
+"s": 4980.7,
+"e": 4986.9,
+"t": "thing you know I really think the world is giving me a sign here man the old man"
+},
+{
+"s": 4986.9,
+"e": 4990.6,
+"t": "is gonna be retiring soon and they need someone to run the network well they"
+},
+{
+"s": 4990.6,
+"e": 4995.1,
+"t": "need someone who can carry a hit TV show am I right yeah huh I mean I mean"
+},
+{
+"s": 4995.1,
+"e": 4998.9,
+"t": "that just screams player manager to me I just shake this whole thing up right I"
+},
+{
+"s": 4998.9,
+"e": 5005.1,
+"t": "mean I love Petra she shits NBA's for practice but I know TV because I am"
+},
+{
+"s": 5005.1,
+"e": 5012.3,
+"t": "TV right I am to you am I right you're right you're right hey dude does this"
+},
+{
+"s": 5012.3,
+"e": 5017.0,
+"t": "shirt look too tight I don't think so I mean I guess it depends on what you're"
+},
+{
+"s": 5017.0,
+"e": 5026.5,
+"t": "going for man I know I'm sorry about that I will talk to them okay okay hey you"
+},
+{
+"s": 5026.5,
+"e": 5030.8,
+"t": "seen the video of me on the news yeah wait do you even have a TV I live in your"
+},
+{
+"s": 5030.8,
+"e": 5040.7,
+"t": "house and you're yeah the frickin made rock"
+},
+{
+"s": 5045.2,
+"e": 5052.9,
+"t": "coming from Twitter WH Diddy lovely twin okay well I have to go into office for"
+},
+{
+"s": 5052.9,
+"e": 5057.1,
+"t": "a couple hours keep the ships early to the storm what does bro do these you look"
+},
+{
+"s": 5057.8,
+"e": 5062.3,
+"t": "see of course we'll send a couple guys with you no that's unnecessary I got my"
+},
+{
+"s": 5062.3,
+"e": 5066.1,
+"t": "own team are you sure that's wise are you sure you know who you're talking to"
+},
+{
+"s": 5066.1,
+"e": 5070.3,
+"t": "I'm sorry sir yeah come on you take the company car"
+},
+{
+"s": 5070.3,
+"e": 5077.3,
+"t": "I said I'll say not Brad Mary yo are you kidding me I don't handle any of that"
+},
+{
+"s": 5077.3,
+"e": 5080.5,
+"t": "shit call me no locals they should be able they should be able to get you on"
+},
+{
+"s": 5080.5,
+"e": 5088.1,
+"t": "the guest list yeah you know you need to bring right yes now I just be my"
+},
+{
+"s": 5088.1,
+"e": 5093.1,
+"t": "language brother we're doing what talk is for today I want more but I have to"
+},
+{
+"s": 5093.1,
+"e": 5095.6,
+"t": "retain my my my my bill"
+},
+{
+"s": 5095.6,
+"e": 5104.7,
+"t": "okay actually you know what change plans well go to the vault the flip is the"
+},
+{
+"s": 5104.7,
+"e": 5111.9,
+"t": "vault I know I know what you think okay you're thinking it's good no it's gonna be"
+},
+{
+"s": 5111.9,
+"e": 5115.9,
+"t": "there and we're gonna see on our asses we for the hot chicks show up I bet that"
+},
+{
+"s": 5115.9,
+"e": 5120.5,
+"t": "made a name is made a name is Margarito we're talking about it all set up"
+},
+{
+"s": 5120.5,
+"e": 5125.8,
+"t": "chicks gonna start to arrive bro he did he's down and yeah this is not good"
+},
+{
+"s": 5125.8,
+"e": 5130.5,
+"t": "anticipation it's all these chicks in my p.m. bro most of them are from Colombia"
+},
+{
+"s": 5130.5,
+"e": 5138.1,
+"t": "bro my reruns down there seriously man it's gonna be secure"
+},
+{
+"s": 5138.1,
+"e": 5142.7,
+"t": "it's yours bro it's like the hardest girl to get into in the city"
+},
+{
+"s": 5142.7,
+"e": 5148.4,
+"t": "pretzels playing tonight come on I don't know"
+},
+{
+"s": 5148.4,
+"e": 5162.5,
+"t": "man let's show you what that's on way to yo Joe man was gonna have a beat"
+},
+{
+"s": 5162.5,
+"e": 5170.5,
+"t": "isn't it loose yet dying in I didn't get that's a bad and you're something but"
+},
+{
+"s": 5170.5,
+"e": 5176.8,
+"t": "hey don't spoil but oh man don't be an L person you fricker"
+},
+{
+"s": 5177.8,
+"e": 5185.0,
+"t": "top ten worst humans of all time oh look I was going in this highly little guy"
+},
+{
+"s": 5185.0,
+"e": 5187.0,
+"t": "I thought he was going to sport"
+},
+{
+"s": 5189.0,
+"e": 5195.1,
+"t": "guys bro yo man why are you being a meanie-peenie huh"
+},
+{
+"s": 5195.1,
+"e": 5201.6,
+"t": "last few weeks starfish islands more like like uh what's the prison on the"
+},
+{
+"s": 5201.6,
+"e": 5207.4,
+"t": "cold yeah it's a hero with the rocks and sharks and all that shit doesn't matter"
+},
+{
+"s": 5207.4,
+"e": 5212.8,
+"t": "she should have pressed to him she should have launched my own fragrance we got the"
+},
+{
+"s": 5213.4,
+"e": 5216.4,
+"t": "symphony plan"
+},
+{
+"s": 5220.8,
+"e": 5223.1,
+"t": "let's get into the right"
+},
+{
+"s": 5223.1,
+"e": 5230.2,
+"t": "ha ha ha buddy bro you're funny hey look I appreciate you worrying about me"
+},
+{
+"s": 5230.2,
+"e": 5235.8,
+"t": "bro yeah it's kind of like you get down right but I see you know that if I do"
+},
+{
+"s": 5235.8,
+"e": 5245.7,
+"t": "for my shit he's fat guys you know damn right but I see you know that if I do"
+},
+{
+"s": 5245.7,
+"e": 5249.8,
+"t": "for my shit he's fat guys I thought I was gonna make that turn I guess I"
+},
+{
+"s": 5249.8,
+"e": 5251.8,
+"t": "didn't"
+},
+{
+"s": 5255.1,
+"e": 5257.1,
+"t": "god bro"
+},
+{
+"s": 5259.7,
+"e": 5262.5,
+"t": "damn I did not want to do that my apologies my"
+},
+{
+"s": 5262.5,
+"e": 5267.6,
+"t": "apologies my apologies damn I'm a demon I apologize"
+},
+{
+"s": 5269.6,
+"e": 5272.8,
+"t": "god god I have to frickin"
+},
+{
+"s": 5272.9,
+"e": 5276.4,
+"t": "god he should have like worked or carried someone who was a network"
+},
+{
+"s": 5278.4,
+"e": 5282.0,
+"t": "damn it crime is reported"
+},
+{
+"s": 5282.0,
+"e": 5300.6,
+"t": "are we damn it have we got to get out of range bro I messes up bro bro I'm so"
+},
+{
+"s": 5300.6,
+"e": 5306.0,
+"t": "bad right now you yo you're not famous can you ignore us I'm not ignoring you"
+},
+{
+"s": 5306.0,
+"e": 5316.5,
+"t": "guys I'm frecked out of pay attention oh I shouldn't have ran people over guys this"
+},
+{
+"s": 5316.5,
+"e": 5325.9,
+"t": "was a bad idea mom gotta get out of the rain bro now we gotta lose the cop"
+},
+{
+"s": 5332.4,
+"e": 5337.2,
+"t": "there's so lame bro I hate this I hate every single time I have to lose the cops"
+},
+{
+"s": 5337.2,
+"e": 5356.1,
+"t": "bro this makes me so pissed maybe silent why do I have to drive so far to lose the"
+},
+{
+"s": 5356.1,
+"e": 5368.8,
+"t": "cops bro it was right there the club was right there how long how long do I"
+},
+{
+"s": 5374.1,
+"e": 5377.2,
+"t": "all right I'm out of range"
+},
+{
+"s": 5380.4,
+"e": 5383.1,
+"t": "I gotta just wait bro this friend sucks"
+},
+{
+"s": 5385.3,
+"e": 5398.0,
+"t": "and can you do the face when you turn the face when I turn right this one"
+}
+]
+}
