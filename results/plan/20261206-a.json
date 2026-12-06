@@ -1,0 +1,66 @@
+{
+ "batch": "20261206-a",
+ "clips": [
+  {
+   "id": "e4_brett_turn_crash",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206-a/e4_brett_turn_crash.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe said he'd make this turn in GTA 6... did he?\n#gta6 #gta6clips #brettliftsxp #carcrash",
+    "instagram": "@BrettLiftsXP\nBrett went full speed through the GTA 6 streets and swore he'd make this turn. The ending says otherwise.\n#gta6 #gtavi #brettliftsxp #gta6clips #carcrash",
+    "first_comment": "Would you have made that turn? 👇",
+    "youtube": "@BrettLiftsXP\nHe said he'd make this turn in GTA 6... did he?\n#gta6 #gta6clips #brettliftsxp #carcrash #shorts",
+    "youtube_title": "BrettLiftsXP Swore He'd Make This Turn in GTA 6 (Crash)"
+   },
+   "status": "ready",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
+    "vod": "v2946576044",
+    "vod_offset": 923,
+    "segments": [
+     [
+      26.0,
+      28.0
+     ],
+     [
+      5.0,
+      26.0
+     ]
+    ]
+   },
+   "length_s": 23.1
+  },
+  {
+   "id": "e5_boeshi_titanium",
+   "campaign": "Boeshi GTA 6",
+   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206-a/e5_boeshi_titanium.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "twitch.tv/darealboeshi\nWhy won't this GTA 6 NPC go down?\n#gta6 #gta6clips #darealboeshi #gta6funny",
+    "instagram": "twitch.tv/darealboeshi\nSix shots to the chest and this GTA 6 NPC is still standing. Boeshi thinks they're made of titanium.\n#gta6 #gtavi #darealboeshi #gta6clips #gta6funny",
+    "first_comment": "How many shots should it take? 👇",
+    "youtube": "twitch.tv/darealboeshi\nWhy won't this GTA 6 NPC go down?\n#gta6 #gta6clips #darealboeshi #gta6funny #shorts",
+    "youtube_title": "Boeshi vs the Bulletproof NPC in GTA 6"
+   },
+   "status": "ready",
+   "source": {
+    "vod": "v2950808440",
+    "segments": [
+     [
+      3358.1,
+      3360.2
+     ],
+     [
+      3347.0,
+      3367.4
+     ]
+    ]
+   },
+   "length_s": 22.6
+  }
+ ],
+ "notes": "PREP 2026-12-06 14:47 (afternoon). Brett newest VOD v2950222615 = Fortnite live event (Drake concert music, chat talk) -> skipped (music copyright + no gameplay payoff). Brett clip taken from his GTA 6 VOD v2946576044 via a non-top-3 viewer clip. Probes rendered and dropped: p_boeshi_trashcops (dark, no visible action), p_brett_wth (used as e4), p_brett_mission (plane landing, no payoff). Content Rewards campaign pages not checked (no browser in this cloud run). Instagram first_comment kept in plan but Buffer free plan rejects it (see insights)."
+}
