@@ -1,0 +1,38 @@
+instagram {"data": {"createPost": {"post": {"id": "6b159b75d2f760b7338b1a8e", "status": "sending", "externalLink": null}}}}
+youtube {"data": {"createPost": {"post": {"id": "6b159b7fd2f760b7338b2467", "status": "sent", "externalLink": "https://www.youtube.com/watch?v=81mRyK3o9X4"}}}}
+[
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b159b75d2f760b7338b1a8e",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b159b75d2f760b7338b1a8e",
+  "status": "sent",
+  "externalLink": "https://www.instagram.com/reel/DgnZMsOB1Yg/"
+ },
+ {
+  "service": "youtube",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b159b7fd2f760b7338b2467",
+      "status": "sent",
+      "externalLink": "https://www.youtube.com/watch?v=81mRyK3o9X4"
+     }
+    }
+   }
+  },
+  "post_id": "6b159b7fd2f760b7338b2467",
+  "status": "sent",
+  "externalLink": "https://www.youtube.com/watch?v=81mRyK3o9X4"
+ }
+]
