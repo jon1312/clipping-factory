@@ -1,0 +1,42 @@
+{
+ "clip_id": "f2_brett_wall_vanish",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b15eed3e64ea5ccb4f0f653",
+       "status": "error",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b15eed3e64ea5ccb4f0f653",
+   "status": "error",
+   "externalLink": null,
+   "final_error": {
+    "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+   }
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b15eed5e64ea5ccb4f0f8c9",
+       "status": "sent",
+       "externalLink": "https://www.youtube.com/watch?v=3akCXfMra8s"
+      }
+     }
+    }
+   },
+   "post_id": "6b15eed5e64ea5ccb4f0f8c9",
+   "status": "sent",
+   "externalLink": "https://www.youtube.com/watch?v=3akCXfMra8s"
+  }
+ ]
+}
