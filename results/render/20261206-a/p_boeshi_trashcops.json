@@ -1,0 +1,39 @@
+{
+ "id": "p_boeshi_trashcops",
+ "vod_url": "https://www.twitch.tv/videos/2950808440",
+ "segments": [
+  [
+   4683.0,
+   4728.0
+  ]
+ ],
+ "hook": "PROBE\nPROBE",
+ "campaign": "Boeshi GTA 6",
+ "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "captions": [
+  "cops trash.",
+  "Holy trash cops",
+  "Let's go.",
+  "I'm done with",
+  "this car It",
+  "has bad luck.",
+  "Oh,",
+  "it's over right,",
+  "we're taking a",
+  "motorcycle instead.",
+  "Let's go man.",
+  "He just mocked",
+  "all of us"
+ ]
+}

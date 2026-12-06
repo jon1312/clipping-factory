@@ -1,0 +1,44 @@
+{
+ "id": "e4_boeshi_titanium",
+ "vod_url": "https://www.twitch.tv/videos/2950808440",
+ "segments": [
+  [
+   3342.0,
+   3367.6
+  ]
+ ],
+ "hook": "SIX SHOTS\nAND HE'S STILL UP",
+ "campaign": "Boeshi GTA 6",
+ "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.14,
+  "w": 0.218,
+  "h": 0.24
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.6
+ },
+ "captions": [
+  "I'm too good",
+  "what How you",
+  "surviving chest shots",
+  "how many can",
+  "they survive how",
+  "many how many",
+  "how many you",
+  "gonna survive?",
+  "Dog,",
+  "he took six",
+  "shots the chest.",
+  "What are these",
+  "freaking made of",
+  "titanium?",
+  "In uranium or",
+  "something like bro.",
+  "These are like",
+  "compressed"
+ ]
+}
