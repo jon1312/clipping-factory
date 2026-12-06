@@ -1,26 +1,197 @@
 {
- "batch": "20261206-a",
+ "batch": "20261206-scout",
  "clips": [
   {
-   "id": "e4_brett_turn_crash",
-   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
-   "segments": [[26.0, 28.0], [5.0, 26.0]],
-   "hook": "HE SAID HE'D MAKE\nTHIS TURN",
+   "id": "s1_fn_live_event",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/AbnegateConcernedEagleTBCheesePull-szNBhH6MNm2f9t5W",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "SCOUT",
    "campaign": "BrettLiftsXP GTA VI",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "layout": "split",
-   "banner": "assets/brett_banner.png"
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
   },
   {
-   "id": "e5_boeshi_titanium",
-   "vod_url": "https://www.twitch.tv/videos/2950808440",
-   "segments": [[3358.1, 3360.2], [3347.0, 3367.4]],
-   "hook": "SIX SHOTS\nAND HE'S STILL UP",
-   "campaign": "Boeshi GTA 6",
-   "cr_id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
+   "id": "s2_broke_wall",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+   "segments": [
+    [
+     0,
+     53
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "layout": "split",
-   "facecam": {"x": 0.0, "y": 0.14, "w": 0.218, "h": 0.24},
-   "game": {"x": 0.25, "w": 0.6}
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s3_gb_crazy",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/HandsomeWealthyFriseeSSSsss-R0vaxxwlgwsSfWfc",
+   "segments": [
+    [
+     0,
+     30
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s4_mission_perfect",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/YummyProudClintmullinsNotLikeThis-ztBiaXbrLeDdgRBL",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s5_car_pick",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s6_landing_gear",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/NeighborlyTalentedDiscTebowing-X3msb9YgEIpc3T9E",
+   "segments": [
+    [
+     0,
+     53
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s7_tiktok_cooked",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/RelentlessFantasticFishTinyFace-g68FWdRXqjK5trhe",
+   "segments": [
+    [
+     0,
+     44
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
+  },
+  {
+   "id": "s8_silence_loud",
+   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+   "segments": [
+    [
+     0,
+     60
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "facecam": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 1
+   },
+   "game": {
+    "x": 0,
+    "w": 1
+   }
   }
  ]
 }
