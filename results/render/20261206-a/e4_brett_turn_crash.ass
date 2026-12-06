@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.76,0:00:05.04,Cap,{\c&H00E5FF&}IT{\c&HFFFFFF&} YOU DO
+Dialogue: 0,0:00:05.04,0:00:05.14,Cap,IT {\c&H00E5FF&}YOU{\c&HFFFFFF&} DO
+Dialogue: 0,0:00:05.14,0:00:05.92,Cap,IT YOU {\c&H00E5FF&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.82,0:00:10.22,Cap,{\c&H00E5FF&}I'LL{\c&HFFFFFF&} THAT I
+Dialogue: 0,0:00:10.22,0:00:11.04,Cap,I'LL {\c&H00E5FF&}THAT{\c&HFFFFFF&} I
+Dialogue: 0,0:00:11.04,0:00:12.36,Cap,I'LL THAT {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.36,0:00:12.50,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} KNOW IF
+Dialogue: 0,0:00:12.50,0:00:12.56,Cap,DON'T {\c&H00E5FF&}KNOW{\c&HFFFFFF&} IF
+Dialogue: 0,0:00:12.56,0:00:12.64,Cap,DON'T KNOW {\c&H00E5FF&}IF{\c&HFFFFFF&}
