@@ -14,7 +14,7 @@
     "youtube": "@BrettLiftsXP\nHow did his wall just break without a single shot?\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
     "youtube_title": "BrettLiftsXP's Wall Vanished Mid Box Fight in Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 23.6,
    "game": "Fortnite",
    "source": {
@@ -31,7 +31,20 @@
       34.5
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-07T00:25+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7716336363666296086",
+    "instagram": null,
+    "youtube": "https://www.youtube.com/watch?v=3akCXfMra8s"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": false,
+    "youtube": true
+   },
+   "tiktok_sound": "Drift (PHONK) (RENZ TARRAYO), -18 dB under original audio",
+   "notes": "Instagram failed: Buffer lost authorization for the IG channel (refresh channel in Buffer). first_comment omitted (Buffer free plan rejects it, per insights.md)."
   },
   {
    "id": "f3_brett_triple_headshot",
