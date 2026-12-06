@@ -1,13 +1,19 @@
 {
- "batch": "20261205",
- "clip_id": "b1_brett_bench_ig",
+ "batch": "20261206-a",
+ "clip_id": "e4_brett_turn_crash",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261205/b1_brett_bench.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206-a/e4_brett_turn_crash.mp4",
  "posts": [
   {
    "service": "instagram",
    "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@BrettLiftsXP\nPayton hit the GTA 6 gym and Brett had to rate her bench press. 65 pounds... light or not?\n#gta6 #gtavi #brettliftsxp #gta6clips #gym"
+   "text": "@BrettLiftsXP\nBrett went full speed through the GTA 6 streets and swore he'd make this turn. The ending says otherwise.\n#gta6 #gtavi #brettliftsxp #gta6clips #carcrash"
+  },
+  {
+   "service": "youtube",
+   "channelId": "6b142df48541f09ecb576ba4",
+   "text": "@BrettLiftsXP\nHe said he'd make this turn in GTA 6... did he?\n#gta6 #gta6clips #brettliftsxp #carcrash #shorts",
+   "title": "BrettLiftsXP Swore He'd Make This Turn in GTA 6 (Crash)"
   }
  ]
 }
