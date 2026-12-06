@@ -1,0 +1,1291 @@
+{
+"channel": "brettliftsxp",
+"vod": {
+"id": "v2951386980",
+"title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2951386980",
+"duration": 447.0,
+"timestamp": null
+},
+"vods": [
+{
+"id": "v2951386980",
+"title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2951386980",
+"duration": 447.0,
+"timestamp": null
+},
+{
+"id": "v2950222615",
+"title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2950222615",
+"duration": 2857.0,
+"timestamp": null
+},
+{
+"id": "v2949604829",
+"title": "\ud83d\udd34ASK TO TOKEN! PRO TOKENS! \ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2949604829",
+"duration": 19775.0,
+"timestamp": null
+},
+{
+"id": "v2949342540",
+"title": "\ud83d\udd34TOKEN HUNTING 3X CHANCE! \ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2949342540",
+"duration": 12619.0,
+"timestamp": null
+},
+{
+"id": "v2948465880",
+"title": "\ud83d\udd34HOTTUB LIVE W GF\ud83d\udd34 TUNE IN AND TALK TO US!\ud83d\udd34",
+"url": "https://www.twitch.tv/videos/2948465880",
+"duration": 5171.0,
+"timestamp": null
+}
+],
+"peaks": [
+{
+"t": 124,
+"db_over_median": 20.9
+},
+{
+"t": 69,
+"db_over_median": 19.2
+},
+{
+"t": 188,
+"db_over_median": 17.4
+},
+{
+"t": 22,
+"db_over_median": 16.5
+},
+{
+"t": 420,
+"db_over_median": 15.5
+},
+{
+"t": 374,
+"db_over_median": 15.5
+},
+{
+"t": 299,
+"db_over_median": 15.4
+},
+{
+"t": 252,
+"db_over_median": 0.2
+}
+],
+"top_clips_7d": [
+{
+"title": "he tried to land the chopper",
+"views": 251,
+"duration": 38,
+"vod_id": "2942868012",
+"vod_offset": 1335,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HeartlessUnsightlyStapleFloof-2ymibb_DSNyGNnDU",
+"created": "2026-11-30T16:41:28Z"
+},
+{
+"title": "she tried to reverse a baggage cart",
+"views": 133,
+"duration": 47,
+"vod_id": "2942868012",
+"vod_offset": 4671,
+"url": "https://www.twitch.tv/brettliftsxp/clip/AdorableApatheticCakeShazBotstix-1sYpPlDBh5l95zmJ",
+"created": "2026-11-30T16:43:16Z"
+},
+{
+"title": "trying to lose the cops in a plane",
+"views": 128,
+"duration": 45,
+"vod_id": "2946576044",
+"vod_offset": 1745,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ScrumptiousSparklingReubenPJSugar-jdU9pt_ra4gAG6oC",
+"created": "2026-12-02T03:30:09Z"
+},
+{
+"title": "Payton benches in GTA 6",
+"views": 86,
+"duration": 60,
+"vod_id": "2942868012",
+"vod_offset": 2885,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SplendidCreativeOysterBudBlast-JKfqmcAG6529fbkL",
+"created": "2026-11-30T00:27:44Z"
+},
+{
+"title": "logiconvet",
+"views": 71,
+"duration": 9,
+"vod_id": "2947666474",
+"vod_offset": 11926,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ImportantCleanMochaStoneLightning-i6QiSpo0WiMQtBzH",
+"created": "2026-12-03T07:32:05Z"
+},
+{
+"title": "Wild",
+"views": 68,
+"duration": 30,
+"vod_id": null,
+"vod_offset": null,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ScaryAnnoyingAlpacaGingerPower-2ZADGOv2683GiSKN",
+"created": "2026-11-29T22:05:01Z"
+},
+{
+"title": "sharky",
+"views": 44,
+"duration": 60,
+"vod_id": null,
+"vod_offset": null,
+"url": "https://www.twitch.tv/brettliftsxp/clip/DelightfulSmoggyCaribouAMPEnergy-axnhWHCBe_LqlOAM",
+"created": "2026-11-29T21:30:38Z"
+},
+{
+"title": "WTH",
+"views": 38,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 923,
+"url": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
+"created": "2026-12-04T02:54:39Z"
+},
+{
+"title": "asdada",
+"views": 31,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 3484,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CuriousBlitheReindeerKippa-EKPs9m8Z3g4ZySwZ",
+"created": "2026-12-02T04:35:14Z"
+},
+{
+"title": "eeny meeny miny mo car pick",
+"views": 27,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 5100,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+"created": "2026-12-02T16:39:53Z"
+},
+{
+"title": "Brett tries to lose the cops in a plane",
+"views": 27,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 1804,
+"url": "https://www.twitch.tv/brettliftsxp/clip/FlirtyMagnificentHabaneroPoooound-a2BhVKiQ62CcbIAb",
+"created": "2026-12-03T04:18:45Z"
+},
+{
+"title": "bro broke the wall",
+"views": 24,
+"duration": 53,
+"vod_id": "2947666474",
+"vod_offset": 7702,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+"created": "2026-12-04T12:39:18Z"
+},
+{
+"title": "gb is crazy",
+"views": 22,
+"duration": 30,
+"vod_id": "2947666474",
+"vod_offset": 12872,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HandsomeWealthyFriseeSSSsss-R0vaxxwlgwsSfWfc",
+"created": "2026-12-04T14:37:39Z"
+},
+{
+"title": "did the mission perfect",
+"views": 19,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 2014,
+"url": "https://www.twitch.tv/brettliftsxp/clip/YummyProudClintmullinsNotLikeThis-ztBiaXbrLeDdgRBL",
+"created": "2026-12-02T16:43:59Z"
+},
+{
+"title": "what",
+"views": 18,
+"duration": 30,
+"vod_id": "2947169562",
+"vod_offset": 4758,
+"url": "https://www.twitch.tv/brettliftsxp/clip/GoodGrotesqueAsparagusTakeNRG-DHTXeoG_hKmYOEMS",
+"created": "2026-12-02T17:32:01Z"
+},
+{
+"title": "ahaha",
+"views": 17,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 3050,
+"url": "https://www.twitch.tv/brettliftsxp/clip/PlumpCrispyQueleaM4xHeh-CzoI5bocySMUab3F",
+"created": "2026-12-03T23:38:39Z"
+},
+{
+"title": "dcgyxgcffg",
+"views": 13,
+"duration": 30,
+"vod_id": "2946576044",
+"vod_offset": 733,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CuriousBeautifulChoughBibleThump-MkPdbBIJL7Jiufgy",
+"created": "2026-12-02T19:55:55Z"
+},
+{
+"title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+"views": 13,
+"duration": 60,
+"vod_id": "2950222615",
+"vod_offset": 2082,
+"url": "https://www.twitch.tv/brettliftsxp/clip/AbnegateConcernedEagleTBCheesePull-szNBhH6MNm2f9t5W",
+"created": "2026-12-05T19:30:35Z"
+},
+{
+"title": "What's landing gear",
+"views": 12,
+"duration": 53,
+"vod_id": "2947169562",
+"vod_offset": 773,
+"url": "https://www.twitch.tv/brettliftsxp/clip/NeighborlyTalentedDiscTebowing-X3msb9YgEIpc3T9E",
+"created": "2026-12-03T17:39:18Z"
+},
+{
+"title": "More driving",
+"views": 11,
+"duration": 30,
+"vod_id": "2946576044",
+"vod_offset": 4950,
+"url": "https://www.twitch.tv/brettliftsxp/clip/DarkOptimisticRuffSaltBae-4j4cj5h5b61Bc3Uk",
+"created": "2026-12-04T03:01:41Z"
+},
+{
+"title": "3 days off and TikTok cooked him",
+"views": 8,
+"duration": 44,
+"vod_id": "2947169562",
+"vod_offset": 1080,
+"url": "https://www.twitch.tv/brettliftsxp/clip/RelentlessFantasticFishTinyFace-g68FWdRXqjK5trhe",
+"created": "2026-12-04T23:41:07Z"
+},
+{
+"title": "Payton hits the gym in GTA 6",
+"views": 8,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 2960,
+"url": "https://www.twitch.tv/brettliftsxp/clip/LivelyCovertAubergineItsBoshyTime-6W_omkKVVuRaI1DV",
+"created": "2026-12-04T10:03:42Z"
+},
+{
+"title": "a",
+"views": 8,
+"duration": 7,
+"vod_id": "2942868012",
+"vod_offset": 2241,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CrackyTriumphantSkirretLitFam-jo7XUcIA2op2_G-N",
+"created": "2026-12-01T19:04:47Z"
+},
+{
+"title": "silence was loud",
+"views": 7,
+"duration": 60,
+"vod_id": "2947666474",
+"vod_offset": 7897,
+"url": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+"created": "2026-12-04T12:46:22Z"
+},
+{
+"title": "dfsdfsdf",
+"views": 7,
+"duration": 59,
+"vod_id": "2946576044",
+"vod_offset": 630,
+"url": "https://www.twitch.tv/brettliftsxp/clip/PleasantTubularBatPartyTime-LLTFu3Bs4VggII5a",
+"created": "2026-12-03T03:07:40Z"
+},
+{
+"title": "0 viewers is a skill issue",
+"views": 7,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 1584,
+"url": "https://www.twitch.tv/brettliftsxp/clip/BlushingTangentialClipsdadAMPEnergy-fpNVLIjZ3T52EvDc",
+"created": "2026-12-02T16:42:31Z"
+},
+{
+"title": "why they so big",
+"views": 7,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 1430,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SavageAliveCrowTinyFace-C3d4H9RYOgKoQU_Y",
+"created": "2026-12-02T23:44:45Z"
+},
+{
+"title": "a",
+"views": 6,
+"duration": 10,
+"vod_id": "2946576044",
+"vod_offset": 727,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ResourcefulCharmingPassionfruitDoggo-kUX3cHmQ-rH24_DW",
+"created": "2026-12-02T08:14:33Z"
+},
+{
+"title": "FIGHT",
+"views": 6,
+"duration": 60,
+"vod_id": "2942868012",
+"vod_offset": 8094,
+"url": "https://www.twitch.tv/brettliftsxp/clip/IncredulousFaintDuckKappaRoss-HjB09NRyZftOReld",
+"created": "2026-11-30T16:45:20Z"
+}
+],
+"transcript": [
+{
+"s": 0.2,
+"e": 2.2,
+"t": "Dingo, are you ready to 1v1?"
+},
+{
+"s": 2.2,
+"e": 9.6,
+"t": "I've never gotten one from you, by the way."
+},
+{
+"s": 9.6,
+"e": 14.6,
+"t": "Yeah, I'll give you this."
+},
+{
+"s": 14.6,
+"e": 20.4,
+"t": "All right, join up Dingo."
+},
+{
+"s": 20.4,
+"e": 21.4,
+"t": "I've been 1v1 real quick."
+},
+{
+"s": 21.4,
+"e": 22.4,
+"t": "I got a 1v1 Dingo chat."
+},
+{
+"s": 22.4,
+"e": 24.4,
+"t": "He's on the Twitch with channel points."
+},
+{
+"s": 24.4,
+"e": 27.2,
+"t": "All right."
+},
+{
+"s": 27.2,
+"e": 28.2,
+"t": "I'm going to try this little thing too."
+},
+{
+"s": 28.2,
+"e": 31.5,
+"t": "Days."
+},
+{
+"s": 31.5,
+"e": 32.5,
+"t": "Oh my God."
+},
+{
+"s": 32.5,
+"e": 33.5,
+"t": "Y'all making a clan?"
+},
+{
+"s": 33.5,
+"e": 34.5,
+"t": "What's the new update?"
+},
+{
+"s": 34.5,
+"e": 36.5,
+"t": "It's just Infinity Royale thing."
+},
+{
+"s": 36.5,
+"e": 37.5,
+"t": "I'm going to play it in a second."
+},
+{
+"s": 37.5,
+"e": 43.9,
+"t": "I got a 1v1 this trash can."
+},
+{
+"s": 43.9,
+"e": 46.7,
+"t": "Yup."
+},
+{
+"s": 46.7,
+"e": 47.7,
+"t": "I'm not a clan."
+},
+{
+"s": 47.7,
+"e": 48.7,
+"t": "I joined the team."
+},
+{
+"s": 48.7,
+"e": 50.7,
+"t": "I actually joined Shakin Branches."
+},
+{
+"s": 50.7,
+"e": 54.0,
+"t": "I just didn't want to play bad."
+},
+{
+"s": 54.0,
+"e": 55.0,
+"t": "I let him in."
+},
+{
+"s": 55.0,
+"e": 58.0,
+"t": "So you're in a team called Days?"
+},
+{
+"s": 58.0,
+"e": 59.0,
+"t": "Yes."
+},
+{
+"s": 59.0,
+"e": 63.2,
+"t": "Okay, cool name."
+},
+{
+"s": 63.2,
+"e": 65.2,
+"t": "Oh wait, wait, wait, wait, wait."
+},
+{
+"s": 65.2,
+"e": 69.0,
+"t": "Anthony!"
+},
+{
+"s": 69.0,
+"e": 73.8,
+"t": "Good, bad."
+},
+{
+"s": 73.8,
+"e": 79.4,
+"t": "Did that work?"
+},
+{
+"s": 79.4,
+"e": 81.4,
+"t": "I don't know how to use this yet."
+},
+{
+"s": 81.4,
+"e": 82.4,
+"t": "Did you guys give me like a couple of days?"
+},
+{
+"s": 82.4,
+"e": 83.4,
+"t": "I'm a mountain."
+},
+{
+"s": 83.4,
+"e": 84.4,
+"t": "We didn't hear it."
+},
+{
+"s": 84.4,
+"e": 86.4,
+"t": "Oh, I know why you didn't hear it."
+},
+{
+"s": 86.4,
+"e": 87.4,
+"t": "No, cash."
+},
+{
+"s": 87.4,
+"e": 88.4,
+"t": "I know why you didn't hear it."
+},
+{
+"s": 88.4,
+"e": 89.4,
+"t": "I know why you didn't hear it."
+},
+{
+"s": 89.4,
+"e": 90.4,
+"t": "Hold on."
+},
+{
+"s": 90.4,
+"e": 92.4,
+"t": "I actually had to try to be tee this."
+},
+{
+"s": 92.4,
+"e": 93.4,
+"t": "Oh, cash."
+},
+{
+"s": 93.4,
+"e": 94.4,
+"t": "Oh, I got to go under routing."
+},
+{
+"s": 94.4,
+"e": 96.4,
+"t": "I got to go under samples."
+},
+{
+"s": 96.4,
+"e": 98.4,
+"t": "And it says broadcast stream mix."
+},
+{
+"s": 98.4,
+"e": 99.4,
+"t": "And I have to check the box."
+},
+{
+"s": 99.4,
+"e": 102.4,
+"t": "That box doesn't save for some reason."
+},
+{
+"s": 102.4,
+"e": 104.4,
+"t": "I figured it out though."
+},
+{
+"s": 104.4,
+"e": 105.4,
+"t": "I forgot it doesn't save."
+},
+{
+"s": 105.4,
+"e": 106.4,
+"t": "I just checked the box."
+},
+{
+"s": 106.4,
+"e": 107.4,
+"t": "All right."
+},
+{
+"s": 107.4,
+"e": 108.4,
+"t": "Hold on."
+},
+{
+"s": 108.4,
+"e": 109.4,
+"t": "Anthony!"
+},
+{
+"s": 109.4,
+"e": 110.4,
+"t": "Anthony!"
+},
+{
+"s": 110.4,
+"e": 111.4,
+"t": "Anthony!"
+},
+{
+"s": 111.4,
+"e": 112.4,
+"t": "Anthony!"
+},
+{
+"s": 112.4,
+"e": 113.4,
+"t": "Anthony!"
+},
+{
+"s": 113.4,
+"e": 114.4,
+"t": "I'm clicking."
+},
+{
+"s": 114.4,
+"e": 115.4,
+"t": "I'm standing there."
+},
+{
+"s": 115.4,
+"e": 116.4,
+"t": "I am done."
+},
+{
+"s": 116.4,
+"e": 117.4,
+"t": "I don't know."
+},
+{
+"s": 117.4,
+"e": 118.4,
+"t": "We're good."
+},
+{
+"s": 118.4,
+"e": 119.4,
+"t": "I want to try."
+},
+{
+"s": 119.4,
+"e": 120.4,
+"t": "Anthony!"
+},
+{
+"s": 120.4,
+"e": 121.4,
+"t": "Anthony!"
+},
+{
+"s": 121.4,
+"e": 122.4,
+"t": "Anthony!"
+},
+{
+"s": 122.4,
+"e": 123.4,
+"t": "Anthony!"
+},
+{
+"s": 123.4,
+"e": 124.4,
+"t": "Anthony!"
+},
+{
+"s": 124.4,
+"e": 125.4,
+"t": "Anthony!"
+},
+{
+"s": 125.4,
+"e": 126.4,
+"t": "Oh, gosh."
+},
+{
+"s": 126.4,
+"e": 127.4,
+"t": "Why is it not working?"
+},
+{
+"s": 127.4,
+"e": 128.4,
+"t": "Fuck."
+},
+{
+"s": 128.4,
+"e": 129.4,
+"t": "All right."
+},
+{
+"s": 129.4,
+"e": 130.4,
+"t": "It's good."
+},
+{
+"s": 130.4,
+"e": 131.4,
+"t": "I had it working yesterday."
+},
+{
+"s": 131.4,
+"e": 132.4,
+"t": "Hmm."
+},
+{
+"s": 132.4,
+"e": 134.4,
+"t": "What's under the routing?"
+},
+{
+"s": 134.4,
+"e": 135.4,
+"t": "Hmm."
+},
+{
+"s": 135.4,
+"e": 138.8,
+"t": "All right, fucking."
+},
+{
+"s": 138.8,
+"e": 139.8,
+"t": "Let me just win this one."
+},
+{
+"s": 139.8,
+"e": 140.8,
+"t": "Yo, shout out, Anthony."
+},
+{
+"s": 140.8,
+"e": 141.8,
+"t": "Thank you for the future encounter, bro."
+},
+{
+"s": 141.8,
+"e": 142.8,
+"t": "What are you doing?"
+},
+{
+"s": 142.8,
+"e": 143.8,
+"t": "What are you up to?"
+},
+{
+"s": 143.8,
+"e": 144.8,
+"t": "Ah."
+},
+{
+"s": 144.8,
+"e": 145.8,
+"t": "Don't worry."
+},
+{
+"s": 145.8,
+"e": 146.8,
+"t": "I'm going to figure that out one day."
+},
+{
+"s": 146.8,
+"e": 147.8,
+"t": "Give me like three days."
+},
+{
+"s": 147.8,
+"e": 148.8,
+"t": "Hmm."
+},
+{
+"s": 151.8,
+"e": 153.8,
+"t": "It might be lying out, actually."
+},
+{
+"s": 153.8,
+"e": 157.6,
+"t": "It might actually be lying out."
+},
+{
+"s": 157.6,
+"e": 158.6,
+"t": "Hold on."
+},
+{
+"s": 158.6,
+"e": 159.6,
+"t": "Don't do that."
+},
+{
+"s": 159.6,
+"e": 160.6,
+"t": "Don't do that."
+},
+{
+"s": 160.6,
+"e": 161.6,
+"t": "Anthony!"
+},
+{
+"s": 161.6,
+"e": 162.6,
+"t": "Anthony!"
+},
+{
+"s": 162.6,
+"e": 163.6,
+"t": "Anthony!"
+},
+{
+"s": 163.6,
+"e": 164.6,
+"t": "Is that going on?"
+},
+{
+"s": 164.6,
+"e": 165.6,
+"t": "Anthony!"
+},
+{
+"s": 165.6,
+"e": 169.3,
+"t": "It might be going off."
+},
+{
+"s": 169.3,
+"e": 171.3,
+"t": "Probably not."
+},
+{
+"s": 171.3,
+"e": 172.3,
+"t": "Check it."
+},
+{
+"s": 172.3,
+"e": 173.3,
+"t": "Okay."
+},
+{
+"s": 173.3,
+"e": 175.8,
+"t": "Well, okay."
+},
+{
+"s": 175.8,
+"e": 176.8,
+"t": "Well, thank you."
+},
+{
+"s": 176.8,
+"e": 181.7,
+"t": "You ready?"
+},
+{
+"s": 181.7,
+"e": 182.7,
+"t": "All right."
+},
+{
+"s": 182.7,
+"e": 185.7,
+"t": "Good luck."
+},
+{
+"s": 185.7,
+"e": 186.7,
+"t": "All right."
+},
+{
+"s": 186.7,
+"e": 187.7,
+"t": "All right."
+},
+{
+"s": 187.7,
+"e": 188.7,
+"t": "Check out."
+},
+{
+"s": 188.7,
+"e": 189.7,
+"t": "Hit this one."
+},
+{
+"s": 189.7,
+"e": 190.7,
+"t": "Real quick."
+},
+{
+"s": 190.7,
+"e": 191.7,
+"t": "Yo, dude."
+},
+{
+"s": 191.7,
+"e": 192.7,
+"t": "I got this soundboard."
+},
+{
+"s": 192.7,
+"e": 193.7,
+"t": "Look."
+},
+{
+"s": 193.7,
+"e": 194.7,
+"t": "I literally had it working yesterday."
+},
+{
+"s": 194.7,
+"e": 195.7,
+"t": "What is different?"
+},
+{
+"s": 195.7,
+"e": 196.7,
+"t": "It's something."
+},
+{
+"s": 196.7,
+"e": 197.7,
+"t": "Okay."
+},
+{
+"s": 197.7,
+"e": 198.7,
+"t": "It's something with that, then."
+},
+{
+"s": 198.7,
+"e": 200.7,
+"t": "It's definitely something with the routing."
+},
+{
+"s": 200.7,
+"e": 201.7,
+"t": "Okay."
+},
+{
+"s": 201.7,
+"e": 202.7,
+"t": "I'll fix after this."
+},
+{
+"s": 202.7,
+"e": 203.7,
+"t": "I'm locked."
+},
+{
+"s": 203.7,
+"e": 204.7,
+"t": "Let me lock it."
+},
+{
+"s": 204.7,
+"e": 205.7,
+"t": "Okay."
+},
+{
+"s": 205.7,
+"e": 208.7,
+"t": "Anthony with the one of stars."
+},
+{
+"s": 208.7,
+"e": 215.2,
+"t": "They're not these men."
+},
+{
+"s": 215.2,
+"e": 216.2,
+"t": "I owe him this one."
+},
+{
+"s": 216.2,
+"e": 232.4,
+"t": "What?"
+},
+{
+"s": 232.4,
+"e": 252.7,
+"t": "I'm missing?"
+},
+{
+"s": 252.7,
+"e": 255.3,
+"t": "Oh, me."
+},
+{
+"s": 255.3,
+"e": 256.3,
+"t": "All right."
+},
+{
+"s": 256.3,
+"e": 257.3,
+"t": "Of course."
+},
+{
+"s": 257.3,
+"e": 268.6,
+"t": "Why would it cone me?"
+},
+{
+"s": 268.6,
+"e": 284.2,
+"t": "No, I stream definitely just lied a second."
+},
+{
+"s": 284.2,
+"e": 292.6,
+"t": "I heard it."
+},
+{
+"s": 292.6,
+"e": 293.6,
+"t": "Wait."
+},
+{
+"s": 293.6,
+"e": 294.6,
+"t": "Shrek."
+},
+{
+"s": 294.6,
+"e": 299.2,
+"t": "It worked."
+},
+{
+"s": 299.2,
+"e": 300.2,
+"t": "You heard it."
+},
+{
+"s": 300.2,
+"e": 304.8,
+"t": "I know why they didn't hear it."
+},
+{
+"s": 304.8,
+"e": 305.8,
+"t": "That's his cone."
+},
+{
+"s": 305.8,
+"e": 332.4,
+"t": "We're building out of the same fucking material."
+},
+{
+"s": 332.4,
+"e": 333.4,
+"t": "Shrek, did it sound good?"
+},
+{
+"s": 333.4,
+"e": 337.8,
+"t": "Okay."
+},
+{
+"s": 337.8,
+"e": 338.8,
+"t": "Okay."
+},
+{
+"s": 338.8,
+"e": 339.8,
+"t": "Okay."
+},
+{
+"s": 339.8,
+"e": 340.8,
+"t": "Okay."
+},
+{
+"s": 340.8,
+"e": 341.8,
+"t": "Okay."
+},
+{
+"s": 341.8,
+"e": 348.1,
+"t": "But it means it is fixed."
+},
+{
+"s": 348.1,
+"e": 349.1,
+"t": "Oh my God."
+},
+{
+"s": 349.1,
+"e": 350.1,
+"t": "Bro."
+},
+{
+"s": 350.1,
+"e": 351.1,
+"t": "I need to stop building out of his material."
+},
+{
+"s": 351.1,
+"e": 353.1,
+"t": "I'm trying to edit shit."
+},
+{
+"s": 353.1,
+"e": 354.1,
+"t": "That's his, but I don't know."
+},
+{
+"s": 354.1,
+"e": 355.1,
+"t": "It's his."
+},
+{
+"s": 355.1,
+"e": 368.3,
+"t": "This is just five."
+},
+{
+"s": 368.3,
+"e": 371.6,
+"t": "Oh."
+},
+{
+"s": 371.6,
+"e": 372.6,
+"t": "I already told you four kill."
+},
+{
+"s": 372.6,
+"e": 373.6,
+"t": "Bro."
+},
+{
+"s": 373.6,
+"e": 374.6,
+"t": "Ladies, man."
+},
+{
+"s": 374.6,
+"e": 375.6,
+"t": "You're getting annoying."
+},
+{
+"s": 375.6,
+"e": 376.6,
+"t": "I'm taking Model A."
+},
+{
+"s": 376.6,
+"e": 377.6,
+"t": "I'm not going to lie."
+},
+{
+"s": 377.6,
+"e": 378.6,
+"t": "I told you stop doing that."
+},
+{
+"s": 378.6,
+"e": 379.6,
+"t": "I'm actually taking Model A."
+},
+{
+"s": 379.6,
+"e": 383.6,
+"t": "You just, you have my number and you're going to fucking pin a chat that you asked ten times"
+},
+{
+"s": 383.6,
+"e": 385.6,
+"t": "and I've already told you four kill."
+},
+{
+"s": 385.6,
+"e": 387.6,
+"t": "I don't know why token kids do that."
+},
+{
+"s": 387.6,
+"e": 389.6,
+"t": "They get, they, they ask a token."
+},
+{
+"s": 389.6,
+"e": 390.6,
+"t": "They get told no."
+},
+{
+"s": 390.6,
+"e": 391.6,
+"t": "Then they ask the same token."
+},
+{
+"s": 391.6,
+"e": 392.6,
+"t": "Five times over."
+},
+{
+"s": 392.6,
+"e": 398.1,
+"t": "Oh, I missed my edit."
+},
+{
+"s": 398.1,
+"e": 403.1,
+"t": "But you're not allowed to pin stuff to try to talk to me."
+},
+{
+"s": 403.1,
+"e": 408.7,
+"t": "No, Bill."
+},
+{
+"s": 408.7,
+"e": 410.7,
+"t": "I'm not just a token kid."
+},
+{
+"s": 410.7,
+"e": 412.7,
+"t": "You sound like a token kid when you talk."
+},
+{
+"s": 413.7,
+"e": 419.1,
+"t": "Do the same thing they do, but you have a life too."
+},
+{
+"s": 419.1,
+"e": 421.1,
+"t": "You're a token kid with a life."
+},
+{
+"s": 421.1,
+"e": 422.1,
+"t": "That's what you are."
+},
+{
+"s": 422.1,
+"e": 424.1,
+"t": "That's literally what you are."
+},
+{
+"s": 424.1,
+"e": 431.7,
+"t": "Oh my God."
+},
+{
+"s": 431.7,
+"e": 432.7,
+"t": "He didn't put me up."
+},
+{
+"s": 432.7,
+"e": 433.7,
+"t": "Bro."
+},
+{
+"s": 433.7,
+"e": 438.7,
+"t": "Why did I?"
+},
+{
+"s": 438.7,
+"e": 439.7,
+"t": "What?"
+},
+{
+"s": 439.7,
+"e": 442.7,
+"t": "How did he get out?"
+},
+{
+"s": 442.7,
+"e": 443.7,
+"t": "Some miss?"
+}
+]
+}
