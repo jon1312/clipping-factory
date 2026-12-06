@@ -58,7 +58,7 @@
     "youtube": "twitch.tv/darealboeshi\nWhy won't this GTA 6 NPC go down?\n#gta6 #gta6clips #darealboeshi #gta6funny #shorts",
     "youtube_title": "Boeshi vs the Bulletproof NPC in GTA 6"
    },
-   "status": "ready",
+   "status": "posted",
    "source": {
     "vod": "v2950808440",
     "segments": [
@@ -72,7 +72,20 @@
      ]
     ]
    },
-   "length_s": 22.6
+   "length_s": 22.6,
+   "posted_at": "2026-12-06T18:25Z",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7716258884465298710",
+    "instagram": "https://www.instagram.com/reel/Dgnfb1eMcae/",
+    "youtube": "https://www.youtube.com/watch?v=4srjofGHlxU"
+   },
+   "submitted": {
+    "tiktok": false,
+    "instagram": false,
+    "youtube": false
+   },
+   "tiktok_sound": "PHONK AURA SUK (DBLN), -18 dB under original audio",
+   "notes_post": "IG first_comment omitted (Buffer free plan rejects it). Not submitted: Boeshi campaign on CR is paused, 'Out of budget since Dec 5', Submit clip button disabled. TikTok profile page showed a CAPTCHA (not solved); link taken from TikTok Studio content list."
   }
  ],
  "notes": "PREP 2026-12-06 14:47 (afternoon). Brett newest VOD v2950222615 = Fortnite live event (Drake concert music, chat talk) -> skipped (music copyright + no gameplay payoff). Brett clip taken from his GTA 6 VOD v2946576044 via a non-top-3 viewer clip. Probes rendered and dropped: p_boeshi_trashcops (dark, no visible action), p_brett_wth (used as e4), p_brett_mission (plane landing, no payoff). Content Rewards campaign pages not checked (no browser in this cloud run). Instagram first_comment kept in plan but Buffer free plan rejects it (see insights)."
