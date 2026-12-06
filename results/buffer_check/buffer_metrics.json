@@ -64,7 +64,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgbJ4wvhdj6/",
      "sentAt": "2026-12-01T23:26:05.553Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.796Z",
      "metrics": [
       {
        "type": "reactions",
@@ -172,7 +172,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgbedr0hHot/",
      "sentAt": "2026-12-02T02:25:49.364Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.769Z",
      "metrics": [
       {
        "type": "reactions",
@@ -351,7 +351,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgduqC_BeP7/",
      "sentAt": "2026-12-02T23:25:53.676Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.781Z",
      "metrics": [
       {
        "type": "reactions",
@@ -459,7 +459,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgeDQxdstku/",
      "sentAt": "2026-12-03T02:25:57.082Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.757Z",
      "metrics": [
       {
        "type": "reactions",
@@ -567,7 +567,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgd8eZdqPiy/",
      "sentAt": "2026-12-03T01:26:34.008Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.778Z",
      "metrics": [
       {
        "type": "reactions",
@@ -675,7 +675,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DggTcOKBB6Q/",
      "sentAt": "2026-12-03T23:25:38.401Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.760Z",
      "metrics": [
       {
        "type": "reactions",
@@ -783,7 +783,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgghLMqiz1X/",
      "sentAt": "2026-12-04T01:25:46.615Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.746Z",
      "metrics": [
       {
        "type": "reactions",
@@ -891,7 +891,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DggoDyTPxft/",
      "sentAt": "2026-12-04T02:25:53.191Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.763Z",
      "metrics": [
       {
        "type": "reactions",
@@ -999,7 +999,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgi4N-sB-R3/",
      "sentAt": "2026-12-04T23:25:38.765Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.752Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1107,7 +1107,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgjM0vZRAN5/",
      "sentAt": "2026-12-05T02:25:38.556Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.784Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1215,7 +1215,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgjF76cB_D2/",
      "sentAt": "2026-12-05T01:25:31.593Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.766Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1271,23 +1271,23 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/SRTGEZIutXY",
      "sentAt": "2026-12-05T23:24:53.175Z",
-     "metricsUpdatedAt": "2026-12-05T23:26:15.728Z",
+     "metricsUpdatedAt": "2026-12-06T16:58:35.931Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 0
+       "value": 11
       },
       {
        "type": "comments",
-       "value": 0
+       "value": 1
       },
       {
        "type": "engagementRate",
-       "value": 0
+       "value": 0.72
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1675
       }
      ]
     }
@@ -1307,7 +1307,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgldQvXTbcF/",
      "sentAt": "2026-12-05T23:27:47.434Z",
-     "metricsUpdatedAt": "2026-12-06T11:13:46.181Z",
+     "metricsUpdatedAt": "2026-12-06T15:47:55.743Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1344,6 +1344,116 @@
       {
        "type": "reach",
        "value": 104
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261206-a",
+  "clip_id": "e4_brett_turn_crash",
+  "service": "instagram",
+  "post_id": "6b159b75d2f760b7338b1a8e",
+  "link": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b159b75d2f760b7338b1a8e",
+     "channelService": "instagram",
+     "externalLink": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
+     "sentAt": "2026-12-06T17:30:25.969Z",
+     "metricsUpdatedAt": "2026-12-06T17:29:25.011Z",
+     "metrics": null
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261206-a",
+  "clip_id": "e4_brett_turn_crash",
+  "service": "youtube",
+  "post_id": "6b159b7fd2f760b7338b2467",
+  "link": "https://www.youtube.com/watch?v=81mRyK3o9X4",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b159b7fd2f760b7338b2467",
+     "channelService": "youtube",
+     "externalLink": "https://www.youtube.com/shorts/81mRyK3o9X4",
+     "sentAt": "2026-12-06T17:29:37.172Z",
+     "metricsUpdatedAt": "2026-12-06T17:31:06.858Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 0
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261206-a",
+  "clip_id": "e5_boeshi_titanium",
+  "service": "instagram",
+  "post_id": "6b15a85353f3e69d92dc560f",
+  "link": "https://www.instagram.com/reel/Dgnfb1eMcae/",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b15a85353f3e69d92dc560f",
+     "channelService": "instagram",
+     "externalLink": "https://www.instagram.com/reel/Dgnfb1eMcae/",
+     "sentAt": "2026-12-06T18:25:18.994Z",
+     "metricsUpdatedAt": "2026-12-06T18:24:19.652Z",
+     "metrics": null
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261206-a",
+  "clip_id": "e5_boeshi_titanium",
+  "service": "youtube",
+  "post_id": "6b15a85e1c3199c0f2be3bd0",
+  "link": "https://www.youtube.com/watch?v=4srjofGHlxU",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b15a85e1c3199c0f2be3bd0",
+     "channelService": "youtube",
+     "externalLink": "https://www.youtube.com/shorts/4srjofGHlxU",
+     "sentAt": "2026-12-06T18:24:31.525Z",
+     "metricsUpdatedAt": "2026-12-06T18:26:00.504Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 0
       }
      ]
     }
