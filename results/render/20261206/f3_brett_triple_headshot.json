@@ -1,0 +1,39 @@
+{
+ "id": "f3_brett_triple_headshot",
+ "vod_url": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+ "segments": [
+  [
+   14.0,
+   17.0
+  ],
+  [
+   3.0,
+   26.0
+  ]
+ ],
+ "hook": "HIT BY 3 HEADSHOTS\nIN ONE SECOND",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.29,
+  "h": 0.29
+ },
+ "game": {
+  "x": 0.2,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "What the fuck",
+  "is trip out",
+  "the guy in",
+  "the I am",
+  "them them 33",
+  "33 what the",
+  "fuck is triple",
+  "headshot in me"
+ ]
+}

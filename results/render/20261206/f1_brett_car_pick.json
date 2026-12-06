@@ -1,0 +1,55 @@
+{
+ "id": "f1_brett_car_pick",
+ "vod_url": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+ "segments": [
+  [
+   39.5,
+   42.0
+  ],
+  [
+   21.0,
+   46.0
+  ]
+ ],
+ "hook": "EENY MEENY MINY MO\nPICKING MY RIDE",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.285,
+  "h": 0.3
+ },
+ "game": {
+  "x": 0.15,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "if he hollers,",
+  "let him go,",
+  "eeny,",
+  "meeny,",
+  "miny,",
+  "moe,",
+  "eeny,",
+  "meeny,",
+  "miny,",
+  "moe,",
+  "I need a",
+  "vehicle,",
+  "oh my he",
+  "just ran me",
+  "over,",
+  "oh,",
+  "shit,",
+  "I hate to",
+  "be I hate",
+  "to be there,",
+  "damn,",
+  "oh,",
+  "yeah,",
+  "did that quick."
+ ]
+}

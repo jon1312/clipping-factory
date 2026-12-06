@@ -1,0 +1,50 @@
+{
+ "id": "f2_brett_wall_vanish",
+ "vod_url": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+ "segments": [
+  [
+   26.5,
+   28.5
+  ],
+  [
+   13.0,
+   34.5
+  ]
+ ],
+ "hook": "MY WALL JUST\nVANISHED MID FIGHT",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.29,
+  "h": 0.29
+ },
+ "game": {
+  "x": 0.15,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "What just broke",
+  "the wall that",
+  "too just full",
+  "of me.",
+  "You beam them.",
+  "You can beam",
+  "them.",
+  "You can really",
+  "be like oh",
+  "my god,",
+  "you shouldn't yours",
+  "did he What",
+  "just broke the",
+  "wall?",
+  "He just phased",
+  "in my box.",
+  "He just broke",
+  "the wall without",
+  "shooting"
+ ]
+}
