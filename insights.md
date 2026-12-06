@@ -1,12 +1,41 @@
 # Insights (rewritten weekly by Mode REVIEW)
 
-Week of 2026-12-01 (first week, 24 posts):
-- TikTok: all 12 posts 0 views -> account stuck; TikTok paused until 2026-12-08 while Aleš warms it up and posts natively.
-- Instagram: about half the reels got 120-136 views (avg watch 9-15 s), the other half 0 -> keep clips 15-25 s, strong first second.
-- No Content Rewards approvals yet (all 24 pending); no clip has reached a campaign minimum.
-- Brett campaign is now listed as "Fortnite" -> clip his newest stream whatever the game.
-- 2026-12-05: TikTok switched from Buffer API to native web upload with a quiet trending sound (Claude in Chrome); watch whether views go above 0.
-- 2026-12-05: Boeshi clip carried Brett's banner (bug, fixed: banners now only from campaigns.json).
-- 2026-12-05: Captions sometimes showed misheard words ("CAR BACK 16") -> medium.en model + unsure words hidden.
-- 2026-12-05: Instagram: Brett clips (66 clippers) got 0 views while Boeshi clips got ~130 -> likely duplicate suppression on crowded campaigns; avoid the most-clipped moments, prefer less crowded campaigns.
-- 2026-12-06: Buffer rejects Instagram first_comment ("requires a paid plan") -> leave first_comment OUT of post.json until Aleš upgrades Buffer.
+Last review: 2026-12-06 (data: 13 clips posted 01.–06.12., Buffer metrics pulled 06.12.; no TikTok Studio / Content Rewards access in that run).
+
+## What the numbers say
+- Instagram is the only platform with measurable views: 780 views on 12 reels (avg 65).
+- Instagram is binary: 6 reels got 123-136 views (reach 104-112), 6 got 0-2. No reel broke past ~140 -> every
+  reel reaches Instagram's first test pool only, then stops. Ceiling problem = first seconds + completion rate.
+- Week-1 claim "Brett 0 / Boeshi ~130" was WRONG with more data: Brett 4/7 reels hit ~130, Boeshi 2/6.
+  Campaign is not what decides it; do not drop or favour a campaign for this.
+- Zeros: day-1 posts (new account), both clips cut from Twitch top viewer clips (plane, rooftop), helicopter
+  (a well-known moment) and 3 Boeshi clips. Most-clipped moments -> 0 is the clearest pattern.
+- Best retention: out_of_bullets 15.5 s avg watch (35 s clip), wrong_car 12.4 s of 23 s (53 %), camouflage 12.7 s.
+  Clear fail/payoff moments ("ran out of ammo", "failed the mission") hold best; slow banter (gym rating) holds least.
+- Slot (23:25 / 01:25 / 02:25), length (17-35 s) and cold open showed NO clear effect yet (n too small).
+- TikTok: Buffer-posted TikToks (11) show 0; Buffer has no TikTok analytics so real numbers are unknown.
+  First native TikTok (bench, 06.12.) not measured yet -> next REVIEW must read TikTok Studio.
+- YouTube Shorts: first one posted 06.12. (bench), 0 views after <24 h; too early to judge.
+- Content Rewards: no clip near a payout minimum (Brett IG needs ~2,000 views). Approval status not checked this week.
+
+## Do (PREP)
+- Pick moments with an instant, visual payoff (fail, chase, crash, ammo/death, insane outcome) that a viewer
+  understands with sound OFF in the first 2 s. Put the payoff (or its first frame) at 0.0 s.
+- Target 18-25 s; cut anything that is talking without action. Aim for avg watch > 50 % of length.
+- Use VOD moments others are unlikely to have clipped (loudness/transcript peaks), not the top-3 Twitch clips.
+  If you use a top clip at all, take a different part of it and re-cut heavily.
+- Hook = concrete situation + tension ("OUT OF BULLETS / AT THE WORST TIME" worked). Avoid vague hooks
+  and clichés ("HE FOUND A SHORTCUT", "HE HAD ONE JOB", "HE HAD ONE SIMPLE TASK" all got 0).
+- Post every clip to Instagram + YouTube Shorts (both campaigns pay YouTube) + TikTok natively.
+- Keep both campaigns (Brett + Boeshi) in rotation; check Boeshi budget (~$516 left) each PREP.
+
+## Don't
+- Don't clip the same moment dozens of others posted (helicopter, plane, rooftop -> 0 views).
+- Don't open on a menu, map, walking, or a long setup; don't start with the streamer talking about nothing.
+- Don't post Instagram `first_comment` via Buffer (free plan rejects it) until Aleš upgrades Buffer.
+- Don't put one creator's banner on another creator's clip (render.py enforces campaigns.json banners).
+- Don't trust a single week of small numbers to drop a campaign or platform.
+
+## Open issues
+- 2026-12-05 batch: slots 2-3 (d1_boeshi_fight, d2_boeshi_noscratch) still `ready`, never posted -> POST runs did not happen.
+- Next REVIEW: read TikTok Studio views + Content Rewards approvals (needs Chrome / built-in browser reachable).
