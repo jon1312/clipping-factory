@@ -1,0 +1,85 @@
+{
+ "batch": "20261206",
+ "clips": [
+  {
+   "id": "f2_brett_wall_vanish",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206/f2_brett_wall_vanish.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHow did his wall just break without a single shot? 🤯\n#fortnite #fortniteclips #brettliftsxp #boxfight",
+    "instagram": "@BrettLiftsXP\nMid box fight in Fortnite Zone Wars, Brett's wall just breaks - and the enemy didn't fire a single shot. Bug or skill?\n#fortnite #fortniteclips #brettliftsxp #boxfight #zonewars",
+    "first_comment": "Bug or skill? 👇",
+    "youtube": "@BrettLiftsXP\nHow did his wall just break without a single shot?\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
+    "youtube_title": "BrettLiftsXP's Wall Vanished Mid Box Fight in Fortnite"
+   },
+   "status": "ready",
+   "length_s": 23.6,
+   "game": "Fortnite",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+    "vod": "v2947666474",
+    "vod_offset": 7702,
+    "segments": [
+     [
+      26.5,
+      28.5
+     ],
+     [
+      13.0,
+      34.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "f3_brett_triple_headshot",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206/f3_brett_triple_headshot.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nThree headshots in a row out of nowhere...\n#fortnite #fortniteclips #brettliftsxp #headshot",
+    "instagram": "@BrettLiftsXP\nBrett is mid-build in Fortnite Zone Wars when three headshots land on him back to back. His reaction says it all.\n#fortnite #fortniteclips #brettliftsxp #headshot #zonewars",
+    "first_comment": "Could you have dodged that? 👇",
+    "youtube": "@BrettLiftsXP\nThree headshots in a row out of nowhere...\n#fortnite #fortniteclips #brettliftsxp #headshot #shorts",
+    "youtube_title": "BrettLiftsXP Gets Triple Headshot Out of Nowhere in Fortnite"
+   },
+   "status": "ready",
+   "length_s": 26.1,
+   "game": "Fortnite",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+    "vod": "v2947666474",
+    "vod_offset": 7897,
+    "segments": [
+     [
+      14.0,
+      17.0
+     ],
+     [
+      3.0,
+      26.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "f1_brett_car_pick",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261206/f1_brett_car_pick.mp4",
+   "slot": 3,
+   "texts": {},
+   "status": "dropped",
+   "drop_reason": "in-game text message on screen references a strip club ('pussy palace'); banned content, not fixable within 2 render rounds",
+   "source": {
+    "clip": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+    "vod": "v2946576044",
+    "vod_offset": 5100
+   }
+  }
+ ],
+ "notes": "Boeshi paused (out of budget), Foltyn skipped (YouTube source). Newest Brett VOD (v2951386980, Fortnite, 7 min, soundboard setup + arguing with chat) had no clip-worthy moment, so moments came from unclipped low-view viewer clips of Dec 2-4. CR page check skipped (no browser in this run)."
+}
