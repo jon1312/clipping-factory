@@ -1,0 +1,8319 @@
+{
+"channel": "brettliftsxp",
+"vod": {
+"id": "v2951774141",
+"title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2951774141",
+"duration": 10672.0,
+"timestamp": null
+},
+"vods": [
+{
+"id": "v2951774141",
+"title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2951774141",
+"duration": 10672.0,
+"timestamp": null
+},
+{
+"id": "v2951386980",
+"title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2951386980",
+"duration": 11997.0,
+"timestamp": null
+},
+{
+"id": "v2950222615",
+"title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2950222615",
+"duration": 2857.0,
+"timestamp": null
+},
+{
+"id": "v2949604829",
+"title": "\ud83d\udd34ASK TO TOKEN! PRO TOKENS! \ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2949604829",
+"duration": 19775.0,
+"timestamp": null
+},
+{
+"id": "v2949342540",
+"title": "\ud83d\udd34TOKEN HUNTING 3X CHANCE! \ud83d\udd34!discord !socials",
+"url": "https://www.twitch.tv/videos/2949342540",
+"duration": 12619.0,
+"timestamp": null
+}
+],
+"peaks": [
+{
+"t": 3638,
+"db_over_median": 25.5
+},
+{
+"t": 1790,
+"db_over_median": 20.4
+},
+{
+"t": 933,
+"db_over_median": 19.3
+},
+{
+"t": 4155,
+"db_over_median": 18.0
+},
+{
+"t": 4677,
+"db_over_median": 17.7
+},
+{
+"t": 3547,
+"db_over_median": 17.5
+},
+{
+"t": 3722,
+"db_over_median": 17.4
+},
+{
+"t": 4886,
+"db_over_median": 17.1
+},
+{
+"t": 4967,
+"db_over_median": 17.0
+},
+{
+"t": 157,
+"db_over_median": 17.0
+},
+{
+"t": 3988,
+"db_over_median": 17.0
+},
+{
+"t": 1676,
+"db_over_median": 17.0
+},
+{
+"t": 4247,
+"db_over_median": 16.9
+},
+{
+"t": 5093,
+"db_over_median": 16.9
+},
+{
+"t": 4051,
+"db_over_median": 16.9
+},
+{
+"t": 2635,
+"db_over_median": 16.8
+},
+{
+"t": 1228,
+"db_over_median": 16.8
+},
+{
+"t": 1158,
+"db_over_median": 16.7
+},
+{
+"t": 4613,
+"db_over_median": 16.7
+},
+{
+"t": 5045,
+"db_over_median": 16.4
+},
+{
+"t": 209,
+"db_over_median": 16.3
+},
+{
+"t": 385,
+"db_over_median": 16.3
+},
+{
+"t": 2379,
+"db_over_median": 16.2
+},
+{
+"t": 5341,
+"db_over_median": 16.2
+},
+{
+"t": 3338,
+"db_over_median": 16.0
+}
+],
+"top_clips_7d": [
+{
+"title": "trying to lose the cops in a plane",
+"views": 149,
+"duration": 45,
+"vod_id": "2946576044",
+"vod_offset": 1745,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ScrumptiousSparklingReubenPJSugar-jdU9pt_ra4gAG6oC",
+"created": "2026-12-02T03:30:09Z"
+},
+{
+"title": "logiconvet",
+"views": 83,
+"duration": 9,
+"vod_id": "2947666474",
+"vod_offset": 11926,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ImportantCleanMochaStoneLightning-i6QiSpo0WiMQtBzH",
+"created": "2026-12-03T07:32:05Z"
+},
+{
+"title": "WTH",
+"views": 46,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 923,
+"url": "https://www.twitch.tv/brettliftsxp/clip/BitterSavorySharkWTRuck-lqWNuoJbYJ45pK97",
+"created": "2026-12-04T02:54:39Z"
+},
+{
+"title": "asdada",
+"views": 38,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 3484,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CuriousBlitheReindeerKippa-EKPs9m8Z3g4ZySwZ",
+"created": "2026-12-02T04:35:14Z"
+},
+{
+"title": "bro broke the wall",
+"views": 37,
+"duration": 53,
+"vod_id": "2947666474",
+"vod_offset": 7702,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+"created": "2026-12-04T12:39:18Z"
+},
+{
+"title": "Brett tries to lose the cops in a plane",
+"views": 34,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 1804,
+"url": "https://www.twitch.tv/brettliftsxp/clip/FlirtyMagnificentHabaneroPoooound-a2BhVKiQ62CcbIAb",
+"created": "2026-12-03T04:18:45Z"
+},
+{
+"title": "eeny meeny miny mo car pick",
+"views": 33,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 5100,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+"created": "2026-12-02T16:39:53Z"
+},
+{
+"title": "what",
+"views": 26,
+"duration": 30,
+"vod_id": "2947169562",
+"vod_offset": 4758,
+"url": "https://www.twitch.tv/brettliftsxp/clip/GoodGrotesqueAsparagusTakeNRG-DHTXeoG_hKmYOEMS",
+"created": "2026-12-02T17:32:01Z"
+},
+{
+"title": "gb is crazy",
+"views": 26,
+"duration": 30,
+"vod_id": "2947666474",
+"vod_offset": 12872,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HandsomeWealthyFriseeSSSsss-R0vaxxwlgwsSfWfc",
+"created": "2026-12-04T14:37:39Z"
+},
+{
+"title": "ahaha",
+"views": 26,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 3050,
+"url": "https://www.twitch.tv/brettliftsxp/clip/PlumpCrispyQueleaM4xHeh-CzoI5bocySMUab3F",
+"created": "2026-12-03T23:38:39Z"
+},
+{
+"title": "did the mission perfect",
+"views": 25,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 2014,
+"url": "https://www.twitch.tv/brettliftsxp/clip/YummyProudClintmullinsNotLikeThis-ztBiaXbrLeDdgRBL",
+"created": "2026-12-02T16:43:59Z"
+},
+{
+"title": "dcgyxgcffg",
+"views": 20,
+"duration": 30,
+"vod_id": "2946576044",
+"vod_offset": 733,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CuriousBeautifulChoughBibleThump-MkPdbBIJL7Jiufgy",
+"created": "2026-12-02T19:55:55Z"
+},
+{
+"title": "What's landing gear",
+"views": 18,
+"duration": 53,
+"vod_id": "2947169562",
+"vod_offset": 773,
+"url": "https://www.twitch.tv/brettliftsxp/clip/NeighborlyTalentedDiscTebowing-X3msb9YgEIpc3T9E",
+"created": "2026-12-03T17:39:18Z"
+},
+{
+"title": "More driving",
+"views": 17,
+"duration": 30,
+"vod_id": "2946576044",
+"vod_offset": 4950,
+"url": "https://www.twitch.tv/brettliftsxp/clip/DarkOptimisticRuffSaltBae-4j4cj5h5b61Bc3Uk",
+"created": "2026-12-04T03:01:41Z"
+},
+{
+"title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+"views": 15,
+"duration": 60,
+"vod_id": "2950222615",
+"vod_offset": 2082,
+"url": "https://www.twitch.tv/brettliftsxp/clip/AbnegateConcernedEagleTBCheesePull-szNBhH6MNm2f9t5W",
+"created": "2026-12-05T19:30:35Z"
+},
+{
+"title": "Payton hits the gym in GTA 6",
+"views": 12,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 2960,
+"url": "https://www.twitch.tv/brettliftsxp/clip/LivelyCovertAubergineItsBoshyTime-6W_omkKVVuRaI1DV",
+"created": "2026-12-04T10:03:42Z"
+},
+{
+"title": "a",
+"views": 12,
+"duration": 7,
+"vod_id": "2942868012",
+"vod_offset": 2241,
+"url": "https://www.twitch.tv/brettliftsxp/clip/CrackyTriumphantSkirretLitFam-jo7XUcIA2op2_G-N",
+"created": "2026-12-01T19:04:47Z"
+},
+{
+"title": "3 days off and TikTok cooked him",
+"views": 11,
+"duration": 44,
+"vod_id": "2947169562",
+"vod_offset": 1080,
+"url": "https://www.twitch.tv/brettliftsxp/clip/RelentlessFantasticFishTinyFace-g68FWdRXqjK5trhe",
+"created": "2026-12-04T23:41:07Z"
+},
+{
+"title": "why they so big",
+"views": 10,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 1430,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SavageAliveCrowTinyFace-C3d4H9RYOgKoQU_Y",
+"created": "2026-12-02T23:44:45Z"
+},
+{
+"title": "dfsdfsdf",
+"views": 7,
+"duration": 59,
+"vod_id": "2946576044",
+"vod_offset": 630,
+"url": "https://www.twitch.tv/brettliftsxp/clip/PleasantTubularBatPartyTime-LLTFu3Bs4VggII5a",
+"created": "2026-12-03T03:07:40Z"
+},
+{
+"title": "0 viewers is a skill issue",
+"views": 7,
+"duration": 60,
+"vod_id": "2946576044",
+"vod_offset": 1584,
+"url": "https://www.twitch.tv/brettliftsxp/clip/BlushingTangentialClipsdadAMPEnergy-fpNVLIjZ3T52EvDc",
+"created": "2026-12-02T16:42:31Z"
+},
+{
+"title": "silence was loud",
+"views": 7,
+"duration": 60,
+"vod_id": "2947666474",
+"vod_offset": 7897,
+"url": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+"created": "2026-12-04T12:46:22Z"
+},
+{
+"title": "hfhf",
+"views": 7,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 3368,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ArborealExcitedConsoleKappaClaus-js_J1Kl3GBZHZiWu",
+"created": "2026-12-02T04:32:02Z"
+},
+{
+"title": "a",
+"views": 6,
+"duration": 10,
+"vod_id": "2946576044",
+"vod_offset": 727,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ResourcefulCharmingPassionfruitDoggo-kUX3cHmQ-rH24_DW",
+"created": "2026-12-02T08:14:33Z"
+},
+{
+"title": "hella",
+"views": 6,
+"duration": 30,
+"vod_id": "2942868012",
+"vod_offset": 6674,
+"url": "https://www.twitch.tv/brettliftsxp/clip/SincereRealHedgehogTakeNRG-fKwjDb9xN2-lQ5bK",
+"created": "2026-12-03T22:38:25Z"
+},
+{
+"title": "She tried to reverse a baggage cart",
+"views": 6,
+"duration": 58,
+"vod_id": "2942868012",
+"vod_offset": 4731,
+"url": "https://www.twitch.tv/brettliftsxp/clip/HelpfulBlitheCarrotDeIlluminati-rSEXZFHzKIeRK-UY",
+"created": "2026-12-03T04:21:35Z"
+},
+{
+"title": "\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+"views": 6,
+"duration": 46,
+"vod_id": "2947666474",
+"vod_offset": 7509,
+"url": "https://www.twitch.tv/brettliftsxp/clip/FlirtyAffluentPrariedogSMOrc-JSFsJL0wOPuT17Ms",
+"created": "2026-12-04T12:28:49Z"
+},
+{
+"title": "pg",
+"views": 6,
+"duration": 36,
+"vod_id": "2948465880",
+"vod_offset": 2650,
+"url": "https://www.twitch.tv/brettliftsxp/clip/TameRacyChinchillaTheTarFu-SkO4sFYcPfxne36k",
+"created": "2026-12-05T05:09:59Z"
+},
+{
+"title": "faah",
+"views": 6,
+"duration": 43,
+"vod_id": "2948465880",
+"vod_offset": 410,
+"url": "https://www.twitch.tv/brettliftsxp/clip/ShortTubularRedpandaHotPokket-T2g0fqzQpt-UxHny",
+"created": "2026-12-05T02:41:03Z"
+}
+],
+"transcript": [
+{
+"s": 0.0,
+"e": 3.4,
+"t": "Where would you stay on the porch? I lost my dog to the street"
+},
+{
+"s": 23.9,
+"e": 39.2,
+"t": "Whoa, how's the music sound how's the music sound this is music too loud again"
+},
+{
+"s": 39.2,
+"e": 62.9,
+"t": "It's good. Loud? Music's loud? That's music now."
+},
+{
+"s": 62.9,
+"e": 69.1,
+"t": "Cash? It's 1 a.m. Bro, my sleep schedule is murdered, Cash. My sleep schedule is literally"
+},
+{
+"s": 69.1,
+"e": 75.2,
+"t": "murdered. I woke up at 1.30. It's not looking good, so I'm not gonna be able to go to bed."
+},
+{
+"s": 75.2,
+"e": 84.0,
+"t": "I was first. Zane, you were first. Oh my God, that's crazy. The cash study was following"
+},
+{
+"s": 84.0,
+"e": 87.8,
+"t": "back anyone who was first. I think you, uh, Brady went to heart. We need to go popular"
+},
+{
+"s": 87.8,
+"e": 91.7,
+"t": "to be a P squat. Let's go. Let's get everyone. How's the music sound? How do I sound? How's"
+},
+{
+"s": 91.7,
+"e": 108.7,
+"t": "the music? How's everything? Yeah, I got something. I just got slimmed. I'm going to bed."
+},
+{
+"s": 108.7,
+"e": 123.0,
+"t": "Good night. Love you. Okay. Yeah, sounds good. Oh, hurry. Oh, that's true. You're not selling"
+},
+{
+"s": 123.0,
+"e": 129.6,
+"t": "right now, don't worry. Entertain you. I got you. Hold on. 200? Wait. Oh, okay. Okay. Hold"
+},
+{
+"s": 129.6,
+"e": 146.5,
+"t": "on. Go on your payment. That's your home. Get shit on. Oh my God. Then you don't want"
+},
+{
+"s": 146.5,
+"e": 151.7,
+"t": "to do it. I mean, go popular. Okay. Okay. Okay. So now it's time to game. Let's game."
+},
+{
+"s": 151.7,
+"e": 157.1,
+"t": "Oh my God. Oh my God. Sorry. I'm worried. I don't need to heal. I told you. I don't"
+},
+{
+"s": 157.1,
+"e": 163.5,
+"t": "need to heal. Pussy 200. Ever play with me, bro. Ever play on the end of that. Oh, okay."
+},
+{
+"s": 163.5,
+"e": 169.9,
+"t": "Oh, I move. Oh, box. Oh, wait. Oh, cone. Oh, we've got you up. Shoot that. Oh, thank you."
+},
+{
+"s": 169.9,
+"e": 177.5,
+"t": "Oh, gotcha. Oh, we've. Okay. So now. Call the breath's real estate. Shoot. Good boy."
+},
+{
+"s": 177.5,
+"e": 181.3,
+"t": "Hold on one more time. One more time. One more time. Shoot. Good boy. Yeah. I played"
+},
+{
+"s": 181.3,
+"e": 184.6,
+"t": "toward me. Didn't it? Musker. Oh my God. He raised quit, bro. Don't raise quit."
+},
+{
+"s": 184.6,
+"e": 189.7,
+"t": "All right. Every time I die, I got five pushups. So I died four times. I got 20."
+},
+{
+"s": 189.8,
+"e": 210.6,
+"t": "Okay. I'm not dying again now. Ready for a galaxy. Am I ready for a galaxy?"
+},
+{
+"s": 212.3,
+"e": 218.6,
+"t": "Let me see a call. Let me see it. Talk to me. All right. Cool. Then you got DM cash. What's"
+},
+{
+"s": 218.6,
+"e": 223.4,
+"t": "the surprise? Let's go, Brett. Sorry for the early discord. You good worker. Are you crying"
+},
+{
+"s": 223.4,
+"e": 244.2,
+"t": "in talks? I never cried. Oh, edit. Oh, gotcha. Oh, box. 200."
+},
+{
+"s": 245.2,
+"e": 249.9,
+"t": "Ready for take a lot of hell. No, bro. I'm not awake. It's late. It's super late. I don't"
+},
+{
+"s": 249.9,
+"e": 253.0,
+"t": "know what I'm doing. I don't know what the fuck I'm listening to. I'm not listening to this fucking"
+},
+{
+"s": 253.0,
+"e": 276.1,
+"t": "shit. Don't kill me, bitch. I'm changing my song. Here we go. What I needed. Stop."
+},
+{
+"s": 277.2,
+"e": 281.7,
+"t": "Wait a minute. 200. 200. 200."
+},
+{
+"s": 283.3,
+"e": 301.2,
+"t": "Got DM cash for kills, eh? 200. 200. Missing edits. I just got on."
+},
+{
+"s": 306.2,
+"e": 309.2,
+"t": "They're not even new to the stream. Combat was tough. Without the star one though."
+},
+{
+"s": 310.2,
+"e": 317.0,
+"t": "Look, he is. What do I? Should my thing be? Should it be taught me taught to me?"
+},
+{
+"s": 325.6,
+"e": 340.6,
+"t": "My slant? What are you doing? Black icebreaker bet. I have that."
+},
+{
+"s": 342.0,
+"e": 346.9,
+"t": "I have that. Yeah, come here when you have, oh, he didn't kill me, chat. He didn't kill me."
+},
+{
+"s": 348.8,
+"e": 372.1,
+"t": "He should kill me in the chance. He should kill me when you have the chance. What's the skin?"
+},
+{
+"s": 372.1,
+"e": 382.6,
+"t": "I was putting on that black icebreaker. They won't have any salt where."
+},
+{
+"s": 384.9,
+"e": 390.8,
+"t": "Does anyone have any songs, suggestions? How does that sound? Does that sound good?"
+},
+{
+"s": 390.8,
+"e": 395.3,
+"t": "Like, does that do what I'm thinking it's doing? It better be doing what I think it's doing."
+},
+{
+"s": 395.3,
+"e": 403.2,
+"t": "We're going to find out later. Don't know, should know, cash. Are you still in the stream?"
+},
+{
+"s": 403.2,
+"e": 407.8,
+"t": "Probably not. Probably not. Which is okay. I get it. If you are still in the stream,"
+},
+{
+"s": 408.6,
+"e": 413.9,
+"t": "you jinx me about that focus stuff. Ever since you said something out. Like,"
+},
+{
+"s": 413.9,
+"e": 418.6,
+"t": "I'm like, lush life was, I mean, what is good? I love white toes. No, not tonight. SMK."
+},
+{
+"s": 420.5,
+"e": 424.9,
+"t": "Too late. Bro, where's the black storm breaker? I pass it."
+},
+{
+"s": 427.5,
+"e": 438.0,
+"t": "Biro went to bed. Probably cute. Chicken. How's the day been? What a question."
+},
+{
+"s": 439.0,
+"e": 441.2,
+"t": "He's been good. I had like day. So, honestly,"
+},
+{
+"s": 443.7,
+"e": 453.9,
+"t": "I found it. I guess I don't have it. I have this one though."
+},
+{
+"s": 456.2,
+"e": 458.4,
+"t": "Is there an indium cash for kills on TikTok?"
+},
+{
+"s": 459.9,
+"e": 463.0,
+"t": "Your favorite Fortnite skin? Uh, this one looks like I get it. What's good goes?"
+},
+{
+"s": 467.4,
+"e": 477.2,
+"t": "Wait a minute. Y'all like it when I talk up close and personal?"
+},
+{
+"s": 490.3,
+"e": 517.4,
+"t": "I don't want it. I'm already tired of this Fortnite infinite shit. We're caught every day."
+},
+{
+"s": 529.8,
+"e": 532.3,
+"t": "Bro, under game one tree tonight."
+},
+{
+"s": 533.2,
+"e": 535.2,
+"t": "Not me and Payton did not break up. How many rest days?"
+},
+{
+"s": 535.9,
+"e": 540.6,
+"t": "I do not have. Let me get ready. You don't even have a heart me. You guys are from all"
+},
+{
+"s": 540.6,
+"e": 545.6,
+"t": "it. We're a heart me. But yeah, the person who asked about rest days,"
+},
+{
+"s": 545.6,
+"e": 549.2,
+"t": "I don't take a rest day until life makes me take one. So that's either me getting sick,"
+},
+{
+"s": 549.7,
+"e": 554.0,
+"t": "me being too sore to train, me being too busy, me having an event."
+},
+{
+"s": 555.0,
+"e": 557.5,
+"t": "She had that heart me be gone forever. What do you mean?"
+},
+{
+"s": 564.4,
+"e": 567.4,
+"t": "Why do you look like my husband and my man? Bro, it's one cent."
+},
+{
+"s": 568.5,
+"e": 574.1,
+"t": "Heart me is literally one cent. Why am I fighting ASAP Rocky? Do you want it?"
+},
+{
+"s": 578.8,
+"e": 599.0,
+"t": "It's good, Jay. I love white toes. Why do you don't have one?"
+},
+{
+"s": 600.8,
+"e": 605.5,
+"t": "Chad, you guys don't know it. But heart me is how TikTok pushes you out."
+},
+{
+"s": 606.9,
+"e": 608.4,
+"t": "Right? I don't have that many heart."
+},
+{
+"s": 612.0,
+"e": 615.8,
+"t": "The only boy got me just two hundred and every one, bro. I don't know how I'm feeling about it."
+},
+{
+"s": 618.3,
+"e": 623.9,
+"t": "Who are you shooting? Oh, play like he's an editor. Maybe not."
+},
+{
+"s": 625.5,
+"e": 638.7,
+"t": "Like noise. All right. Hold on. Let me just bang. I give up there."
+},
+{
+"s": 639.6,
+"e": 660.5,
+"t": "FPS. So ass is a stream choppy. He said the FPS is back. Yes. My video player got back."
+},
+{
+"s": 665.4,
+"e": 667.5,
+"t": "Yeah, you guys got to watch on that down."
+},
+{
+"s": 668.9,
+"e": 673.1,
+"t": "You guys need to watch on that Twitch little laggy."
+},
+{
+"s": 673.1,
+"e": 691.6,
+"t": "Why run 360 FPS? So I don't know why it's lagging. That sucks."
+},
+{
+"s": 699.8,
+"e": 701.9,
+"t": "All right. See if that fixed it."
+},
+{
+"s": 703.4,
+"e": 706.4,
+"t": "Tell me if it lags. Tell me, is this so choppy?"
+},
+{
+"s": 708.1,
+"e": 710.7,
+"t": "You're out the way from in the game, probably. Tell me if it's still choppy."
+},
+{
+"s": 715.0,
+"e": 718.4,
+"t": "It's not choppy no more. It's like four likes. Thank you."
+},
+{
+"s": 718.4,
+"e": 721.2,
+"t": "And fresh back. I got you."
+},
+{
+"s": 722.0,
+"e": 723.1,
+"t": "Talking to me. I got you."
+},
+{
+"s": 723.1,
+"e": 735.5,
+"t": "Fresh but painless. This one. Yeah. I might have to go turn over."
+},
+{
+"s": 777.0,
+"e": 779.5,
+"t": "In my my tour, me go pop up. Maybe if you squat my mind where you've been."
+},
+{
+"s": 781.3,
+"e": 792.0,
+"t": "Okay, chat. This guy has 200 me four times in a row. So five times,"
+},
+{
+"s": 795.6,
+"e": 797.3,
+"t": "something tells me I'm still gonna win this one."
+},
+{
+"s": 805.3,
+"e": 806.9,
+"t": "Something tells me I'm still gonna win this one."
+},
+{
+"s": 807.8,
+"e": 824.4,
+"t": "You guys dog shit. How's he get that? I'm live bro and this shit."
+},
+{
+"s": 825.5,
+"e": 828.8,
+"t": "I mean, he's getting powdered. He's a bell out."
+},
+{
+"s": 832.0,
+"e": 844.8,
+"t": "No way. I break that. I'm gonna come and slog up. No."
+},
+{
+"s": 861.7,
+"e": 863.2,
+"t": "I miss my edit. Yeah, kill me."
+},
+{
+"s": 864.8,
+"e": 865.9,
+"t": "I made low hella good now."
+},
+{
+"s": 866.7,
+"e": 873.6,
+"t": "Made what low hella good? How do you break that?"
+},
+{
+"s": 880.5,
+"e": 883.4,
+"t": "Graphics? Is it not freezing no more?"
+},
+{
+"s": 883.4,
+"e": 886.3,
+"t": "Or something that 200 me."
+},
+{
+"s": 887.3,
+"e": 889.1,
+"t": "Right. You like Jets? I love Jets."
+},
+{
+"s": 889.1,
+"e": 891.5,
+"t": "Nathan. I love me some Jets. Nathan. Hold on."
+},
+{
+"s": 892.3,
+"e": 893.1,
+"t": "200 200."
+},
+{
+"s": 900.7,
+"e": 903.4,
+"t": "Nathan with the flying jets. Oh my God."
+},
+{
+"s": 903.9,
+"e": 907.8,
+"t": "Hold on. Nathan. Oh my God. 200. Hold on. Nathan."
+},
+{
+"s": 907.8,
+"e": 910.3,
+"t": "I got win this for you. Oh my God."
+},
+{
+"s": 912.2,
+"e": 919.5,
+"t": "Oh my God. Wow."
+},
+{
+"s": 919.5,
+"e": 921.9,
+"t": "Any 200 me. Nathan with the flying jets. Holy shit."
+},
+{
+"s": 921.9,
+"e": 928.8,
+"t": "Let me win this real quick. Dog shit player. Let's go."
+},
+{
+"s": 928.8,
+"e": 932.4,
+"t": "Holy shit, Nathan. Do you want to get shit on pussy?"
+},
+{
+"s": 933.4,
+"e": 943.1,
+"t": "Nathan. Nathan. Thank you, Nathan."
+},
+{
+"s": 945.1,
+"e": 947.9,
+"t": "Let's go, bro. Thank you for the fucking flying Jets, bro."
+},
+{
+"s": 948.6,
+"e": 950.8,
+"t": "Oh my God."
+},
+{
+"s": 952.2,
+"e": 953.8,
+"t": "Shout out, Nathan, in the chat, bro."
+},
+{
+"s": 953.8,
+"e": 956.4,
+"t": "Everyone put W, Nathan. Come on. Put W, Nathan."
+},
+{
+"s": 958.0,
+"e": 966.4,
+"t": "Put W, Nathan in the chat. You still have to be talking all right?"
+},
+{
+"s": 966.4,
+"e": 970.0,
+"t": "Okay. What am I seeing? Cheech? I know, bro. I'm trying to ban him."
+},
+{
+"s": 974.4,
+"e": 975.4,
+"t": "W, Nathan, bro."
+},
+{
+"s": 976.8,
+"e": 979.8,
+"t": "Sars, now I'm taking song requests from all heart means."
+},
+{
+"s": 979.8,
+"e": 981.4,
+"t": "So if you have a heart me and you're in the community"
+},
+{
+"s": 981.4,
+"e": 984.1,
+"t": "and you've sent me a heart me, you can request any song to stream"
+},
+{
+"s": 984.1,
+"e": 987.0,
+"t": "and I'll put it on for you. Anyone's with heart means."
+},
+{
+"s": 987.3,
+"e": 996.6,
+"t": "Let's solve this one. Let's go, bro."
+},
+{
+"s": 996.6,
+"e": 998.8,
+"t": "Topgifter. Strong week. Let's go."
+},
+{
+"s": 1006.7,
+"e": 1008.5,
+"t": "Did my soundboard repeat Nathan's name?"
+},
+{
+"s": 1009.1,
+"e": 1012.0,
+"t": "Did y'all hear Nathan? Like, y'all hear his name or no?"
+},
+{
+"s": 1017.8,
+"e": 1020.6,
+"t": "Yeah. Okay. But I'm gonna get better with it. I'm like,"
+},
+{
+"s": 1020.6,
+"e": 1026.1,
+"t": "William's song and soon. Why didn't you shoot?"
+},
+{
+"s": 1045.3,
+"e": 1046.2,
+"t": "Nah, probably not Ethan."
+},
+{
+"s": 1047.0,
+"e": 1048.4,
+"t": "Jay, do you want Justin and Goxie?"
+},
+{
+"s": 1049.6,
+"e": 1050.3,
+"t": "You and Sizz."
+},
+{
+"s": 1052.7,
+"e": 1072.7,
+"t": "Twitter? Twitter? Up all that spraying shit. Up all that spraying."
+},
+{
+"s": 1079.2,
+"e": 1086.8,
+"t": "What? Can I busker? I love you."
+},
+{
+"s": 1087.4,
+"e": 1091.6,
+"t": "I'm going, man."
+},
+{
+"s": 1099.9,
+"e": 1101.3,
+"t": "Oh, Zane just DM me. I'll text you."
+},
+{
+"s": 1102.0,
+"e": 1103.2,
+"t": "I'll leave the game. Yeah."
+},
+{
+"s": 1105.4,
+"e": 1107.1,
+"t": "Thank you, Vex, with the heart me."
+},
+{
+"s": 1107.1,
+"e": 1109.2,
+"t": "Thank you, Mark, with the heart me as well."
+},
+{
+"s": 1109.2,
+"e": 1110.3,
+"t": "W heart me, guys."
+},
+{
+"s": 1131.6,
+"e": 1132.6,
+"t": "You guys see the screen good?"
+},
+{
+"s": 1145.7,
+"e": 1147.9,
+"t": "Nice 200. No, it's 200, Mike."
+},
+{
+"s": 1151.3,
+"e": 1152.2,
+"t": "Really shot at that."
+},
+{
+"s": 1156.4,
+"e": 1157.8,
+"t": "I hit one right back, though."
+},
+{
+"s": 1157.8,
+"e": 1161.0,
+"t": "I hit one right back to you young with the heart me as well."
+},
+{
+"s": 1161.8,
+"e": 1164.4,
+"t": "100."
+},
+{
+"s": 1167.7,
+"e": 1170.0,
+"t": "When I get quicker and better at building on controller,"
+},
+{
+"s": 1170.0,
+"e": 1170.9,
+"t": "I don't play controller anymore."
+},
+{
+"s": 1170.9,
+"e": 1173.5,
+"t": "W stickers. I'm going to be adding more to the stickers, too."
+},
+{
+"s": 1173.5,
+"e": 1174.8,
+"t": "The stickers are going to be really, really nice."
+},
+{
+"s": 1175.3,
+"e": 1178.3,
+"t": "And super fans are going to be what dream by Jay Cole got you, Mark."
+},
+{
+"s": 1181.6,
+"e": 1182.8,
+"t": "I'm going to be adding, uh,"
+},
+{
+"s": 1184.2,
+"e": 1187.0,
+"t": "I'm going to be adding text to speech for all super fans."
+},
+{
+"s": 1187.0,
+"e": 1188.4,
+"t": "I just have to wait until my headset comes in tomorrow,"
+},
+{
+"s": 1188.4,
+"e": 1189.8,
+"t": "and I can go through the PC."
+},
+{
+"s": 1189.8,
+"e": 1190.8,
+"t": "I can hear it, but yeah."
+},
+{
+"s": 1190.8,
+"e": 1192.6,
+"t": "All text to speech for super fans,"
+},
+{
+"s": 1192.6,
+"e": 1194.0,
+"t": "with also like level 30, heart me."
+},
+{
+"s": 1195.4,
+"e": 1218.4,
+"t": "Hunter? I didn't get that."
+},
+{
+"s": 1218.4,
+"e": 1227.9,
+"t": "I speak for you too, man."
+},
+{
+"s": 1227.9,
+"e": 1230.7,
+"t": "I think you him with the heart me thinking for the follow as well, brother."
+},
+{
+"s": 1230.7,
+"e": 1233.3,
+"t": "Guys, hit the follow button if you are new to the stream."
+},
+{
+"s": 1233.3,
+"e": 1234.2,
+"t": "I stream every day."
+},
+{
+"s": 1235.5,
+"e": 1239.0,
+"t": "That says, right?"
+},
+{
+"s": 1239.0,
+"e": 1241.2,
+"t": "No, wait, no, wait, no, wait."
+},
+{
+"s": 1241.2,
+"e": 1243.3,
+"t": "Hold on."
+},
+{
+"s": 1244.0,
+"e": 1244.4,
+"t": "Hunter?"
+},
+{
+"s": 1245.6,
+"e": 1246.5,
+"t": "Ooh, 100."
+},
+{
+"s": 1246.5,
+"e": 1248.9,
+"t": "Oh, that says, hmm, interesting."
+},
+{
+"s": 1249.7,
+"e": 1251.1,
+"t": "Oh, that was W Combs."
+},
+{
+"s": 1251.1,
+"e": 1252.9,
+"t": "W, W movement by this guy."
+},
+{
+"s": 1253.6,
+"e": 1257.2,
+"t": "PC control player."
+},
+{
+"s": 1258.0,
+"e": 1259.1,
+"t": "Oh, I put me on it."
+},
+{
+"s": 1259.1,
+"e": 1260.2,
+"t": "You want to hurt?"
+},
+{
+"s": 1260.2,
+"e": 1261.2,
+"t": "Wow."
+},
+{
+"s": 1261.2,
+"e": 1272.1,
+"t": "Wow."
+},
+{
+"s": 1272.1,
+"e": 1272.6,
+"t": "Oh, box."
+},
+{
+"s": 1275.4,
+"e": 1277.3,
+"t": "Wow, chap, I knew I saw her."
+},
+{
+"s": 1277.8,
+"e": 1278.3,
+"t": "Hello, him."
+},
+{
+"s": 1279.6,
+"e": 1281.0,
+"t": "Finding a lock in here, chap."
+},
+{
+"s": 1282.6,
+"e": 1284.9,
+"t": "Getting tired and moving slow in my old age."
+},
+{
+"s": 1288.6,
+"e": 1289.2,
+"t": "Oh, he's running."
+},
+{
+"s": 1289.7,
+"e": 1290.6,
+"t": "Oh, box."
+},
+{
+"s": 1290.6,
+"e": 1291.3,
+"t": "No, I know it."
+},
+{
+"s": 1292.1,
+"e": 1293.0,
+"t": "Pretty used to eat, yep."
+},
+{
+"s": 1297.9,
+"e": 1298.9,
+"t": "One, seven, eight."
+},
+{
+"s": 1298.9,
+"e": 1300.3,
+"t": "He doesn't know what to like that, chat."
+},
+{
+"s": 1300.3,
+"e": 1301.3,
+"t": "He doesn't know what to like that."
+},
+{
+"s": 1302.8,
+"e": 1303.3,
+"t": "Subs to you, right?"
+},
+{
+"s": 1303.3,
+"e": 1303.7,
+"t": "What do you mean?"
+},
+{
+"s": 1305.0,
+"e": 1306.2,
+"t": "Oh, yeah, yeah, yeah, yeah, yeah."
+},
+{
+"s": 1307.5,
+"e": 1307.8,
+"t": "Of course."
+},
+{
+"s": 1310.5,
+"e": 1327.7,
+"t": "Any questions you want to let me know for some?"
+},
+{
+"s": 1327.8,
+"e": 1329.0,
+"t": "And I'm not fucking,"
+},
+{
+"s": 1339.5,
+"e": 1340.6,
+"t": "of course, I'm not recording."
+},
+{
+"s": 1345.9,
+"e": 1346.4,
+"t": "Question."
+},
+{
+"s": 1350.2,
+"e": 1351.4,
+"t": "I just have to push, bro."
+},
+{
+"s": 1351.4,
+"e": 1352.2,
+"t": "I get bored."
+},
+{
+"s": 1353.7,
+"e": 1354.2,
+"t": "Holy."
+},
+{
+"s": 1355.0,
+"e": 1355.6,
+"t": "What's weeks?"
+},
+{
+"s": 1356.3,
+"e": 1356.6,
+"t": "Gake."
+},
+{
+"s": 1361.0,
+"e": 1361.4,
+"t": "Corner."
+},
+{
+"s": 1365.3,
+"e": 1366.6,
+"t": "Oh, screen recording, actually."
+},
+{
+"s": 1367.2,
+"e": 1368.1,
+"t": "Hey, for the GGM."
+},
+{
+"s": 1368.9,
+"e": 1369.4,
+"t": "Corner."
+},
+{
+"s": 1369.4,
+"e": 1370.0,
+"t": "Not done."
+},
+{
+"s": 1371.2,
+"e": 1371.5,
+"t": "Corner."
+},
+{
+"s": 1372.6,
+"e": 1374.2,
+"t": "Nathan, thank you again, bro."
+},
+{
+"s": 1374.2,
+"e": 1376.0,
+"t": "And three, this guy got dominated."
+},
+{
+"s": 1376.0,
+"e": 1376.3,
+"t": "Okay."
+},
+{
+"s": 1376.3,
+"e": 1377.1,
+"t": "Hey, what was your song?"
+},
+{
+"s": 1377.1,
+"e": 1377.7,
+"t": "You said first."
+},
+{
+"s": 1379.3,
+"e": 1380.1,
+"t": "You have TTS?"
+},
+{
+"s": 1380.1,
+"e": 1380.5,
+"t": "Not yet."
+},
+{
+"s": 1380.5,
+"e": 1381.8,
+"t": "Super fans get TTS though,"
+},
+{
+"s": 1381.8,
+"e": 1382.5,
+"t": "burning tomorrow."
+},
+{
+"s": 1383.8,
+"e": 1384.8,
+"t": "Did this before?"
+},
+{
+"s": 1384.8,
+"e": 1385.0,
+"t": "No."
+},
+{
+"s": 1385.9,
+"e": 1387.6,
+"t": "I never did this before."
+},
+{
+"s": 1387.6,
+"e": 1387.8,
+"t": "No."
+},
+{
+"s": 1388.5,
+"e": 1390.0,
+"t": "Hey, Ryder with the follow."
+},
+{
+"s": 1390.0,
+"e": 1390.5,
+"t": "What was the?"
+},
+{
+"s": 1394.9,
+"e": 1395.7,
+"t": "This before?"
+},
+{
+"s": 1417.0,
+"e": 1417.8,
+"t": "Well, right now,"
+},
+{
+"s": 1418.5,
+"e": 1427.0,
+"t": "he playing this."
+},
+{
+"s": 1427.0,
+"e": 1427.6,
+"t": "Guys, honestly,"
+},
+{
+"s": 1427.6,
+"e": 1428.9,
+"t": "don't even really want to pay attention to the game."
+},
+{
+"s": 1428.9,
+"e": 1429.9,
+"t": "Like, yeah, I'm playing the game,"
+},
+{
+"s": 1429.9,
+"e": 1431.5,
+"t": "but that's just so you guys have something to watch."
+},
+{
+"s": 1431.5,
+"e": 1432.2,
+"t": "I have something to play"
+},
+{
+"s": 1432.2,
+"e": 1433.1,
+"t": "and I can get a little better,"
+},
+{
+"s": 1433.1,
+"e": 1433.9,
+"t": "because I obviously suck."
+},
+{
+"s": 1434.6,
+"e": 1435.5,
+"t": "Because I haven't sent my army."
+},
+{
+"s": 1435.5,
+"e": 1437.4,
+"t": "Oh, thank you, Nathan for the army."
+},
+{
+"s": 1440.1,
+"e": 1442.2,
+"t": "So if we're going to play some games,"
+},
+{
+"s": 1442.2,
+"e": 1442.8,
+"t": "but talk to me,"
+},
+{
+"s": 1442.8,
+"e": 1443.8,
+"t": "this is your chance to get the moment,"
+},
+{
+"s": 1443.8,
+"e": 1444.4,
+"t": "get the moment to chat,"
+},
+{
+"s": 1444.4,
+"e": 1445.1,
+"t": "join the community,"
+},
+{
+"s": 1445.1,
+"e": 1446.2,
+"t": "Discord is Lincoln bio."
+},
+{
+"s": 1447.6,
+"e": 1449.6,
+"t": "No, what you say, you,"
+},
+{
+"s": 1459.8,
+"e": 1460.2,
+"t": "Charlie?"
+},
+{
+"s": 1467.1,
+"e": 1467.9,
+"t": "Good man, I'm David."
+},
+{
+"s": 1469.1,
+"e": 1469.7,
+"t": "And then can we,"
+},
+{
+"s": 1471.8,
+"e": 1474.1,
+"t": "mom, can you copy and paste that message into the filter?"
+},
+{
+"s": 1477.7,
+"e": 1480.5,
+"t": "So it just filters all text remotely close to that."
+},
+{
+"s": 1493.0,
+"e": 1494.0,
+"t": "I can play solos,"
+},
+{
+"s": 1494.0,
+"e": 1495.9,
+"t": "but they're so boring to watch,"
+},
+{
+"s": 1495.9,
+"e": 1496.5,
+"t": "I feel like."
+},
+{
+"s": 1497.1,
+"e": 1498.6,
+"t": "You're just going to watch me farm hats"
+},
+{
+"s": 1498.6,
+"e": 1499.3,
+"t": "and kill a person,"
+},
+{
+"s": 1499.3,
+"e": 1500.5,
+"t": "like every fan that's really the map,"
+},
+{
+"s": 1500.5,
+"e": 1501.4,
+"t": "so big and stuff."
+},
+{
+"s": 1501.4,
+"e": 1502.0,
+"t": "And you know, like,"
+},
+{
+"s": 1502.0,
+"e": 1502.9,
+"t": "it's just a highola."
+},
+{
+"s": 1503.8,
+"e": 1504.4,
+"t": "So it's like,"
+},
+{
+"s": 1504.4,
+"e": 1505.3,
+"t": "I feel like peace control."
+},
+{
+"s": 1506.0,
+"e": 1508.2,
+"t": "One is making me better at peace control"
+},
+{
+"s": 1508.9,
+"e": 1510.8,
+"t": "because it's like constant fighting,"
+},
+{
+"s": 1510.8,
+"e": 1511.3,
+"t": "whereas like,"
+},
+{
+"s": 1511.3,
+"e": 1512.0,
+"t": "I'm playing real game"
+},
+{
+"s": 1512.0,
+"e": 1513.6,
+"t": "and I'm just fucking farming for maths"
+},
+{
+"s": 1513.6,
+"e": 1514.3,
+"t": "for 30 hours."
+},
+{
+"s": 1515.8,
+"e": 1516.7,
+"t": "Bound trash."
+},
+{
+"s": 1516.7,
+"e": 1517.3,
+"t": "Bound trash."
+},
+{
+"s": 1523.6,
+"e": 1525.9,
+"t": "Water."
+},
+{
+"s": 1525.9,
+"e": 1526.8,
+"t": "Body reload reloads."
+},
+{
+"s": 1538.0,
+"e": 1538.8,
+"t": "Will you look at that?"
+},
+{
+"s": 1543.2,
+"e": 1543.4,
+"t": "No."
+},
+{
+"s": 1553.7,
+"e": 1554.9,
+"t": "You lost your conflict here,"
+},
+{
+"s": 1554.9,
+"e": 1555.7,
+"t": "I found you."
+},
+{
+"s": 1555.7,
+"e": 1556.8,
+"t": "Yeah, that's crazy."
+},
+{
+"s": 1564.4,
+"e": 1565.5,
+"t": "Well, thank you for fighting me again."
+},
+{
+"s": 1565.5,
+"e": 1566.0,
+"t": "Don't hurt me."
+},
+{
+"s": 1566.8,
+"e": 1568.0,
+"t": "Don't you be bothered to get me a stream more."
+},
+{
+"s": 1568.0,
+"e": 1568.9,
+"t": "Encading with follow."
+},
+{
+"s": 1569.6,
+"e": 1570.1,
+"t": "Again."
+},
+{
+"s": 1570.1,
+"e": 1570.7,
+"t": "Play rank."
+},
+{
+"s": 1585.4,
+"e": 1586.2,
+"t": "Gonna boar not that."
+},
+{
+"s": 1586.2,
+"e": 1586.9,
+"t": "Ah, I'll play rank."
+},
+{
+"s": 1589.7,
+"e": 1590.2,
+"t": "Look at me."
+},
+{
+"s": 1590.2,
+"e": 1590.7,
+"t": "W streamer."
+},
+{
+"s": 1590.7,
+"e": 1591.6,
+"t": "Listen into the chat."
+},
+{
+"s": 1591.6,
+"e": 1592.6,
+"t": "I'm listening to the chat."
+},
+{
+"s": 1596.2,
+"e": 1596.7,
+"t": "Oh."
+},
+{
+"s": 1596.7,
+"e": 1597.2,
+"t": "Hi, man."
+},
+{
+"s": 1598.0,
+"e": 1599.1,
+"t": "Ah, Disney."
+},
+{
+"s": 1616.0,
+"e": 1616.5,
+"t": "Love you, Brett."
+},
+{
+"s": 1616.5,
+"e": 1617.3,
+"t": "Love you too, Dampo."
+},
+{
+"s": 1617.3,
+"e": 1617.9,
+"t": "Thank you, Kate,"
+},
+{
+"s": 1617.9,
+"e": 1620.4,
+"t": "and with the 11 finger hearts."
+},
+{
+"s": 1620.4,
+"e": 1621.4,
+"t": "Oh my God."
+},
+{
+"s": 1633.1,
+"e": 1633.9,
+"t": "Yeah, I am empty."
+},
+{
+"s": 1635.3,
+"e": 1636.1,
+"t": "All right, but."
+},
+{
+"s": 1637.3,
+"e": 1638.2,
+"t": "Play in Batterail."
+},
+{
+"s": 1638.8,
+"e": 1640.5,
+"t": "Play the new stuff."
+},
+{
+"s": 1641.6,
+"e": 1642.4,
+"t": "See how it goes."
+},
+{
+"s": 1644.9,
+"e": 1646.3,
+"t": "Was the game wagging at all?"
+},
+{
+"s": 1647.2,
+"e": 1648.8,
+"t": "Like, was there any framespite?"
+},
+{
+"s": 1649.7,
+"e": 1650.3,
+"t": "What?"
+},
+{
+"s": 1650.3,
+"e": 1652.0,
+"t": "Let's just say you are."
+},
+{
+"s": 1653.0,
+"e": 1654.0,
+"t": "Let's do."
+},
+{
+"s": 1654.0,
+"e": 1654.0,
+"t": "Let's do."
+},
+{
+"s": 1654.0,
+"e": 1654.1,
+"t": "Let's do."
+},
+{
+"s": 1654.1,
+"e": 1655.5,
+"t": "Let's, uh, uh."
+},
+{
+"s": 1656.8,
+"e": 1663.2,
+"t": "And now for Galaxy."
+},
+{
+"s": 1663.2,
+"e": 1663.5,
+"t": "Three."
+},
+{
+"s": 1664.4,
+"e": 1664.6,
+"t": "Two."
+},
+{
+"s": 1665.7,
+"e": 1666.0,
+"t": "One."
+},
+{
+"s": 1667.2,
+"e": 1667.5,
+"t": "Three."
+},
+{
+"s": 1668.4,
+"e": 1670.5,
+"t": "Kate and with the disco."
+},
+{
+"s": 1670.5,
+"e": 1671.3,
+"t": "Pop hat."
+},
+{
+"s": 1671.3,
+"e": 1672.7,
+"t": "Oh my God."
+},
+{
+"s": 1673.6,
+"e": 1674.5,
+"t": "Thank you, Kate and."
+},
+{
+"s": 1675.4,
+"e": 1675.8,
+"t": "Thank you."
+},
+{
+"s": 1675.8,
+"e": 1675.9,
+"t": "Thank you."
+},
+{
+"s": 1677.1,
+"e": 1677.9,
+"t": "Thank you, Kate and."
+},
+{
+"s": 1679.1,
+"e": 1680.1,
+"t": "Thank you, Kate and."
+},
+{
+"s": 1686.0,
+"e": 1688.4,
+"t": "W, Kate and the chat."
+},
+{
+"s": 1688.4,
+"e": 1692.0,
+"t": "What you saying?"
+},
+{
+"s": 1692.0,
+"e": 1693.1,
+"t": "You are."
+},
+{
+"s": 1693.1,
+"e": 1697.0,
+"t": "What's, uh,"
+},
+{
+"s": 1697.0,
+"e": 1727.0,
+"t": "What's good, Kainy?"
+},
+{
+"s": 1728.2,
+"e": 1731.1,
+"t": "They love songs and got me up all night."
+},
+{
+"s": 1732.2,
+"e": 1733.2,
+"t": "Got me up."
+},
+{
+"s": 1733.2,
+"e": 1734.4,
+"t": "Love songs."
+},
+{
+"s": 1734.4,
+"e": 1735.9,
+"t": "Got me up all night."
+},
+{
+"s": 1736.6,
+"e": 1737.4,
+"t": "I don't know where to land."
+},
+{
+"s": 1738.5,
+"e": 1739.2,
+"t": "Rifted rocks."
+},
+{
+"s": 1739.2,
+"e": 1739.7,
+"t": "Sounds cool."
+},
+{
+"s": 1740.4,
+"e": 1740.7,
+"t": "No."
+},
+{
+"s": 1741.9,
+"e": 1742.8,
+"t": "Everything."
+},
+{
+"s": 1742.8,
+"e": 1743.7,
+"t": "Love songs."
+},
+{
+"s": 1744.4,
+"e": 1745.5,
+"t": "Be up all night."
+},
+{
+"s": 1747.3,
+"e": 1748.6,
+"t": "We love songs."
+},
+{
+"s": 1748.6,
+"e": 1750.4,
+"t": "He got me up all night."
+},
+{
+"s": 1751.5,
+"e": 1753.3,
+"t": "He said love songs."
+},
+{
+"s": 1753.3,
+"e": 1754.8,
+"t": "And got me up all night."
+},
+{
+"s": 1756.0,
+"e": 1757.5,
+"t": "Got me up all night."
+},
+{
+"s": 1758.5,
+"e": 1759.5,
+"t": "Shit with songs."
+},
+{
+"s": 1759.5,
+"e": 1777.6,
+"t": "Why you keep?"
+},
+{
+"s": 1778.5,
+"e": 1779.9,
+"t": "I said, girl, why you keep going?"
+},
+{
+"s": 1780.7,
+"e": 1783.0,
+"t": "Nathan with the galaxy."
+},
+{
+"s": 1783.0,
+"e": 1783.8,
+"t": "Nathan."
+},
+{
+"s": 1784.3,
+"e": 1785.1,
+"t": "Nathan."
+},
+{
+"s": 1787.1,
+"e": 1787.9,
+"t": "Nathan."
+},
+{
+"s": 1788.7,
+"e": 1789.1,
+"t": "Nathan."
+},
+{
+"s": 1790.1,
+"e": 1790.4,
+"t": "Holy shit."
+},
+{
+"s": 1790.4,
+"e": 1791.5,
+"t": "W Nathan in the chat."
+},
+{
+"s": 1791.5,
+"e": 1792.2,
+"t": "Oh my God."
+},
+{
+"s": 1793.5,
+"e": 1795.0,
+"t": "Yo, mama, I put W Nathan pin it."
+},
+{
+"s": 1795.0,
+"e": 1796.3,
+"t": "Everyone put W Nathan."
+},
+{
+"s": 1796.3,
+"e": 1797.1,
+"t": "W Nathan."
+},
+{
+"s": 1797.1,
+"e": 1798.3,
+"t": "Oh my God."
+},
+{
+"s": 1799.1,
+"e": 1800.2,
+"t": "Bro, Nathan."
+},
+{
+"s": 1800.2,
+"e": 1802.1,
+"t": "Flying just and a galaxy."
+},
+{
+"s": 1802.1,
+"e": 1803.4,
+"t": "It's a good fucking night."
+},
+{
+"s": 1804.3,
+"e": 1804.6,
+"t": "Bro."
+},
+{
+"s": 1805.6,
+"e": 1806.5,
+"t": "Oh my God."
+},
+{
+"s": 1807.3,
+"e": 1808.7,
+"t": "Nathan, what song do you want me to play, bro?"
+},
+{
+"s": 1809.6,
+"e": 1810.4,
+"t": "W Nathan."
+},
+{
+"s": 1811.1,
+"e": 1811.5,
+"t": "Pin it."
+},
+{
+"s": 1815.3,
+"e": 1815.8,
+"t": "Listen."
+},
+{
+"s": 1817.0,
+"e": 1817.8,
+"t": "Game bets deck."
+},
+{
+"s": 1817.8,
+"e": 1818.6,
+"t": "Let's go chat."
+},
+{
+"s": 1818.6,
+"e": 1822.0,
+"t": "Ooh, I don't want no smoke."
+},
+{
+"s": 1824.4,
+"e": 1825.2,
+"t": "I just don't."
+},
+{
+"s": 1826.4,
+"e": 1828.0,
+"t": "Dude, the graphics look fire."
+},
+{
+"s": 1829.8,
+"e": 1831.8,
+"t": "Minis only give 20 shield."
+},
+{
+"s": 1831.8,
+"e": 1833.3,
+"t": "Like you cade in with the heart me."
+},
+{
+"s": 1836.5,
+"e": 1837.1,
+"t": "Here's a move."
+},
+{
+"s": 1837.8,
+"e": 1839.4,
+"t": "Dude, these graphics look insane."
+},
+{
+"s": 1839.9,
+"e": 1849.8,
+"t": "Can you use minis over and over?"
+},
+{
+"s": 1849.8,
+"e": 1850.4,
+"t": "Oh my God."
+},
+{
+"s": 1851.5,
+"e": 1851.9,
+"t": "Hooky."
+},
+{
+"s": 1853.4,
+"e": 1854.3,
+"t": "Pop this big pot."
+},
+{
+"s": 1859.7,
+"e": 1860.5,
+"t": "How's the music sound?"
+},
+{
+"s": 1860.5,
+"e": 1861.2,
+"t": "How's the game sound?"
+},
+{
+"s": 1861.2,
+"e": 1862.0,
+"t": "Everything sound good?"
+},
+{
+"s": 1864.2,
+"e": 1865.4,
+"t": "You see it in this pistol everywhere."
+},
+{
+"s": 1869.4,
+"e": 1869.7,
+"t": "All right."
+},
+{
+"s": 1869.7,
+"e": 1870.7,
+"t": "The cars are movement."
+},
+{
+"s": 1870.7,
+"e": 1871.0,
+"t": "Okay."
+},
+{
+"s": 1871.6,
+"e": 1873.1,
+"t": "Well, I'll flatter my gun."
+},
+{
+"s": 1873.1,
+"e": 1874.1,
+"t": "You know when lane here?"
+},
+{
+"s": 1875.0,
+"e": 1876.6,
+"t": "Yeah, like this would be a popular POI."
+},
+{
+"s": 1878.2,
+"e": 1878.5,
+"t": "Oh."
+},
+{
+"s": 1880.1,
+"e": 1881.4,
+"t": "He's better than a couple of an owner"
+},
+{
+"s": 1881.4,
+"e": 1882.2,
+"t": "who goes home in the morning."
+},
+{
+"s": 1882.9,
+"e": 1883.5,
+"t": "Oh, I forgot."
+},
+{
+"s": 1883.5,
+"e": 1884.7,
+"t": "Y'all have school in the morning."
+},
+{
+"s": 1886.2,
+"e": 1887.2,
+"t": "We think of the new fort?"
+},
+{
+"s": 1887.8,
+"e": 1889.3,
+"t": "Oh, no opinion yet."
+},
+{
+"s": 1893.1,
+"e": 1893.8,
+"t": "Listen."
+},
+{
+"s": 1897.1,
+"e": 1898.4,
+"t": "That's a knockoff mammoth."
+},
+{
+"s": 1898.4,
+"e": 1898.5,
+"t": "Yeah."
+},
+{
+"s": 1898.5,
+"e": 1899.0,
+"t": "You know what?"
+},
+{
+"s": 1899.0,
+"e": 1900.3,
+"t": "We're saying loyal to the mammoth."
+},
+{
+"s": 1900.3,
+"e": 1900.9,
+"t": "We're dropping it."
+},
+{
+"s": 1901.9,
+"e": 1903.2,
+"t": "If lots give 60."
+},
+{
+"s": 1904.3,
+"e": 1904.8,
+"t": "What?"
+},
+{
+"s": 1909.7,
+"e": 1910.7,
+"t": "Encade him with the fallow."
+},
+{
+"s": 1911.3,
+"e": 1912.9,
+"t": "Which hat the game does sound good?"
+},
+{
+"s": 1914.0,
+"e": 1914.5,
+"t": "Everything."
+},
+{
+"s": 1916.4,
+"e": 1917.6,
+"t": "I'll call for some."
+},
+{
+"s": 1917.6,
+"e": 1918.5,
+"t": "Oh, no, it was out before."
+},
+{
+"s": 1920.3,
+"e": 1921.2,
+"t": "That's fall damage?"
+},
+{
+"s": 1925.2,
+"e": 1926.0,
+"t": "Maybe I'm tripping."
+},
+{
+"s": 1928.4,
+"e": 1932.4,
+"t": "Dude, this is a real llama."
+},
+{
+"s": 1932.4,
+"e": 1934.3,
+"t": "You bet they see what the fallow on the twice."
+},
+{
+"s": 1934.3,
+"e": 1934.9,
+"t": "Is this real?"
+},
+{
+"s": 1939.0,
+"e": 1939.7,
+"t": "Like chess."
+},
+{
+"s": 1941.8,
+"e": 1942.8,
+"t": "Guys, hit the fall button."
+},
+{
+"s": 1942.8,
+"e": 1944.0,
+"t": "If you are new to the stream,"
+},
+{
+"s": 1944.0,
+"e": 1945.0,
+"t": "join the community."
+},
+{
+"s": 1945.0,
+"e": 1946.6,
+"t": "Send a heart meet."
+},
+{
+"s": 1946.6,
+"e": 1948.0,
+"t": "Stream every day."
+},
+{
+"s": 1948.0,
+"e": 1949.7,
+"t": "This makes me use them to get her health."
+},
+{
+"s": 1958.4,
+"e": 1970.9,
+"t": "Fancy my drink."
+},
+{
+"s": 1970.9,
+"e": 1972.5,
+"t": "Why is this really good from it?"
+},
+{
+"s": 1972.5,
+"e": 1987.4,
+"t": "You fancy, huh?"
+},
+{
+"s": 1988.9,
+"e": 1989.6,
+"t": "Like, there you are."
+},
+{
+"s": 1993.4,
+"e": 1994.5,
+"t": "They're real chocolates, by the way."
+},
+{
+"s": 1996.1,
+"e": 1996.8,
+"t": "It's fighting over here."
+},
+{
+"s": 1996.8,
+"e": 1997.7,
+"t": "Let's go get in, actually."
+},
+{
+"s": 1999.4,
+"e": 2000.0,
+"t": "You see me?"
+},
+{
+"s": 2032.5,
+"e": 2033.4,
+"t": "Well, this guy's Luke, though."
+},
+{
+"s": 2034.4,
+"e": 2035.6,
+"t": "He broke with the heart of me."
+},
+{
+"s": 2035.6,
+"e": 2036.2,
+"t": "What's going on, bro?"
+},
+{
+"s": 2042.1,
+"e": 2043.0,
+"t": "Brain lobby, by the way."
+},
+{
+"s": 2045.6,
+"e": 2046.3,
+"t": "You got a reel?"
+},
+{
+"s": 2046.8,
+"e": 2048.3,
+"t": "Are there bots in rain now, Chuck?"
+},
+{
+"s": 2051.3,
+"e": 2052.2,
+"t": "Not an aerofine token."
+},
+{
+"s": 2059.9,
+"e": 2061.3,
+"t": "They put bots in rain."
+},
+{
+"s": 2061.3,
+"e": 2061.5,
+"t": "Okay."
+},
+{
+"s": 2063.2,
+"e": 2063.7,
+"t": "That works."
+},
+{
+"s": 2084.5,
+"e": 2085.4,
+"t": "Cyclops visor."
+},
+{
+"s": 2085.4,
+"e": 2086.4,
+"t": "This is what y'all are talking about."
+},
+{
+"s": 2087.8,
+"e": 2088.2,
+"t": "Ooh."
+},
+{
+"s": 2091.0,
+"e": 2091.5,
+"t": "Wait, hold on."
+},
+{
+"s": 2091.5,
+"e": 2091.9,
+"t": "Let's try it out."
+},
+{
+"s": 2091.9,
+"e": 2093.0,
+"t": "Let's try it out."
+},
+{
+"s": 2093.0,
+"e": 2093.6,
+"t": "What the fuck?"
+},
+{
+"s": 2097.4,
+"e": 2098.1,
+"t": "It seemed all right."
+},
+{
+"s": 2099.6,
+"e": 2100.2,
+"t": "I'm not mad."
+},
+{
+"s": 2103.6,
+"e": 2105.0,
+"t": "He frees with the fallow."
+},
+{
+"s": 2106.7,
+"e": 2127.1,
+"t": "You get three now."
+},
+{
+"s": 2127.1,
+"e": 2128.2,
+"t": "Three chug splashes now."
+},
+{
+"s": 2130.6,
+"e": 2139.3,
+"t": "And the way you want them to go up here."
+},
+{
+"s": 2139.3,
+"e": 2159.2,
+"t": "How?"
+},
+{
+"s": 2159.8,
+"e": 2168.6,
+"t": "How do you get below?"
+},
+{
+"s": 2183.2,
+"e": 2183.9,
+"t": "Oh, that."
+},
+{
+"s": 2183.9,
+"e": 2185.2,
+"t": "This is the guy."
+},
+{
+"s": 2187.0,
+"e": 2188.1,
+"t": "Should be drinking what?"
+},
+{
+"s": 2190.6,
+"e": 2191.9,
+"t": "Crown holder AR."
+},
+{
+"s": 2193.2,
+"e": 2195.8,
+"t": "Oh, me like you."
+},
+{
+"s": 2198.1,
+"e": 2199.5,
+"t": "What the freak is, Dr."
+},
+{
+"s": 2199.5,
+"e": 2199.7,
+"t": "Ock."
+},
+{
+"s": 2206.6,
+"e": 2207.3,
+"t": "I like the other one."
+},
+{
+"s": 2209.8,
+"e": 2210.5,
+"t": "I like the other one."
+},
+{
+"s": 2212.3,
+"e": 2213.8,
+"t": "That's only not that good."
+},
+{
+"s": 2213.8,
+"e": 2214.6,
+"t": "I like it that much."
+},
+{
+"s": 2221.6,
+"e": 2222.7,
+"t": "The legs on the walls."
+},
+{
+"s": 2222.7,
+"e": 2223.7,
+"t": "Yeah, I can tell."
+},
+{
+"s": 2244.3,
+"e": 2245.5,
+"t": "Did I use the wire?"
+},
+{
+"s": 2245.5,
+"e": 2246.9,
+"t": "Nah, I figured out how to use it."
+},
+{
+"s": 2246.9,
+"e": 2248.3,
+"t": "But I can see how it was like movement."
+},
+{
+"s": 2250.2,
+"e": 2251.8,
+"t": "Oh, you have kills on the map now."
+},
+{
+"s": 2251.8,
+"e": 2253.0,
+"t": "I see a, a death sign."
+},
+{
+"s": 2253.0,
+"e": 2254.0,
+"t": "Does that mean someone died up here?"
+},
+{
+"s": 2257.8,
+"e": 2258.2,
+"t": "Oh."
+},
+{
+"s": 2259.7,
+"e": 2260.5,
+"t": "But shoot this guy?"
+},
+{
+"s": 2262.9,
+"e": 2264.6,
+"t": "Wall warning pewees eyes."
+},
+{
+"s": 2265.8,
+"e": 2267.0,
+"t": "Hero warning."
+},
+{
+"s": 2278.8,
+"e": 2279.7,
+"t": "Oh my god, that's a clinger."
+},
+{
+"s": 2284.0,
+"e": 2284.6,
+"t": "You swear."
+},
+{
+"s": 2285.2,
+"e": 2297.2,
+"t": "Got from my son."
+},
+{
+"s": 2300.2,
+"e": 2301.3,
+"t": "Oh my god."
+},
+{
+"s": 2303.0,
+"e": 2304.2,
+"t": "Well, fucking targeting."
+},
+{
+"s": 2337.1,
+"e": 2337.7,
+"t": "Oh, box."
+},
+{
+"s": 2340.3,
+"e": 2340.5,
+"t": "What?"
+},
+{
+"s": 2341.2,
+"e": 2342.1,
+"t": "Of course, the other one."
+},
+{
+"s": 2345.2,
+"e": 2345.7,
+"t": "I missed."
+},
+{
+"s": 2347.5,
+"e": 2348.3,
+"t": "Didn't miss that time."
+},
+{
+"s": 2349.1,
+"e": 2349.7,
+"t": "I know it."
+},
+{
+"s": 2355.2,
+"e": 2356.1,
+"t": "This guy's heals."
+},
+{
+"s": 2357.7,
+"e": 2358.1,
+"t": "I'm done."
+},
+{
+"s": 2359.2,
+"e": 2360.4,
+"t": "Oh, I couldn't find it."
+},
+{
+"s": 2371.3,
+"e": 2372.2,
+"t": "Wait for me."
+},
+{
+"s": 2378.8,
+"e": 2379.5,
+"t": "No way."
+},
+{
+"s": 2383.6,
+"e": 2384.2,
+"t": "I'm yellow."
+},
+{
+"s": 2384.2,
+"e": 2384.7,
+"t": "Exing."
+},
+{
+"s": 2404.1,
+"e": 2404.6,
+"t": "It's his."
+},
+{
+"s": 2404.6,
+"e": 2404.9,
+"t": "I'm dead."
+},
+{
+"s": 2405.5,
+"e": 2406.4,
+"t": "Good shot by him."
+},
+{
+"s": 2407.3,
+"e": 2409.1,
+"t": "Oh, I had no heals."
+},
+{
+"s": 2409.1,
+"e": 2410.0,
+"t": "13 HP."
+},
+{
+"s": 2412.0,
+"e": 2414.8,
+"t": "Oh boy, hella toxic."
+},
+{
+"s": 2414.8,
+"e": 2415.4,
+"t": "You need one more one."
+},
+{
+"s": 2415.4,
+"e": 2416.0,
+"t": "Who is that?"
+},
+{
+"s": 2418.9,
+"e": 2420.8,
+"t": "Well, I'm just yellow Xing, bro."
+},
+{
+"s": 2420.8,
+"e": 2422.4,
+"t": "Let me see if I yellow Xing creative."
+},
+{
+"s": 2422.4,
+"e": 2424.8,
+"t": "Can you see if it's a game issue or if it's a Wi-Fi?"
+},
+{
+"s": 2425.8,
+"e": 2426.2,
+"t": "Hold on."
+},
+{
+"s": 2426.2,
+"e": 2426.6,
+"t": "Let me run this."
+},
+{
+"s": 2442.2,
+"e": 2443.0,
+"t": "I mean, nothing I can do."
+},
+{
+"s": 2443.0,
+"e": 2444.1,
+"t": "He started the fight."
+},
+{
+"s": 2444.1,
+"e": 2445.5,
+"t": "I started the fight at 13 HP."
+},
+{
+"s": 2466.9,
+"e": 2468.8,
+"t": "Yeah, only, it's only in real game."
+},
+{
+"s": 2473.6,
+"e": 2475.0,
+"t": "Why am I yellow Xing real game?"
+},
+{
+"s": 2475.0,
+"e": 2476.1,
+"t": "But I don't yellow X creative."
+},
+{
+"s": 2476.7,
+"e": 2480.4,
+"t": "This guy's going to play a dollar shit."
+},
+{
+"s": 2481.8,
+"e": 2483.8,
+"t": "I'm about to hop back into about our real game."
+},
+{
+"s": 2483.8,
+"e": 2486.4,
+"t": "Jack, that entire game I was yellow Xing"
+},
+{
+"s": 2486.4,
+"e": 2487.9,
+"t": "and had extreme packet loss."
+},
+{
+"s": 2489.1,
+"e": 2491.2,
+"t": "But I'm in this game right now."
+},
+{
+"s": 2491.2,
+"e": 2491.6,
+"t": "I'm not."
+},
+{
+"s": 2501.0,
+"e": 2501.5,
+"t": "Let's go."
+},
+{
+"s": 2510.4,
+"e": 2511.5,
+"t": "What's yellow Xing?"
+},
+{
+"s": 2511.5,
+"e": 2512.8,
+"t": "Is where you have packet loss?"
+},
+{
+"s": 2513.6,
+"e": 2516.0,
+"t": "And like you're lagging, but your ping's good."
+},
+{
+"s": 2516.0,
+"e": 2517.7,
+"t": "So you can lag even with low ping."
+},
+{
+"s": 2518.4,
+"e": 2520.5,
+"t": "Packet loss is worse than higher ping."
+},
+{
+"s": 2520.5,
+"e": 2522.8,
+"t": "Because packet loss, it will not build."
+},
+{
+"s": 2522.8,
+"e": 2524.0,
+"t": "It will not place."
+},
+{
+"s": 2524.7,
+"e": 2527.5,
+"t": "Like if you press your mouse during a packet loss incident,"
+},
+{
+"s": 2527.5,
+"e": 2528.4,
+"t": "it won't place."
+},
+{
+"s": 2528.4,
+"e": 2530.0,
+"t": "Whereas if you're a high ping, it will place."
+},
+{
+"s": 2530.0,
+"e": 2530.9,
+"t": "You just have to give it a second."
+},
+{
+"s": 2539.0,
+"e": 2539.9,
+"t": "You guys can't see it."
+},
+{
+"s": 2539.9,
+"e": 2540.7,
+"t": "It's not how they're propped out."
+},
+{
+"s": 2541.4,
+"e": 2543.4,
+"t": "But if you went on the Twitch,"
+},
+{
+"s": 2549.7,
+"e": 2550.7,
+"t": "I didn't know this was the time."
+},
+{
+"s": 2553.1,
+"e": 2554.4,
+"t": "But prove you're actually playing right now."
+},
+{
+"s": 2564.6,
+"e": 2566.0,
+"t": "How else do you want me to improve it?"
+},
+{
+"s": 2601.4,
+"e": 2603.5,
+"t": "Oh, I know you're playing."
+},
+{
+"s": 2603.5,
+"e": 2604.3,
+"t": "I just joined for a second."
+},
+{
+"s": 2604.3,
+"e": 2604.9,
+"t": "It looked like it."
+},
+{
+"s": 2607.8,
+"e": 2609.1,
+"t": "I don't want to have that in my morning ago."
+},
+{
+"s": 2620.8,
+"e": 2621.9,
+"t": "But you can't do me."
+},
+{
+"s": 2622.8,
+"e": 2625.3,
+"t": "When I stay with me, I still can't go back."
+},
+{
+"s": 2629.3,
+"e": 2631.5,
+"t": "All right, let's see what happens"
+},
+{
+"s": 2631.5,
+"e": 2632.7,
+"t": "if I go back into a battle royale game."
+},
+{
+"s": 2634.3,
+"e": 2636.1,
+"t": "Oh, you got me feeling stupid."
+},
+{
+"s": 2637.7,
+"e": 2639.0,
+"t": "I'm actually going to play one of my favorite songs."
+},
+{
+"s": 2645.8,
+"e": 2647.0,
+"t": "We're going to end up getting GTA six."
+},
+{
+"s": 2647.0,
+"e": 2647.7,
+"t": "The last shot here."
+},
+{
+"s": 2647.7,
+"e": 2648.6,
+"t": "I'm probably going to finish it."
+},
+{
+"s": 2648.6,
+"e": 2649.9,
+"t": "It's so coming week."
+},
+{
+"s": 2649.9,
+"e": 2650.5,
+"t": "Dream GTA."
+},
+{
+"s": 2650.5,
+"e": 2651.1,
+"t": "What's good, Captain?"
+},
+{
+"s": 2654.2,
+"e": 2655.5,
+"t": "Buy my copy and paste."
+},
+{
+"s": 2655.5,
+"e": 2657.1,
+"t": "It's 6,000 to anyone who DM me."
+},
+{
+"s": 2657.1,
+"e": 2657.8,
+"t": "God did us."
+},
+{
+"s": 2657.8,
+"e": 2661.8,
+"t": "And then put that as a filter and make sure no one can say it again."
+},
+{
+"s": 2661.8,
+"e": 2662.6,
+"t": "I'll block the guys account."
+},
+{
+"s": 2662.6,
+"e": 2704.6,
+"t": "I don't even know what it goes."
+},
+{
+"s": 2706.8,
+"e": 2707.4,
+"t": "I love my toes."
+},
+{
+"s": 2707.4,
+"e": 2708.1,
+"t": "You got to have a heart me."
+},
+{
+"s": 2709.3,
+"e": 2710.1,
+"t": "Go on a different account."
+},
+{
+"s": 2710.1,
+"e": 2710.8,
+"t": "It's an army."
+},
+{
+"s": 2710.8,
+"e": 2712.2,
+"t": "It's just going to be a new rule of mine."
+},
+{
+"s": 2712.2,
+"e": 2713.2,
+"t": "It's only one cent."
+},
+{
+"s": 2713.2,
+"e": 2714.7,
+"t": "You know, I'm not begging for a thing."
+},
+{
+"s": 2714.7,
+"e": 2716.4,
+"t": "I don't even get that full one cent, by the way."
+},
+{
+"s": 2717.2,
+"e": 2719.0,
+"t": "Every two heart means I get one cent."
+},
+{
+"s": 2724.6,
+"e": 2727.3,
+"t": "There we go."
+},
+{
+"s": 2727.3,
+"e": 2731.6,
+"t": "Thank you, user of all fakes with the heart me user of all fakes."
+},
+{
+"s": 2732.2,
+"e": 2734.2,
+"t": "You used to wash me all the time back in the day."
+},
+{
+"s": 2734.2,
+"e": 2734.8,
+"t": "Where you been?"
+},
+{
+"s": 2740.2,
+"e": 2741.4,
+"t": "How much you can have for a heart me then?"
+},
+{
+"s": 2741.4,
+"e": 2742.0,
+"t": "Half a cent."
+},
+{
+"s": 2743.0,
+"e": 2744.5,
+"t": "Every two heart means I get one cent."
+},
+{
+"s": 2744.5,
+"e": 2745.1,
+"t": "They talk taste 50%."
+},
+{
+"s": 2745.9,
+"e": 2747.8,
+"t": "Well, they take 47 to be exact."
+},
+{
+"s": 2750.3,
+"e": 2751.3,
+"t": "Hey, 1v1."
+},
+{
+"s": 2751.3,
+"e": 2752.5,
+"t": "Are you the guy that killed me?"
+},
+{
+"s": 2752.5,
+"e": 2754.8,
+"t": "Everyone was like this fem boy guy killed you."
+},
+{
+"s": 2754.8,
+"e": 2774.0,
+"t": "I didn't know that you're afraid of going to walk away."
+},
+{
+"s": 2775.8,
+"e": 2780.9,
+"t": "You're the one that cried during wazers?"
+},
+{
+"s": 2782.0,
+"e": 2783.9,
+"t": "I've never cried, but okay."
+},
+{
+"s": 2783.9,
+"e": 2785.0,
+"t": "Yeah, I won't point you, bro."
+},
+{
+"s": 2786.2,
+"e": 2786.9,
+"t": "But you're epic."
+},
+{
+"s": 2789.6,
+"e": 2791.2,
+"t": "They be me for trying."
+},
+{
+"s": 2792.2,
+"e": 2801.7,
+"t": "I be lying, so who in the world are getting out of my history?"
+},
+{
+"s": 2803.8,
+"e": 2806.0,
+"t": "He's using rage bait, or he can't rage me."
+},
+{
+"s": 2806.0,
+"e": 2810.5,
+"t": "I'm kidding."
+},
+{
+"s": 2810.5,
+"e": 2812.0,
+"t": "Look, I'm kidding."
+},
+{
+"s": 2814.9,
+"e": 2815.9,
+"t": "Are you going to play me?"
+},
+{
+"s": 2828.2,
+"e": 2829.9,
+"t": "Yeah, I ain't know homie watches me."
+},
+{
+"s": 2832.2,
+"e": 2833.0,
+"t": "Is he a somebody?"
+},
+{
+"s": 2833.0,
+"e": 2833.9,
+"t": "Like, is he a followers?"
+},
+{
+"s": 2833.9,
+"e": 2835.0,
+"t": "Is he a streamer?"
+},
+{
+"s": 2835.0,
+"e": 2836.4,
+"t": "Or is he just like a full random?"
+},
+{
+"s": 2843.2,
+"e": 2845.2,
+"t": "Is the account that he's texting on?"
+},
+{
+"s": 2845.2,
+"e": 2846.1,
+"t": "No, he's a random."
+},
+{
+"s": 2848.9,
+"e": 2850.9,
+"t": "The army seemed like he was like a known streamer."
+},
+{
+"s": 2854.2,
+"e": 2855.2,
+"t": "He's not a fan of you."
+},
+{
+"s": 2880.7,
+"e": 2882.1,
+"t": "Now, if he's 100k on Twitch,"
+},
+{
+"s": 2883.0,
+"e": 2884.1,
+"t": "I never claimed to be known."
+},
+{
+"s": 2889.5,
+"e": 2890.4,
+"t": "You sure won't be one of them?"
+},
+{
+"s": 2892.2,
+"e": 2895.2,
+"t": "Look, I'm not the one that was like..."
+},
+{
+"s": 2896.4,
+"e": 2897.2,
+"t": "What's his account?"
+},
+{
+"s": 2897.2,
+"e": 2898.5,
+"t": "Why can't I find it in my block?"
+},
+{
+"s": 3051.3,
+"e": 3052.9,
+"t": "By my, you sent me the wrong account."
+},
+{
+"s": 3052.9,
+"e": 3054.5,
+"t": "That only has 3000 followers."
+},
+{
+"s": 3058.2,
+"e": 3058.7,
+"t": "Hello."
+},
+{
+"s": 3059.4,
+"e": 3060.6,
+"t": "Oh god, hello?"
+},
+{
+"s": 3061.8,
+"e": 3062.4,
+"t": "Yeah, hello."
+},
+{
+"s": 3063.3,
+"e": 3066.2,
+"t": "Everybody was telling me how he was calling me a random and shit."
+},
+{
+"s": 3067.0,
+"e": 3071.5,
+"t": "Well, my exact words are, is he a random?"
+},
+{
+"s": 3071.5,
+"e": 3073.4,
+"t": "No, I'm like, everybody knows."
+},
+{
+"s": 3073.4,
+"e": 3076.6,
+"t": "Like, now I'm live and I have 130 people in here."
+},
+{
+"s": 3076.6,
+"e": 3078.0,
+"t": "So, I don't want to say I'm a random."
+},
+{
+"s": 3079.4,
+"e": 3079.9,
+"t": "Right."
+},
+{
+"s": 3080.6,
+"e": 3083.1,
+"t": "He was killed by a film by a TikTok user,"
+},
+{
+"s": 3083.1,
+"e": 3085.0,
+"t": "Fortnite user, like, just looking at it."
+},
+{
+"s": 3086.3,
+"e": 3087.9,
+"t": "The account I just got sent has 3k."
+},
+{
+"s": 3088.6,
+"e": 3089.9,
+"t": "I'm sorry, where's your real account?"
+},
+{
+"s": 3089.9,
+"e": 3091.1,
+"t": "I understand."
+},
+{
+"s": 3091.1,
+"e": 3092.6,
+"t": "This is my real account."
+},
+{
+"s": 3092.6,
+"e": 3095.2,
+"t": "But when I stream, I'm up."
+},
+{
+"s": 3095.9,
+"e": 3097.0,
+"t": "I just made this account."
+},
+{
+"s": 3097.7,
+"e": 3098.7,
+"t": "Why don't you see your old account?"
+},
+{
+"s": 3101.6,
+"e": 3102.9,
+"t": "There is no old account."
+},
+{
+"s": 3102.9,
+"e": 3104.6,
+"t": "This is my main account."
+},
+{
+"s": 3104.6,
+"e": 3107.5,
+"t": "I mean, I have a other account that's not related to Fortnite"
+},
+{
+"s": 3107.5,
+"e": 3108.9,
+"t": "that I am famous on."
+},
+{
+"s": 3109.7,
+"e": 3111.7,
+"t": "But this is just my Fortnite account."
+},
+{
+"s": 3113.5,
+"e": 3114.3,
+"t": "What's your other account?"
+},
+{
+"s": 3116.0,
+"e": 3119.1,
+"t": "My other account, like, comedian is more a TV."
+},
+{
+"s": 3119.1,
+"e": 3119.8,
+"t": "You're a comedian?"
+},
+{
+"s": 3122.6,
+"e": 3123.4,
+"t": "That's okay, fire."
+},
+{
+"s": 3128.0,
+"e": 3129.4,
+"t": "So, like, are you down on what we want to wear,"
+},
+{
+"s": 3129.4,
+"e": 3131.8,
+"t": "like, with the energy piece player?"
+},
+{
+"s": 3132.6,
+"e": 3133.2,
+"t": "You are?"
+},
+{
+"s": 3134.4,
+"e": 3135.2,
+"t": "Yeah."
+},
+{
+"s": 3135.2,
+"e": 3137.8,
+"t": "I mean, I don't really, I didn't really been playing the game."
+},
+{
+"s": 3137.8,
+"e": 3140.0,
+"t": "That was the first Battle Royale game I played just now."
+},
+{
+"s": 3141.4,
+"e": 3142.6,
+"t": "Wait, what time zone are you?"
+},
+{
+"s": 3145.7,
+"e": 3146.5,
+"t": "I'm in A.E."
+},
+{
+"s": 3146.9,
+"e": 3147.9,
+"t": "Oh, okay."
+},
+{
+"s": 3147.9,
+"e": 3148.7,
+"t": "Well, no offense."
+},
+{
+"s": 3148.7,
+"e": 3149.5,
+"t": "I'm going to shit on you."
+},
+{
+"s": 3151.5,
+"e": 3152.5,
+"t": "I agree, I'll see."
+},
+{
+"s": 3154.2,
+"e": 3154.7,
+"t": "I love that."
+},
+{
+"s": 3154.7,
+"e": 3157.9,
+"t": "I love a man that can actually spend on business."
+},
+{
+"s": 3158.2,
+"e": 3159.4,
+"t": "No, I'm just telling you the truth."
+},
+{
+"s": 3159.4,
+"e": 3160.4,
+"t": "Like, I can hear it in your voice."
+},
+{
+"s": 3160.4,
+"e": 3161.7,
+"t": "Like, I'm going to fucking dominate you."
+},
+{
+"s": 3162.6,
+"e": 3165.4,
+"t": "So, yeah, I love that energy."
+},
+{
+"s": 3165.4,
+"e": 3167.7,
+"t": "I'm going to definitely, but good luck."
+},
+{
+"s": 3167.7,
+"e": 3168.7,
+"t": "You're going to need it."
+},
+{
+"s": 3168.7,
+"e": 3228.4,
+"t": "Not a worse angle."
+},
+{
+"s": 3250.9,
+"e": 3251.2,
+"t": "Fuck."
+},
+{
+"s": 3274.1,
+"e": 3274.5,
+"t": "What?"
+},
+{
+"s": 3275.0,
+"e": 3334.7,
+"t": "I'm going to loss since I played these."
+},
+{
+"s": 3335.2,
+"e": 3336.6,
+"t": "I've been doing so many zone wars."
+},
+{
+"s": 3336.6,
+"e": 3338.8,
+"t": "Like, I know I've played a little bit earlier,"
+},
+{
+"s": 3338.8,
+"e": 3352.1,
+"t": "but Rob, I seen you in chat."
+},
+{
+"s": 3352.9,
+"e": 3356.0,
+"t": "By the way, Rob, after playing someone like you,"
+},
+{
+"s": 3357.1,
+"e": 3358.2,
+"t": "and you go to someone like this,"
+},
+{
+"s": 3361.2,
+"e": 3368.4,
+"t": "like, aim and take this serious."
+},
+{
+"s": 3373.0,
+"e": 3373.9,
+"t": "Let's go, Wavington."
+},
+{
+"s": 3381.3,
+"e": 3382.0,
+"t": "Holy bell out."
+},
+{
+"s": 3388.1,
+"e": 3390.3,
+"t": "I can pre-fire that and keep the wall."
+},
+{
+"s": 3393.7,
+"e": 3394.2,
+"t": "How you doing?"
+},
+{
+"s": 3394.2,
+"e": 3394.7,
+"t": "I'm doing good."
+},
+{
+"s": 3395.3,
+"e": 3397.4,
+"t": "This fem boy literally came in my shot."
+},
+{
+"s": 3397.4,
+"e": 3404.1,
+"t": "I don't know where, but thank you for shooting."
+},
+{
+"s": 3405.6,
+"e": 3406.0,
+"t": "Jeej!"
+},
+{
+"s": 3406.4,
+"e": 3410.4,
+"t": "Like, I'll say, like,"
+},
+{
+"s": 3410.4,
+"e": 3412.3,
+"t": "it don't, like, love me."
+},
+{
+"s": 3413.1,
+"e": 3413.4,
+"t": "It wasn't me."
+},
+{
+"s": 3413.4,
+"e": 3414.9,
+"t": "It was exactly everything I said it was going to be."
+},
+{
+"s": 3414.9,
+"e": 3417.8,
+"t": "Like, like, I love that."
+},
+{
+"s": 3417.8,
+"e": 3418.8,
+"t": "Like, I look like, I want to go again."
+},
+{
+"s": 3418.8,
+"e": 3419.7,
+"t": "Like, that made me like..."
+},
+{
+"s": 3420.6,
+"e": 3422.6,
+"t": "Wait, can you not see my ping on the screen?"
+},
+{
+"s": 3423.3,
+"e": 3424.4,
+"t": "Apparently, my chat's saying,"
+},
+{
+"s": 3424.4,
+"e": 3425.4,
+"t": "you're just saying I'm zero ping."
+},
+{
+"s": 3425.4,
+"e": 3426.5,
+"t": "My ping's on my screen."
+},
+{
+"s": 3430.3,
+"e": 3432.3,
+"t": "Personally, I don't really care."
+},
+{
+"s": 3433.3,
+"e": 3434.2,
+"t": "Like, you love my..."
+},
+{
+"s": 3434.2,
+"e": 3435.7,
+"t": "No, no, no, I thought my chat was rage beating."
+},
+{
+"s": 3435.7,
+"e": 3436.9,
+"t": "I thought my chat was rage beating."
+},
+{
+"s": 3436.9,
+"e": 3438.3,
+"t": "I didn't know if it was true or not."
+},
+{
+"s": 3438.3,
+"e": 3439.3,
+"t": "They'd be lying to me."
+},
+{
+"s": 3440.4,
+"e": 3441.7,
+"t": "Like, when you first killed me,"
+},
+{
+"s": 3441.7,
+"e": 3442.6,
+"t": "they were trolling me."
+},
+{
+"s": 3442.6,
+"e": 3443.8,
+"t": "They're like, yo, you just died to fem boy."
+},
+{
+"s": 3443.8,
+"e": 3444.8,
+"t": "And I was like, oh, is he a streamer?"
+},
+{
+"s": 3444.8,
+"e": 3445.8,
+"t": "And they were like, no, he's not a streamer."
+},
+{
+"s": 3445.8,
+"e": 3446.8,
+"t": "We're just trolling you."
+},
+{
+"s": 3446.8,
+"e": 3448.4,
+"t": "And then you actually turned out to be a streamer."
+},
+{
+"s": 3448.4,
+"e": 3449.4,
+"t": "Oh, shit, like this guy's real."
+},
+{
+"s": 3449.4,
+"e": 3450.2,
+"t": "That's why I was like,"
+},
+{
+"s": 3450.2,
+"e": 3451.2,
+"t": "is this guy like, for real?"
+},
+{
+"s": 3451.2,
+"e": 3451.9,
+"t": "Like, I didn't..."
+},
+{
+"s": 3451.9,
+"e": 3452.4,
+"t": "No, but you..."
+},
+{
+"s": 3453.9,
+"e": 3455.0,
+"t": "But you said I was a random."
+},
+{
+"s": 3456.5,
+"e": 3457.9,
+"t": "I asked, is this guy a random?"
+},
+{
+"s": 3459.0,
+"e": 3460.8,
+"t": "But I'm not saying I'm not a random either."
+},
+{
+"s": 3460.8,
+"e": 3462.4,
+"t": "I'm not known in the Fortnite community."
+},
+{
+"s": 3462.4,
+"e": 3463.0,
+"t": "But I'm gonna be real."
+},
+{
+"s": 3463.0,
+"e": 3464.4,
+"t": "You're not known in the Fortnite community either."
+},
+{
+"s": 3464.4,
+"e": 3465.6,
+"t": "We're both not known."
+},
+{
+"s": 3465.6,
+"e": 3466.7,
+"t": "You said I'm not..."
+},
+{
+"s": 3466.7,
+"e": 3468.2,
+"t": "I'm not known in the Fortnite community?"
+},
+{
+"s": 3468.2,
+"e": 3468.5,
+"t": "Me?"
+},
+{
+"s": 3469.1,
+"e": 3469.9,
+"t": "A boy?"
+},
+{
+"s": 3469.9,
+"e": 3470.5,
+"t": "Me?"
+},
+{
+"s": 3470.5,
+"e": 3471.6,
+"t": "Well, I mean..."
+},
+{
+"s": 3471.6,
+"e": 3472.2,
+"t": "Me?"
+},
+{
+"s": 3472.2,
+"e": 3473.3,
+"t": "I mean, bro, maybe you are."
+},
+{
+"s": 3473.3,
+"e": 3473.9,
+"t": "I don't know."
+},
+{
+"s": 3473.9,
+"e": 3474.5,
+"t": "It made me..."
+},
+{
+"s": 3474.5,
+"e": 3475.4,
+"t": "I'm at a touch, though."
+},
+{
+"s": 3475.4,
+"e": 3476.2,
+"t": "I am at a touch."
+},
+{
+"s": 3476.2,
+"e": 3477.8,
+"t": "Like, I don't be playing the game, bro."
+},
+{
+"s": 3477.8,
+"e": 3478.7,
+"t": "Like, if you check my account,"
+},
+{
+"s": 3479.7,
+"e": 3480.9,
+"t": "I'm mainly in the gym."
+},
+{
+"s": 3480.9,
+"e": 3482.5,
+"t": "Like, my chat was like that."
+},
+{
+"s": 3482.5,
+"e": 3483.0,
+"t": "You're the person."
+},
+{
+"s": 3483.0,
+"e": 3483.6,
+"t": "I'm not known."
+},
+{
+"s": 3483.6,
+"e": 3484.2,
+"t": "I admit it."
+},
+{
+"s": 3484.2,
+"e": 3485.1,
+"t": "I'll admit it."
+},
+{
+"s": 3485.1,
+"e": 3485.9,
+"t": "I'm just saying, like,"
+},
+{
+"s": 3487.3,
+"e": 3488.8,
+"t": "I play with it, like, I don't know."
+},
+{
+"s": 3488.8,
+"e": 3491.3,
+"t": "I know someone who literally knows everyone."
+},
+{
+"s": 3491.3,
+"e": 3491.8,
+"t": "Like, literally..."
+},
+{
+"s": 3491.8,
+"e": 3493.2,
+"t": "Like, I just played with XF Franca"
+},
+{
+"s": 3493.2,
+"e": 3493.9,
+"t": "because of this person."
+},
+{
+"s": 3495.8,
+"e": 3497.1,
+"t": "Like, this person literally,"
+},
+{
+"s": 3497.1,
+"e": 3498.3,
+"t": "like, has clicks his number."
+},
+{
+"s": 3498.3,
+"e": 3500.6,
+"t": "Like, he literally coaches clicks."
+},
+{
+"s": 3500.6,
+"e": 3502.1,
+"t": "Like, this guy knows everyone."
+},
+{
+"s": 3502.1,
+"e": 3503.2,
+"t": "So, I'll just call him real quick."
+},
+{
+"s": 3505.8,
+"e": 3509.7,
+"t": "But, real quick, I need you."
+},
+{
+"s": 3513.0,
+"e": 3514.0,
+"t": "Wait, chill, I'm on stream."
+},
+{
+"s": 3514.0,
+"e": 3515.0,
+"t": "I'm on stream, chill."
+},
+{
+"s": 3515.0,
+"e": 3517.8,
+"t": "This guy named Fenboy says he's known in the Fortnite column."
+},
+{
+"s": 3517.8,
+"e": 3519.5,
+"t": "You know, literally everybody in the Fortnite column."
+},
+{
+"s": 3519.5,
+"e": 3520.5,
+"t": "Is that true?"
+},
+{
+"s": 3520.5,
+"e": 3521.5,
+"t": "Like, do you know this guy?"
+},
+{
+"s": 3521.5,
+"e": 3522.6,
+"t": "You know a guy named Fenboy?"
+},
+{
+"s": 3527.1,
+"e": 3528.8,
+"t": "He says he's really known in the Fortnite column."
+},
+{
+"s": 3530.3,
+"e": 3530.8,
+"t": "All right, I bought..."
+},
+{
+"s": 3530.8,
+"e": 3531.6,
+"t": "No, he's streaming."
+},
+{
+"s": 3531.6,
+"e": 3532.2,
+"t": "I can't put..."
+},
+{
+"s": 3534.8,
+"e": 3535.9,
+"t": "No, bro, chill."
+},
+{
+"s": 3535.9,
+"e": 3536.5,
+"t": "I'm streaming."
+},
+{
+"s": 3536.5,
+"e": 3537.2,
+"t": "Don't give me bad."
+},
+{
+"s": 3538.4,
+"e": 3539.5,
+"t": "Wait, no, what was that?"
+},
+{
+"s": 3539.5,
+"e": 3540.4,
+"t": "No, bro, what was that?"
+},
+{
+"s": 3540.4,
+"e": 3541.3,
+"t": "There you go."
+},
+{
+"s": 3541.3,
+"e": 3542.3,
+"t": "All right, bye, bro."
+},
+{
+"s": 3542.3,
+"e": 3543.2,
+"t": "All right, sorry about that."
+},
+{
+"s": 3543.2,
+"e": 3543.7,
+"t": "All right, well..."
+},
+{
+"s": 3544.5,
+"e": 3546.5,
+"t": "Wait, well, he's more in the pro scene."
+},
+{
+"s": 3546.5,
+"e": 3548.6,
+"t": "But if you want to rematch, I always offer a rematch."
+},
+{
+"s": 3548.6,
+"e": 3549.3,
+"t": "I always offer a rematch."
+},
+{
+"s": 3549.3,
+"e": 3550.5,
+"t": "How many viewers do you have in your life?"
+},
+{
+"s": 3551.4,
+"e": 3552.6,
+"t": "I mean, you're talking about viewers."
+},
+{
+"s": 3552.6,
+"e": 3554.7,
+"t": "Like, I could send you my best viewer count."
+},
+{
+"s": 3554.7,
+"e": 3555.5,
+"t": "I'm still like in the flight."
+},
+{
+"s": 3555.5,
+"e": 3556.6,
+"t": "Okay, let me set it."
+},
+{
+"s": 3556.6,
+"e": 3558.5,
+"t": "If it was me and you,"
+},
+{
+"s": 3558.5,
+"e": 3560.3,
+"t": "and there were like the Fortnite community,"
+},
+{
+"s": 3560.3,
+"e": 3561.9,
+"t": "like, rumors on TikTok,"
+},
+{
+"s": 3562.7,
+"e": 3564.9,
+"t": "you think they would know you more or me more."
+},
+{
+"s": 3564.9,
+"e": 3566.7,
+"t": "Wait, you said you don't know who I am at all."
+},
+{
+"s": 3566.7,
+"e": 3567.5,
+"t": "I don't know who I am at all."
+},
+{
+"s": 3567.5,
+"e": 3568.4,
+"t": "So, that's why I'm saying,"
+},
+{
+"s": 3568.4,
+"e": 3569.9,
+"t": "we can't really have this conversation."
+},
+{
+"s": 3569.9,
+"e": 3570.9,
+"t": "I don't know."
+},
+{
+"s": 3570.9,
+"e": 3573.1,
+"t": "You might be the most known person ever,"
+},
+{
+"s": 3573.1,
+"e": 3574.0,
+"t": "and I'm out of touch."
+},
+{
+"s": 3574.7,
+"e": 3575.8,
+"t": "Now, that might be the case."
+},
+{
+"s": 3576.4,
+"e": 3577.9,
+"t": "Okay, so Chad, what are y'all talking about?"
+},
+{
+"s": 3577.9,
+"e": 3581.2,
+"t": "But I'm just saying, I feel like if you were new,"
+},
+{
+"s": 3581.2,
+"e": 3582.7,
+"t": "his best viewers is 100, 200 max."
+},
+{
+"s": 3582.7,
+"e": 3584.1,
+"t": "Oh, I can say you a screenshot."
+},
+{
+"s": 3584.1,
+"e": 3586.3,
+"t": "My last week, average viewer count is 400."
+},
+{
+"s": 3586.3,
+"e": 3587.8,
+"t": "So like, you said, how about this?"
+},
+{
+"s": 3587.8,
+"e": 3589.2,
+"t": "How about you send me your average viewers,"
+},
+{
+"s": 3589.2,
+"e": 3590.3,
+"t": "and I'll send you my average viewers."
+},
+{
+"s": 3590.3,
+"e": 3591.5,
+"t": "And we'll go in the last week,"
+},
+{
+"s": 3591.5,
+"e": 3592.2,
+"t": "past seven days."
+},
+{
+"s": 3592.2,
+"e": 3593.9,
+"t": "I mean, honey, you can just come to my live right now."
+},
+{
+"s": 3593.9,
+"e": 3595.1,
+"t": "Like, I'm live right now."
+},
+{
+"s": 3595.1,
+"e": 3596.7,
+"t": "I don't stream at 2 a.m."
+},
+{
+"s": 3597.9,
+"e": 3599.1,
+"t": "I never stream at 2 a.m."
+},
+{
+"s": 3599.1,
+"e": 3600.1,
+"t": "I fucked my sleep schedule up."
+},
+{
+"s": 3600.1,
+"e": 3601.5,
+"t": "I'm doing this one time."
+},
+{
+"s": 3601.5,
+"e": 3603.7,
+"t": "But like, no, let's just do average viewer count."
+},
+{
+"s": 3603.7,
+"e": 3605.3,
+"t": "We both go in our TikTok analytics."
+},
+{
+"s": 3605.3,
+"e": 3606.7,
+"t": "I'll put it on my stream too for you."
+},
+{
+"s": 3606.7,
+"e": 3607.3,
+"t": "How about that?"
+},
+{
+"s": 3607.3,
+"e": 3608.8,
+"t": "Well, both on our streams."
+},
+{
+"s": 3608.8,
+"e": 3610.1,
+"t": "What are average viewers?"
+},
+{
+"s": 3610.1,
+"e": 3611.0,
+"t": "Do that."
+},
+{
+"s": 3611.0,
+"e": 3611.8,
+"t": "I'm repping it."
+},
+{
+"s": 3611.8,
+"e": 3612.2,
+"t": "Don't they?"
+},
+{
+"s": 3612.2,
+"e": 3612.6,
+"t": "How do I know?"
+},
+{
+"s": 3613.6,
+"e": 3616.9,
+"t": "Yo, how do you do that?"
+},
+{
+"s": 3616.9,
+"e": 3617.1,
+"t": "Yo."
+},
+{
+"s": 3618.7,
+"e": 3620.7,
+"t": "How do you, how do you see your average?"
+},
+{
+"s": 3620.7,
+"e": 3622.8,
+"t": "Bro, this guy, bro, this guy is saying,"
+},
+{
+"s": 3622.8,
+"e": 3624.3,
+"t": "he know, bro, I'm trying."
+},
+{
+"s": 3624.3,
+"e": 3626.5,
+"t": "This guy, don't get me in the Fortnite column, bro."
+},
+{
+"s": 3628.5,
+"e": 3629.6,
+"t": "You asked me something."
+},
+{
+"s": 3629.6,
+"e": 3630.4,
+"t": "I'm asking you."
+},
+{
+"s": 3631.1,
+"e": 3634.7,
+"t": "No, dude, I don't know."
+},
+{
+"s": 3634.7,
+"e": 3635.7,
+"t": "Nobody in the column."
+},
+{
+"s": 3636.9,
+"e": 3637.8,
+"t": "He might have been known."
+},
+{
+"s": 3637.8,
+"e": 3641.8,
+"t": "He's on the main scene."
+},
+{
+"s": 3644.5,
+"e": 3645.5,
+"t": "Takes our last video."
+},
+{
+"s": 3645.9,
+"e": 3649.3,
+"t": "I just got fucking sold, so."
+},
+{
+"s": 3649.3,
+"e": 3649.8,
+"t": "Okay, live."
+},
+{
+"s": 3649.8,
+"e": 3650.5,
+"t": "With what?"
+},
+{
+"s": 3656.0,
+"e": 3656.7,
+"t": "What did you play with?"
+},
+{
+"s": 3657.7,
+"e": 3659.6,
+"t": "Yo, how do you all feel like you're, um,"
+},
+{
+"s": 3660.9,
+"e": 3676.0,
+"t": "like you're, um, you know, like,"
+},
+{
+"s": 3676.5,
+"e": 3678.0,
+"t": "your average viewers."
+},
+{
+"s": 3679.2,
+"e": 3680.2,
+"t": "Do you multi-streamer now?"
+},
+{
+"s": 3681.6,
+"e": 3683.0,
+"t": "No, I just stream on TikTok."
+},
+{
+"s": 3683.0,
+"e": 3685.6,
+"t": "Like, I just started doing on TikTok, actually."
+},
+{
+"s": 3685.6,
+"e": 3688.1,
+"t": "You got a bot, Lacey, but you just lost what we read?"
+},
+{
+"s": 3690.3,
+"e": 3691.7,
+"t": "Hey, this guy apparently known, bro."
+},
+{
+"s": 3691.7,
+"e": 3693.4,
+"t": "I was reading them if they know FEMBOY."
+},
+{
+"s": 3696.4,
+"e": 3698.3,
+"t": "Now, let's ask people, like, zero."
+},
+{
+"s": 3698.3,
+"e": 3699.8,
+"t": "And say, say, let's."
+},
+{
+"s": 3699.8,
+"e": 3701.5,
+"t": "Wait, wait, you want to ask zero."
+},
+{
+"s": 3701.5,
+"e": 3703.8,
+"t": "Bucky, Bucky's more known than zero."
+},
+{
+"s": 3703.8,
+"e": 3705.3,
+"t": "Here's a million Twitch followers."
+},
+{
+"s": 3705.3,
+"e": 3706.2,
+"t": "Let's ask FEMBOY."
+},
+{
+"s": 3706.2,
+"e": 3706.9,
+"t": "Let's ask FEMBOY."
+},
+{
+"s": 3707.4,
+"e": 3708.8,
+"t": "Let's ask zero who I am."
+},
+{
+"s": 3708.8,
+"e": 3710.4,
+"t": "He says he wants to ask zero."
+},
+{
+"s": 3711.4,
+"e": 3712.4,
+"t": "Let's ask zero."
+},
+{
+"s": 3712.4,
+"e": 3713.4,
+"t": "Let's ask, hold on."
+},
+{
+"s": 3713.4,
+"e": 3715.0,
+"t": "Y'all can record me."
+},
+{
+"s": 3715.0,
+"e": 3715.8,
+"t": "Y'all can watch."
+},
+{
+"s": 3715.8,
+"e": 3717.4,
+"t": "Beth, go in my stream, bro."
+},
+{
+"s": 3718.3,
+"e": 3720.0,
+"t": "I am getting irritated."
+},
+{
+"s": 3720.0,
+"e": 3721.1,
+"t": "And she knows me."
+},
+{
+"s": 3721.1,
+"e": 3721.9,
+"t": "They have our end."
+},
+{
+"s": 3721.9,
+"e": 3722.6,
+"t": "Wait, so what do you know,"
+},
+{
+"s": 3722.6,
+"e": 3723.7,
+"t": "as a content creator?"
+},
+{
+"s": 3723.7,
+"e": 3724.6,
+"t": "Because you're definitely not known"
+},
+{
+"s": 3724.6,
+"e": 3726.2,
+"t": "as like a player, like your ass."
+},
+{
+"s": 3727.2,
+"e": 3727.8,
+"t": "Be."
+},
+{
+"s": 3727.8,
+"e": 3730.1,
+"t": "Go out, nice streamers on TikTok."
+},
+{
+"s": 3730.1,
+"e": 3731.2,
+"t": "Know who I am."
+},
+{
+"s": 3731.7,
+"e": 3732.7,
+"t": "If you like,"
+},
+{
+"s": 3732.7,
+"e": 3734.7,
+"t": "Well, do you know where the stream is on TikTok."
+},
+{
+"s": 3734.7,
+"e": 3735.7,
+"t": "Do you know where it's typical?"
+},
+{
+"s": 3737.9,
+"e": 3738.8,
+"t": "Reciprocal."
+},
+{
+"s": 3738.8,
+"e": 3740.1,
+"t": "Yeah, do you know where it's typical?"
+},
+{
+"s": 3740.1,
+"e": 3740.6,
+"t": "Who is that?"
+},
+{
+"s": 3740.6,
+"e": 3741.3,
+"t": "Do you know what Atlanta?"
+},
+{
+"s": 3741.3,
+"e": 3741.6,
+"t": "You know me?"
+},
+{
+"s": 3742.8,
+"e": 3743.4,
+"t": "Atlanta."
+},
+{
+"s": 3744.5,
+"e": 3746.3,
+"t": "Atlanta just went to the TikTok game and got it."
+},
+{
+"s": 3748.2,
+"e": 3749.6,
+"t": "Like, is that who knows me?"
+},
+{
+"s": 3749.6,
+"e": 3751.0,
+"t": "Like people like them."
+},
+{
+"s": 3751.0,
+"e": 3754.4,
+"t": "Not like Reed and Polarize and not those,"
+},
+{
+"s": 3754.4,
+"e": 3755.4,
+"t": "not Rose."
+},
+{
+"s": 3755.4,
+"e": 3757.0,
+"t": "We don't talk about the,"
+},
+{
+"s": 3757.7,
+"e": 3758.8,
+"t": "the like, you know,"
+},
+{
+"s": 3760.4,
+"e": 3761.3,
+"t": "How old are you?"
+},
+{
+"s": 3762.5,
+"e": 3763.2,
+"t": "I'm 18."
+},
+{
+"s": 3766.4,
+"e": 3767.0,
+"t": "How old are you?"
+},
+{
+"s": 3767.8,
+"e": 3768.4,
+"t": "21."
+},
+{
+"s": 3769.6,
+"e": 3770.1,
+"t": "21."
+},
+{
+"s": 3770.1,
+"e": 3770.5,
+"t": "Oh, okay."
+},
+{
+"s": 3779.3,
+"e": 3779.8,
+"t": "21."
+},
+{
+"s": 3783.9,
+"e": 3785.2,
+"t": "No."
+},
+{
+"s": 3785.2,
+"e": 3786.1,
+"t": "I'm not bro."
+},
+{
+"s": 3786.1,
+"e": 3786.7,
+"t": "Wait, you."
+},
+{
+"s": 3787.8,
+"e": 3789.5,
+"t": "Bro, vet, call Sarah."
+},
+{
+"s": 3791.8,
+"e": 3792.2,
+"t": "Go ahead."
+},
+{
+"s": 3792.2,
+"e": 3793.3,
+"t": "Let's, let's, let's."
+},
+{
+"s": 3793.3,
+"e": 3793.8,
+"t": "Like, no."
+},
+{
+"s": 3793.8,
+"e": 3794.5,
+"t": "It's very nose."
+},
+{
+"s": 3795.3,
+"e": 3795.8,
+"t": "What do you do?"
+},
+{
+"s": 3795.8,
+"e": 3797.0,
+"t": "Hey, I'm not a like,"
+},
+{
+"s": 3797.0,
+"e": 3798.2,
+"t": "Hey, fem boy, fem boy."
+},
+{
+"s": 3798.2,
+"e": 3799.3,
+"t": "I'm not doubting you, bro."
+},
+{
+"s": 3799.3,
+"e": 3800.1,
+"t": "I'm not doubting you."
+},
+{
+"s": 3802.4,
+"e": 3802.8,
+"t": "Tell me."
+},
+{
+"s": 3802.8,
+"e": 3804.0,
+"t": "I'm not going to fact it."
+},
+{
+"s": 3804.0,
+"e": 3805.3,
+"t": "But you said you want to rematch."
+},
+{
+"s": 3805.3,
+"e": 3806.4,
+"t": "I always offer a rematch."
+},
+{
+"s": 3806.5,
+"e": 3808.6,
+"t": "Like, I'm not just going to whip your ass and then dog, like,"
+},
+{
+"s": 3808.6,
+"e": 3809.3,
+"t": "dog."
+},
+{
+"s": 3809.3,
+"e": 3811.6,
+"t": "Like one other ass beating."
+},
+{
+"s": 3811.6,
+"e": 3812.3,
+"t": "Just let me know."
+},
+{
+"s": 3812.3,
+"e": 3813.9,
+"t": "I'll gladly run over to that rematch."
+},
+{
+"s": 3822.7,
+"e": 3824.3,
+"t": "It just shows peak concurrent."
+},
+{
+"s": 3825.3,
+"e": 3827.8,
+"t": "They took away it in the fucking shit, bro."
+},
+{
+"s": 3840.2,
+"e": 3841.1,
+"t": "Hey, I'm not going to lie."
+},
+{
+"s": 3841.1,
+"e": 3842.5,
+"t": "Do fem boys get their period?"
+},
+{
+"s": 3842.5,
+"e": 3843.5,
+"t": "It sounds like you're on one."
+},
+{
+"s": 3850.7,
+"e": 3851.1,
+"t": "Hello?"
+},
+{
+"s": 3856.4,
+"e": 3857.0,
+"t": "All right, man."
+},
+{
+"s": 3857.0,
+"e": 3857.2,
+"t": "Hold on."
+},
+{
+"s": 3857.2,
+"e": 3858.1,
+"t": "I got to deal with this."
+},
+{
+"s": 3859.0,
+"e": 3859.8,
+"t": "I don't even know."
+},
+{
+"s": 3862.8,
+"e": 3863.5,
+"t": "He muted you."
+},
+{
+"s": 3866.2,
+"e": 3867.1,
+"t": "You're still less known."
+},
+{
+"s": 3867.1,
+"e": 3874.1,
+"t": "What's our, uh, so."
+},
+{
+"s": 3875.6,
+"e": 3877.5,
+"t": "What am I less known?"
+},
+{
+"s": 3877.5,
+"e": 3879.5,
+"t": "Like, if I'm less known,"
+},
+{
+"s": 3879.5,
+"e": 3881.1,
+"t": "which I'm not saying I'm not,"
+},
+{
+"s": 3881.1,
+"e": 3884.1,
+"t": "but I'm just going what metric am I less known by?"
+},
+{
+"s": 3887.6,
+"e": 3888.8,
+"t": "What am I less known by?"
+},
+{
+"s": 3892.6,
+"e": 3894.4,
+"t": "But, okay, you're saying yes, you are."
+},
+{
+"s": 3895.0,
+"e": 3895.9,
+"t": "I'm not going to mute you either,"
+},
+{
+"s": 3895.9,
+"e": 3897.1,
+"t": "even though you're dicksuck in this guy."
+},
+{
+"s": 3897.1,
+"e": 3897.6,
+"t": "It's okay."
+},
+{
+"s": 3898.7,
+"e": 3900.1,
+"t": "Let's see it come rematch, bro."
+},
+{
+"s": 3900.1,
+"e": 3900.4,
+"t": "Hold on."
+},
+{
+"s": 3900.4,
+"e": 3901.7,
+"t": "How I turn on Game Shot."
+},
+{
+"s": 3901.7,
+"e": 3902.2,
+"t": "Can y'all?"
+},
+{
+"s": 3902.2,
+"e": 3903.3,
+"t": "Hey, he said he wanted a rematch."
+},
+{
+"s": 3903.3,
+"e": 3904.2,
+"t": "I'm in the rematch."
+},
+{
+"s": 3904.2,
+"e": 3905.0,
+"t": "I ain't dodging."
+},
+{
+"s": 3907.0,
+"e": 3907.8,
+"t": "I ain't dodging."
+},
+{
+"s": 3909.7,
+"e": 3911.3,
+"t": "Like, ask him if he wants to come rematch."
+},
+{
+"s": 3915.8,
+"e": 3916.7,
+"t": "He went back to lobby."
+},
+{
+"s": 3916.7,
+"e": 3917.8,
+"t": "Oh, I got it ready back up."
+},
+{
+"s": 3919.2,
+"e": 3920.1,
+"t": "Already back up."
+},
+{
+"s": 3921.8,
+"e": 3922.1,
+"t": "Hold on."
+},
+{
+"s": 3922.1,
+"e": 3922.6,
+"t": "Let's see if he'll."
+},
+{
+"s": 3924.3,
+"e": 3925.1,
+"t": "Already back up."
+},
+{
+"s": 3931.9,
+"e": 3932.7,
+"t": "But I'm not going to lie."
+},
+{
+"s": 3932.7,
+"e": 3939.2,
+"t": "Never, bro, but now check that."
+},
+{
+"s": 3939.2,
+"e": 3939.7,
+"t": "Check what?"
+},
+{
+"s": 3945.5,
+"e": 3946.3,
+"t": "What are we checking?"
+},
+{
+"s": 3952.0,
+"e": 3952.8,
+"t": "Be nice."
+},
+{
+"s": 3952.8,
+"e": 3953.7,
+"t": "How am I being mean?"
+},
+{
+"s": 3956.0,
+"e": 3957.5,
+"t": "I got in more followers."
+},
+{
+"s": 3958.0,
+"e": 3959.6,
+"t": "In the past 28 days,"
+},
+{
+"s": 3960.3,
+"e": 3961.8,
+"t": "than his entire account."
+},
+{
+"s": 3962.6,
+"e": 3963.8,
+"t": "That's what you can check, bitch."
+},
+{
+"s": 3964.3,
+"e": 3965.6,
+"t": "Like, I'm just keeping it real."
+},
+{
+"s": 3966.3,
+"e": 3966.8,
+"t": "Like, I'm not,"
+},
+{
+"s": 3967.4,
+"e": 3968.7,
+"t": "I go off fucking numbers."
+},
+{
+"s": 3968.7,
+"e": 3969.0,
+"t": "Okay."
+},
+{
+"s": 3969.0,
+"e": 3970.0,
+"t": "I'm an analytics guy."
+},
+{
+"s": 3970.0,
+"e": 3971.1,
+"t": "I'm a logic guy."
+},
+{
+"s": 3971.1,
+"e": 3972.9,
+"t": "I'm so, I want to look at something and see it."
+},
+{
+"s": 3974.0,
+"e": 3975.3,
+"t": "I'm a peace control player."
+},
+{
+"s": 3975.3,
+"e": 3977.6,
+"t": "Man, shut the fuck up and take that ass belt."
+},
+{
+"s": 3977.6,
+"e": 3978.4,
+"t": "Pussy."
+},
+{
+"s": 3978.4,
+"e": 3979.7,
+"t": "And that ass being taste."
+},
+{
+"s": 3980.2,
+"e": 3981.2,
+"t": "Ready back up."
+},
+{
+"s": 3981.2,
+"e": 3982.8,
+"t": "I want to show you that shit wasn't a fluke."
+},
+{
+"s": 3983.7,
+"e": 3985.9,
+"t": "Go tell him, ready the fuck up."
+},
+{
+"s": 3985.9,
+"e": 3987.9,
+"t": "I need him to know this wasn't a fluke."
+},
+{
+"s": 3987.9,
+"e": 3990.3,
+"t": "I need him to know this shit wasn't a look."
+},
+{
+"s": 3990.3,
+"e": 3993.1,
+"t": "I need him to know he's about to get that belt."
+},
+{
+"s": 3993.1,
+"e": 3994.6,
+"t": "I'm a peace control player."
+},
+{
+"s": 3994.6,
+"e": 3996.7,
+"t": "So let me put you down in your game mode."
+},
+{
+"s": 3996.7,
+"e": 3998.3,
+"t": "I don't even play the fucking game."
+},
+{
+"s": 3999.3,
+"e": 4000.5,
+"t": "I don't even play the game."
+},
+{
+"s": 4002.0,
+"e": 4002.5,
+"t": "Ready up."
+},
+{
+"s": 4004.3,
+"e": 4005.5,
+"t": "Put him down, bro."
+},
+{
+"s": 4009.5,
+"e": 4010.4,
+"t": "I can't even fuck you."
+},
+{
+"s": 4010.4,
+"e": 4010.9,
+"t": "Hold on, bro."
+},
+{
+"s": 4015.6,
+"e": 4018.0,
+"t": "Let me go about, let me go on my fucking peptide account."
+},
+{
+"s": 4018.0,
+"e": 4019.2,
+"t": "If I can comment in his chat."
+},
+{
+"s": 4021.7,
+"e": 4022.8,
+"t": "Fuck, I got to find it again."
+},
+{
+"s": 4022.8,
+"e": 4025.4,
+"t": "It's like, fin boy something."
+},
+{
+"s": 4029.0,
+"e": 4029.8,
+"t": "Fuck, what is it?"
+},
+{
+"s": 4030.5,
+"e": 4031.6,
+"t": "You mad because you lost?"
+},
+{
+"s": 4032.7,
+"e": 4033.4,
+"t": "Brock, hold on."
+},
+{
+"s": 4034.4,
+"e": 4035.0,
+"t": "Who lost?"
+},
+{
+"s": 4036.1,
+"e": 4038.0,
+"t": "Is he out there telling people I lost?"
+},
+{
+"s": 4038.0,
+"e": 4038.6,
+"t": "Oh hell no."
+},
+{
+"s": 4040.8,
+"e": 4041.4,
+"t": "Oh hell no."
+},
+{
+"s": 4044.7,
+"e": 4045.5,
+"t": "Oh, he ready to."
+},
+{
+"s": 4046.0,
+"e": 4049.1,
+"t": "Let me show him that shit wasn't a fucking fluke."
+},
+{
+"s": 4050.7,
+"e": 4053.2,
+"t": "Hey, to the guy that said I lost, watch this shit."
+},
+{
+"s": 4053.2,
+"e": 4054.5,
+"t": "Oh yeah, let me show him."
+},
+{
+"s": 4054.5,
+"e": 4056.3,
+"t": "Let me show him that wasn't a fluke."
+},
+{
+"s": 4056.3,
+"e": 4057.9,
+"t": "Let me show him, like,"
+},
+{
+"s": 4057.9,
+"e": 4059.1,
+"t": "that 10-4 pissed me off."
+},
+{
+"s": 4059.1,
+"e": 4060.3,
+"t": "It should have been 10 fucking zero."
+},
+{
+"s": 4061.5,
+"e": 4062.9,
+"t": "No one in the four-night column for what?"
+},
+{
+"s": 4064.9,
+"e": 4066.1,
+"t": "What is he fucking known off of?"
+},
+{
+"s": 4066.1,
+"e": 4067.2,
+"t": "He's not known off followers."
+},
+{
+"s": 4072.1,
+"e": 4072.9,
+"t": "Just scream record."
+},
+{
+"s": 4072.9,
+"e": 4073.7,
+"t": "I don't need to, bro."
+},
+{
+"s": 4075.0,
+"e": 4076.0,
+"t": "Dog shit, ass player."
+},
+{
+"s": 4078.1,
+"e": 4079.4,
+"t": "Fucking dog shit, ass player."
+},
+{
+"s": 4080.6,
+"e": 4081.4,
+"t": "Oh, go run."
+},
+{
+"s": 4083.8,
+"e": 4084.7,
+"t": "Don't ever push me."
+},
+{
+"s": 4085.3,
+"e": 4085.8,
+"t": "Oh, box?"
+},
+{
+"s": 4086.4,
+"e": 4087.0,
+"t": "Oh, that shit."
+},
+{
+"s": 4087.8,
+"e": 4088.5,
+"t": "Come on, ass."
+},
+{
+"s": 4088.5,
+"e": 4089.4,
+"t": "Hit a shot, pussy."
+},
+{
+"s": 4091.3,
+"e": 4093.4,
+"t": "Let me show you what testosterone does to a man."
+},
+{
+"s": 4093.4,
+"e": 4094.3,
+"t": "Got too much estrogen."
+},
+{
+"s": 4095.2,
+"e": 4096.2,
+"t": "Got too much estrogen."
+},
+{
+"s": 4096.6,
+"e": 4098.9,
+"t": "Let me show you what that fucking testosterone does."
+},
+{
+"s": 4098.9,
+"e": 4100.7,
+"t": "Let me show you what that fucking testosterone does."
+},
+{
+"s": 4101.5,
+"e": 4102.2,
+"t": "Break it, bitch."
+},
+{
+"s": 4102.2,
+"e": 4102.5,
+"t": "Yo."
+},
+{
+"s": 4105.0,
+"e": 4105.9,
+"t": "Oh, you don't want it?"
+},
+{
+"s": 4105.9,
+"e": 4106.8,
+"t": "Oh, thank you."
+},
+{
+"s": 4107.8,
+"e": 4109.1,
+"t": "Oh, edit."
+},
+{
+"s": 4110.2,
+"e": 4111.3,
+"t": "Let me show you what that test do."
+},
+{
+"s": 4111.8,
+"e": 4113.3,
+"t": "Let me show you what this test do."
+},
+{
+"s": 4114.3,
+"e": 4114.9,
+"t": "Oh, this really?"
+},
+{
+"s": 4114.9,
+"e": 4116.5,
+"t": "No, I don't care if he's fruity."
+},
+{
+"s": 4116.5,
+"e": 4118.1,
+"t": "I care he came in my chat talking crazy."
+},
+{
+"s": 4118.1,
+"e": 4119.5,
+"t": "He said he's more known than me."
+},
+{
+"s": 4119.5,
+"e": 4121.1,
+"t": "But fucking more known by."
+},
+{
+"s": 4121.1,
+"e": 4122.2,
+"t": "Oh, yeah, go AFK."
+},
+{
+"s": 4127.5,
+"e": 4128.2,
+"t": "Are you going to kill him?"
+},
+{
+"s": 4128.2,
+"e": 4129.1,
+"t": "I want him to know."
+},
+{
+"s": 4129.1,
+"e": 4129.6,
+"t": "Come back."
+},
+{
+"s": 4129.6,
+"e": 4130.1,
+"t": "Is he back?"
+},
+{
+"s": 4130.9,
+"e": 4131.5,
+"t": "Is he back?"
+},
+{
+"s": 4132.7,
+"e": 4133.4,
+"t": "You back on?"
+},
+{
+"s": 4134.1,
+"e": 4134.6,
+"t": "Bitch."
+},
+{
+"s": 4136.3,
+"e": 4136.9,
+"t": "Oh, shit."
+},
+{
+"s": 4136.9,
+"e": 4141.1,
+"t": "Ooh, that's mine."
+},
+{
+"s": 4141.7,
+"e": 4142.1,
+"t": "Edit?"
+},
+{
+"s": 4143.2,
+"e": 4143.6,
+"t": "What?"
+},
+{
+"s": 4144.6,
+"e": 4144.9,
+"t": "Oh."
+},
+{
+"s": 4146.4,
+"e": 4146.9,
+"t": "Uh oh."
+},
+{
+"s": 4148.5,
+"e": 4148.9,
+"t": "Uh oh."
+},
+{
+"s": 4150.1,
+"e": 4151.4,
+"t": "Oh, that's mine, buddy."
+},
+{
+"s": 4151.4,
+"e": 4154.4,
+"t": "Bad."
+},
+{
+"s": 4154.4,
+"e": 4155.0,
+"t": "Come on, bro."
+},
+{
+"s": 4155.0,
+"e": 4156.0,
+"t": "Don't get five ode."
+},
+{
+"s": 4156.0,
+"e": 4156.3,
+"t": "Oh, no."
+},
+{
+"s": 4156.3,
+"e": 4157.4,
+"t": "They're my bad teno."
+},
+{
+"s": 4157.4,
+"e": 4168.6,
+"t": "He's player."
+},
+{
+"s": 4169.3,
+"e": 4170.2,
+"t": "I'm a piece player."
+},
+{
+"s": 4171.5,
+"e": 4173.0,
+"t": "I'm a piece player."
+},
+{
+"s": 4173.0,
+"e": 4175.9,
+"t": "Piece player."
+},
+{
+"s": 4175.9,
+"e": 4178.0,
+"t": "Piece player."
+},
+{
+"s": 4178.9,
+"e": 4180.3,
+"t": "It's just a fuck up."
+},
+{
+"s": 4182.3,
+"e": 4183.0,
+"t": "All right, that's shit."
+},
+{
+"s": 4187.5,
+"e": 4188.2,
+"t": "Fucking pussy."
+},
+{
+"s": 4193.1,
+"e": 4194.4,
+"t": "All shit ass player, bro."
+},
+{
+"s": 4195.2,
+"e": 4195.8,
+"t": "Come on, my shit."
+},
+{
+"s": 4195.8,
+"e": 4196.6,
+"t": "Assing on one of your one."
+},
+{
+"s": 4196.6,
+"e": 4197.5,
+"t": "That's shit disrespectful."
+},
+{
+"s": 4200.6,
+"e": 4201.2,
+"t": "Good shot."
+},
+{
+"s": 4201.2,
+"e": 4202.2,
+"t": "Give credit where credit is due."
+},
+{
+"s": 4202.2,
+"e": 4202.7,
+"t": "No matter what."
+},
+{
+"s": 4202.7,
+"e": 4203.5,
+"t": "That's a good shot."
+},
+{
+"s": 4204.3,
+"e": 4205.5,
+"t": "I give credit where credit is due."
+},
+{
+"s": 4205.5,
+"e": 4206.3,
+"t": "That's a good shot."
+},
+{
+"s": 4207.5,
+"e": 4208.4,
+"t": "Let me show you a better one."
+},
+{
+"s": 4209.6,
+"e": 4210.5,
+"t": "Let me show you a better one."
+},
+{
+"s": 4211.4,
+"e": 4212.5,
+"t": "Let me show you a better one."
+},
+{
+"s": 4212.5,
+"e": 4213.1,
+"t": "What?"
+},
+{
+"s": 4213.1,
+"e": 4213.9,
+"t": "I just shit on him."
+},
+{
+"s": 4213.9,
+"e": 4214.6,
+"t": "It didn't shoot."
+},
+{
+"s": 4227.0,
+"e": 4228.1,
+"t": "I'm gonna need that."
+},
+{
+"s": 4228.1,
+"e": 4240.6,
+"t": "Is that mine?"
+},
+{
+"s": 4240.7,
+"e": 4247.7,
+"t": "No, I know it."
+},
+{
+"s": 4251.0,
+"e": 4251.6,
+"t": "Don't do it."
+},
+{
+"s": 4251.6,
+"e": 4252.6,
+"t": "Oh, good boy."
+},
+{
+"s": 4253.9,
+"e": 4256.9,
+"t": "Oh, he just can't push though."
+},
+{
+"s": 4262.1,
+"e": 4262.7,
+"t": "That's an angle."
+},
+{
+"s": 4262.7,
+"e": 4263.6,
+"t": "Good shot."
+},
+{
+"s": 4263.6,
+"e": 4264.4,
+"t": "I didn't know he could see me."
+},
+{
+"s": 4265.3,
+"e": 4267.1,
+"t": "Didn't not know he could see me."
+},
+{
+"s": 4267.1,
+"e": 4272.7,
+"t": "Oh, I just gave him free damage."
+},
+{
+"s": 4273.3,
+"e": 4289.5,
+"t": "I'm gonna do that."
+},
+{
+"s": 4289.5,
+"e": 4292.8,
+"t": "For sure."
+},
+{
+"s": 4296.5,
+"e": 4297.0,
+"t": "He down."
+},
+{
+"s": 4303.4,
+"e": 4303.8,
+"t": "For sure."
+},
+{
+"s": 4303.8,
+"e": 4304.2,
+"t": "Again."
+},
+{
+"s": 4305.2,
+"e": 4305.5,
+"t": "Okay."
+},
+{
+"s": 4307.5,
+"e": 4308.4,
+"t": "Yeah, he doesn't push."
+},
+{
+"s": 4309.1,
+"e": 4309.9,
+"t": "I'm traumatized."
+},
+{
+"s": 4313.3,
+"e": 4313.6,
+"t": "30."
+},
+{
+"s": 4345.4,
+"e": 4346.1,
+"t": "Not an angle."
+},
+{
+"s": 4347.0,
+"e": 4348.5,
+"t": "No way it's not 200."
+},
+{
+"s": 4350.2,
+"e": 4351.3,
+"t": "Oh, coming back a little bit."
+},
+{
+"s": 4353.0,
+"e": 4354.7,
+"t": "Any amount of money I still win though."
+},
+{
+"s": 4354.7,
+"e": 4355.2,
+"t": "Hey, worry."
+},
+{
+"s": 4357.5,
+"e": 4363.7,
+"t": "You editing on him."
+},
+{
+"s": 4363.7,
+"e": 4365.0,
+"t": "He puts you in your place low to me."
+},
+{
+"s": 4365.8,
+"e": 4367.4,
+"t": "He just puts you in your place low to me."
+},
+{
+"s": 4369.8,
+"e": 4371.5,
+"t": "He puts you in your place low to me."
+},
+{
+"s": 4371.5,
+"e": 4372.8,
+"t": "Can my gun shoot?"
+},
+{
+"s": 4372.8,
+"e": 4373.5,
+"t": "Oh my God."
+},
+{
+"s": 4373.5,
+"e": 4376.0,
+"t": "I'm just dominating him in every phase of the game."
+},
+{
+"s": 4377.2,
+"e": 4378.6,
+"t": "Give me 190."
+},
+{
+"s": 4378.6,
+"e": 4379.7,
+"t": "Was my head even people?"
+},
+{
+"s": 4395.1,
+"e": 4396.4,
+"t": "Yeah, he's playing this shit like a token."
+},
+{
+"s": 4396.4,
+"e": 4397.5,
+"t": "Does shot play like a token?"
+},
+{
+"s": 4398.4,
+"e": 4399.5,
+"t": "Shall I play like a token?"
+},
+{
+"s": 4406.4,
+"e": 4409.1,
+"t": "Don't fucking push me like you're good."
+},
+{
+"s": 4410.1,
+"e": 4412.0,
+"t": "Don't push me like you're gonna do something."
+},
+{
+"s": 4417.8,
+"e": 4418.8,
+"t": "Oh shit."
+},
+{
+"s": 4418.8,
+"e": 4419.6,
+"t": "Your ass."
+},
+{
+"s": 4421.4,
+"e": 4422.1,
+"t": "Come game child."
+},
+{
+"s": 4422.1,
+"e": 4423.2,
+"t": "I'll fucking tell you to your face."
+},
+{
+"s": 4423.7,
+"e": 4427.9,
+"t": "I'm a peace player."
+},
+{
+"s": 4427.9,
+"e": 4429.1,
+"t": "I mean play the game."
+},
+{
+"s": 4429.1,
+"e": 4430.1,
+"t": "I'm not even a player."
+},
+{
+"s": 4432.9,
+"e": 4433.9,
+"t": "Oh my God."
+},
+{
+"s": 4436.3,
+"e": 4436.7,
+"t": "Uh oh."
+},
+{
+"s": 4441.8,
+"e": 4442.3,
+"t": "What?"
+},
+{
+"s": 4444.4,
+"e": 4444.9,
+"t": "What?"
+},
+{
+"s": 4455.3,
+"e": 4456.1,
+"t": "Oh my God."
+},
+{
+"s": 4458.6,
+"e": 4459.3,
+"t": "Oh my God."
+},
+{
+"s": 4459.9,
+"e": 4460.6,
+"t": "Come on, bro."
+},
+{
+"s": 4461.9,
+"e": 4463.2,
+"t": "I'm gonna definitely lock him."
+},
+{
+"s": 4465.0,
+"e": 4467.2,
+"t": "Oh, let me just fucking dominate you."
+},
+{
+"s": 4467.8,
+"e": 4469.4,
+"t": "Let me just fucking pussy."
+},
+{
+"s": 4469.4,
+"e": 4471.8,
+"t": "Oh, I was lining that fucking up."
+},
+{
+"s": 4471.8,
+"e": 4473.1,
+"t": "Oh, I was lining that bitch up."
+},
+{
+"s": 4476.6,
+"e": 4477.2,
+"t": "What was that?"
+},
+{
+"s": 4477.2,
+"e": 4478.2,
+"t": "I don't even fucking know, bro."
+},
+{
+"s": 4478.2,
+"e": 4479.0,
+"t": "I tried finding his account."
+},
+{
+"s": 4479.0,
+"e": 4479.5,
+"t": "I couldn't."
+},
+{
+"s": 4479.5,
+"e": 4481.0,
+"t": "Hopefully I got 3k followers, bro."
+},
+{
+"s": 4481.9,
+"e": 4482.9,
+"t": "He did better this round."
+},
+{
+"s": 4485.3,
+"e": 4485.8,
+"t": "This a bot."
+},
+{
+"s": 4485.8,
+"e": 4486.5,
+"t": "I know."
+},
+{
+"s": 4486.5,
+"e": 4487.6,
+"t": "I'm here trying to clip him."
+},
+{
+"s": 4490.9,
+"e": 4492.6,
+"t": "The best he's ever played, by the way."
+},
+{
+"s": 4492.6,
+"e": 4495.7,
+"t": "That fucking shit got to him."
+},
+{
+"s": 4496.4,
+"e": 4497.4,
+"t": "Fuck out my game, kid."
+},
+{
+"s": 4500.7,
+"e": 4501.9,
+"t": "I mean, anything that's 2-0."
+},
+{
+"s": 4502.9,
+"e": 4504.6,
+"t": "First one was 10-4, second one was 10-8."
+},
+{
+"s": 4505.9,
+"e": 4507.5,
+"t": "Honestly, this is what I can't say about you."
+},
+{
+"s": 4508.8,
+"e": 4510.5,
+"t": "You are like good, but I feel like..."
+},
+{
+"s": 4514.8,
+"e": 4515.5,
+"t": "You're definitely good."
+},
+{
+"s": 4516.7,
+"e": 4518.5,
+"t": "But your ping definitely cured you."
+},
+{
+"s": 4519.4,
+"e": 4520.9,
+"t": "Like I was definitely spanking your shit."
+},
+{
+"s": 4520.9,
+"e": 4523.9,
+"t": "But it's all of these things that are like..."
+},
+{
+"s": 4523.9,
+"e": 4525.4,
+"t": "Well, what's your ping I'm curious?"
+},
+{
+"s": 4526.7,
+"e": 4527.3,
+"t": "You said what?"
+},
+{
+"s": 4528.4,
+"e": 4529.0,
+"t": "What's your ping?"
+},
+{
+"s": 4530.1,
+"e": 4531.3,
+"t": "What's my ping?"
+},
+{
+"s": 4531.3,
+"e": 4532.1,
+"t": "Well, I didn't."
+},
+{
+"s": 4532.8,
+"e": 4535.3,
+"t": "So it's gonna be 38 right now."
+},
+{
+"s": 4535.3,
+"e": 4536.6,
+"t": "It's shouldn't right now."
+},
+{
+"s": 4536.6,
+"e": 4536.8,
+"t": "Oh."
+},
+{
+"s": 4536.8,
+"e": 4537.8,
+"t": "But I didn't string stop."
+},
+{
+"s": 4537.8,
+"e": 4538.9,
+"t": "Are we not on your server?"
+},
+{
+"s": 4538.9,
+"e": 4539.6,
+"t": "What server are you?"
+},
+{
+"s": 4540.9,
+"e": 4542.3,
+"t": "No, we listen."
+},
+{
+"s": 4542.3,
+"e": 4544.9,
+"t": "I only have 16 DR5."
+},
+{
+"s": 4545.6,
+"e": 4548.2,
+"t": "So I'm gonna be a little bit delayed when I stream, honey."
+},
+{
+"s": 4548.2,
+"e": 4549.6,
+"t": "Well, no, you said you're not streaming right now."
+},
+{
+"s": 4549.6,
+"e": 4551.6,
+"t": "I'll try to find a server where you're better ping,"
+},
+{
+"s": 4551.6,
+"e": 4552.1,
+"t": "and I'm worse."
+},
+{
+"s": 4554.0,
+"e": 4554.9,
+"t": "Huh, nigga?"
+},
+{
+"s": 4554.9,
+"e": 4557.0,
+"t": "Well, no, I want to play you at your best"
+},
+{
+"s": 4557.0,
+"e": 4558.1,
+"t": "when you're better ping than me."
+},
+{
+"s": 4559.9,
+"e": 4560.9,
+"t": "No, no, no, honey."
+},
+{
+"s": 4560.9,
+"e": 4562.5,
+"t": "That was like one of the best."
+},
+{
+"s": 4562.5,
+"e": 4564.4,
+"t": "Like, I feel like you got it."
+},
+{
+"s": 4564.4,
+"e": 4565.1,
+"t": "Like, definitely."
+},
+{
+"s": 4565.9,
+"e": 4568.9,
+"t": "That's why I ended my strings so I could have good, you know."
+},
+{
+"s": 4570.6,
+"e": 4571.6,
+"t": "Let me just let me say it again."
+},
+{
+"s": 4571.6,
+"e": 4572.6,
+"t": "Because I feel like you're not..."
+},
+{
+"s": 4572.6,
+"e": 4573.2,
+"t": "No, I understand."
+},
+{
+"s": 4573.2,
+"e": 4573.7,
+"t": "I understand."
+},
+{
+"s": 4573.7,
+"e": 4574.9,
+"t": "You don't get level."
+},
+{
+"s": 4574.9,
+"e": 4578.1,
+"t": "I ended my stream so I could not be laggy."
+},
+{
+"s": 4578.1,
+"e": 4580.7,
+"t": "I try not to say it's a lot, but please don't try to make it seem like I'm dumb."
+},
+{
+"s": 4580.7,
+"e": 4582.1,
+"t": "I have a 3.8 college GPA."
+},
+{
+"s": 4582.1,
+"e": 4583.3,
+"t": "I'm on a full academic scholarship."
+},
+{
+"s": 4583.3,
+"e": 4584.7,
+"t": "I'm pretty good."
+},
+{
+"s": 4584.7,
+"e": 4586.3,
+"t": "Congratulations."
+},
+{
+"s": 4586.3,
+"e": 4588.0,
+"t": "You don't gotta talk to me like an eight-year-old."
+},
+{
+"s": 4588.0,
+"e": 4589.7,
+"t": "You just slowed down what you were saying like an eight-year-old."
+},
+{
+"s": 4589.9,
+"e": 4592.2,
+"t": "You said you were spanking my shit."
+},
+{
+"s": 4592.2,
+"e": 4592.9,
+"t": "No, you weren't."
+},
+{
+"s": 4592.9,
+"e": 4594.2,
+"t": "I could run that 10 series back."
+},
+{
+"s": 4594.2,
+"e": 4594.8,
+"t": "I wasn't."
+},
+{
+"s": 4594.8,
+"e": 4600.0,
+"t": "Listen, I will personally play you 10 times in a row to 10 and you will win zero."
+},
+{
+"s": 4600.6,
+"e": 4601.9,
+"t": "I will 10-0 you."
+},
+{
+"s": 4601.9,
+"e": 4602.4,
+"t": "Oh, hold on, wait."
+},
+{
+"s": 4602.4,
+"e": 4603.3,
+"t": "You said I wasn't listening."
+},
+{
+"s": 4603.3,
+"e": 4603.8,
+"t": "No."
+},
+{
+"s": 4603.8,
+"e": 4605.0,
+"t": "The score was 10-8."
+},
+{
+"s": 4605.0,
+"e": 4605.8,
+"t": "And the first one was 10-4."
+},
+{
+"s": 4605.8,
+"e": 4607.1,
+"t": "I tried hitting cliffs for a chat."
+},
+{
+"s": 4607.1,
+"e": 4609.8,
+"t": "Listen, it was 10-4 because listen, that's why I ended my stream."
+},
+{
+"s": 4609.8,
+"e": 4611.6,
+"t": "So I could have a better chance."
+},
+{
+"s": 4611.6,
+"e": 4612.1,
+"t": "Okay."
+},
+{
+"s": 4612.9,
+"e": 4617.5,
+"t": "So I will give you a four-kill lead to 10 and I will play you for money."
+},
+{
+"s": 4617.5,
+"e": 4618.6,
+"t": "And we could rematch right now."
+},
+{
+"s": 4618.6,
+"e": 4619.6,
+"t": "Don't stream."
+},
+{
+"s": 4620.5,
+"e": 4622.9,
+"t": "You will never get a 10-8 score on me again."
+},
+{
+"s": 4622.9,
+"e": 4623.7,
+"t": "You know that, right?"
+},
+{
+"s": 4623.7,
+"e": 4624.9,
+"t": "That's what I'm trying to say."
+},
+{
+"s": 4624.9,
+"e": 4626.8,
+"t": "You're making it seem you're spanking my shit."
+},
+{
+"s": 4626.8,
+"e": 4627.9,
+"t": "I'm not good at the game."
+},
+{
+"s": 4627.9,
+"e": 4629.2,
+"t": "I don't claim to be good at the game."
+},
+{
+"s": 4629.8,
+"e": 4631.6,
+"t": "I suck and I know I suck."
+},
+{
+"s": 4631.6,
+"e": 4633.6,
+"t": "But you're genuinely God-awful."
+},
+{
+"s": 4633.6,
+"e": 4635.5,
+"t": "And I'm saying you didn't spank anything."
+},
+{
+"s": 4635.5,
+"e": 4636.0,
+"t": "I've got awful."
+},
+{
+"s": 4636.0,
+"e": 4636.7,
+"t": "You're God-awful."
+},
+{
+"s": 4637.6,
+"e": 4638.7,
+"t": "I've got awful."
+},
+{
+"s": 4638.7,
+"e": 4639.1,
+"t": "Yeah."
+},
+{
+"s": 4639.1,
+"e": 4640.1,
+"t": "And I beat you twice."
+},
+{
+"s": 4640.1,
+"e": 4640.9,
+"t": "I can say that."
+},
+{
+"s": 4640.9,
+"e": 4641.6,
+"t": "You've never beat me."
+},
+{
+"s": 4641.6,
+"e": 4642.4,
+"t": "You never will be me."
+},
+{
+"s": 4642.4,
+"e": 4646.1,
+"t": "And I will stay on stream all night giving you the chance to beat me."
+},
+{
+"s": 4646.1,
+"e": 4647.2,
+"t": "If you want, I'll give you the chance."
+},
+{
+"s": 4647.2,
+"e": 4647.9,
+"t": "I ain't going to run."
+},
+{
+"s": 4647.9,
+"e": 4650.1,
+"t": "I'll play you again, again, again, again."
+},
+{
+"s": 4650.1,
+"e": 4652.6,
+"t": "There's not a single reality where you will beat me."
+},
+{
+"s": 4652.6,
+"e": 4653.6,
+"t": "I'm fucking better than you."
+},
+{
+"s": 4653.6,
+"e": 4655.0,
+"t": "And it's that simple."
+},
+{
+"s": 4655.0,
+"e": 4656.4,
+"t": "I'm not trying to be a dickhead,"
+},
+{
+"s": 4656.4,
+"e": 4657.6,
+"t": "but you weren't spanking me."
+},
+{
+"s": 4658.2,
+"e": 4658.7,
+"t": "You will-"
+},
+{
+"s": 4658.7,
+"e": 4660.4,
+"t": "And I will run it back right now to prove it."
+},
+{
+"s": 4661.4,
+"e": 4662.4,
+"t": "So wait, what-"
+},
+{
+"s": 4662.4,
+"e": 4663.8,
+"t": "Okay, so okay."
+},
+{
+"s": 4663.8,
+"e": 4666.9,
+"t": "How did I perform that like this, you know, this text?"
+},
+{
+"s": 4666.9,
+"e": 4667.5,
+"t": "How did I perform?"
+},
+{
+"s": 4667.5,
+"e": 4668.3,
+"t": "Like I was asked."
+},
+{
+"s": 4668.3,
+"e": 4669.6,
+"t": "Like I was terrible."
+},
+{
+"s": 4669.6,
+"e": 4671.2,
+"t": "When I tried it was 10-4."
+},
+{
+"s": 4672.8,
+"e": 4675.3,
+"t": "And I'm saying I will run it back right now to prove it to you."
+},
+{
+"s": 4675.3,
+"e": 4676.8,
+"t": "So wait, you didn't try here?"
+},
+{
+"s": 4676.9,
+"e": 4678.9,
+"t": "Oh, it's truly for my chat."
+},
+{
+"s": 4678.9,
+"e": 4680.0,
+"t": "I was going for clips."
+},
+{
+"s": 4680.6,
+"e": 4681.7,
+"t": "Why are you yelling?"
+},
+{
+"s": 4681.7,
+"e": 4682.8,
+"t": "Listen, why are you yelling?"
+},
+{
+"s": 4682.8,
+"e": 4683.8,
+"t": "You're a grown-up man."
+},
+{
+"s": 4683.8,
+"e": 4684.3,
+"t": "I am."
+},
+{
+"s": 4684.3,
+"e": 4685.0,
+"t": "Even when I'm 18."
+},
+{
+"s": 4685.0,
+"e": 4686.4,
+"t": "Listen, you are yelling."
+},
+{
+"s": 4686.4,
+"e": 4687.5,
+"t": "So let's chill that out."
+},
+{
+"s": 4687.5,
+"e": 4688.1,
+"t": "I'm chilling."
+},
+{
+"s": 4688.1,
+"e": 4689.6,
+"t": "I'm laughing like this."
+},
+{
+"s": 4689.6,
+"e": 4691.1,
+"t": "A Fortnite is not my life."
+},
+{
+"s": 4691.1,
+"e": 4692.1,
+"t": "So I'm chilling."
+},
+{
+"s": 4692.1,
+"e": 4693.4,
+"t": "A Fortnite is not my life."
+},
+{
+"s": 4694.2,
+"e": 4696.0,
+"t": "So why are you yelling and screaming?"
+},
+{
+"s": 4696.0,
+"e": 4696.9,
+"t": "The first game you met me,"
+},
+{
+"s": 4696.9,
+"e": 4698.3,
+"t": "that was the first game of the season for me."
+},
+{
+"s": 4698.3,
+"e": 4699.5,
+"t": "A Fortnite is not my life either."
+},
+{
+"s": 4701.2,
+"e": 4705.6,
+"t": "Okay, but like how was my performance here now?"
+},
+{
+"s": 4706.5,
+"e": 4709.1,
+"t": "Was there like an improvement like what now?"
+},
+{
+"s": 4709.1,
+"e": 4710.9,
+"t": "Like you said, I'm asked, but the score was 10-8."
+},
+{
+"s": 4712.0,
+"e": 4713.5,
+"t": "I wasn't want you, I didn't stream."
+},
+{
+"s": 4713.5,
+"e": 4715.2,
+"t": "You had, I will not lie."
+},
+{
+"s": 4715.2,
+"e": 4716.4,
+"t": "You had a couple of 200s."
+},
+{
+"s": 4716.4,
+"e": 4717.2,
+"t": "I was impressed."
+},
+{
+"s": 4718.0,
+"e": 4720.1,
+"t": "But like during those 200s, you were full box."
+},
+{
+"s": 4720.1,
+"e": 4721.0,
+"t": "I hit you 190."
+},
+{
+"s": 4721.0,
+"e": 4722.1,
+"t": "You hit a bailout 200."
+},
+{
+"s": 4722.1,
+"e": 4723.2,
+"t": "It was a good shot."
+},
+{
+"s": 4723.2,
+"e": 4723.7,
+"t": "Gave you the round."
+},
+{
+"s": 4723.7,
+"e": 4724.8,
+"t": "It was a good shot."
+},
+{
+"s": 4724.8,
+"e": 4725.7,
+"t": "You got shit on."
+},
+{
+"s": 4725.7,
+"e": 4727.6,
+"t": "I'm not saying I got spangs because you had a bailout."
+},
+{
+"s": 4727.6,
+"e": 4728.8,
+"t": "You gave me eight rounds."
+},
+{
+"s": 4728.8,
+"e": 4730.0,
+"t": "I didn't give you eight rounds."
+},
+{
+"s": 4730.0,
+"e": 4731.6,
+"t": "But I heard how about this?"
+},
+{
+"s": 4731.6,
+"e": 4733.2,
+"t": "How about you just come over to this rematch side."
+},
+{
+"s": 4733.8,
+"e": 4735.1,
+"t": "And I'll show you try."
+},
+{
+"s": 4735.2,
+"e": 4737.4,
+"t": "Listen, I'm going to give you like your wins."
+},
+{
+"s": 4737.4,
+"e": 4740.6,
+"t": "Like all stream and stream."
+},
+{
+"s": 4740.6,
+"e": 4742.6,
+"t": "I'm going to say that you're just way better."
+},
+{
+"s": 4742.6,
+"e": 4743.3,
+"t": "You're way better."
+},
+{
+"s": 4743.3,
+"e": 4744.4,
+"t": "And I want the best for you."
+},
+{
+"s": 4744.4,
+"e": 4746.2,
+"t": "I hope your life is going well in college."
+},
+{
+"s": 4746.2,
+"e": 4748.1,
+"t": "And I hope you don't get so mad next time"
+},
+{
+"s": 4748.1,
+"e": 4749.2,
+"t": "because I'm chilling."
+},
+{
+"s": 4749.2,
+"e": 4750.8,
+"t": "You were like really screaming."
+},
+{
+"s": 4750.8,
+"e": 4751.6,
+"t": "I don't know why."
+},
+{
+"s": 4752.4,
+"e": 4754.5,
+"t": "But like I said before, like you want,"
+},
+{
+"s": 4754.5,
+"e": 4756.4,
+"t": "like I'm not going to sport."
+},
+{
+"s": 4756.4,
+"e": 4758.2,
+"t": "And I like personally, if you beat me, you beat me."
+},
+{
+"s": 4758.2,
+"e": 4759.6,
+"t": "Listen, I love when people get in here and beat me."
+},
+{
+"s": 4759.6,
+"e": 4761.8,
+"t": "Because like I know like baby,"
+},
+{
+"s": 4762.4,
+"e": 4764.5,
+"t": "you like if you go to my account, I'm always winning."
+},
+{
+"s": 4764.5,
+"e": 4765.9,
+"t": "Like if you watch me stream, I'm always winning."
+},
+{
+"s": 4765.9,
+"e": 4768.4,
+"t": "So for someone to actually get in here and you know when"
+},
+{
+"s": 4768.4,
+"e": 4770.9,
+"t": "it's like like no shade, like you got that."
+},
+{
+"s": 4770.9,
+"e": 4772.7,
+"t": "So I was just like, I'm not upset."
+},
+{
+"s": 4772.7,
+"e": 4773.8,
+"t": "I don't know why you're screaming."
+},
+{
+"s": 4773.8,
+"e": 4776.1,
+"t": "You're mad at the yelling that you're shot."
+},
+{
+"s": 4776.1,
+"e": 4777.2,
+"t": "I don't know what I know with you."
+},
+{
+"s": 4777.2,
+"e": 4779.6,
+"t": "But what again, I'm always going to be"
+},
+{
+"s": 4779.6,
+"e": 4781.4,
+"t": "a fanboy and I'm going for everything."
+},
+{
+"s": 4781.4,
+"e": 4783.2,
+"t": "This is this is okay real quick."
+},
+{
+"s": 4783.2,
+"e": 4784.4,
+"t": "I'd like to say a couple of things."
+},
+{
+"s": 4784.4,
+"e": 4786.1,
+"t": "Thank you for being respectable and talking."
+},
+{
+"s": 4786.1,
+"e": 4786.5,
+"t": "You can talk."
+},
+{
+"s": 4786.5,
+"e": 4787.5,
+"t": "Well, that's good."
+},
+{
+"s": 4787.5,
+"e": 4789.8,
+"t": "One, this is the type of streamer I am."
+},
+{
+"s": 4789.8,
+"e": 4790.5,
+"t": "I know you don't watch me."
+},
+{
+"s": 4790.5,
+"e": 4792.0,
+"t": "I know you've never heard of me, which is fine."
+},
+{
+"s": 4792.0,
+"e": 4792.7,
+"t": "I'm not that big."
+},
+{
+"s": 4792.7,
+"e": 4794.1,
+"t": "I just saw a stream in this year."
+},
+{
+"s": 4794.2,
+"e": 4795.5,
+"t": "I scream a lot."
+},
+{
+"s": 4795.5,
+"e": 4797.1,
+"t": "It's a part of my personality."
+},
+{
+"s": 4797.1,
+"e": 4798.8,
+"t": "Winning, losing does not matter."
+},
+{
+"s": 4798.8,
+"e": 4800.5,
+"t": "Every stream, I'm screaming."
+},
+{
+"s": 4800.5,
+"e": 4802.0,
+"t": "I'm not extremely mad."
+},
+{
+"s": 4802.0,
+"e": 4802.7,
+"t": "I'm not mad."
+},
+{
+"s": 4802.7,
+"e": 4803.6,
+"t": "This is just Fortnite."
+},
+{
+"s": 4803.6,
+"e": 4805.9,
+"t": "I have a really big life outside of Fortnite."
+},
+{
+"s": 4806.5,
+"e": 4808.3,
+"t": "And also you brought up personal stuff."
+},
+{
+"s": 4808.3,
+"e": 4809.6,
+"t": "I hope you the best too."
+},
+{
+"s": 4809.6,
+"e": 4812.4,
+"t": "I promise you this is just between a Fortnite shit."
+},
+{
+"s": 4812.4,
+"e": 4813.7,
+"t": "I don't care about real life."
+},
+{
+"s": 4813.7,
+"e": 4814.9,
+"t": "I hope you're doing good too."
+},
+{
+"s": 4814.9,
+"e": 4815.8,
+"t": "I wish you no ill."
+},
+{
+"s": 4815.8,
+"e": 4817.2,
+"t": "This is all between Fortnite."
+},
+{
+"s": 4817.2,
+"e": 4819.0,
+"t": "And I'm speaking from a Fortnite perspective."
+},
+{
+"s": 4820.0,
+"e": 4822.4,
+"t": "But I scream and I get mad over the game."
+},
+{
+"s": 4822.4,
+"e": 4824.4,
+"t": "And I do that on stream every stream."
+},
+{
+"s": 4824.4,
+"e": 4825.6,
+"t": "So that's just what I do."
+},
+{
+"s": 4825.6,
+"e": 4826.9,
+"t": "And that's what brings me viewers."
+},
+{
+"s": 4827.8,
+"e": 4828.8,
+"t": "I didn't say anything wrong."
+},
+{
+"s": 4828.8,
+"e": 4829.8,
+"t": "You're just yelling."
+},
+{
+"s": 4829.8,
+"e": 4831.6,
+"t": "I mean, I'm just like, oh, take a note."
+},
+{
+"s": 4831.6,
+"e": 4833.2,
+"t": "Well, no, no, I'm saying don't take it personal."
+},
+{
+"s": 4833.2,
+"e": 4834.8,
+"t": "And I apologize for yelling at you."
+},
+{
+"s": 4834.8,
+"e": 4836.4,
+"t": "If you did take it personal, I apologize."
+},
+{
+"s": 4836.4,
+"e": 4837.2,
+"t": "No, no, no."
+},
+{
+"s": 4837.2,
+"e": 4838.7,
+"t": "I yell at people 10 times better than me."
+},
+{
+"s": 4838.7,
+"e": 4841.5,
+"t": "I play with a guy named vet who's a pro, right?"
+},
+{
+"s": 4841.5,
+"e": 4842.6,
+"t": "And I'm screaming his that off like,"
+},
+{
+"s": 4842.6,
+"e": 4843.6,
+"t": "yo, what the fuck are you doing?"
+},
+{
+"s": 4843.6,
+"e": 4844.8,
+"t": "I'm screaming to him on a stream."
+},
+{
+"s": 4846.6,
+"e": 4847.9,
+"t": "And he's better than me by my life."
+},
+{
+"s": 4850.1,
+"e": 4851.1,
+"t": "Well, like I said before,"
+},
+{
+"s": 4851.1,
+"e": 4852.8,
+"t": "I am new to the Fortnite streaming community."
+},
+{
+"s": 4852.8,
+"e": 4855.1,
+"t": "And I have been popping since I started it."
+},
+{
+"s": 4856.0,
+"e": 4858.3,
+"t": "Like I said before, you're really good."
+},
+{
+"s": 4858.3,
+"e": 4860.8,
+"t": "And like, you know, like I,"
+},
+{
+"s": 4861.3,
+"e": 4863.9,
+"t": "I'm going to take my two Ls and go out my day."
+},
+{
+"s": 4863.9,
+"e": 4866.0,
+"t": "Like I said, it's like, it's Fortnite."
+},
+{
+"s": 4866.0,
+"e": 4868.4,
+"t": "It's not like, I love like, my chat knows."
+},
+{
+"s": 4868.4,
+"e": 4871.2,
+"t": "My chat will tell you I genuinely love when people beat me"
+},
+{
+"s": 4871.2,
+"e": 4873.2,
+"t": "because it's just like, okay, no shame."
+},
+{
+"s": 4873.2,
+"e": 4875.4,
+"t": "Like you, like, you can't behave to your wife."
+},
+{
+"s": 4875.4,
+"e": 4876.6,
+"t": "If you love when people beat you,"
+},
+{
+"s": 4876.6,
+"e": 4877.9,
+"t": "come over to this rematch."
+},
+{
+"s": 4877.9,
+"e": 4879.2,
+"t": "I'll give you what you really love right now."
+},
+{
+"s": 4881.5,
+"e": 4884.0,
+"t": "No, so you can scream at me again and like call me slurs."
+},
+{
+"s": 4884.0,
+"e": 4884.8,
+"t": "I'll definitely."
+},
+{
+"s": 4884.8,
+"e": 4887.2,
+"t": "And what's lur, what's lur, what's way, wait, wait, real quick."
+},
+{
+"s": 4887.2,
+"e": 4888.8,
+"t": "Actually, I apologize if I called you a slur."
+},
+{
+"s": 4888.8,
+"e": 4889.8,
+"t": "What's lur, did I call you?"
+},
+{
+"s": 4892.4,
+"e": 4894.0,
+"t": "I'm going to stop in the beginning."
+},
+{
+"s": 4894.0,
+"e": 4896.5,
+"t": "When I joined your stream and you said you typed in."
+},
+{
+"s": 4896.5,
+"e": 4898.9,
+"t": "Slur, I can't find the fact."
+},
+{
+"s": 4899.6,
+"e": 4900.8,
+"t": "Oh, God, I did it."
+},
+{
+"s": 4900.8,
+"e": 4901.6,
+"t": "We can walk that."
+},
+{
+"s": 4901.6,
+"e": 4902.8,
+"t": "Oh, God, I did it."
+},
+{
+"s": 4902.8,
+"e": 4904.3,
+"t": "You can get banned for saying that word."
+},
+{
+"s": 4904.3,
+"e": 4905.3,
+"t": "Oh, God, I did it."
+},
+{
+"s": 4905.3,
+"e": 4906.8,
+"t": "I never said fact."
+},
+{
+"s": 4906.8,
+"e": 4907.7,
+"t": "Oh, God, I did it."
+},
+{
+"s": 4907.7,
+"e": 4908.5,
+"t": "Oh, my life."
+},
+{
+"s": 4908.5,
+"e": 4909.2,
+"t": "Send me a clip right now."
+},
+{
+"s": 4909.2,
+"e": 4910.2,
+"t": "I've seen you a band."
+},
+{
+"s": 4910.2,
+"e": 4911.1,
+"t": "Oh, God, I did it."
+},
+{
+"s": 4911.1,
+"e": 4911.8,
+"t": "What the fuck?"
+},
+{
+"s": 4915.6,
+"e": 4916.2,
+"t": "Band, I did."
+},
+{
+"s": 4916.2,
+"e": 4917.2,
+"t": "No, lock a band."
+},
+{
+"s": 4917.2,
+"e": 4918.1,
+"t": "You line on my name."
+},
+{
+"s": 4918.1,
+"e": 4919.8,
+"t": "No, actually, I fucking hate you."
+},
+{
+"s": 4919.8,
+"e": 4920.3,
+"t": "Dead ass."
+},
+{
+"s": 4920.3,
+"e": 4922.1,
+"t": "No, only I hate you."
+},
+{
+"s": 4922.1,
+"e": 4922.9,
+"t": "I'll say that shit for everyone."
+},
+{
+"s": 4923.8,
+"e": 4926.0,
+"t": "Because you just lie to my name to try and make yourself look better."
+},
+{
+"s": 4926.0,
+"e": 4929.6,
+"t": "Oh, no, no, I just lie to my name to make yourself look better."
+},
+{
+"s": 4929.6,
+"e": 4931.2,
+"t": "I never called you a fag ever."
+},
+{
+"s": 4931.8,
+"e": 4932.3,
+"t": "Fuck, no."
+},
+{
+"s": 4933.2,
+"e": 4934.6,
+"t": "Oh, God, I didn't."
+},
+{
+"s": 4934.6,
+"e": 4935.7,
+"t": "You never heard me say that."
+},
+{
+"s": 4938.3,
+"e": 4939.0,
+"t": "You did, honey."
+},
+{
+"s": 4939.0,
+"e": 4942.0,
+"t": "Let's say I press it up because I do with a lot of homophobia myself."
+},
+{
+"s": 4942.6,
+"e": 4945.8,
+"t": "Okay, but like you're screaming and you're yelling."
+},
+{
+"s": 4945.8,
+"e": 4947.8,
+"t": "It's just like, honey."
+},
+{
+"s": 4947.8,
+"e": 4949.1,
+"t": "Hey, so you're saying you're popping."
+},
+{
+"s": 4951.2,
+"e": 4952.1,
+"t": "What's popping you?"
+},
+{
+"s": 4952.1,
+"e": 4952.8,
+"t": "Do I need to go live?"
+},
+{
+"s": 4953.6,
+"e": 4954.3,
+"t": "Do I need to go live?"
+},
+{
+"s": 4954.3,
+"e": 4955.3,
+"t": "Why aren't you getting followers?"
+},
+{
+"s": 4955.3,
+"e": 4955.8,
+"t": "That's what I'm saying."
+},
+{
+"s": 4955.8,
+"e": 4957.5,
+"t": "You're just like on the 40 page people clicking and just leave."
+},
+{
+"s": 4957.5,
+"e": 4958.3,
+"t": "Like what's going on?"
+},
+{
+"s": 4958.3,
+"e": 4960.3,
+"t": "I have more followers than 28."
+},
+{
+"s": 4960.3,
+"e": 4962.8,
+"t": "I've gained more followers than 28 days in your whole account."
+},
+{
+"s": 4963.6,
+"e": 4964.4,
+"t": "I feel like that's popping."
+},
+{
+"s": 4964.4,
+"e": 4965.6,
+"t": "You said, why do I not get followers?"
+},
+{
+"s": 4965.6,
+"e": 4966.1,
+"t": "Let me tell you something."
+},
+{
+"s": 4966.1,
+"e": 4966.8,
+"t": "Yeah."
+},
+{
+"s": 4966.8,
+"e": 4969.5,
+"t": "I've gained more followers in the past 28 days."
+},
+{
+"s": 4969.5,
+"e": 4970.7,
+"t": "Then you have your entire account."
+},
+{
+"s": 4971.4,
+"e": 4971.8,
+"t": "Okay."
+},
+{
+"s": 4971.8,
+"e": 4972.5,
+"t": "Okay."
+},
+{
+"s": 4972.5,
+"e": 4973.3,
+"t": "How many have you gained?"
+},
+{
+"s": 4974.1,
+"e": 4974.8,
+"t": "I can show you."
+},
+{
+"s": 4974.8,
+"e": 4976.6,
+"t": "Oh, no, no, no."
+},
+{
+"s": 4977.5,
+"e": 4979.0,
+"t": "Why would I tell you if I can just show you?"
+},
+{
+"s": 4979.0,
+"e": 4979.4,
+"t": "Okay."
+},
+{
+"s": 4979.4,
+"e": 4980.6,
+"t": "I can just pull up my analytics."
+},
+{
+"s": 4981.4,
+"e": 4983.6,
+"t": "Are you going to stand it to me like you're going to text me?"
+},
+{
+"s": 4983.6,
+"e": 4984.0,
+"t": "What?"
+},
+{
+"s": 4984.0,
+"e": 4985.0,
+"t": "I'm going to put up on my stream."
+},
+{
+"s": 4986.1,
+"e": 4987.1,
+"t": "Well, I'm not in your stream."
+},
+{
+"s": 4987.1,
+"e": 4987.8,
+"t": "That's all I was."
+},
+{
+"s": 4987.8,
+"e": 4989.8,
+"t": "Oh, but you were in my stream earlier when I called you a fag, right?"
+},
+{
+"s": 4989.8,
+"e": 4990.7,
+"t": "Yes, I was."
+},
+{
+"s": 4990.7,
+"e": 4991.2,
+"t": "I was."
+},
+{
+"s": 4991.2,
+"e": 4991.6,
+"t": "I was."
+},
+{
+"s": 4991.6,
+"e": 4994.4,
+"t": "I mean, like, I didn't want to be in your stream and I'm wasn't wanting you."
+},
+{
+"s": 4994.4,
+"e": 4995.6,
+"t": "I didn't want to hear the noise."
+},
+{
+"s": 4996.7,
+"e": 4998.6,
+"t": "I mean, obviously, I won't be wanting you."
+},
+{
+"s": 5004.3,
+"e": 5004.7,
+"t": "A lie."
+},
+{
+"s": 5004.7,
+"e": 5006.3,
+"t": "I need my baby."
+},
+{
+"s": 5006.3,
+"e": 5007.5,
+"t": "I need my baby back in my line."
+},
+{
+"s": 5010.7,
+"e": 5011.6,
+"t": "I'm saying."
+},
+{
+"s": 5011.6,
+"e": 5012.7,
+"t": "Right on my name is crazy."
+},
+{
+"s": 5015.0,
+"e": 5016.2,
+"t": "I can show you the whole lot."
+},
+{
+"s": 5016.2,
+"e": 5016.9,
+"t": "Go through my volume."
+},
+{
+"s": 5016.9,
+"e": 5018.4,
+"t": "All my vods are public."
+},
+{
+"s": 5018.4,
+"e": 5018.9,
+"t": "Send me the clip."
+},
+{
+"s": 5018.9,
+"e": 5019.6,
+"t": "I'll send you a band."
+},
+{
+"s": 5019.6,
+"e": 5020.2,
+"t": "Post it at me."
+},
+{
+"s": 5020.2,
+"e": 5020.7,
+"t": "Give me a band."
+},
+{
+"s": 5020.7,
+"e": 5021.2,
+"t": "Cancel me."
+},
+{
+"s": 5022.4,
+"e": 5023.4,
+"t": "My vods public."
+},
+{
+"s": 5023.4,
+"e": 5024.0,
+"t": "Give me a band."
+},
+{
+"s": 5024.0,
+"e": 5025.0,
+"t": "At me, cancel me."
+},
+{
+"s": 5025.0,
+"e": 5025.9,
+"t": "Never called you a fag."
+},
+{
+"s": 5028.0,
+"e": 5029.6,
+"t": "Just made that shit up for no reason."
+},
+{
+"s": 5029.6,
+"e": 5030.4,
+"t": "Yeah, here we go."
+},
+{
+"s": 5031.6,
+"e": 5032.6,
+"t": "Here's all my stream."
+},
+{
+"s": 5034.0,
+"e": 5034.6,
+"t": "Here we go."
+},
+{
+"s": 5035.8,
+"e": 5039.6,
+"t": "I got 8.7 K new followers in the past 28 days."
+},
+{
+"s": 5040.4,
+"e": 5040.8,
+"t": "That's what?"
+},
+{
+"s": 5040.8,
+"e": 5042.0,
+"t": "More than double your account?"
+},
+{
+"s": 5042.0,
+"e": 5043.4,
+"t": "This isn't 28 days, by the way."
+},
+{
+"s": 5044.5,
+"e": 5046.5,
+"t": "8.7 K new followers"
+},
+{
+"s": 5047.5,
+"e": 5050.0,
+"t": "in the past 28 days, last 28 days."
+},
+{
+"s": 5050.0,
+"e": 5051.8,
+"t": "So I got more than double your followers."
+},
+{
+"s": 5053.2,
+"e": 5055.6,
+"t": "I got more than double your followers in 28 days."
+},
+{
+"s": 5055.6,
+"e": 5056.9,
+"t": "Is that popping?"
+},
+{
+"s": 5056.9,
+"e": 5057.7,
+"t": "I'm not popping."
+},
+{
+"s": 5058.4,
+"e": 5059.3,
+"t": "I'm a random."
+},
+{
+"s": 5059.3,
+"e": 5060.1,
+"t": "I'm not popping."
+},
+{
+"s": 5061.1,
+"e": 5061.7,
+"t": "Oh, okay."
+},
+{
+"s": 5062.4,
+"e": 5062.8,
+"t": "Oh, okay."
+},
+{
+"s": 5063.8,
+"e": 5064.8,
+"t": "Hear my account."
+},
+{
+"s": 5064.8,
+"e": 5065.8,
+"t": "That shit on the screen."
+},
+{
+"s": 5065.8,
+"e": 5067.6,
+"t": "You watch my stream so much, right?"
+},
+{
+"s": 5067.6,
+"e": 5068.4,
+"t": "Pull that shit up."
+},
+{
+"s": 5070.7,
+"e": 5071.3,
+"t": "Pull it up."
+},
+{
+"s": 5074.6,
+"e": 5077.2,
+"t": "Here's my analytics from fucking TikTok.com."
+},
+{
+"s": 5081.3,
+"e": 5082.2,
+"t": "Um, definitely now."
+},
+{
+"s": 5084.1,
+"e": 5084.9,
+"t": "I'm definitely now."
+},
+{
+"s": 5088.0,
+"e": 5088.9,
+"t": "I'm not popping chat."
+},
+{
+"s": 5089.7,
+"e": 5090.9,
+"t": "It's 3,000 followers."
+},
+{
+"s": 5090.9,
+"e": 5091.5,
+"t": "Oh, God."
+},
+{
+"s": 5092.7,
+"e": 5094.8,
+"t": "It's 3,000 new followers, bro."
+},
+{
+"s": 5094.8,
+"e": 5095.6,
+"t": "He's on the come up."
+},
+{
+"s": 5096.8,
+"e": 5099.0,
+"t": "He's on the fucking come up with 3,000 new followers."
+},
+{
+"s": 5100.0,
+"e": 5102.0,
+"t": "See, that's the problem with people these days."
+},
+{
+"s": 5102.0,
+"e": 5105.0,
+"t": "They let someone like this just walk all over them and talk shit."
+},
+{
+"s": 5107.0,
+"e": 5108.3,
+"t": "Go fucking come in my chat."
+},
+{
+"s": 5108.3,
+"e": 5109.8,
+"t": "Yo, you want a 1v1?"
+},
+{
+"s": 5109.8,
+"e": 5111.5,
+"t": "Whoa, you calling me a random?"
+},
+{
+"s": 5111.5,
+"e": 5113.0,
+"t": "No one called you a fucking random, bro."
+},
+{
+"s": 5114.2,
+"e": 5115.1,
+"t": "Don't make me try to look."
+},
+{
+"s": 5115.1,
+"e": 5116.7,
+"t": "Don't try to make me look bad for your benefit."
+},
+{
+"s": 5117.4,
+"e": 5118.6,
+"t": "I'm a peace control player."
+},
+{
+"s": 5118.6,
+"e": 5119.6,
+"t": "No, you're fucking ass."
+},
+{
+"s": 5121.3,
+"e": 5122.2,
+"t": "I don't have him muted."
+},
+{
+"s": 5123.5,
+"e": 5124.3,
+"t": "He has me muted."
+},
+{
+"s": 5125.3,
+"e": 5127.1,
+"t": "He doesn't like reality."
+},
+{
+"s": 5127.1,
+"e": 5127.9,
+"t": "Reality is"
+},
+{
+"s": 5128.5,
+"e": 5130.9,
+"t": "I'm better than him and superior than him in every fucking way."
+},
+{
+"s": 5132.8,
+"e": 5133.5,
+"t": "That's reality."
+},
+{
+"s": 5135.7,
+"e": 5136.7,
+"t": "That's fucking reality."
+},
+{
+"s": 5137.9,
+"e": 5139.9,
+"t": "You get followers because you wage and you play some pros."
+},
+{
+"s": 5139.9,
+"e": 5141.2,
+"t": "Okay, if it ain't broke, don't fix it."
+},
+{
+"s": 5142.7,
+"e": 5143.9,
+"t": "How do other people get followers?"
+},
+{
+"s": 5147.9,
+"e": 5149.7,
+"t": "He's actually better than you taking back shots."
+},
+{
+"s": 5152.5,
+"e": 5154.0,
+"t": "It's the fall of money for new."
+},
+{
+"s": 5154.0,
+"e": 5154.9,
+"t": "It's the fall of money for new."
+},
+{
+"s": 5158.1,
+"e": 5160.7,
+"t": "Well, I haven't been with this worked up in a minute."
+},
+{
+"s": 5160.7,
+"e": 5162.1,
+"t": "I ain't been this worked up in a minute."
+},
+{
+"s": 5165.7,
+"e": 5167.0,
+"t": "I might hear you happen, bro."
+},
+{
+"s": 5167.0,
+"e": 5182.3,
+"t": "Oh, he can be back live."
+},
+{
+"s": 5184.8,
+"e": 5186.9,
+"t": "Your girl's trying to sleep and you're crying over again."
+},
+{
+"s": 5194.0,
+"e": 5195.2,
+"t": "Hey, I'm about to go to sleep."
+},
+{
+"s": 5195.2,
+"e": 5196.3,
+"t": "Good night, sexy sleep."
+},
+{
+"s": 5196.3,
+"e": 5197.4,
+"t": "Well, I love you so much."
+},
+{
+"s": 5197.4,
+"e": 5198.8,
+"t": "That's the last thing my girl takes me."
+},
+{
+"s": 5199.7,
+"e": 5200.1,
+"t": "Okay."
+},
+{
+"s": 5201.6,
+"e": 5202.5,
+"t": "Can't we all get along?"
+},
+{
+"s": 5202.5,
+"e": 5202.9,
+"t": "Hell no."
+},
+{
+"s": 5203.6,
+"e": 5204.4,
+"t": "I don't want that shit."
+},
+{
+"s": 5208.6,
+"e": 5209.4,
+"t": "You lot of my name."
+},
+{
+"s": 5209.4,
+"e": 5209.9,
+"t": "Oh, no."
+},
+{
+"s": 5211.7,
+"e": 5212.4,
+"t": "Fuck this guy."
+},
+{
+"s": 5212.4,
+"e": 5214.2,
+"t": "Fuck everything he stands for."
+},
+{
+"s": 5214.2,
+"e": 5217.0,
+"t": "I actually wish his career too fucking perish."
+},
+{
+"s": 5217.0,
+"e": 5218.2,
+"t": "He won't send me the clip."
+},
+{
+"s": 5218.2,
+"e": 5219.6,
+"t": "He won't find the clip."
+},
+{
+"s": 5219.6,
+"e": 5220.6,
+"t": "Never called that."
+},
+{
+"s": 5220.6,
+"e": 5221.3,
+"t": "Hell no."
+},
+{
+"s": 5221.3,
+"e": 5223.0,
+"t": "He's lying trying to say I'm homophobic."
+},
+{
+"s": 5224.3,
+"e": 5225.8,
+"t": "Everything about him is trash."
+},
+{
+"s": 5226.5,
+"e": 5229.2,
+"t": "You're going to lie on my name and say I'm homophobic."
+},
+{
+"s": 5229.2,
+"e": 5230.2,
+"t": "I never said that."
+},
+{
+"s": 5231.0,
+"e": 5232.3,
+"t": "You can lie to his fucking child."
+},
+{
+"s": 5232.3,
+"e": 5233.0,
+"t": "Who cares?"
+},
+{
+"s": 5233.8,
+"e": 5234.7,
+"t": "Look at nobody."
+},
+{
+"s": 5235.5,
+"e": 5236.2,
+"t": "Genuine nobody."
+},
+{
+"s": 5236.2,
+"e": 5237.0,
+"t": "Now I'm saying it."
+},
+{
+"s": 5238.1,
+"e": 5239.6,
+"t": "When they sent me his account,"
+},
+{
+"s": 5239.6,
+"e": 5241.4,
+"t": "I thought they sent me the wrong account."
+},
+{
+"s": 5243.0,
+"e": 5245.8,
+"t": "They sent me an account with 3,000 followers."
+},
+{
+"s": 5245.8,
+"e": 5247.6,
+"t": "I was like, yo, bro, you sent me the wrong account."
+},
+{
+"s": 5247.6,
+"e": 5249.1,
+"t": "He only got 3,000 followers."
+},
+{
+"s": 5251.2,
+"e": 5252.1,
+"t": "He's dangerous."
+},
+{
+"s": 5260.4,
+"e": 5261.2,
+"t": "I'm in danger."
+},
+{
+"s": 5265.2,
+"e": 5267.0,
+"t": "I just want him to see my followers"
+},
+{
+"s": 5267.0,
+"e": 5269.5,
+"t": "so he knows I'm not chatting shit and then I'll leave."
+},
+{
+"s": 5270.2,
+"e": 5272.6,
+"t": "See, with me, I'm one."
+},
+{
+"s": 5272.6,
+"e": 5274.0,
+"t": "So if I'm going to talk shit,"
+},
+{
+"s": 5275.1,
+"e": 5276.1,
+"t": "I'm going to back it up."
+},
+{
+"s": 5276.8,
+"e": 5278.0,
+"t": "I said I was going to shit on him."
+},
+{
+"s": 5278.0,
+"e": 5281.4,
+"t": "It's exactly what I did."
+},
+{
+"s": 5281.4,
+"e": 5283.6,
+"t": "I said I had more followers in the past 28 days"
+},
+{
+"s": 5283.6,
+"e": 5284.7,
+"t": "than he does his entire channel."
+},
+{
+"s": 5286.3,
+"e": 5286.8,
+"t": "And I do."
+},
+{
+"s": 5287.4,
+"e": 5288.4,
+"t": "And I just want him to show it."
+},
+{
+"s": 5289.5,
+"e": 5290.9,
+"t": "They bringing up homo allegations."
+},
+{
+"s": 5290.9,
+"e": 5291.6,
+"t": "It was never about that."
+},
+{
+"s": 5291.6,
+"e": 5292.3,
+"t": "That's what I'm saying."
+},
+{
+"s": 5293.1,
+"e": 5295.0,
+"t": "I never had no homo allegations."
+},
+{
+"s": 5296.2,
+"e": 5297.3,
+"t": "Percept sent me a heart me."
+},
+{
+"s": 5297.3,
+"e": 5298.1,
+"t": "Oh my God."
+},
+{
+"s": 5298.1,
+"e": 5298.7,
+"t": "Perceptical."
+},
+{
+"s": 5298.7,
+"e": 5299.6,
+"t": "Are you in the stream?"
+},
+{
+"s": 5300.5,
+"e": 5301.4,
+"t": "That is some shit."
+},
+{
+"s": 5311.6,
+"e": 5313.8,
+"t": "Uh, yeah, no."
+},
+{
+"s": 5314.5,
+"e": 5315.6,
+"t": "Y'all going in the stream?"
+},
+{
+"s": 5315.6,
+"e": 5316.5,
+"t": "You're homing them really well."
+},
+{
+"s": 5316.5,
+"e": 5317.4,
+"t": "Are you kidding me?"
+},
+{
+"s": 5317.4,
+"e": 5319.6,
+"t": "I just, he can just check my fucking analytics."
+},
+{
+"s": 5322.3,
+"e": 5326.6,
+"t": "I can nobody now want nothing to do with someone like that."
+},
+{
+"s": 5327.8,
+"e": 5329.4,
+"t": "Then say nothing bad about him."
+},
+{
+"s": 5329.9,
+"e": 5332.2,
+"t": "So he started saying I lied like I caught him a fag."
+},
+{
+"s": 5332.2,
+"e": 5332.9,
+"t": "Never caught him a fag."
+},
+{
+"s": 5333.8,
+"e": 5335.5,
+"t": "Oh, Chad, I said you caught him a fruit cup."
+},
+{
+"s": 5335.5,
+"e": 5335.8,
+"t": "Okay."
+},
+{
+"s": 5336.7,
+"e": 5337.4,
+"t": "Never caught him."
+},
+{
+"s": 5338.8,
+"e": 5339.7,
+"t": "It's okay."
+},
+{
+"s": 5339.7,
+"e": 5343.6,
+"t": "My VOD will be publicly posted to my YouTube and my Twitch."
+},
+{
+"s": 5344.7,
+"e": 5346.9,
+"t": "Now he's saying pay and get some views."
+},
+{
+"s": 5349.1,
+"e": 5351.1,
+"t": "He just said you abuse your girlfriend."
+},
+{
+"s": 5356.0,
+"e": 5356.3,
+"t": "Wow."
+},
+{
+"s": 5360.0,
+"e": 5360.4,
+"t": "Okay."
+},
+{
+"s": 5361.0,
+"e": 5363.1,
+"t": "Hey, hey, bro."
+},
+{
+"s": 5364.1,
+"e": 5366.7,
+"t": "No, y'all just got to let them fanboys have it, bro."
+},
+{
+"s": 5367.5,
+"e": 5368.7,
+"t": "He got me on mute."
+},
+{
+"s": 5368.7,
+"e": 5370.1,
+"t": "He's going to bring up my girl."
+},
+{
+"s": 5371.6,
+"e": 5372.7,
+"t": "It's all good."
+},
+{
+"s": 5372.7,
+"e": 5377.8,
+"t": "You know, he never said that."
+},
+{
+"s": 5377.8,
+"e": 5378.4,
+"t": "I promise."
+},
+{
+"s": 5378.9,
+"e": 5382.1,
+"t": "I got a lion."
+},
+{
+"s": 5382.1,
+"e": 5383.1,
+"t": "I'm not even going to pull up his shirt."
+},
+{
+"s": 5383.1,
+"e": 5383.5,
+"t": "You know what?"
+},
+{
+"s": 5383.5,
+"e": 5384.2,
+"t": "I don't even care."
+},
+{
+"s": 5384.9,
+"e": 5386.2,
+"t": "I'm not even sure."
+},
+{
+"s": 5386.2,
+"e": 5388.3,
+"t": "If he wants to say anything about my girl,"
+},
+{
+"s": 5388.5,
+"e": 5389.3,
+"t": "that's on him, you know."
+},
+{
+"s": 5390.7,
+"e": 5391.2,
+"t": "That's on him."
+},
+{
+"s": 5395.5,
+"e": 5395.8,
+"t": "You know."
+},
+{
+"s": 5397.5,
+"e": 5398.1,
+"t": "Let's just."
+}
+]
+}
