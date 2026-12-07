@@ -1,0 +1,43 @@
+{
+ "id": "g2_brett_lag_top3",
+ "segments": [
+  [
+   2403.5,
+   2405.5
+  ],
+  [
+   2378,
+   2392
+  ],
+  [
+   2398,
+   2410
+  ]
+ ],
+ "hook": "TOP 3 ON 13 HP\nTHEN THE LAG HITS",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "It's his I'm",
+  "dead No way",
+  "I'm yellow Xing.",
+  "It's his I'm",
+  "dead good shot",
+  "by him.",
+  "Oh I know",
+  "13 HP"
+ ]
+}

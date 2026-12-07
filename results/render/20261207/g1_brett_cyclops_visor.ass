@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:02.90,0:00:03.18,Cap,{\c&H00E5FF&}CYCLOPS{\c&HFFFFFF&} VISOR THIS
+Dialogue: 0,0:00:03.18,0:00:03.46,Cap,CYCLOPS {\c&H00E5FF&}VISOR{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:03.46,0:00:03.60,Cap,CYCLOPS VISOR {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.72,0:00:03.86,Cap,{\c&H00E5FF&}Y{\c&HFFFFFF&} 'ALL TALKING
+Dialogue: 0,0:00:03.86,0:00:03.86,Cap,Y {\c&H00E5FF&}'ALL{\c&HFFFFFF&} TALKING
+Dialogue: 0,0:00:03.86,0:00:04.14,Cap,Y 'ALL {\c&H00E5FF&}TALKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.14,0:00:09.33,Cap,{\c&H00E5FF&}ABOUT{\c&HFFFFFF&} HOLD ON
+Dialogue: 0,0:00:09.33,0:00:09.43,Cap,ABOUT {\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:09.43,0:00:09.53,Cap,ABOUT HOLD {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.53,0:00:09.65,Cap,{\c&H00E5FF&}LET'S{\c&HFFFFFF&} TRY IT
+Dialogue: 0,0:00:09.65,0:00:09.75,Cap,LET'S {\c&H00E5FF&}TRY{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:09.75,0:00:09.83,Cap,LET'S TRY {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.83,0:00:09.99,Cap,{\c&H00E5FF&}OUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.01,0:00:10.15,Cap,{\c&H00E5FF&}LET'S{\c&HFFFFFF&} TRY IT
+Dialogue: 0,0:00:10.15,0:00:10.25,Cap,LET'S {\c&H00E5FF&}TRY{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:10.25,0:00:10.35,Cap,LET'S TRY {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.35,0:00:10.97,Cap,{\c&H00E5FF&}OUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.97,0:00:11.37,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} F*** SEEMED.
+Dialogue: 0,0:00:11.37,0:00:15.61,Cap,WHAT {\c&H00E5FF&}F***{\c&HFFFFFF&} SEEMED.
+Dialogue: 0,0:00:15.61,0:00:15.75,Cap,WHAT F*** {\c&H00E5FF&}SEEMED.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.87,0:00:15.93,Cap,{\c&H00E5FF&}ALL{\c&HFFFFFF&} RIGHT A
+Dialogue: 0,0:00:15.93,0:00:17.83,Cap,ALL {\c&H00E5FF&}RIGHT{\c&HFFFFFF&} A
+Dialogue: 0,0:00:17.83,0:00:17.95,Cap,ALL RIGHT {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.95,0:00:18.21,Cap,{\c&H00E5FF&}MAN{\c&HFFFFFF&}

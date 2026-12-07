@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:08.92,0:00:09.16,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:09.16,0:00:09.30,Cap,MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.36,0:00:09.46,Cap,{\c&H00E5FF&}THAT'S{\c&HFFFFFF&} A CLINGER
+Dialogue: 0,0:00:09.46,0:00:09.52,Cap,THAT'S {\c&H00E5FF&}A{\c&HFFFFFF&} CLINGER
+Dialogue: 0,0:00:09.52,0:00:10.46,Cap,THAT'S A {\c&H00E5FF&}CLINGER{\c&HFFFFFF&}

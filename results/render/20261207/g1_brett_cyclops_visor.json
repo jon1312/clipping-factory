@@ -1,0 +1,41 @@
+{
+ "id": "g1_brett_cyclops_visor",
+ "segments": [
+  [
+   2092.5,
+   2094.5
+  ],
+  [
+   2083,
+   2101
+  ]
+ ],
+ "hook": "NEW CYCLOPS VISOR\nFIRST TRY EVER",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "Cyclops visor this",
+  "y 'all talking",
+  "about hold on",
+  "let's try it",
+  "out.",
+  "Let's try it",
+  "out.",
+  "What fuck seemed.",
+  "All right a",
+  "man"
+ ]
+}

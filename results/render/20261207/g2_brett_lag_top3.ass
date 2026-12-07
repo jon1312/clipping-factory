@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.37,0:00:00.95,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} HIS I'M
+Dialogue: 0,0:00:00.95,0:00:01.13,Cap,IT'S {\c&H00E5FF&}HIS{\c&HFFFFFF&} I'M
+Dialogue: 0,0:00:01.13,0:00:02.05,Cap,IT'S HIS {\c&H00E5FF&}I'M{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.05,0:00:02.65,Cap,{\c&H00E5FF&}DEAD{\c&HFFFFFF&} NO WAY
+Dialogue: 0,0:00:02.65,0:00:03.23,Cap,DEAD {\c&H00E5FF&}NO{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:03.23,0:00:03.85,Cap,DEAD NO {\c&H00E5FF&}WAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.38,0:00:07.90,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} YELLOW XING.
+Dialogue: 0,0:00:07.90,0:00:08.24,Cap,I'M {\c&H00E5FF&}YELLOW{\c&HFFFFFF&} XING.
+Dialogue: 0,0:00:08.24,0:00:08.86,Cap,I'M YELLOW {\c&H00E5FF&}XING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.60,0:00:22.44,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} HIS I'M
+Dialogue: 0,0:00:22.44,0:00:22.64,Cap,IT'S {\c&H00E5FF&}HIS{\c&HFFFFFF&} I'M
+Dialogue: 0,0:00:22.64,0:00:22.84,Cap,IT'S HIS {\c&H00E5FF&}I'M{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.84,0:00:23.20,Cap,{\c&H00E5FF&}DEAD{\c&HFFFFFF&} GOOD SHOT
+Dialogue: 0,0:00:23.20,0:00:23.74,Cap,DEAD {\c&H00E5FF&}GOOD{\c&HFFFFFF&} SHOT
+Dialogue: 0,0:00:23.74,0:00:23.96,Cap,DEAD GOOD {\c&H00E5FF&}SHOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.96,0:00:24.18,Cap,{\c&H00E5FF&}BY{\c&HFFFFFF&} HIM.
+Dialogue: 0,0:00:24.18,0:00:24.54,Cap,BY {\c&H00E5FF&}HIM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.04,0:00:25.88,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} I KNOW
+Dialogue: 0,0:00:25.88,0:00:26.16,Cap,OH {\c&H00E5FF&}I{\c&HFFFFFF&} KNOW
+Dialogue: 0,0:00:26.16,0:00:26.38,Cap,OH I {\c&H00E5FF&}KNOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.86,0:00:27.58,Cap,{\c&H00E5FF&}13{\c&HFFFFFF&} HP
+Dialogue: 0,0:00:27.58,0:00:27.92,Cap,13 {\c&H00E5FF&}HP{\c&HFFFFFF&}

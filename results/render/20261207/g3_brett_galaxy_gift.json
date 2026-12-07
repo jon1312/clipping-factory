@@ -1,0 +1,46 @@
+{
+ "id": "g3_brett_galaxy_gift",
+ "segments": [
+  [
+   1789.5,
+   1791.5
+  ],
+  [
+   1778,
+   1800
+  ]
+ ],
+ "hook": "A VIEWER SENT HIM\nA GALAXY GIFT",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "shit,",
+  "in the chat.",
+  "I said girl",
+  "why you keep",
+  "calling with the",
+  "galaxy Nathan Nathan",
+  "Nathan Nathan Nathan",
+  "in the chat.",
+  "Oh my god",
+  "Yo,",
+  "Nathan pinning everyone",
+  "put W Nathan",
+  "W Nathan.",
+  "Oh my god",
+  "Nathan"
+ ]
+}
