@@ -1,155 +1,77 @@
 {
- "batch": "20261207-scout",
+ "batch": "20261207-probe",
  "clips": [
   {
-   "id": "s1_pushups",
+   "id": "p195",
    "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     176,
-     215
+     195,
+     199
     ]
    ],
-   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
+    "w": 1.0,
+    "h": 1.0
    },
    "game": {
-    "x": 0.3,
-    "w": 0.6
+    "x": 0.0,
+    "w": 1.0
    },
    "campaign": "BrettLiftsXP GTA VI",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "layout": "split",
-   "banner": "assets/brett_banner.png"
+   "hook": "PROBE"
   },
   {
-   "id": "s2_two_hundred",
+   "id": "p1800",
    "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     776,
-     840
+     1800,
+     1804
     ]
    ],
-   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
+    "w": 1.0,
+    "h": 1.0
    },
    "game": {
-    "x": 0.3,
-    "w": 0.6
+    "x": 0.0,
+    "w": 1.0
    },
    "campaign": "BrettLiftsXP GTA VI",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "layout": "split",
-   "banner": "assets/brett_banner.png"
+   "hook": "PROBE"
   },
   {
-   "id": "s3_lag_death",
+   "id": "p2400",
    "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     2366,
-     2420
+     2400,
+     2404
     ]
    ],
-   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
+    "w": 1.0,
+    "h": 1.0
    },
    "game": {
-    "x": 0.3,
-    "w": 0.6
+    "x": 0.0,
+    "w": 1.0
    },
    "campaign": "BrettLiftsXP GTA VI",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "s4_cyclops",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
-   "segments": [
-    [
-     2080,
-     2112
-    ]
-   ],
-   "hook": "SCOUT\nRENDER",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "s5_clinger",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
-   "segments": [
-    [
-     2272,
-     2310
-    ]
-   ],
-   "hook": "SCOUT\nRENDER",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "s6_galaxy",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
-   "segments": [
-    [
-     1776,
-     1806
-    ]
-   ],
-   "hook": "SCOUT\nRENDER",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.0,
-    "w": 0.285,
-    "h": 0.3
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
+   "hook": "PROBE"
   }
  ]
 }
