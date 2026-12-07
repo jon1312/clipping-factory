@@ -1,0 +1,109 @@
+{
+ "batch": "20261207",
+ "clips": [
+  {
+   "id": "g1_brett_cyclops_visor",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261207/g1_brett_cyclops_visor.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe tried the new Cyclops Visor for the first time... instant result\n#fortnite #fortniteclips #brettliftsxp #cyclopsvisor",
+    "instagram": "@BrettLiftsXP\nBrett tests the brand new Cyclops Visor from the latest Fortnite update for the very first time - and the laser does not miss.\n#fortnite #fortniteclips #brettliftsxp #cyclopsvisor #fortniteupdate",
+    "first_comment": "Is the Cyclops Visor broken already? 👇",
+    "youtube": "@BrettLiftsXP\nHe tried the new Cyclops Visor in Fortnite for the first time\n#fortnite #fortniteclips #brettliftsxp #cyclopsvisor #shorts",
+    "youtube_title": "BrettLiftsXP Tries the New Cyclops Visor in Fortnite (First Try)"
+   },
+   "status": "ready",
+   "length_s": 20.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2951774141",
+    "vod_url": "https://www.twitch.tv/videos/2951774141",
+    "segments": [
+     [
+      2092.5,
+      2094.5
+     ],
+     [
+      2083,
+      2101
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g3_brett_galaxy_gift",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261207/g3_brett_galaxy_gift.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nA viewer sent Brett a Galaxy gift mid drop... his reaction\n#fortnite #brettliftsxp #streamerreaction #twitchclips",
+    "instagram": "@BrettLiftsXP\nBrett is mid drop in Fortnite when a viewer named Nathan sends him a Galaxy gift live on stream. He was not ready for it.\n#fortnite #fortniteclips #brettliftsxp #streamerreaction #twitchclips",
+    "first_comment": "What would you do if chat sent you a Galaxy? 👇",
+    "youtube": "@BrettLiftsXP\nA viewer sent Brett a Galaxy gift mid Fortnite drop\n#fortnite #brettliftsxp #streamerreaction #twitchclips #shorts",
+    "youtube_title": "BrettLiftsXP Loses It When a Viewer Sends a Galaxy Gift in Fortnite"
+   },
+   "status": "ready",
+   "length_s": 24.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2951774141",
+    "vod_url": "https://www.twitch.tv/videos/2951774141",
+    "segments": [
+     [
+      1789.5,
+      1791.5
+     ],
+     [
+      1778,
+      1800
+     ]
+    ]
+   }
+  },
+  {
+   "id": "g2_brett_lag_top3",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261207/g2_brett_lag_top3.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nTop 3 on 13 HP... and then the lag hits\n#fortnite #fortniteclips #brettliftsxp #fortnitelag",
+    "instagram": "@BrettLiftsXP\nBrett makes it to the final 3 in Fortnite on 13 HP, then packet loss kicks in mid build fight. Did lag cost him the win?\n#fortnite #fortniteclips #brettliftsxp #fortnitelag #buildfight",
+    "first_comment": "Lag or skill issue? 👇",
+    "youtube": "@BrettLiftsXP\nTop 3 on 13 HP in Fortnite... and then the lag hits\n#fortnite #fortniteclips #brettliftsxp #fortnitelag #shorts",
+    "youtube_title": "BrettLiftsXP Top 3 on 13 HP Then Lag Hits in Fortnite"
+   },
+   "status": "ready",
+   "length_s": 28.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2951774141",
+    "vod_url": "https://www.twitch.tv/videos/2951774141",
+    "segments": [
+     [
+      2403.5,
+      2405.5
+     ],
+     [
+      2378,
+      2392
+     ],
+     [
+      2398,
+      2410
+     ]
+    ]
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "id": "g4_brett_peely_boss",
+   "reason": "boss fight without a clear payoff in the window; quality too low"
+  }
+ ],
+ "notes": "Only BrettLiftsXP active (Boeshi paused: out of budget; Foltyn is a YouTube source, skipped). Newest VOD v2951774141: 3000-5400 s is an argument with another streamer (slur accusations, insults) -> excluded as negativity/hate risk. Facecam in this stream is left-middle (y 0.362, h 0.278), not top-left. CR page check skipped (no browser in this run). Instagram first_comment kept in plan but Buffer free plan rejects it (insights.md)."
+}
