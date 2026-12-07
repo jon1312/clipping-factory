@@ -1,20 +1,16 @@
 {
- "batch": "20261206",
+ "batch": "20261207-scout",
  "clips": [
   {
-   "id": "f1_brett_car_pick",
-   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/HappySecretiveGarbageArsonNoSexy-V3z43uuOkObtGVb1",
+   "id": "s1_pushups",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     39.5,
-     42.0
-    ],
-    [
-     21.0,
-     46.0
+     176,
+     215
     ]
    ],
-   "hook": "EENY MEENY MINY MO\nPICKING MY RIDE",
+   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
@@ -31,24 +27,20 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "f2_brett_wall_vanish",
-   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/SpoopyHyperArtichokeKeepo-xyS_hYp7D4aqTo4r",
+   "id": "s2_two_hundred",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     26.5,
-     28.5
-    ],
-    [
-     13.0,
-     34.5
+     776,
+     840
     ]
    ],
-   "hook": "MY WALL JUST\nVANISHED MID FIGHT",
+   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
-    "w": 0.29,
-    "h": 0.29
+    "w": 0.285,
+    "h": 0.3
    },
    "game": {
     "x": 0.3,
@@ -60,24 +52,95 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "f3_brett_triple_headshot",
-   "vod_url": "https://www.twitch.tv/brettliftsxp/clip/MoralSullenSharkAliens-IT3Ctd_pJUneb1GM",
+   "id": "s3_lag_death",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
    "segments": [
     [
-     14.0,
-     17.0
-    ],
-    [
-     3.0,
-     26.0
+     2366,
+     2420
     ]
    ],
-   "hook": "TRIPLE HEADSHOT\nOUT OF NOWHERE",
+   "hook": "SCOUT\nRENDER",
    "facecam": {
     "x": 0.0,
     "y": 0.0,
-    "w": 0.29,
-    "h": 0.29
+    "w": 0.285,
+    "h": 0.3
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "s4_cyclops",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "segments": [
+    [
+     2080,
+     2112
+    ]
+   ],
+   "hook": "SCOUT\nRENDER",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.285,
+    "h": 0.3
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "s5_clinger",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "segments": [
+    [
+     2272,
+     2310
+    ]
+   ],
+   "hook": "SCOUT\nRENDER",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.285,
+    "h": 0.3
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "layout": "split",
+   "banner": "assets/brett_banner.png"
+  },
+  {
+   "id": "s6_galaxy",
+   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "segments": [
+    [
+     1776,
+     1806
+    ]
+   ],
+   "hook": "SCOUT\nRENDER",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.285,
+    "h": 0.3
    },
    "game": {
     "x": 0.3,
