@@ -1,0 +1,41 @@
+{
+ "id": "s3_lag_death",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "segments": [
+  [
+   2366,
+   2420
+  ]
+ ],
+ "hook": "SCOUT\nRENDER",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.285,
+  "h": 0.3
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "for me No",
+  "way I'm yellow",
+  "It's his I'm",
+  "dead good shot",
+  "by him.",
+  "Oh I know",
+  "13 HP.",
+  "Oh boy hella",
+  "You need one.",
+  "Who's that?",
+  "Well,",
+  "I'm just yellow",
+  "Xing,",
+  "bro"
+ ]
+}

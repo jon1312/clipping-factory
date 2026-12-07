@@ -1,0 +1,52 @@
+{
+ "id": "s2_two_hundred",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "segments": [
+  [
+   776,
+   840
+  ]
+ ],
+ "hook": "SCOUT\nRENDER",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.285,
+  "h": 0.3
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "you go few",
+  "squad mama.",
+  "Where you been?",
+  "chat,",
+  "this guy has",
+  "200 me four",
+  "times in a",
+  "row.",
+  "So five times",
+  "Something tells me",
+  "I'm still gonna",
+  "win this one.",
+  "won by the",
+  "way Something tells",
+  "me I'm still",
+  "gonna win this",
+  "one.",
+  "You won dog",
+  "shit.",
+  "he get that?",
+  "I'm my bro",
+  "shit he's getting",
+  "It's a bell",
+  "outs No way,",
+  "I break that"
+ ]
+}

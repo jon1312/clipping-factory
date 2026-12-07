@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.18,0:00:05.54,Cap,{\c&H00E5FF&}VISOR{\c&HFFFFFF&} THIS I'LL
+Dialogue: 0,0:00:05.54,0:00:05.80,Cap,VISOR {\c&H00E5FF&}THIS{\c&HFFFFFF&} I'LL
+Dialogue: 0,0:00:05.80,0:00:06.02,Cap,VISOR THIS {\c&H00E5FF&}I'LL{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.02,0:00:06.18,Cap,{\c&H00E5FF&}TALK{\c&HFFFFFF&} ABOUT.
+Dialogue: 0,0:00:06.18,0:00:06.52,Cap,TALK {\c&H00E5FF&}ABOUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.02,0:00:11.46,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} ON LET'S
+Dialogue: 0,0:00:11.46,0:00:11.60,Cap,OH {\c&H00E5FF&}ON{\c&HFFFFFF&} LET'S
+Dialogue: 0,0:00:11.60,0:00:11.74,Cap,OH ON {\c&H00E5FF&}LET'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.74,0:00:11.84,Cap,{\c&H00E5FF&}TRY{\c&HFFFFFF&} IT OUT.
+Dialogue: 0,0:00:11.84,0:00:11.92,Cap,TRY {\c&H00E5FF&}IT{\c&HFFFFFF&} OUT.
+Dialogue: 0,0:00:11.92,0:00:12.08,Cap,TRY IT {\c&H00E5FF&}OUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.10,0:00:12.24,Cap,{\c&H00E5FF&}LET'S{\c&HFFFFFF&} TRY IT
+Dialogue: 0,0:00:12.24,0:00:12.34,Cap,LET'S {\c&H00E5FF&}TRY{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:12.34,0:00:12.44,Cap,LET'S TRY {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:13.04,Cap,{\c&H00E5FF&}OUT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.04,0:00:13.44,Cap,{\c&H00E5FF&}WHAT'S{\c&HFFFFFF&} F*** ALL
+Dialogue: 0,0:00:13.44,0:00:18.02,Cap,WHAT'S {\c&H00E5FF&}F***{\c&HFFFFFF&} ALL
+Dialogue: 0,0:00:18.02,0:00:18.02,Cap,WHAT'S F*** {\c&H00E5FF&}ALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.02,0:00:19.94,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} A MAN
+Dialogue: 0,0:00:19.94,0:00:20.04,Cap,RIGHT {\c&H00E5FF&}A{\c&HFFFFFF&} MAN
+Dialogue: 0,0:00:20.04,0:00:20.48,Cap,RIGHT A {\c&H00E5FF&}MAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.90,0:00:24.16,Cap,{\c&H00E5FF&}FREEZE{\c&HFFFFFF&} WITH THE
+Dialogue: 0,0:00:24.16,0:00:24.54,Cap,FREEZE {\c&H00E5FF&}WITH{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:24.54,0:00:24.70,Cap,FREEZE WITH {\c&H00E5FF&}THE{\c&HFFFFFF&}

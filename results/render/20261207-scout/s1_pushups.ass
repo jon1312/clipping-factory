@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.20,0:00:00.30,Cap,{\c&H00E5FF&}REAL{\c&HFFFFFF&} ESTATE.
+Dialogue: 0,0:00:00.30,0:00:00.54,Cap,REAL {\c&H00E5FF&}ESTATE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.54,0:00:01.26,Cap,{\c&H00E5FF&}SHOOT{\c&HFFFFFF&} BOY.
+Dialogue: 0,0:00:01.26,0:00:01.58,Cap,SHOOT {\c&H00E5FF&}BOY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.58,0:00:01.78,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON ONE
+Dialogue: 0,0:00:01.78,0:00:01.86,Cap,HOLD {\c&H00E5FF&}ON{\c&HFFFFFF&} ONE
+Dialogue: 0,0:00:01.86,0:00:01.96,Cap,HOLD ON {\c&H00E5FF&}ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.96,0:00:02.04,Cap,{\c&H00E5FF&}MORE{\c&HFFFFFF&} TIME.
+Dialogue: 0,0:00:02.04,0:00:02.20,Cap,MORE {\c&H00E5FF&}TIME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.22,0:00:02.32,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} MORE TIME.
+Dialogue: 0,0:00:02.32,0:00:02.38,Cap,ONE {\c&H00E5FF&}MORE{\c&HFFFFFF&} TIME.
+Dialogue: 0,0:00:02.38,0:00:02.56,Cap,ONE MORE {\c&H00E5FF&}TIME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.60,0:00:02.66,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} MORE TIME.
+Dialogue: 0,0:00:02.66,0:00:02.76,Cap,ONE {\c&H00E5FF&}MORE{\c&HFFFFFF&} TIME.
+Dialogue: 0,0:00:02.76,0:00:02.94,Cap,ONE MORE {\c&H00E5FF&}TIME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.94,0:00:03.18,Cap,{\c&H00E5FF&}SHOOT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.26,0:00:03.36,Cap,{\c&H00E5FF&}GOOD{\c&HFFFFFF&} BOY I
+Dialogue: 0,0:00:03.36,0:00:04.98,Cap,GOOD {\c&H00E5FF&}BOY{\c&HFFFFFF&} I
+Dialogue: 0,0:00:04.98,0:00:05.08,Cap,GOOD BOY {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.40,0:00:06.18,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} OH MY
+Dialogue: 0,0:00:06.18,0:00:06.52,Cap,ME {\c&H00E5FF&}OH{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:06.52,0:00:06.64,Cap,ME OH {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.64,0:00:06.80,Cap,{\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.82,0:00:06.94,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} RAISED DON'T
+Dialogue: 0,0:00:06.94,0:00:07.82,Cap,HE {\c&H00E5FF&}RAISED{\c&HFFFFFF&} DON'T
+Dialogue: 0,0:00:07.82,0:00:08.02,Cap,HE RAISED {\c&H00E5FF&}DON'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.02,0:00:08.32,Cap,{\c&H00E5FF&}RAISE{\c&HFFFFFF&} QUIT TIME
+Dialogue: 0,0:00:08.32,0:00:09.30,Cap,RAISE {\c&H00E5FF&}QUIT{\c&HFFFFFF&} TIME
+Dialogue: 0,0:00:09.30,0:00:10.04,Cap,RAISE QUIT {\c&H00E5FF&}TIME{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.04,0:00:10.36,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DIE,
+Dialogue: 0,0:00:10.36,0:00:10.74,Cap,I {\c&H00E5FF&}DIE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.74,0:00:11.62,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT FIVE
+Dialogue: 0,0:00:11.62,0:00:11.76,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} FIVE
+Dialogue: 0,0:00:11.76,0:00:11.96,Cap,I GOT {\c&H00E5FF&}FIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.96,0:00:12.16,Cap,{\c&H00E5FF&}PUSH{\c&HFFFFFF&} -UPS.
+Dialogue: 0,0:00:12.16,0:00:12.36,Cap,PUSH {\c&H00E5FF&}-UPS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.54,0:00:12.60,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DIED FOUR
+Dialogue: 0,0:00:12.60,0:00:12.74,Cap,I {\c&H00E5FF&}DIED{\c&HFFFFFF&} FOUR
+Dialogue: 0,0:00:12.74,0:00:12.90,Cap,I DIED {\c&H00E5FF&}FOUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.90,0:00:13.18,Cap,{\c&H00E5FF&}TIMES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.20,0:00:13.24,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT 20.
+Dialogue: 0,0:00:13.24,0:00:13.38,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} 20.
+Dialogue: 0,0:00:13.38,0:00:13.62,Cap,I GOT {\c&H00E5FF&}20.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.74,0:00:14.10,Cap,{\c&H00E5FF&}OKAY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.14,0:00:30.11,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} NOT DYING
+Dialogue: 0,0:00:30.11,0:00:30.23,Cap,I'M {\c&H00E5FF&}NOT{\c&HFFFFFF&} DYING
+Dialogue: 0,0:00:30.23,0:00:30.39,Cap,I'M NOT {\c&H00E5FF&}DYING{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.39,0:00:31.41,Cap,{\c&H00E5FF&}AGAIN{\c&HFFFFFF&} FOR A
+Dialogue: 0,0:00:31.41,0:00:31.55,Cap,AGAIN {\c&H00E5FF&}FOR{\c&HFFFFFF&} A
+Dialogue: 0,0:00:31.55,0:00:31.67,Cap,AGAIN FOR {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.67,0:00:32.95,Cap,{\c&H00E5FF&}GALAXY{\c&HFFFFFF&} AM I
+Dialogue: 0,0:00:32.95,0:00:33.31,Cap,GALAXY {\c&H00E5FF&}AM{\c&HFFFFFF&} I
+Dialogue: 0,0:00:33.31,0:00:33.51,Cap,GALAXY AM {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.51,0:00:33.75,Cap,{\c&H00E5FF&}READY{\c&HFFFFFF&} FOR A
+Dialogue: 0,0:00:33.75,0:00:33.97,Cap,READY {\c&H00E5FF&}FOR{\c&HFFFFFF&} A
+Dialogue: 0,0:00:33.97,0:00:34.13,Cap,READY FOR {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.13,0:00:34.53,Cap,{\c&H00E5FF&}GALAXY?{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.21,0:00:36.57,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} ME SEE
+Dialogue: 0,0:00:36.57,0:00:36.67,Cap,LET {\c&H00E5FF&}ME{\c&HFFFFFF&} SEE
+Dialogue: 0,0:00:36.67,0:00:36.81,Cap,LET ME {\c&H00E5FF&}SEE{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.91,0:00:37.09,Cap,{\c&H00E5FF&}CALL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.15,0:00:37.25,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} ME SEE
+Dialogue: 0,0:00:37.25,0:00:37.35,Cap,LET {\c&H00E5FF&}ME{\c&HFFFFFF&} SEE
+Dialogue: 0,0:00:37.35,0:00:37.49,Cap,LET ME {\c&H00E5FF&}SEE{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.49,0:00:37.75,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} TO ME
+Dialogue: 0,0:00:37.75,0:00:37.87,Cap,YOU {\c&H00E5FF&}TO{\c&HFFFFFF&} ME
+Dialogue: 0,0:00:37.87,0:00:38.13,Cap,YOU TO {\c&H00E5FF&}ME{\c&HFFFFFF&}

@@ -1,0 +1,43 @@
+{
+ "id": "s6_galaxy",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "segments": [
+  [
+   1776,
+   1806
+  ]
+ ],
+ "hook": "SCOUT\nRENDER",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.285,
+  "h": 0.3
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "I said girl",
+  "why you keep",
+  "Nathan with the",
+  "galaxy Nathan,",
+  "Nathan Nathan in",
+  "the chat.",
+  "Oh my god",
+  "Yo,",
+  "I put Nathan",
+  "pinning everyone put",
+  "w Nathan w",
+  "Nathan.",
+  "Oh my god",
+  "Nathan a galaxy.",
+  "It's a good",
+  "fucking night oh"
+ ]
+}

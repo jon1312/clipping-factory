@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.90,0:00:05.26,Cap,{\c&H00E5FF&}FOR{\c&HFFFFFF&} ME NO
+Dialogue: 0,0:00:05.26,0:00:11.81,Cap,FOR {\c&H00E5FF&}ME{\c&HFFFFFF&} NO
+Dialogue: 0,0:00:11.81,0:00:12.41,Cap,FOR ME {\c&H00E5FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.41,0:00:16.58,Cap,{\c&H00E5FF&}WAY{\c&HFFFFFF&} I'M YELLOW
+Dialogue: 0,0:00:16.58,0:00:17.12,Cap,WAY {\c&H00E5FF&}I'M{\c&HFFFFFF&} YELLOW
+Dialogue: 0,0:00:17.12,0:00:17.46,Cap,WAY I'M {\c&H00E5FF&}YELLOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.05,0:00:37.65,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} HIS I'M
+Dialogue: 0,0:00:37.65,0:00:37.85,Cap,IT'S {\c&H00E5FF&}HIS{\c&HFFFFFF&} I'M
+Dialogue: 0,0:00:37.85,0:00:38.05,Cap,IT'S HIS {\c&H00E5FF&}I'M{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.05,0:00:38.31,Cap,{\c&H00E5FF&}DEAD{\c&HFFFFFF&} GOOD SHOT
+Dialogue: 0,0:00:38.31,0:00:38.97,Cap,DEAD {\c&H00E5FF&}GOOD{\c&HFFFFFF&} SHOT
+Dialogue: 0,0:00:38.97,0:00:39.19,Cap,DEAD GOOD {\c&H00E5FF&}SHOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.19,0:00:39.39,Cap,{\c&H00E5FF&}BY{\c&HFFFFFF&} HIM.
+Dialogue: 0,0:00:39.39,0:00:39.85,Cap,BY {\c&H00E5FF&}HIM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.53,0:00:41.13,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} I KNOW
+Dialogue: 0,0:00:41.13,0:00:41.39,Cap,OH {\c&H00E5FF&}I{\c&HFFFFFF&} KNOW
+Dialogue: 0,0:00:41.39,0:00:41.61,Cap,OH I {\c&H00E5FF&}KNOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.11,0:00:42.81,Cap,{\c&H00E5FF&}13{\c&HFFFFFF&} HP.
+Dialogue: 0,0:00:42.81,0:00:43.27,Cap,13 {\c&H00E5FF&}HP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.65,0:00:47.47,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} BOY HELLA
+Dialogue: 0,0:00:47.47,0:00:47.61,Cap,OH {\c&H00E5FF&}BOY{\c&HFFFFFF&} HELLA
+Dialogue: 0,0:00:47.61,0:00:47.91,Cap,OH BOY {\c&H00E5FF&}HELLA{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.09,0:00:48.19,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} NEED ONE.
+Dialogue: 0,0:00:48.19,0:00:48.53,Cap,YOU {\c&H00E5FF&}NEED{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:48.53,0:00:48.83,Cap,YOU NEED {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.83,0:00:49.13,Cap,{\c&H00E5FF&}WHO'S{\c&HFFFFFF&} THAT?
+Dialogue: 0,0:00:49.13,0:00:49.65,Cap,WHO'S {\c&H00E5FF&}THAT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.99,0:00:52.47,Cap,{\c&H00E5FF&}WELL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.49,0:00:52.57,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} JUST YELLOW
+Dialogue: 0,0:00:52.57,0:00:52.73,Cap,I'M {\c&H00E5FF&}JUST{\c&HFFFFFF&} YELLOW
+Dialogue: 0,0:00:52.73,0:00:53.17,Cap,I'M JUST {\c&H00E5FF&}YELLOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.17,0:00:53.81,Cap,{\c&H00E5FF&}XING,{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.81,0:00:53.99,Cap,{\c&H00E5FF&}BRO{\c&HFFFFFF&}

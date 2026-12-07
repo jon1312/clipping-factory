@@ -1,0 +1,55 @@
+{
+ "id": "s1_pushups",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "segments": [
+  [
+   176,
+   215
+  ]
+ ],
+ "hook": "SCOUT\nRENDER",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.285,
+  "h": 0.3
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "real estate.",
+  "Shoot boy.",
+  "Hold on one",
+  "more time.",
+  "One more time.",
+  "One more time.",
+  "Shoot.",
+  "Good boy I",
+  "me Oh my",
+  "god.",
+  "He raised Don't",
+  "raise quit time",
+  "I die,",
+  "I got five",
+  "push -ups.",
+  "I died four",
+  "times.",
+  "I got 20.",
+  "Okay,",
+  "I'm not dying",
+  "again for a",
+  "galaxy Am I",
+  "ready for a",
+  "galaxy?",
+  "Let me see",
+  "call.",
+  "Let me see",
+  "you to me"
+ ]
+}
