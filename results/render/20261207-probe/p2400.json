@@ -1,0 +1,25 @@
+{
+ "id": "p2400",
+ "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "segments": [
+  [
+   2400,
+   2404
+  ]
+ ],
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 1.0,
+  "h": 1.0
+ },
+ "game": {
+  "x": 0.0,
+  "w": 1.0
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "hook": "PROBE",
+ "captions": []
+}
