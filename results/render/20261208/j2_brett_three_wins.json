@@ -1,16 +1,24 @@
 {
- "id": "j3_brett_trash_talk",
+ "id": "j2_brett_three_wins",
  "segments": [
   [
-   749.0,
-   750.2
+   361.3,
+   362.6
   ],
   [
-   735.0,
-   750.2
+   336.0,
+   345.6
+  ],
+  [
+   348.5,
+   354.8
+  ],
+  [
+   358.5,
+   362.6
   ]
  ],
- "hook": "CALLED THEM TRASH\nONE ROUND LATER",
+ "hook": "3 ROUNDS 3 WINS\nNO BREAKS",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -27,12 +35,11 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "shit wait on",
-  "to me talk",
-  "to me.",
-  "Oh My god.",
-  "I'm just shitting",
-  "on these kids",
-  "do it"
+  "with the money",
+  "bro.",
+  "Oh my god.",
+  "Oh god,",
+  "in your update,",
+  "that's not bad"
  ]
 }

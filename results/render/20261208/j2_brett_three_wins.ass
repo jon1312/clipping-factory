@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.89,0:00:06.11,Cap,{\c&H00E5FF&}WITH{\c&HFFFFFF&} THE MONEY
+Dialogue: 0,0:00:06.11,0:00:06.25,Cap,WITH {\c&H00E5FF&}THE{\c&HFFFFFF&} MONEY
+Dialogue: 0,0:00:06.25,0:00:06.51,Cap,WITH THE {\c&H00E5FF&}MONEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.75,0:00:07.13,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.37,0:00:08.01,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD.
+Dialogue: 0,0:00:08.01,0:00:08.31,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD.
+Dialogue: 0,0:00:08.31,0:00:08.89,Cap,OH MY {\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.23,0:00:10.53,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:10.53,0:00:11.11,Cap,OH {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.55,0:00:11.67,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} YOUR UPDATE,
+Dialogue: 0,0:00:11.67,0:00:11.79,Cap,IN {\c&H00E5FF&}YOUR{\c&HFFFFFF&} UPDATE,
+Dialogue: 0,0:00:11.79,0:00:12.09,Cap,IN YOUR {\c&H00E5FF&}UPDATE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.09,0:00:12.55,Cap,{\c&H00E5FF&}THAT'S{\c&HFFFFFF&} NOT BAD
+Dialogue: 0,0:00:12.55,0:00:12.69,Cap,THAT'S {\c&H00E5FF&}NOT{\c&HFFFFFF&} BAD
+Dialogue: 0,0:00:12.69,0:00:13.25,Cap,THAT'S NOT {\c&H00E5FF&}BAD{\c&HFFFFFF&}
