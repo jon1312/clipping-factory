@@ -1,20 +1,16 @@
 {
- "batch": "20261207",
+ "batch": "20261208-a",
  "clips": [
   {
-   "id": "g1_brett_cyclops_visor",
+   "id": "h1_brett_not_dead",
    "segments": [
     [
-     2092.5,
-     2094.5
-    ],
-    [
-     2083,
-     2101
+     1034.0,
+     1057.0
     ]
    ],
-   "hook": "NEW CYCLOPS VISOR\nFIRST TRY EVER",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "hook": "EDITED THE WALL\nHOW IS HE ALIVE",
+   "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
     "y": 0.362,
@@ -31,23 +27,15 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "g2_brett_lag_top3",
+   "id": "h2_brett_heal_fight",
    "segments": [
     [
-     2403.5,
-     2405.5
-    ],
-    [
-     2378,
-     2392
-    ],
-    [
-     2398,
-     2410
+     1735.5,
+     1762.0
     ]
    ],
-   "hook": "TOP 3 ON 13 HP\nTHEN THE LAG HITS",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "hook": "HE HEALED\nRIGHT IN FRONT OF HIM",
+   "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
     "y": 0.362,
@@ -64,19 +52,15 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "g3_brett_galaxy_gift",
+   "id": "h3_brett_last_shot",
    "segments": [
     [
-     1789.5,
-     1791.5
-    ],
-    [
-     1778,
-     1800
+     1786.0,
+     1809.0
     ]
    ],
-   "hook": "A VIEWER SENT HIM\nA GALAXY GIFT",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "hook": "ONE MORE SHOT\nTO WIN THE FIGHT",
+   "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
     "y": 0.362,
@@ -93,19 +77,15 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "g4_brett_peely_boss",
+   "id": "h4_brett_what_going_on",
    "segments": [
     [
-     2280,
-     2282
-    ],
-    [
-     2272,
-     2292
+     1181.0,
+     1206.5
     ]
    ],
-   "hook": "NEW BOSS PEELY\nVS BRETT",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
+   "hook": "200 DAMAGE\nOUT OF NOWHERE",
+   "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
     "y": 0.362,
