@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.98,0:00:01.06,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} HAPPENS WHEN
+Dialogue: 0,0:00:01.06,0:00:01.24,Cap,WHAT {\c&H00E5FF&}HAPPENS{\c&HFFFFFF&} WHEN
+Dialogue: 0,0:00:01.24,0:00:01.36,Cap,WHAT HAPPENS {\c&H00E5FF&}WHEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.36,0:00:01.60,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} GOES WHAT
+Dialogue: 0,0:00:01.60,0:00:03.38,Cap,THE {\c&H00E5FF&}GOES{\c&HFFFFFF&} WHAT
+Dialogue: 0,0:00:03.38,0:00:03.48,Cap,THE GOES {\c&H00E5FF&}WHAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.48,0:00:03.64,Cap,{\c&H00E5FF&}HAPPENS{\c&HFFFFFF&} WHEN THE
+Dialogue: 0,0:00:03.64,0:00:03.78,Cap,HAPPENS {\c&H00E5FF&}WHEN{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:03.78,0:00:03.92,Cap,HAPPENS WHEN {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.92,0:00:04.02,Cap,{\c&H00E5FF&}LAG{\c&HFFFFFF&} GOES TAKE
+Dialogue: 0,0:00:04.02,0:00:04.30,Cap,LAG {\c&H00E5FF&}GOES{\c&HFFFFFF&} TAKE
+Dialogue: 0,0:00:04.30,0:00:04.58,Cap,LAG GOES {\c&H00E5FF&}TAKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.58,0:00:04.72,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} WALL THE
+Dialogue: 0,0:00:04.72,0:00:05.44,Cap,THE {\c&H00E5FF&}WALL{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:05.44,0:00:05.60,Cap,THE WALL {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.60,0:00:05.96,Cap,{\c&H00E5FF&}WALL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.22,0:00:06.62,Cap,{\c&H00E5FF&}TAKE{\c&HFFFFFF&} THE CONE
+Dialogue: 0,0:00:06.62,0:00:06.78,Cap,TAKE {\c&H00E5FF&}THE{\c&HFFFFFF&} CONE
+Dialogue: 0,0:00:06.78,0:00:07.02,Cap,TAKE THE {\c&H00E5FF&}CONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.40,0:00:07.54,Cap,{\c&H00E5FF&}THEY{\c&HFFFFFF&} GET IT
+Dialogue: 0,0:00:07.54,0:00:07.66,Cap,THEY {\c&H00E5FF&}GET{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:07.66,0:00:07.88,Cap,THEY GET {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.72,0:00:10.74,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} OH,
+Dialogue: 0,0:00:10.74,0:00:11.14,Cap,OH {\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.50,0:00:11.78,Cap,{\c&H00E5FF&}DEEP{\c&HFFFFFF&} MY MIC
+Dialogue: 0,0:00:11.78,0:00:11.88,Cap,DEEP {\c&H00E5FF&}MY{\c&HFFFFFF&} MIC
+Dialogue: 0,0:00:11.88,0:00:12.06,Cap,DEEP MY {\c&H00E5FF&}MIC{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.06,0:00:12.22,Cap,{\c&H00E5FF&}OFF{\c&HFFFFFF&} THAT BULLS***
+Dialogue: 0,0:00:12.22,0:00:12.42,Cap,OFF {\c&H00E5FF&}THAT{\c&HFFFFFF&} BULLS***
+Dialogue: 0,0:00:12.42,0:00:13.00,Cap,OFF THAT {\c&H00E5FF&}BULLS***{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.23,0:00:17.41,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} SITUATION.
+Dialogue: 0,0:00:17.41,0:00:17.95,Cap,NO {\c&H00E5FF&}SITUATION.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.95,0:00:18.17,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} HE NOT
+Dialogue: 0,0:00:18.17,0:00:18.35,Cap,IS {\c&H00E5FF&}HE{\c&HFFFFFF&} NOT
+Dialogue: 0,0:00:18.35,0:00:18.67,Cap,IS HE {\c&H00E5FF&}NOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.67,0:00:19.03,Cap,{\c&H00E5FF&}DEAD{\c&HFFFFFF&} THERE?
+Dialogue: 0,0:00:19.03,0:00:19.41,Cap,DEAD {\c&H00E5FF&}THERE?{\c&HFFFFFF&}

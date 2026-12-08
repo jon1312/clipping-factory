@@ -1,0 +1,47 @@
+{
+ "id": "h2_brett_heal_fight",
+ "segments": [
+  [
+   1735.5,
+   1762.0
+  ]
+ ],
+ "hook": "HE HEALED\nRIGHT IN FRONT OF HIM",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "wasn't a 200.",
+  "Are you serious?",
+  "Don't do it.",
+  "Am I in",
+  "game chat?",
+  "No,",
+  "I imagine he's",
+  "hearing.",
+  "Oh good.",
+  "Fuck you think",
+  "you're healing on",
+  "healing on me.",
+  "Oh,",
+  "no.",
+  "Oh lordy Oh",
+  "Jackson it what",
+  "I swear I",
+  "just hit a",
+  "blink You will",
+  "become Hell no"
+ ]
+}

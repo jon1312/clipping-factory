@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.56,0:00:01.12,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.64,0:00:05.22,Cap,{\c&H00E5FF&}-HUH{\c&HFFFFFF&} -HUH CHAT
+Dialogue: 0,0:00:05.22,0:00:05.98,Cap,-HUH {\c&H00E5FF&}-HUH{\c&HFFFFFF&} CHAT
+Dialogue: 0,0:00:05.98,0:00:06.30,Cap,-HUH -HUH {\c&H00E5FF&}CHAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.30,0:00:06.50,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} IS GOING
+Dialogue: 0,0:00:06.50,0:00:06.62,Cap,WHAT {\c&H00E5FF&}IS{\c&HFFFFFF&} GOING
+Dialogue: 0,0:00:06.62,0:00:06.78,Cap,WHAT IS {\c&H00E5FF&}GOING{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.78,0:00:07.08,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} BRO?
+Dialogue: 0,0:00:07.08,0:00:07.38,Cap,ON {\c&H00E5FF&}BRO?{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.76,0:00:07.80,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} IS GOING
+Dialogue: 0,0:00:07.80,0:00:08.00,Cap,WHAT {\c&H00E5FF&}IS{\c&HFFFFFF&} GOING
+Dialogue: 0,0:00:08.00,0:00:08.20,Cap,WHAT IS {\c&H00E5FF&}GOING{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.20,0:00:08.54,Cap,{\c&H00E5FF&}ON?{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.68,0:00:08.82,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} HAVE YOU
+Dialogue: 0,0:00:08.82,0:00:08.92,Cap,MY {\c&H00E5FF&}HAVE{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:08.92,0:00:08.98,Cap,MY HAVE {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.98,0:00:09.10,Cap,{\c&H00E5FF&}SEEN{\c&HFFFFFF&} YOUR DAILY
+Dialogue: 0,0:00:09.10,0:00:09.24,Cap,SEEN {\c&H00E5FF&}YOUR{\c&HFFFFFF&} DAILY
+Dialogue: 0,0:00:09.24,0:00:09.44,Cap,SEEN YOUR {\c&H00E5FF&}DAILY{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.44,0:00:09.58,Cap,{\c&H00E5FF&}HEART{\c&HFFFFFF&} ME 200
+Dialogue: 0,0:00:09.58,0:00:09.74,Cap,HEART {\c&H00E5FF&}ME{\c&HFFFFFF&} 200
+Dialogue: 0,0:00:09.74,0:00:10.50,Cap,HEART ME {\c&H00E5FF&}200{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.54,0:00:13.30,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} GOING ON
+Dialogue: 0,0:00:13.30,0:00:13.56,Cap,IS {\c&H00E5FF&}GOING{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:13.56,0:00:14.02,Cap,IS GOING {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.02,0:00:16.36,Cap,{\c&H00E5FF&}200{\c&HFFFFFF&} HIM ROB
+Dialogue: 0,0:00:16.36,0:00:20.92,Cap,200 {\c&H00E5FF&}HIM{\c&HFFFFFF&} ROB
+Dialogue: 0,0:00:20.92,0:00:21.68,Cap,200 HIM {\c&H00E5FF&}ROB{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.68,0:00:22.44,Cap,{\c&H00E5FF&}ANGLE{\c&HFFFFFF&} LIKE GOTCHA
+Dialogue: 0,0:00:22.44,0:00:22.82,Cap,ANGLE {\c&H00E5FF&}LIKE{\c&HFFFFFF&} GOTCHA
+Dialogue: 0,0:00:22.82,0:00:23.30,Cap,ANGLE LIKE {\c&H00E5FF&}GOTCHA{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.30,0:00:24.82,Cap,{\c&H00E5FF&}B****{\c&HFFFFFF&} BOX
+Dialogue: 0,0:00:24.82,0:00:25.22,Cap,B**** {\c&H00E5FF&}BOX{\c&HFFFFFF&}

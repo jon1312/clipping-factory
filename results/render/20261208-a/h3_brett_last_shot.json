@@ -1,0 +1,46 @@
+{
+ "id": "h3_brett_last_shot",
+ "segments": [
+  [
+   1786.0,
+   1809.0
+  ]
+ ],
+ "hook": "ONE MORE SHOT\nTO WIN THE FIGHT",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "oh baby a",
+  "triple He's praying",
+  "for me.",
+  "Just shoot for",
+  "me.",
+  "boy.",
+  "I one more",
+  "time.",
+  "Do you for",
+  "me?",
+  "Good boy such",
+  "a good boy.",
+  "That's such a",
+  "good boy Hold",
+  "on for me",
+  "Okay,",
+  "ready?",
+  "Shoot.",
+  "Good boy"
+ ]
+}
