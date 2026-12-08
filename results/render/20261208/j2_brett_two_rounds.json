@@ -1,12 +1,20 @@
 {
- "id": "i2_brett_money_gun",
+ "id": "j2_brett_two_rounds",
  "segments": [
   [
-   335,
-   366
+   359.8,
+   361.2
+  ],
+  [
+   336.0,
+   345.6
+  ],
+  [
+   354.0,
+   361.2
   ]
  ],
- "hook": "NEW MONEY GUN\nFIRST TRY",
+ "hook": "WATCH THE EDITS\nIN THE LAST ROUND",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -23,14 +31,10 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "the only boy",
-  "in the world",
-  "with the money",
-  "gun bro my",
-  "god Oh my",
-  "god new update?",
-  "Oh that's not",
-  "bad Bop Bop",
-  "Bop"
+  "AP with the",
+  "money gun,",
+  "bro.",
+  "Oh my god.",
+  "Oh my god"
  ]
 }

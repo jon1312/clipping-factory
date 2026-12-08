@@ -1,12 +1,20 @@
 {
- "id": "i4_brett_fake_edit",
+ "id": "j1_brett_fake_edit_taunt",
  "segments": [
   [
-   1019,
-   1050
+   1043.0,
+   1044.6
+  ],
+  [
+   1022.5,
+   1029.5
+  ],
+  [
+   1034.5,
+   1045.5
   ]
  ],
- "hook": "FAKE EDIT\nGOT HIM LOST",
+ "hook": "FAKE EDIT TAUNT\nWENT TOO FAR",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -23,25 +31,21 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "backing up fish",
-  "got him box",
-  "edit out.",
+  "got him whole",
+  "box fake edit",
+  "out.",
   "Got you looking",
   "stupid.",
   "Got you looking",
-  "stupid has went",
-  "away know what",
-  "happens when the",
-  "lag goes know",
+  "stupid You know",
   "what happens when",
   "the lag goes",
-  "take the wall",
-  "edit the wall.",
-  "Take the cone",
-  "get it up",
-  "dead.",
-  "Oh Steeped of",
-  "my mic off",
-  "that bullshit"
+  "know what happens",
+  "when the lag",
+  "goes take the",
+  "wall edit the",
+  "wall the cone",
+  "fake edit up",
+  "dead"
  ]
 }

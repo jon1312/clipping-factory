@@ -1,13 +1,17 @@
 {
- "id": "i3_brett_peely_boss",
+ "id": "j3_brett_trash_talk",
  "segments": [
   [
-   2268,
-   2296
+   749.0,
+   750.2
+  ],
+  [
+   735.0,
+   750.2
   ]
  ],
- "hook": "BOSS PEELY\nVS BRETT",
- "vod_url": "https://www.twitch.tv/videos/2951774141",
+ "hook": "CALLED THEM TRASH\nONE ROUND LATER",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
   "y": 0.362,
@@ -23,7 +27,12 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "god,",
-  "that's a"
+  "shit wait on",
+  "to me talk",
+  "to me.",
+  "Oh My god.",
+  "I'm just shitting",
+  "on these kids",
+  "do it"
  ]
 }

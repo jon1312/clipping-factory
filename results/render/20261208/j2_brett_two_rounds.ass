@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.29,0:00:06.01,Cap,{\c&H00E5FF&}AP{\c&HFFFFFF&} WITH THE
+Dialogue: 0,0:00:06.01,0:00:06.21,Cap,AP {\c&H00E5FF&}WITH{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:06.21,0:00:06.35,Cap,AP WITH {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.35,0:00:06.61,Cap,{\c&H00E5FF&}MONEY{\c&HFFFFFF&} GUN,
+Dialogue: 0,0:00:06.61,0:00:06.87,Cap,MONEY {\c&H00E5FF&}GUN,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.87,0:00:07.23,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.43,0:00:08.11,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD.
+Dialogue: 0,0:00:08.11,0:00:08.41,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD.
+Dialogue: 0,0:00:08.41,0:00:08.95,Cap,OH MY {\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.23,0:00:10.15,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD
+Dialogue: 0,0:00:10.15,0:00:10.63,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:10.63,0:00:11.09,Cap,OH MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}
