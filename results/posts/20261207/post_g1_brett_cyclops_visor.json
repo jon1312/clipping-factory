@@ -1,0 +1,42 @@
+{
+ "clip_id": "g1_brett_cyclops_visor",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b17dd562ad9763be7323f73",
+       "status": "error",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b17dd562ad9763be7323f73",
+   "status": "error",
+   "externalLink": null,
+   "final_error": {
+    "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+   }
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b17dd58f8ddceb224c196c2",
+       "status": "sent",
+       "externalLink": "https://www.youtube.com/watch?v=95LXDqWEIaY"
+      }
+     }
+    }
+   },
+   "post_id": "6b17dd58f8ddceb224c196c2",
+   "status": "sent",
+   "externalLink": "https://www.youtube.com/watch?v=95LXDqWEIaY"
+  }
+ ]
+}
