@@ -2,84 +2,26 @@
  "batch": "20261208",
  "clips": [
   {
-   "id": "j1_brett_fake_edit_taunt",
+   "id": "j2_brett_three_wins",
    "segments": [
     [
-     1043.0,
-     1044.6
-    ],
-    [
-     1022.5,
-     1029.5
-    ],
-    [
-     1034.5,
-     1045.5
-    ]
-   ],
-   "hook": "FAKE EDIT TAUNT\nWENT TOO FAR",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "j2_brett_two_rounds",
-   "segments": [
-    [
-     359.8,
-     361.2
+     361.3,
+     362.6
     ],
     [
      336.0,
      345.6
     ],
     [
-     354.0,
-     361.2
-    ]
-   ],
-   "hook": "WATCH THE EDITS\nIN THE LAST ROUND",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "j3_brett_trash_talk",
-   "segments": [
-    [
-     749.0,
-     750.2
+     348.5,
+     354.8
     ],
     [
-     735.0,
-     750.2
+     358.5,
+     362.6
     ]
    ],
-   "hook": "CALLED THEM TRASH\nONE ROUND LATER",
+   "hook": "3 ROUNDS 3 WINS\nNO BREAKS",
    "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
