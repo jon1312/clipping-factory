@@ -1271,7 +1271,7 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/SRTGEZIutXY",
      "sentAt": "2026-12-05T23:24:53.175Z",
-     "metricsUpdatedAt": "2026-12-07T19:17:33.225Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1283,11 +1283,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.71
+       "value": 0.7
       },
       {
        "type": "views",
-       "value": 2246
+       "value": 2284
       }
      ]
     }
@@ -1382,11 +1382,11 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/81mRyK3o9X4",
      "sentAt": "2026-12-06T17:29:37.172Z",
-     "metricsUpdatedAt": "2026-12-07T19:17:33.225Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 4
+       "value": 5
       },
       {
        "type": "comments",
@@ -1394,11 +1394,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.73
+       "value": 0.88
       },
       {
        "type": "views",
-       "value": 550
+       "value": 568
       }
      ]
     }
@@ -1437,7 +1437,7 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/4srjofGHlxU",
      "sentAt": "2026-12-06T18:24:31.525Z",
-     "metricsUpdatedAt": "2026-12-07T19:17:33.225Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1453,7 +1453,7 @@
       },
       {
        "type": "views",
-       "value": 598
+       "value": 604
       }
      ]
     }
@@ -1492,7 +1492,7 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/3akCXfMra8s",
      "sentAt": "2026-12-06T23:25:10.538Z",
-     "metricsUpdatedAt": "2026-12-07T19:17:33.225Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1504,11 +1504,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.78
+       "value": 0.74
       },
       {
        "type": "views",
-       "value": 1148
+       "value": 1212
       }
      ]
     }
@@ -1547,11 +1547,11 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/95LXDqWEIaY",
      "sentAt": "2026-12-08T10:35:05.741Z",
-     "metricsUpdatedAt": "2026-12-08T10:36:30.084Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 0
+       "value": 11
       },
       {
        "type": "comments",
@@ -1559,11 +1559,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0
+       "value": 0.89
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1237
       }
      ]
     }
@@ -1602,11 +1602,11 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/CO0Vo53oTjY",
      "sentAt": "2026-12-08T10:39:45.479Z",
-     "metricsUpdatedAt": "2026-12-08T10:41:17.203Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 0
+       "value": 9
       },
       {
        "type": "comments",
@@ -1614,11 +1614,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0
+       "value": 1.07
       },
       {
        "type": "views",
-       "value": 0
+       "value": 841
       }
      ]
     }
@@ -1657,11 +1657,11 @@
      "channelService": "youtube",
      "externalLink": "https://www.youtube.com/shorts/1L56oTfkmwM",
      "sentAt": "2026-12-08T10:37:35.066Z",
-     "metricsUpdatedAt": "2026-12-08T10:39:01.729Z",
+     "metricsUpdatedAt": "2026-12-08T20:21:02.511Z",
      "metrics": [
       {
        "type": "reactions",
-       "value": 0
+       "value": 8
       },
       {
        "type": "comments",
@@ -1669,11 +1669,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0
+       "value": 1.53
       },
       {
        "type": "views",
-       "value": 0
+       "value": 523
       }
      ]
     }
