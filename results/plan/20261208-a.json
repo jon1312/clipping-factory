@@ -1,0 +1,68 @@
+{
+ "batch": "20261208-a",
+ "clips": [
+  {
+   "id": "h3_brett_back_to_back",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261208-a/h3_brett_back_to_back.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nTwo box fight wins back to back in 15 seconds... is he cracked?\n#fortnite #fortniteclips #brettliftsxp #boxfight",
+    "instagram": "@BrettLiftsXP\nBrett jumps into Fortnite box fights and takes two wins back to back in about 15 seconds - the second one is even cleaner.\n#fortnite #fortniteclips #brettliftsxp #boxfight #twitchclips",
+    "first_comment": "Could you win two box fights in 15 seconds? 👇",
+    "youtube": "@BrettLiftsXP\nTwo Fortnite box fight wins back to back in 15 seconds\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
+    "youtube_title": "BrettLiftsXP Wins Two Fortnite Box Fights in 15 Seconds"
+   },
+   "status": "ready",
+   "length_s": 17.5,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      1792.6,
+      1794.7
+     ],
+     [
+      1788.5,
+      1803.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "h2_brett_heal_fight",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261208-a/h2_brett_heal_fight.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe healed right in Brett's face... then this happened\n#fortnite #brettliftsxp #boxfight #fortniteclips",
+    "instagram": "@BrettLiftsXP\nAn opponent heals right in Brett's face and takes the first Fortnite box fight - so Brett runs it back immediately.\n#fortnite #fortniteclips #brettliftsxp #boxfight #streamerreaction",
+    "first_comment": "Healing mid fight: smart or disrespect? 👇",
+    "youtube": "@BrettLiftsXP\nHe healed in Brett's face in a Fortnite box fight - big mistake\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
+    "youtube_title": "Fortnite Player Heals in BrettLiftsXP's Face (Big Mistake)"
+   },
+   "status": "ready",
+   "length_s": 15.8,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      1755.4,
+      1757.0
+     ],
+     [
+      1743.0,
+      1757.1
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": "Only active Twitch campaign = Brett (Boeshi paused/out of budget, Foltyn YouTube source skipped). Fresh VOD v2952618727 (Fortnite box fights). 4 candidates rendered; h1_brett_not_dead and h4_brett_what_going_on dropped (no clear visual payoff). Campaign page check skipped (no browser in cloud run)."
+}
