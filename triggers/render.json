@@ -2,14 +2,22 @@
  "batch": "20261208",
  "clips": [
   {
-   "id": "i1_brett_slide_back",
+   "id": "j1_brett_fake_edit_taunt",
    "segments": [
     [
-     2350,
-     2382
+     1043.0,
+     1044.6
+    ],
+    [
+     1022.5,
+     1029.5
+    ],
+    [
+     1034.5,
+     1045.5
     ]
    ],
-   "hook": "YOU CAN SLIDE\nBACKWARDS?!",
+   "hook": "FAKE EDIT TAUNT\nWENT TOO FAR",
    "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
@@ -27,14 +35,22 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "i2_brett_money_gun",
+   "id": "j2_brett_two_rounds",
    "segments": [
     [
-     335,
-     366
+     359.8,
+     361.2
+    ],
+    [
+     336.0,
+     345.6
+    ],
+    [
+     354.0,
+     361.2
     ]
    ],
-   "hook": "NEW MONEY GUN\nFIRST TRY",
+   "hook": "WATCH THE EDITS\nIN THE LAST ROUND",
    "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
@@ -52,64 +68,18 @@
    "banner": "assets/brett_banner.png"
   },
   {
-   "id": "i3_brett_peely_boss",
+   "id": "j3_brett_trash_talk",
    "segments": [
     [
-     2268,
-     2296
-    ]
-   ],
-   "hook": "BOSS PEELY\nVS BRETT",
-   "vod_url": "https://www.twitch.tv/videos/2951774141",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "i4_brett_fake_edit",
-   "segments": [
+     749.0,
+     750.2
+    ],
     [
-     1019,
-     1050
+     735.0,
+     750.2
     ]
    ],
-   "hook": "FAKE EDIT\nGOT HIM LOST",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "i5_brett_wrong_box",
-   "segments": [
-    [
-     732,
-     756
-    ]
-   ],
-   "hook": "HE WALKED INTO\nTHE WRONG BOX",
+   "hook": "CALLED THEM TRASH\nONE ROUND LATER",
    "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
