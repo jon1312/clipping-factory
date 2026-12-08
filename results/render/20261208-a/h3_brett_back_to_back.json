@@ -2,12 +2,12 @@
  "id": "h3_brett_back_to_back",
  "segments": [
   [
-   1795.8,
-   1797.6
+   1792.6,
+   1794.7
   ],
   [
    1788.5,
-   1805.4
+   1803.8
   ]
  ],
  "hook": "TWO WINS IN A ROW\nIN 15 SECONDS",
@@ -27,10 +27,15 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "boy hold on",
-  "for me okay",
-  "ready shoot good",
-  "boy no oh",
-  "no dead he's"
+  "Good boy.",
+  "Good boy.",
+  "Hold on.",
+  "it for me.",
+  "Okay,",
+  "you ready?",
+  "Shoot.",
+  "Good boy.",
+  "no.",
+  "Oh no."
  ]
 }

@@ -2,12 +2,12 @@
  "id": "h2_brett_heal_fight",
  "segments": [
   [
-   1757.2,
-   1758.6
+   1755.4,
+   1757.0
   ],
   [
    1743.0,
-   1758.6
+   1757.1
   ]
  ],
  "hook": "HEALED IN HIS FACE\nBIG MISTAKE",
@@ -27,19 +27,13 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "will Who the",
   "fuck you think",
-  "you're healing on?",
+  "you're healing on",
   "he's healing on",
-  "me.",
-  "Oh no.",
-  "Oh Jackson.",
-  "it.",
-  "What?",
+  "me oh no",
+  "Lord Jackson what",
   "I swear I",
   "just hit a",
-  "blink.",
-  "You will be",
-  "company."
+  "blink"
  ]
 }
