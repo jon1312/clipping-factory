@@ -14,7 +14,7 @@
     "youtube": "@BrettLiftsXP\nHe tried the new Cyclops Visor in Fortnite for the first time\n#fortnite #fortniteclips #brettliftsxp #cyclopsvisor #shorts",
     "youtube_title": "BrettLiftsXP Tries the New Cyclops Visor in Fortnite (First Try)"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 20.1,
    "game": "Fortnite",
    "source": {
@@ -30,7 +30,19 @@
       2101
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-08 (late, manual run on Aleš's request)",
+   "links": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": "https://www.youtube.com/watch?v=95LXDqWEIaY"
+   },
+   "submitted": {
+    "tiktok": false,
+    "instagram": false,
+    "youtube": false
+   },
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
   },
   {
    "id": "g3_brett_galaxy_gift",
@@ -45,7 +57,7 @@
     "youtube": "@BrettLiftsXP\nA viewer sent Brett a Galaxy gift mid Fortnite drop\n#fortnite #brettliftsxp #streamerreaction #twitchclips #shorts",
     "youtube_title": "BrettLiftsXP Loses It When a Viewer Sends a Galaxy Gift in Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 24.1,
    "game": "Fortnite",
    "source": {
@@ -61,7 +73,19 @@
       1800
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-08 (late, manual run on Aleš's request)",
+   "links": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": "https://www.youtube.com/watch?v=1L56oTfkmwM"
+   },
+   "submitted": {
+    "tiktok": false,
+    "instagram": false,
+    "youtube": false
+   },
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
   },
   {
    "id": "g2_brett_lag_top3",
@@ -76,7 +100,7 @@
     "youtube": "@BrettLiftsXP\nTop 3 on 13 HP in Fortnite... and then the lag hits\n#fortnite #fortniteclips #brettliftsxp #fortnitelag #shorts",
     "youtube_title": "BrettLiftsXP Top 3 on 13 HP Then Lag Hits in Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 28.1,
    "game": "Fortnite",
    "source": {
@@ -96,7 +120,19 @@
       2410
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-08 (late, manual run on Aleš's request)",
+   "links": {
+    "tiktok": null,
+    "instagram": null,
+    "youtube": "https://www.youtube.com/watch?v=CO0Vo53oTjY"
+   },
+   "submitted": {
+    "tiktok": false,
+    "instagram": false,
+    "youtube": false
+   },
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
   }
  ],
  "dropped": [
