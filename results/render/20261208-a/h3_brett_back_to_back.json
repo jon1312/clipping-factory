@@ -1,12 +1,16 @@
 {
- "id": "h1_brett_not_dead",
+ "id": "h3_brett_back_to_back",
  "segments": [
   [
-   1034.0,
-   1057.0
+   1795.8,
+   1797.6
+  ],
+  [
+   1788.5,
+   1805.4
   ]
  ],
- "hook": "EDITED THE WALL\nHOW IS HE ALIVE",
+ "hook": "TWO WINS IN A ROW\nIN 15 SECONDS",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -23,19 +27,10 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "what happens when",
-  "the goes what",
-  "happens when the",
-  "lag goes take",
-  "the wall the",
-  "wall.",
-  "Take the cone",
-  "They get it",
-  "Oh Oh,",
-  "Deep my mic",
-  "off that bullshit",
-  "no situation.",
-  "Is he not",
-  "dead there?"
+  "boy hold on",
+  "for me okay",
+  "ready shoot good",
+  "boy no oh",
+  "no dead he's"
  ]
 }

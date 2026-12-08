@@ -2,11 +2,15 @@
  "id": "h2_brett_heal_fight",
  "segments": [
   [
-   1735.5,
-   1762.0
+   1757.2,
+   1758.6
+  ],
+  [
+   1743.0,
+   1758.6
   ]
  ],
- "hook": "HE HEALED\nRIGHT IN FRONT OF HIM",
+ "hook": "HEALED IN HIS FACE\nBIG MISTAKE",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -23,25 +27,19 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "wasn't a 200.",
-  "Are you serious?",
-  "Don't do it.",
-  "Am I in",
-  "game chat?",
-  "No,",
-  "I imagine he's",
-  "hearing.",
-  "Oh good.",
-  "Fuck you think",
-  "you're healing on",
-  "healing on me.",
-  "Oh,",
-  "no.",
-  "Oh lordy Oh",
-  "Jackson it what",
+  "will Who the",
+  "fuck you think",
+  "you're healing on?",
+  "he's healing on",
+  "me.",
+  "Oh no.",
+  "Oh Jackson.",
+  "it.",
+  "What?",
   "I swear I",
   "just hit a",
-  "blink You will",
-  "become Hell no"
+  "blink.",
+  "You will be",
+  "company."
  ]
 }
