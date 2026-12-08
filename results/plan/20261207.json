@@ -40,9 +40,9 @@
    "submitted": {
     "tiktok": false,
     "instagram": false,
-    "youtube": false
+    "youtube": true
    },
-   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session). YouTube link submitted to Content Rewards manually by Aleš (iPad) on 2026-12-08."
   },
   {
    "id": "g3_brett_galaxy_gift",
@@ -83,9 +83,9 @@
    "submitted": {
     "tiktok": false,
     "instagram": false,
-    "youtube": false
+    "youtube": true
    },
-   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session). YouTube link submitted to Content Rewards manually by Aleš (iPad) on 2026-12-08."
   },
   {
    "id": "g2_brett_lag_top3",
@@ -130,9 +130,9 @@
    "submitted": {
     "tiktok": false,
     "instagram": false,
-    "youtube": false
+    "youtube": true
    },
-   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session)."
+   "notes": "Nightly POST runs did not happen; posted 08.12. midday on request. Instagram failed: Buffer lost authorization for the IG channel. TikTok + Content Rewards submission not done (no browser in this session). YouTube link submitted to Content Rewards manually by Aleš (iPad) on 2026-12-08."
   }
  ],
  "dropped": [
