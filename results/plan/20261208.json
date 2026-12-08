@@ -1,0 +1,111 @@
+{
+ "batch": "20261208",
+ "clips": [
+  {
+   "id": "j1_brett_fake_edit_taunt",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261208/j1_brett_fake_edit_taunt.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe taunted with a fake edit... the next round humbled him\n#fortnite #fortniteclips #brettliftsxp #boxfight",
+    "instagram": "@BrettLiftsXP\nBrett wins a Fortnite box fight with a fake edit and starts talking - one round later the game had other plans.\n#fortnite #fortniteclips #brettliftsxp #boxfight #fortnitefails",
+    "first_comment": "Did the taunt cost him that round? 👇",
+    "youtube": "@BrettLiftsXP\nFake edit taunt in a Fortnite box fight - then the next round happened\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
+    "youtube_title": "BrettLiftsXP Taunts With a Fake Edit in Fortnite... Then Gets Humbled"
+   },
+   "status": "ready",
+   "length_s": 19.7,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      1043.0,
+      1044.6
+     ],
+     [
+      1022.5,
+      1029.5
+     ],
+     [
+      1034.5,
+      1045.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "j2_brett_three_wins",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261208/j2_brett_three_wins.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\n3 box fight rounds, 3 wins, zero breaks... who stops him?\n#fortnite #fortniteclips #brettliftsxp #boxfights",
+    "instagram": "@BrettLiftsXP\nThree Fortnite box fight rounds in a row and Brett takes every single one - watch the edits in the last round.\n#fortnite #fortniteclips #brettliftsxp #boxfights #fortniteedits",
+    "first_comment": "Which round was the cleanest? 👇",
+    "youtube": "@BrettLiftsXP\n3 Fortnite box fight rounds, 3 wins in a row\n#fortnite #fortniteclips #brettliftsxp #boxfights #shorts",
+    "youtube_title": "BrettLiftsXP Wins 3 Fortnite Box Fights in a Row"
+   },
+   "status": "ready",
+   "length_s": 21.4,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      361.3,
+      362.6
+     ],
+     [
+      336.0,
+      345.6
+     ],
+     [
+      348.5,
+      354.8
+     ],
+     [
+      358.5,
+      362.6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "j3_brett_trash_talk",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261208/j3_brett_trash_talk.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe won one round and started talking... look at his face at the end\n#fortnite #fortniteclips #brettliftsxp #fortnitefails",
+    "instagram": "@BrettLiftsXP\nBrett takes a Fortnite box fight round and says he is cooking these kids - the very next round did not go to plan.\n#fortnite #fortniteclips #brettliftsxp #fortnitefails #boxfight",
+    "first_comment": "Never talk before the round is over, right? 👇",
+    "youtube": "@BrettLiftsXP\nHe talked too early in a Fortnite box fight - instant karma\n#fortnite #fortniteclips #brettliftsxp #fortnitefails #shorts",
+    "youtube_title": "BrettLiftsXP Talks Too Early in Fortnite and Gets Instant Karma"
+   },
+   "status": "ready",
+   "length_s": 16.5,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      749.0,
+      750.2
+     ],
+     [
+      735.0,
+      750.2
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": "Only active Twitch campaign = Brett (Boeshi paused/out of budget, Foltyn YouTube source skipped). No new Brett stream since v2952618727 -> mined unused parts of it. 5 candidates rendered; dropped slide-backwards (no visible payoff) and Wall Warden Peely boss (v2951774141, weak reaction/small on screen). j2 re-rendered once (cold open missed the VICTORY screen). Campaign page check skipped (no browser in cloud run). Instagram first_comment kept in plan but Buffer free plan rejects it (insights.md)."
+}
