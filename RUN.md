@@ -77,6 +77,11 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 Batch: see the slot table above.
 1. Fetch the results branch, read `results/plan/<batch>.json`, take the clip with this run's slot and
    `status: ready`. If none, report and stop.
+1b. CATCH-UP (Aleš asked for this on 2026-12-08): also check the plans of the last 48 h for clips that are still
+   `status: ready` although their slot time has already passed (a POST run did not happen). Post them in this same run,
+   after this slot's clip, one at a time (own post.json push, wait for the result, TikTok + Content Rewards as below),
+   oldest first. Never post a clip twice; skip clips whose plan is older than 48 h (mark them `status: skipped_stale`,
+   they are no longer fresh). Mention every caught-up clip in the report.
 2. Channel ids (second Buffer account, key is GitHub secret BUFFER_API_KEY):
    TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8`, YouTube `6b142df48541f09ecb576ba4`.
    YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and "GTA 6">}` (published as a public Short, category Gaming).
