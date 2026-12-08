@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.76,0:00:00.86,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} FIGURE OUT
+Dialogue: 0,0:00:00.86,0:00:01.04,Cap,TO {\c&H00E5FF&}FIGURE{\c&HFFFFFF&} OUT
+Dialogue: 0,0:00:01.04,0:00:01.22,Cap,TO FIGURE {\c&H00E5FF&}OUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.22,0:00:01.36,Cap,{\c&H00E5FF&}THIS{\c&HFFFFFF&} PACK OF
+Dialogue: 0,0:00:01.36,0:00:01.56,Cap,THIS {\c&H00E5FF&}PACK{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:01.56,0:00:01.68,Cap,THIS PACK {\c&H00E5FF&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.08,0:00:02.36,Cap,{\c&H00E5FF&}MIGHT{\c&HFFFFFF&} OH,
+Dialogue: 0,0:00:02.36,0:00:03.16,Cap,MIGHT {\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.16,0:00:03.82,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} S*** WAIT,
+Dialogue: 0,0:00:03.82,0:00:05.02,Cap,OH {\c&H00E5FF&}S***{\c&HFFFFFF&} WAIT,
+Dialogue: 0,0:00:05.02,0:00:05.24,Cap,OH S*** {\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.30,0:00:05.36,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON TALK
+Dialogue: 0,0:00:05.36,0:00:05.92,Cap,HOLD {\c&H00E5FF&}ON{\c&HFFFFFF&} TALK
+Dialogue: 0,0:00:05.92,0:00:06.54,Cap,HOLD ON {\c&H00E5FF&}TALK{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.54,0:00:06.72,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:06.72,0:00:07.14,Cap,TO {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.52,0:00:08.58,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD,
+Dialogue: 0,0:00:08.58,0:00:09.06,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:09.06,0:00:09.30,Cap,OH MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.32,0:00:09.42,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} JUST S***TING
+Dialogue: 0,0:00:09.42,0:00:09.52,Cap,I'M {\c&H00E5FF&}JUST{\c&HFFFFFF&} S***TING
+Dialogue: 0,0:00:09.52,0:00:09.76,Cap,I'M JUST {\c&H00E5FF&}S***TING{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.76,0:00:09.92,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THESE KIDS
+Dialogue: 0,0:00:09.92,0:00:10.06,Cap,ON {\c&H00E5FF&}THESE{\c&HFFFFFF&} KIDS
+Dialogue: 0,0:00:10.06,0:00:10.78,Cap,ON THESE {\c&H00E5FF&}KIDS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.68,0:00:15.26,Cap,{\c&H00E5FF&}DO{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:15.26,0:00:15.78,Cap,DO {\c&H00E5FF&}IT.{\c&HFFFFFF&}

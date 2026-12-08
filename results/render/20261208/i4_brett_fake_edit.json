@@ -1,0 +1,47 @@
+{
+ "id": "i4_brett_fake_edit",
+ "segments": [
+  [
+   1019,
+   1050
+  ]
+ ],
+ "hook": "FAKE EDIT\nGOT HIM LOST",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "backing up fish",
+  "got him box",
+  "edit out.",
+  "Got you looking",
+  "stupid.",
+  "Got you looking",
+  "stupid has went",
+  "away know what",
+  "happens when the",
+  "lag goes know",
+  "what happens when",
+  "the lag goes",
+  "take the wall",
+  "edit the wall.",
+  "Take the cone",
+  "get it up",
+  "dead.",
+  "Oh Steeped of",
+  "my mic off",
+  "that bullshit"
+ ]
+}

@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.48,0:00:00.92,Cap,{\c&H00E5FF&}ROTATING{\c&HFFFFFF&} IS EASIER.
+Dialogue: 0,0:00:00.92,0:00:01.08,Cap,ROTATING {\c&H00E5FF&}IS{\c&HFFFFFF&} EASIER.
+Dialogue: 0,0:00:01.08,0:00:01.34,Cap,ROTATING IS {\c&H00E5FF&}EASIER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.48,0:00:07.54,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} LET'S FIND
+Dialogue: 0,0:00:07.54,0:00:08.14,Cap,NO {\c&H00E5FF&}LET'S{\c&HFFFFFF&} FIND
+Dialogue: 0,0:00:08.14,0:00:08.30,Cap,NO LET'S {\c&H00E5FF&}FIND{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.30,0:00:08.62,Cap,{\c&H00E5FF&}OUT{\c&HFFFFFF&} SO YOU
+Dialogue: 0,0:00:08.62,0:00:09.14,Cap,OUT {\c&H00E5FF&}SO{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:09.14,0:00:10.10,Cap,OUT SO {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.10,0:00:10.22,Cap,{\c&H00E5FF&}WANT{\c&HFFFFFF&} ME TO
+Dialogue: 0,0:00:10.22,0:00:10.36,Cap,WANT {\c&H00E5FF&}ME{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:10.36,0:00:10.84,Cap,WANT ME {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.22,0:00:12.90,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DO I
+Dialogue: 0,0:00:12.90,0:00:13.06,Cap,HOW {\c&H00E5FF&}DO{\c&HFFFFFF&} I
+Dialogue: 0,0:00:13.06,0:00:13.38,Cap,HOW DO {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.38,0:00:13.68,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DO I
+Dialogue: 0,0:00:13.68,0:00:13.76,Cap,HOW {\c&H00E5FF&}DO{\c&HFFFFFF&} I
+Dialogue: 0,0:00:13.76,0:00:13.84,Cap,HOW DO {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.84,0:00:14.00,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} CAN'T SLIDE
+Dialogue: 0,0:00:14.00,0:00:14.26,Cap,YOU {\c&H00E5FF&}CAN'T{\c&HFFFFFF&} SLIDE
+Dialogue: 0,0:00:14.26,0:00:14.50,Cap,YOU CAN'T {\c&H00E5FF&}SLIDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.50,0:00:14.92,Cap,{\c&H00E5FF&}BACKWARDS?{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.06,0:00:15.14,Cap,{\c&H00E5FF&}CAN{\c&HFFFFFF&} YOU?
+Dialogue: 0,0:00:15.14,0:00:15.44,Cap,CAN {\c&H00E5FF&}YOU?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.10,0:00:20.22,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} CAN SLIDE
+Dialogue: 0,0:00:20.22,0:00:20.44,Cap,YOU {\c&H00E5FF&}CAN{\c&HFFFFFF&} SLIDE
+Dialogue: 0,0:00:20.44,0:00:21.46,Cap,YOU CAN {\c&H00E5FF&}SLIDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.46,0:00:22.52,Cap,{\c&H00E5FF&}BACKWARDS{\c&HFFFFFF&} YOU LEARN
+Dialogue: 0,0:00:22.52,0:00:23.26,Cap,BACKWARDS {\c&H00E5FF&}YOU{\c&HFFFFFF&} LEARN
+Dialogue: 0,0:00:23.26,0:00:23.40,Cap,BACKWARDS YOU {\c&H00E5FF&}LEARN{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.40,0:00:23.62,Cap,{\c&H00E5FF&}SOMETHING{\c&HFFFFFF&} NEW EVERY
+Dialogue: 0,0:00:23.62,0:00:23.88,Cap,SOMETHING {\c&H00E5FF&}NEW{\c&HFFFFFF&} EVERY
+Dialogue: 0,0:00:23.88,0:00:24.18,Cap,SOMETHING NEW {\c&H00E5FF&}EVERY{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.18,0:00:25.64,Cap,{\c&H00E5FF&}DAY{\c&HFFFFFF&} WHAT?
+Dialogue: 0,0:00:25.64,0:00:26.24,Cap,DAY {\c&H00E5FF&}WHAT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.94,0:00:28.00,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} NOT ALWAYS
+Dialogue: 0,0:00:28.00,0:00:28.10,Cap,IT'S {\c&H00E5FF&}NOT{\c&HFFFFFF&} ALWAYS
+Dialogue: 0,0:00:28.10,0:00:28.46,Cap,IT'S NOT {\c&H00E5FF&}ALWAYS{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.46,0:00:28.66,Cap,{\c&H00E5FF&}BEEN{\c&HFFFFFF&} IN THE
+Dialogue: 0,0:00:28.66,0:00:28.82,Cap,BEEN {\c&H00E5FF&}IN{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:28.82,0:00:28.90,Cap,BEEN IN {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.90,0:00:29.20,Cap,{\c&H00E5FF&}GAME{\c&HFFFFFF&}

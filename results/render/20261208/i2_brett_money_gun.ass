@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.00,0:00:00.14,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} ONLY BOY
+Dialogue: 0,0:00:00.14,0:00:00.48,Cap,THE {\c&H00E5FF&}ONLY{\c&HFFFFFF&} BOY
+Dialogue: 0,0:00:00.48,0:00:00.90,Cap,THE ONLY {\c&H00E5FF&}BOY{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.90,0:00:01.18,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} THE WORLD
+Dialogue: 0,0:00:01.18,0:00:01.48,Cap,IN {\c&H00E5FF&}THE{\c&HFFFFFF&} WORLD
+Dialogue: 0,0:00:01.48,0:00:02.28,Cap,IN THE {\c&H00E5FF&}WORLD{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.58,0:00:05.80,Cap,{\c&H00E5FF&}WITH{\c&HFFFFFF&} THE MONEY
+Dialogue: 0,0:00:05.80,0:00:05.96,Cap,WITH {\c&H00E5FF&}THE{\c&HFFFFFF&} MONEY
+Dialogue: 0,0:00:05.96,0:00:06.22,Cap,WITH THE {\c&H00E5FF&}MONEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.22,0:00:06.44,Cap,{\c&H00E5FF&}GUN{\c&HFFFFFF&} BRO MY
+Dialogue: 0,0:00:06.44,0:00:07.52,Cap,GUN {\c&H00E5FF&}BRO{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:07.52,0:00:08.02,Cap,GUN BRO {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.02,0:00:08.58,Cap,{\c&H00E5FF&}GOD{\c&HFFFFFF&} OH MY
+Dialogue: 0,0:00:08.58,0:00:09.38,Cap,GOD {\c&H00E5FF&}OH{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:09.38,0:00:10.24,Cap,GOD OH {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.24,0:00:14.27,Cap,{\c&H00E5FF&}GOD{\c&HFFFFFF&} NEW UPDATE?
+Dialogue: 0,0:00:14.27,0:00:14.37,Cap,GOD {\c&H00E5FF&}NEW{\c&HFFFFFF&} UPDATE?
+Dialogue: 0,0:00:14.37,0:00:14.65,Cap,GOD NEW {\c&H00E5FF&}UPDATE?{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.93,0:00:14.99,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} THAT'S NOT
+Dialogue: 0,0:00:14.99,0:00:15.17,Cap,OH {\c&H00E5FF&}THAT'S{\c&HFFFFFF&} NOT
+Dialogue: 0,0:00:15.17,0:00:15.27,Cap,OH THAT'S {\c&H00E5FF&}NOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.27,0:00:15.71,Cap,{\c&H00E5FF&}BAD{\c&HFFFFFF&} BOP BOP
+Dialogue: 0,0:00:15.71,0:00:17.37,Cap,BAD {\c&H00E5FF&}BOP{\c&HFFFFFF&} BOP
+Dialogue: 0,0:00:17.37,0:00:18.15,Cap,BAD BOP {\c&H00E5FF&}BOP{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.18,0:00:19.57,Cap,{\c&H00E5FF&}BOP{\c&HFFFFFF&}

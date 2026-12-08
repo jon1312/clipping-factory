@@ -1,0 +1,37 @@
+{
+ "id": "i5_brett_wrong_box",
+ "segments": [
+  [
+   732,
+   756
+  ]
+ ],
+ "hook": "HE WALKED INTO\nTHE WRONG BOX",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "to figure out",
+  "this pack of",
+  "might oh,",
+  "oh shit Wait,",
+  "hold on talk",
+  "to me.",
+  "Oh My god,",
+  "I'm just shitting",
+  "on these kids",
+  "do it."
+ ]
+}
