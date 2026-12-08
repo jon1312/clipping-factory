@@ -1,0 +1,42 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2952618727",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2952618727",
+  "duration": 8281.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2951774141",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2951774141",
+  "duration": 10672.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2951386980",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2951386980",
+  "duration": 11997.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2950222615",
+  "title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2950222615",
+  "duration": 2857.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2949604829",
+  "title": "\ud83d\udd34ASK TO TOKEN! PRO TOKENS! \ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2949604829",
+  "duration": 19775.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2952618727
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-08 13:50:34.540816283 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 1037 segments
