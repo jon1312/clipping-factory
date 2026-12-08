@@ -1,0 +1,41 @@
+instagram {"data": {"createPost": {"post": {"id": "6b17ddeb2ad9763be73290ee", "status": "error", "externalLink": null}}}}
+youtube {"data": {"createPost": {"post": {"id": "6b17ddedf8ddceb224c1f6ef", "status": "sent", "externalLink": "https://www.youtube.com/watch?v=1L56oTfkmwM"}}}}
+[
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b17ddeb2ad9763be73290ee",
+      "status": "error",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b17ddeb2ad9763be73290ee",
+  "status": "error",
+  "externalLink": null,
+  "final_error": {
+   "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+  }
+ },
+ {
+  "service": "youtube",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b17ddedf8ddceb224c1f6ef",
+      "status": "sent",
+      "externalLink": "https://www.youtube.com/watch?v=1L56oTfkmwM"
+     }
+    }
+   }
+  },
+  "post_id": "6b17ddedf8ddceb224c1f6ef",
+  "status": "sent",
+  "externalLink": "https://www.youtube.com/watch?v=1L56oTfkmwM"
+ }
+]
