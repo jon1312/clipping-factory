@@ -2,105 +2,18 @@
  "batch": "20261209-a",
  "clips": [
   {
-   "id": "k1_brett_dont_do_it",
+   "id": "k1b_brett_dont_do_it",
    "segments": [
     [
-     239.5,
-     241.8
+     237.6,
+     239.0
     ],
     [
-     231.5,
-     249.5
+     226.5,
+     242.9
     ]
    ],
-   "hook": "HE BEGGED HIM\nNOT TO DO IT",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "k2_brett_slide_back",
-   "segments": [
-    [
-     2365.5,
-     2368.0
-    ],
-    [
-     2358.5,
-     2380.0
-    ]
-   ],
-   "hook": "NOBODY TOLD HIM\nYOU CAN DO THIS",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "k3_brett_peak_1309",
-   "segments": [
-    [
-     1307.5,
-     1310.0
-    ],
-    [
-     1296.0,
-     1318.0
-    ]
-   ],
-   "hook": "HE DID NOT SEE\nTHIS COMING",
-   "vod_url": "https://www.twitch.tv/videos/2952618727",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "campaign": "BrettLiftsXP GTA VI",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "layout": "split",
-   "banner": "assets/brett_banner.png"
-  },
-  {
-   "id": "k4_brett_six_kills",
-   "segments": [
-    [
-     5309.5,
-     5312.0
-    ],
-    [
-     5298.0,
-     5322.0
-    ]
-   ],
-   "hook": "SOLO AGAINST\nTHE WHOLE LOBBY",
+   "hook": "HE SAID DON'T DO IT\nTHE KID DID IT ANYWAY",
    "vod_url": "https://www.twitch.tv/videos/2952618727",
    "facecam": {
     "x": 0.0,
