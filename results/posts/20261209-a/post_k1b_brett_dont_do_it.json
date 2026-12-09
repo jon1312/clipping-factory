@@ -1,0 +1,59 @@
+{
+ "clip_id": "k1b_brett_dont_do_it",
+ "results": [
+  {
+   "service": "tiktok",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b1975307602ba67a6519372",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b1975307602ba67a6519372",
+   "status": "sent",
+   "externalLink": "https://tiktok.com/@bestclips.4you/video/7717328337034644769"
+  },
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b19753b1494594d4395a6c0",
+       "status": "error",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b19753b1494594d4395a6c0",
+   "status": "error",
+   "externalLink": null,
+   "final_error": {
+    "message": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling."
+   }
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b19753d5f0fd5b72798a913",
+       "status": "sent",
+       "externalLink": "https://www.youtube.com/watch?v=z7IrndDpJyQ"
+      }
+     }
+    }
+   },
+   "post_id": "6b19753d5f0fd5b72798a913",
+   "status": "sent",
+   "externalLink": "https://www.youtube.com/watch?v=z7IrndDpJyQ"
+  }
+ ]
+}
