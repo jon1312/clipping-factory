@@ -33,11 +33,12 @@
    },
    "links": {
     "tiktok": "https://tiktok.com/@bestclips.4you/video/7717328337034644769",
-    "youtube": "https://www.youtube.com/watch?v=z7IrndDpJyQ"
+    "youtube": "https://www.youtube.com/watch?v=z7IrndDpJyQ",
+    "instagram": "https://www.instagram.com/reel/Dgu88O9z1R2/"
    },
    "submitted": false,
-   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session).",
-   "instagram_pending": true
+   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session). Instagram posted ~17:00 after Aleš reconnected Buffer IG. Aleš submitted TikTok links to CR himself.",
+   "instagram_pending": false
   },
   {
    "id": "k2_brett_slide_back",
@@ -71,11 +72,12 @@
    },
    "links": {
     "tiktok": "https://tiktok.com/@bestclips.4you/video/7717329954165378343",
-    "youtube": "https://www.youtube.com/watch?v=n0ifwRA5Nro"
+    "youtube": "https://www.youtube.com/watch?v=n0ifwRA5Nro",
+    "instagram": "https://www.instagram.com/reel/Dgu9fxoPWRV/"
    },
    "submitted": false,
-   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session).",
-   "instagram_pending": true
+   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session). Instagram posted ~17:00 after Aleš reconnected Buffer IG. Aleš submitted TikTok links to CR himself.",
+   "instagram_pending": false
   }
  ]
 }
