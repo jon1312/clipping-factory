@@ -43,23 +43,42 @@ def top_clips(channel):
         return []
 
 
-def analyze(CHANNEL):
+def analyze(SPEC):
+    # SPEC = "channel" (newest VOD, first MAX_SECONDS) or "channel@<vod_id>:<start>-<end>"
+    # (that exact VOD, only seconds start..end; timestamps in the output stay in VOD seconds)
+    CHANNEL, _, pin = SPEC.partition("@")
+    START = 0
+    END = MAX_SECONDS
     # 1. newest VODs
-    listing = run([
-        "yt-dlp", "--flat-playlist", "-J", "--playlist-end", "5",
-        f"https://www.twitch.tv/{CHANNEL}/videos?filter=archives&sort=time",
-    ])
-    entries = json.loads(listing).get("entries", [])
+    try:
+        listing = run([
+            "yt-dlp", "--flat-playlist", "-J", "--playlist-end", "5",
+            f"https://www.twitch.tv/{CHANNEL}/videos?filter=archives&sort=time",
+        ])
+        entries = json.loads(listing).get("entries", [])
+    except Exception as exc:
+        if not pin:
+            raise
+        print("VOD listing failed (pinned VOD is used anyway):", exc)
+        entries = []
     vods = [{"id": e.get("id"), "title": e.get("title"), "url": e.get("url"),
              "duration": e.get("duration"), "timestamp": e.get("timestamp")} for e in entries]
     print(json.dumps(vods, indent=1))
-    if not vods:
+    if not vods and not pin:
         raise RuntimeError("no VODs found")
-    vod = vods[0]
+    vod = vods[0] if vods else None
+    if pin:
+        vid, _, win = pin.partition(":")
+        if win:
+            START, END = (int(float(x)) for x in win.split("-"))
+        vod = next((v for v in vods if str(v["id"]).lstrip("v") == vid.lstrip("v")),
+                   {"id": "v" + vid.lstrip("v"), "title": None, "duration": None, "timestamp": None,
+                    "url": f"https://www.twitch.tv/videos/{vid.lstrip('v')}"})
+        vod["window"] = [START, END]
     
     # 2. audio only (first MAX_SECONDS)
     run([
-        "yt-dlp", "-f", "Audio_Only/audio_only/worst", "--download-sections", f"*0-{MAX_SECONDS}",
+        "yt-dlp", "-f", "Audio_Only/audio_only/worst", "--download-sections", f"*{START}-{END}",
         "-x", "--audio-format", "wav", "--postprocessor-args", "ffmpeg:-ac 1 -ar 16000",
         "-o", f"{OUT}/audio.%(ext)s", vod["url"],
     ])
@@ -75,8 +94,8 @@ def analyze(CHANNEL):
     baseline = np.median(db)
     peaks = []
     for i in np.argsort(db)[::-1]:
-        if all(abs(int(i) - p["t"]) > 45 for p in peaks):
-            peaks.append({"t": int(i), "db_over_median": round(float(db[i] - baseline), 1)})
+        if all(abs(int(i) + START - p["t"]) > 45 for p in peaks):
+            peaks.append({"t": int(i) + START, "db_over_median": round(float(db[i] - baseline), 1)})
         if len(peaks) >= 25:
             break
     
@@ -85,7 +104,7 @@ def analyze(CHANNEL):
     
     model = WhisperModel("base.en", device="cpu", compute_type="int8")
     segments, _ = model.transcribe(wav, vad_filter=True, word_timestamps=False)
-    transcript = [{"s": round(s.start, 1), "e": round(s.end, 1), "t": s.text.strip()} for s in segments]
+    transcript = [{"s": round(s.start + START, 1), "e": round(s.end + START, 1), "t": s.text.strip()} for s in segments]
     
     clips = top_clips(CHANNEL)
     json.dump({"channel": CHANNEL, "vod": vod, "vods": vods, "peaks": peaks, "top_clips_7d": clips,

@@ -1,5 +1,5 @@
 {
- "_note": "Active campaigns for @bestclips.4you (GTA 6 streamer niche). Factory picks the best 3 moments across these each night. Brett campaign was renamed on CR to \"BrettLiftsXP Fortnite Infinite Clipping Campaign\" (category Fortnite) - clip his most recent streams whatever the game.",
+ "_note": "Active campaigns for @bestclips.4you (GTA 6 streamer niche). Factory picks the best 3 moments across these each night. Brett campaign was renamed on CR to \"BrettLiftsXP Fortnite Infinite Clipping Campaign\" (category Fortnite) - clip his most recent streams whatever the game. 2026-12-09: Aleš joined CORE Gaming, AutoFeed, Overwatch S6 and Bounty Lucia; only CORE is ready for PREP (others wait for assets).",
  "campaigns": [
   {
    "name": "BrettLiftsXP GTA VI",
@@ -89,6 +89,129 @@
     "small budget left (~$516) -> check before each run"
    ],
    "status": "paused: CR page says 'Out of budget since Dec 5', Submit clip disabled (seen 2026-12-06 19:30). PREP: skip this campaign until the page shows it active again."
+  },
+  {
+   "name": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+   "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+   "source": "twitch",
+   "channel": "lacy,stableronaldo",
+   "analyze_specs": [
+    "lacy@2951415949:2860-10090",
+    "stableronaldo@2951372661:4870-12120"
+   ],
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 10.0
+    }
+   },
+   "tag_first_line": "#Fortnite",
+   "creator_hashtags": {
+    "lacy": "#Lacy",
+    "stableronaldo": "#Stableronaldo"
+   },
+   "layout": "facecam_split",
+   "rules": [
+    "ONLY these Dec 6 Fortnite Chapter 8 streams: Lacy twitch.tv/videos/2951415949 0:47:40-2:48:10, StableRonaldo twitch.tv/videos/2951372661 1:21:10-3:22:00 (analyze_specs)",
+    "only Lacy or Stableronaldo in the clip; they + the new Chapter are the main focus",
+    "whole clip incl. hook footage from the stream, no unrelated filler",
+    "captions must have #Fortnite + #Lacy and/or #Stableronaldo",
+    "no logos of any kind (no banner)",
+    "no negativity, no hate farming / rage-bait / drama framing",
+    "no AI-generated content",
+    "English captions, >=50% audience US/CA/AU/UK/NZ",
+    "no reposts, no collab posts, no botting",
+    "submit within 30 min of posting",
+    "min 10,000 views per platform for payout"
+   ],
+   "joined": "2026-12-09",
+   "rules_url": "https://reachclipping.com/GAMINGCORE"
+  },
+  {
+   "name": "AutoFeed GTA 6 Clipping",
+   "cr_id": "c8a1a319-b1c9-4196-a6b4-e906df70f531",
+   "source": "twitch",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 10.0
+    }
+   },
+   "rules": [
+    "GTA 6 gameplay or streamer clips",
+    "AutoFeed watermark visible the whole clip",
+    "attach their product/branding video at the end",
+    "campaign link in bio",
+    "1 content rule + 1 creator requirement + 4 reference files only visible after joining"
+   ],
+   "joined": "2026-12-09",
+   "status": "paused: waiting for assets (AutoFeed watermark PNG + end video) and the locked rules from the CR page; render.py has no end-card support yet. PREP: skip until assets are in assets/ and this status is removed."
+  },
+  {
+   "name": "Blizzard - Overwatch Season 6 and Hudson (Clipping Culture)",
+   "cr_id": "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc",
+   "source": "youtube",
+   "platforms": {
+    "tiktok": {
+     "cpm": 2.0,
+     "min": 2.0
+    },
+    "instagram": {
+     "cpm": 1.5,
+     "min": 1.5
+    },
+    "youtube": {
+     "cpm": 2.0,
+     "min": 2.0
+    }
+   },
+   "rules": [
+    "clips of the official Hudson hero trailer + Season 6 launch trailer",
+    "Bangladesh/India/Pakistan + unknown-country views not paid",
+    "Instagram rate by follower country; <100 followers = lowest rate",
+    "1 reference file only visible after joining"
+   ],
+   "joined": "2026-12-09",
+   "status": "paused: needs trailer URLs + reference file from the CR page and a verified YouTube download in render.py (trailer edits, not streamer clips). PREP: skip until this status is removed."
+  },
+  {
+   "name": "Bounty - Turning GTA Characters Into Cash",
+   "cr_id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
+   "source": "provided",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.5,
+     "min": 1.5
+    },
+    "instagram": {
+     "cpm": 1.5,
+     "min": 1.5
+    }
+   },
+   "rules": [
+    "promo for creatorinseconds.com using their provided AI Lucia clips + end card",
+    "read their Notion before posting",
+    "1 creator requirement + reference file only visible after joining",
+    "platforms TikTok, IG Reels, X"
+   ],
+   "joined": "2026-12-09",
+   "status": "paused: waiting for the provided Lucia clips, end card and Notion rules from the CR page. Different format (product promo, not streamer clip). PREP: skip until this status is removed."
   }
  ],
  "platforms_paused": {},

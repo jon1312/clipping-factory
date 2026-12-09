@@ -33,8 +33,10 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 1. Read `campaigns.json`, `results/state/used.json` (on results branch; may not exist) and the last `results/plan/*` files.
 2. Check each campaign page on Content Rewards is still accepting clips and has budget (public page
    `https://contentrewards.com/c/campaigns/<cr_id>` — if the browser is not available, skip this check).
-3. Write `triggers/analyze.txt` with `channels=<twitch channels of active campaigns, comma separated>`,
-   `max_seconds=5400`, `batch=<batch>` and push to main. Twitch only (YouTube sources such as Foltyn are
+3. Write `triggers/analyze.txt` with `channels=<twitch channels of active campaigns, comma separated>`
+   (a campaign with `analyze_specs` uses those entries instead of its channel, e.g. `lacy@2951415949:2860-10090`
+   = only that VOD, only those seconds; CORE allows nothing else). Skip campaigns whose `status` starts with "paused".
+   Also set `max_seconds=5400`, `batch=<batch>` and push to main. Twitch only (YouTube sources such as Foltyn are
    skipped until YouTube download is verified). Wait for `results/analyze/<batch>/analysis_<channel>.json`
    (poll every 60 s, up to 90 min).
    In the same push (or right after), also write `triggers/buffer_check.txt` = `run=<batch> metrics` — this runs the
@@ -67,7 +69,9 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    - `video_url` = `https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/<batch>/<id>.mp4`
    - Caption: line 1 = the campaign's required tag (`tag_first_line`, per platform if it is an object),
      line 2 = a short hook sentence in English, then 3–5 hashtags (#gta6 #gta6clips #<creator> #gaming #fyp).
-     Unique caption per clip. No emojis spam, no links.
+     Unique caption per clip. No emojis spam, no links. If the campaign has `creator_hashtags`, add the hashtag of
+     every creator who appears in the clip (CORE: #Fortnite + #Lacy / #Stableronaldo is required).
+   - Spread the 2-3 clips of a batch across the active campaigns (e.g. Brett + CORE) instead of all from one.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
     (optionally one short line with total Instagram views so far).
