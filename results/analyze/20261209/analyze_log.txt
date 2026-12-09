@@ -1,0 +1,86 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2952618727",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2952618727",
+  "duration": 8281.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2951774141",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2951774141",
+  "duration": 10672.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2951386980",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! COME CHILL DROPS ON!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2951386980",
+  "duration": 11997.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2950222615",
+  "title": "\ud83d\udd34FORTNITE LIVE EVENT!\ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2950222615",
+  "duration": 2857.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2949604829",
+  "title": "\ud83d\udd34ASK TO TOKEN! PRO TOKENS! \ud83d\udd34!discord !socials",
+  "url": "https://www.twitch.tv/videos/2949604829",
+  "duration": 19775.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2952618727
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-09 20:49:58.202195350 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 586 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/lacy/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2953135566",
+  "title": "\ud83d\udca5 ITS CHRISTMAS TIME \ud83d\udca5 IRL ALL DAY \ud83d\udca5 GENTLE MONSTERS \ud83d\udca5 TWITCH RECAP \ud83d\udca5 BIKER DAY W/ BRAEDEN & PILAT \ud83d\udca5 BAHAMAS & UTAH SOON \ud83d\udca5 !CLIPPING",
+  "url": "https://www.twitch.tv/videos/2953135566",
+  "duration": 29021.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2952629697",
+  "title": "25 days of christmas cant miss a day triple core shoot but we here shortest stream ever",
+  "url": "https://www.twitch.tv/videos/2952629697",
+  "duration": 3177.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2951415949",
+  "title": "\ud83d\udd34 ANOTHER DAY, ANOTHER STREAM \ud83d\udd34 MOST CONSISTENT STREAMER \ud83d\udd34 FORTNITE W/ RON & CLIX \ud83d\udd34 IRL \ud83d\udd34 COREMAS SKI TRIP SOON \ud83d\udd34 !CLIPPING",
+  "url": "https://www.twitch.tv/videos/2951415949",
+  "duration": 26803.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2950170688",
+  "title": "\u2b50 (GOLD SKIN DROPS) DRAKE CONCERT FORTNITE LIVE EVENT \u2b50 NEW INFINITE SEASON! \u2b50 MARLON FUNERAL LATER \u2b50 BIG DAY \u2b50",
+  "url": "https://www.twitch.tv/videos/2950170688",
+  "duration": 30306.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2949545691",
+  "title": "this genly is the best stream ever new car and short stream very tired drake concert and jason stream tomorrow ok",
+  "url": "https://www.twitch.tv/videos/2949545691",
+  "duration": 10552.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *2860-10090 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2951415949
+done 1591 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/stableronaldo/videos?filter=archives&sort=time
+[]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *4870-12120 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2951372661
+done 1199 segments
