@@ -188,7 +188,11 @@
     "1 reference file only visible after joining"
    ],
    "joined": "2026-12-09",
-   "status": "paused: needs trailer URLs + reference file from the CR page and a verified YouTube download in render.py (trailer edits, not streamer clips). PREP: skip until this status is removed."
+   "status": "paused: YouTube download is blocked (GitHub Actions: 'Sign in to confirm you're not a bot', tested 2026-12-09; the Claude session cannot reach YouTube at all). Needs the two trailers as mp4 files from Aleš (or a YouTube cookies secret he sets himself) + the reference file from the CR page. PREP: skip until this status is removed.",
+   "sources": {
+    "hudson_trailer": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
+    "season6_launch_trailer": "https://www.youtube.com/watch?v=R5C4QtPJV78"
+   }
   },
   {
    "name": "Bounty - Turning GTA Characters Into Cash",
