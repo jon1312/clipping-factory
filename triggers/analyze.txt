@@ -1,3 +1,3 @@
-channels=brettliftsxp
+channels=brettliftsxp,lacy@2951415949:2860-10090,stableronaldo@2951372661:4870-12120
 max_seconds=5400
-batch=20261209-a
+batch=20261209
