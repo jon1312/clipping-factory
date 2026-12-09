@@ -1,16 +1,16 @@
 {
- "id": "k1_brett_dont_do_it",
+ "id": "k1b_brett_dont_do_it",
  "segments": [
   [
-   239.5,
-   241.8
+   237.6,
+   239.0
   ],
   [
-   231.5,
-   249.5
+   226.5,
+   242.9
   ]
  ],
- "hook": "HE BEGGED HIM\nNOT TO DO IT",
+ "hook": "HE SAID DON'T DO IT\nTHE KID DID IT ANYWAY",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "facecam": {
   "x": 0.0,
@@ -27,21 +27,19 @@
  "layout": "split",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "on on.",
+  "ask he did",
+  "it.",
+  "I'm getting better",
+  "a horse.",
+  "sure.",
+  "You did not",
+  "do bad on.",
   "Don't do it.",
   "Don't do it.",
   "gotcha.",
-  "Oh,",
   "that's he did",
   "it Come on",
-  "I'm fucking better",
-  "than you kid",
-  "What's good,",
-  "What is good",
-  "at Carter made",
-  "this kid rage",
-  "bro,",
-  "right foot Oh",
-  "walking with"
+  "I'm fucking than",
+  "you kid"
  ]
 }
