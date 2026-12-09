@@ -1,0 +1,16 @@
+{
+ "id": "yt_test_hudson",
+ "segments": [
+  [
+   30.0,
+   50.0
+  ]
+ ],
+ "hook": "TEST\nYOUTUBE DOWNLOAD",
+ "vod_url": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
+ "layout": "full",
+ "campaign": "Blizzard - Overwatch Season 6 and Hudson (Clipping Culture)",
+ "cr_id": "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc",
+ "banner": null,
+ "error": "Command '['yt-dlp', '-f', 'best[height<=1080]/best', '--download-sections', '*29.0-51.0', '--force-keyframes-at-cuts', '-o', 'out/yt_test_hudson_raw.mp4', 'https://www.youtube.com/watch?v=hFZrXAc_dJA']' returned non-zero exit status 1."
+}
