@@ -14,7 +14,7 @@
     "youtube": "@BrettLiftsXP\nTold not to do it, did it anyway and took the Fortnite win\n#fortnite #fortniteclips #brettliftsxp #victoryroyale #shorts",
     "youtube_title": "BrettLiftsXP Was Told Don't Do It in Fortnite... He Won Anyway"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 17.9,
    "game": "Fortnite",
    "source": {
@@ -30,7 +30,14 @@
       242.9
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7717328337034644769",
+    "youtube": "https://www.youtube.com/watch?v=z7IrndDpJyQ"
+   },
+   "submitted": false,
+   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session).",
+   "instagram_pending": true
   },
   {
    "id": "k2_brett_slide_back",
@@ -45,7 +52,7 @@
     "youtube": "@BrettLiftsXP\nThe Fortnite slide-back move nobody told you about\n#fortnite #fortniteclips #brettliftsxp #fortnitemovement #shorts",
     "youtube_title": "BrettLiftsXP Shows a Fortnite Movement Trick Nobody Told You"
    },
-   "status": "ready",
+   "status": "posted",
    "length_s": 24.1,
    "game": "Fortnite",
    "source": {
@@ -61,7 +68,14 @@
       2380.0
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://tiktok.com/@bestclips.4you/video/7717329954165378343",
+    "youtube": "https://www.youtube.com/watch?v=n0ifwRA5Nro"
+   },
+   "submitted": false,
+   "note": "Posted manually 2026-12-09 ~16:40 on Aleš's request (TikTok via Buffer, no native sound). Instagram failed: Buffer lost IG authorization -> instagram_pending until Aleš reconnects. CR submission done by Aleš manually (no browser in session).",
+   "instagram_pending": true
   }
  ]
 }
