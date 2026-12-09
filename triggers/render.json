@@ -1,15 +1,14 @@
 {
- "batch": "yttest-20261209",
+ "batch": "probe-20261209",
  "clips": [
-  {
-   "id": "yt_test_hudson",
-   "segments": [[30.0, 50.0]],
-   "hook": "TEST\nYOUTUBE DOWNLOAD",
-   "vod_url": "https://www.youtube.com/watch?v=hFZrXAc_dJA",
-   "layout": "full",
-   "campaign": "Blizzard - Overwatch Season 6 and Hudson (Clipping Culture)",
-   "cr_id": "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc",
-   "banner": null
-  }
+  {"id": "probe_lacy", "vod_url": "https://www.twitch.tv/videos/2951415949", "segments": [[4612.0, 4614.0], [8140.0, 8142.0]],
+   "hook": "PROBE\nNOT FOR POSTING", "layout": "split", "facecam": {"x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0},
+   "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8", "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836", "banner": null},
+  {"id": "probe_ron", "vod_url": "https://www.twitch.tv/videos/2951372661", "segments": [[11105.0, 11107.0], [11118.0, 11120.0]],
+   "hook": "PROBE\nNOT FOR POSTING", "layout": "split", "facecam": {"x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0},
+   "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8", "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836", "banner": null},
+  {"id": "probe_brett", "vod_url": "https://www.twitch.tv/videos/2952618727", "segments": [[1290.0, 1292.0], [1306.0, 1308.0]],
+   "hook": "PROBE\nNOT FOR POSTING", "layout": "split", "facecam": {"x": 0.0, "y": 0.0, "w": 1.0, "h": 1.0},
+   "campaign": "BrettLiftsXP GTA VI", "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219", "banner": null}
  ]
 }
