@@ -1,0 +1,41 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.49,0:00:02.03,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} COME ON
+Dialogue: 0,0:00:02.03,0:00:03.07,Cap,YOU {\c&H00E5FF&}COME{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:03.07,0:00:03.65,Cap,YOU COME {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.93,0:00:05.11,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} LACEY.
+Dialogue: 0,0:00:05.11,0:00:05.51,Cap,IN {\c&H00E5FF&}LACEY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.75,0:00:06.23,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} WOULD DO
+Dialogue: 0,0:00:06.23,0:00:06.67,Cap,WHAT {\c&H00E5FF&}WOULD{\c&HFFFFFF&} DO
+Dialogue: 0,0:00:06.67,0:00:06.89,Cap,WHAT WOULD {\c&H00E5FF&}DO{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.89,0:00:07.05,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} NOW?
+Dialogue: 0,0:00:07.05,0:00:07.57,Cap,RIGHT {\c&H00E5FF&}NOW?{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.58,0:00:10.62,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD IN
+Dialogue: 0,0:00:10.62,0:00:10.92,Cap,MY {\c&H00E5FF&}GOD{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:10.92,0:00:11.02,Cap,MY GOD {\c&H00E5FF&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.02,0:00:11.14,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} CHAT.
+Dialogue: 0,0:00:11.14,0:00:11.40,Cap,MY {\c&H00E5FF&}CHAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.46,0:00:12.18,Cap,{\c&H00E5FF&}YO{\c&HFFFFFF&} LACEY WINS
+Dialogue: 0,0:00:12.18,0:00:12.54,Cap,YO {\c&H00E5FF&}LACEY{\c&HFFFFFF&} WINS
+Dialogue: 0,0:00:12.54,0:00:12.78,Cap,YO LACEY {\c&H00E5FF&}WINS{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.78,0:00:12.92,Cap,{\c&H00E5FF&}US{\c&HFFFFFF&} I GOT
+Dialogue: 0,0:00:12.92,0:00:13.04,Cap,US {\c&H00E5FF&}I{\c&HFFFFFF&} GOT
+Dialogue: 0,0:00:13.04,0:00:13.18,Cap,US I {\c&H00E5FF&}GOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.18,0:00:13.24,Cap,{\c&H00E5FF&}HIM{\c&HFFFFFF&} WITH THE
+Dialogue: 0,0:00:13.24,0:00:13.34,Cap,HIM {\c&H00E5FF&}WITH{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:13.34,0:00:13.44,Cap,HIM WITH {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.44,0:00:13.74,Cap,{\c&H00E5FF&}OVO{\c&HFFFFFF&} CHAIN.
+Dialogue: 0,0:00:13.74,0:00:14.10,Cap,OVO {\c&H00E5FF&}CHAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.05,0:00:21.53,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} HAVE FALLEN
+Dialogue: 0,0:00:21.53,0:00:21.79,Cap,YOU {\c&H00E5FF&}HAVE{\c&HFFFFFF&} FALLEN
+Dialogue: 0,0:00:21.79,0:00:22.23,Cap,YOU HAVE {\c&H00E5FF&}FALLEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.29,0:00:23.77,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&}

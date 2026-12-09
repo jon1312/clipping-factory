@@ -1,0 +1,46 @@
+{
+ "id": "m1_core_lacy_infinite_trio",
+ "vod_url": "https://www.twitch.tv/videos/2951415949",
+ "segments": [
+  [
+   4630.2,
+   4632.4
+  ],
+  [
+   4609.5,
+   4624.0
+  ],
+  [
+   4626.3,
+   4635.2
+  ]
+ ],
+ "hook": "FIRST INFINITE TRIO\nTHEN THIS HAPPENED",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.365,
+  "w": 0.267,
+  "h": 0.268
+ },
+ "game": {
+  "x": 0.15,
+  "w": 0.58
+ },
+ "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+ "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+ "banner": null,
+ "captions": [
+  "oh my god",
+  "got one.",
+  "I got one.",
+  "I got one.",
+  "I got one.",
+  "you're about to",
+  "be the infinite.",
+  "Yes We're the",
+  "infinite trio What",
+  "does this mean",
+  "oh my god"
+ ]
+}

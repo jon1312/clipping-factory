@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.22,0:00:01.74,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD
+Dialogue: 0,0:00:01.74,0:00:01.92,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:01.92,0:00:02.18,Cap,OH MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.14,0:00:03.96,Cap,{\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:03.96,0:00:05.64,Cap,GOT {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.70,0:00:05.70,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE.
+Dialogue: 0,0:00:05.70,0:00:05.78,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:05.78,0:00:05.96,Cap,I GOT {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.96,0:00:06.02,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE.
+Dialogue: 0,0:00:06.02,0:00:06.10,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:06.10,0:00:06.24,Cap,I GOT {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.24,0:00:06.26,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE.
+Dialogue: 0,0:00:06.26,0:00:06.40,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE.
+Dialogue: 0,0:00:06.40,0:00:06.78,Cap,I GOT {\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.34,0:00:09.86,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} ABOUT TO
+Dialogue: 0,0:00:09.86,0:00:09.96,Cap,YOU'RE {\c&H00E5FF&}ABOUT{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:09.96,0:00:10.04,Cap,YOU'RE ABOUT {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.04,0:00:10.10,Cap,{\c&H00E5FF&}BE{\c&HFFFFFF&} THE INFINITE.
+Dialogue: 0,0:00:10.10,0:00:10.30,Cap,BE {\c&H00E5FF&}THE{\c&HFFFFFF&} INFINITE.
+Dialogue: 0,0:00:10.30,0:00:10.60,Cap,BE THE {\c&H00E5FF&}INFINITE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.38,0:00:13.53,Cap,{\c&H00E5FF&}YES{\c&HFFFFFF&} WE'RE THE
+Dialogue: 0,0:00:13.53,0:00:14.23,Cap,YES {\c&H00E5FF&}WE'RE{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:14.23,0:00:14.47,Cap,YES WE'RE {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.47,0:00:14.89,Cap,{\c&H00E5FF&}INFINITE{\c&HFFFFFF&} TRIO WHAT
+Dialogue: 0,0:00:14.89,0:00:15.75,Cap,INFINITE {\c&H00E5FF&}TRIO{\c&HFFFFFF&} WHAT
+Dialogue: 0,0:00:15.75,0:00:16.73,Cap,INFINITE TRIO {\c&H00E5FF&}WHAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.73,0:00:18.37,Cap,{\c&H00E5FF&}DOES{\c&HFFFFFF&} THIS MEAN
+Dialogue: 0,0:00:18.37,0:00:18.53,Cap,DOES {\c&H00E5FF&}THIS{\c&HFFFFFF&} MEAN
+Dialogue: 0,0:00:18.53,0:00:18.81,Cap,DOES THIS {\c&H00E5FF&}MEAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.67,0:00:22.35,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD
+Dialogue: 0,0:00:22.35,0:00:22.51,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:22.51,0:00:22.77,Cap,OH MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}

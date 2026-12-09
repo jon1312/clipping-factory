@@ -1,0 +1,43 @@
+{
+ "id": "m2_core_ron_lacy_1v1",
+ "vod_url": "https://www.twitch.tv/videos/2951372661",
+ "segments": [
+  [
+   11109.5,
+   11111.5
+  ],
+  [
+   11092.0,
+   11116.0
+  ]
+ ],
+ "hook": "1V1 FOR THE WIN\nDRAKE IS WATCHING",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.383,
+  "w": 0.287,
+  "h": 0.288
+ },
+ "game": {
+  "x": 0.11,
+  "w": 0.58
+ },
+ "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+ "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+ "banner": null,
+ "captions": [
+  "You come on",
+  "in Lacey.",
+  "What would do",
+  "right now?",
+  "my god in",
+  "my chat.",
+  "Yo Lacey wins",
+  "us I got",
+  "him with the",
+  "OVO chain.",
+  "You have fallen",
+  "It's"
+ ]
+}
