@@ -1,19 +1,24 @@
 {
- "batch": "20261207",
- "clip_id": "g2_brett_lag_top3",
+ "batch": "20261209-a",
+ "clip_id": "k1b_brett_dont_do_it",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261207/g2_brett_lag_top3.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209-a/k1b_brett_dont_do_it.mp4",
  "posts": [
+  {
+   "service": "tiktok",
+   "channelId": "6b0ef3238541f09ecb0b724f",
+   "text": "@BrettLiftsXP\nHe was told DON'T do it... the kid did it anyway in Fortnite\n#fortnite #fortniteclips #brettliftsxp #fortnitewin"
+  },
   {
    "service": "instagram",
    "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@BrettLiftsXP\nBrett makes it to the final 3 in Fortnite on 13 HP, then packet loss kicks in mid build fight. Did lag cost him the win?\n#fortnite #fortniteclips #brettliftsxp #fortnitelag #buildfight"
+   "text": "@BrettLiftsXP\nBrett gets told \"don't do it\" mid Fortnite fight, does it anyway and walks out with the Victory Royale.\n#fortnite #fortniteclips #brettliftsxp #victoryroyale #twitchclips"
   },
   {
    "service": "youtube",
    "channelId": "6b142df48541f09ecb576ba4",
-   "text": "@BrettLiftsXP\nTop 3 on 13 HP in Fortnite... and then the lag hits\n#fortnite #fortniteclips #brettliftsxp #fortnitelag #shorts",
-   "title": "BrettLiftsXP Top 3 on 13 HP Then Lag Hits in Fortnite"
+   "text": "@BrettLiftsXP\nTold not to do it, did it anyway and took the Fortnite win\n#fortnite #fortniteclips #brettliftsxp #victoryroyale #shorts",
+   "title": "BrettLiftsXP Was Told Don't Do It in Fortnite... He Won Anyway"
   }
  ]
 }
