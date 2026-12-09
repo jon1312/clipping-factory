@@ -1,38 +1,20 @@
-tiktok {"data": {"createPost": {"post": {"id": "6b1976a9a8fc8e54a056392a", "status": "sending", "externalLink": null}}}}
-youtube {"data": {"createPost": {"post": {"id": "6b1976b45a2337003ae74de1", "status": "sent", "externalLink": "https://www.youtube.com/watch?v=n0ifwRA5Nro"}}}}
+instagram {"data": {"createPost": {"post": {"id": "6b197b602d62a638297308d2", "status": "sending", "externalLink": null}}}}
 [
  {
-  "service": "tiktok",
+  "service": "instagram",
   "create": {
    "data": {
     "createPost": {
      "post": {
-      "id": "6b1976a9a8fc8e54a056392a",
+      "id": "6b197b602d62a638297308d2",
       "status": "sending",
       "externalLink": null
      }
     }
    }
   },
-  "post_id": "6b1976a9a8fc8e54a056392a",
+  "post_id": "6b197b602d62a638297308d2",
   "status": "sent",
-  "externalLink": "https://tiktok.com/@bestclips.4you/video/7717329954165378343"
- },
- {
-  "service": "youtube",
-  "create": {
-   "data": {
-    "createPost": {
-     "post": {
-      "id": "6b1976b45a2337003ae74de1",
-      "status": "sent",
-      "externalLink": "https://www.youtube.com/watch?v=n0ifwRA5Nro"
-     }
-    }
-   }
-  },
-  "post_id": "6b1976b45a2337003ae74de1",
-  "status": "sent",
-  "externalLink": "https://www.youtube.com/watch?v=n0ifwRA5Nro"
+  "externalLink": "https://www.instagram.com/reel/Dgu9fxoPWRV/"
  }
 ]
