@@ -1,0 +1,36 @@
+{
+ "id": "m4_core_lacy_squad_wipe",
+ "vod_url": "https://www.twitch.tv/videos/2951415949",
+ "segments": [
+  [
+   4148.2,
+   4150.6
+  ],
+  [
+   4126.5,
+   4150.6
+  ]
+ ],
+ "hook": "ZERO KILLS ALL GAME\nTHEN THIS HAPPENED",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.365,
+  "w": 0.267,
+  "h": 0.268
+ },
+ "game": {
+  "x": 0.15,
+  "w": 0.58
+ },
+ "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+ "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+ "banner": null,
+ "captions": [
+  "Whoa squad up",
+  "out have zero",
+  "kills you That's",
+  "okay squad wipe",
+  "up fraggin out"
+ ]
+}

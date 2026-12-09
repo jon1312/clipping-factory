@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.02,0:00:01.12,Cap,{\c&H00E5FF&}WHOA{\c&HFFFFFF&} SQUAD UP
+Dialogue: 0,0:00:01.12,0:00:01.78,Cap,WHOA {\c&H00E5FF&}SQUAD{\c&HFFFFFF&} UP
+Dialogue: 0,0:00:01.78,0:00:01.96,Cap,WHOA SQUAD {\c&H00E5FF&}UP{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.30,0:00:03.26,Cap,{\c&H00E5FF&}OUT{\c&HFFFFFF&} HAVE ZERO
+Dialogue: 0,0:00:03.26,0:00:03.40,Cap,OUT {\c&H00E5FF&}HAVE{\c&HFFFFFF&} ZERO
+Dialogue: 0,0:00:03.40,0:00:03.56,Cap,OUT HAVE {\c&H00E5FF&}ZERO{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.56,0:00:04.10,Cap,{\c&H00E5FF&}KILLS{\c&HFFFFFF&} YOU THAT'S
+Dialogue: 0,0:00:04.10,0:00:05.26,Cap,KILLS {\c&H00E5FF&}YOU{\c&HFFFFFF&} THAT'S
+Dialogue: 0,0:00:05.26,0:00:05.82,Cap,KILLS YOU {\c&H00E5FF&}THAT'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.82,0:00:14.26,Cap,{\c&H00E5FF&}OKAY{\c&HFFFFFF&} SQUAD WIPE
+Dialogue: 0,0:00:14.26,0:00:14.82,Cap,OKAY {\c&H00E5FF&}SQUAD{\c&HFFFFFF&} WIPE
+Dialogue: 0,0:00:14.82,0:00:15.56,Cap,OKAY SQUAD {\c&H00E5FF&}WIPE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.56,0:00:15.84,Cap,{\c&H00E5FF&}UP{\c&HFFFFFF&} FRAGGIN OUT
+Dialogue: 0,0:00:15.84,0:00:16.12,Cap,UP {\c&H00E5FF&}FRAGGIN{\c&HFFFFFF&} OUT
+Dialogue: 0,0:00:16.12,0:00:16.12,Cap,UP FRAGGIN {\c&H00E5FF&}OUT{\c&HFFFFFF&}

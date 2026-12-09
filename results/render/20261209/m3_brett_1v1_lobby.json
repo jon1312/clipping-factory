@@ -1,17 +1,13 @@
 {
- "id": "m3_brett_im_done",
+ "id": "m3_brett_1v1_lobby",
  "vod_url": "https://www.twitch.tv/videos/2952618727",
  "segments": [
   [
-   1309.4,
-   1311.6
-  ],
-  [
-   1288.5,
-   1312.5
+   1186.5,
+   1212.5
   ]
  ],
- "hook": "BRETT HIT HIS LIMIT\nAFTER THIS FIGHT",
+ "hook": "1V1 LOBBY\nGOT OUT OF HAND",
  "layout": "split",
  "facecam": {
   "x": 0.0,
@@ -27,15 +23,19 @@
  "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
  "banner": "assets/brett_banner.png",
  "captions": [
-  "I'm done.",
-  "I'm done.",
-  "I'm done.",
-  "Sorry.",
-  "I'm not giving",
-  "me this shit.",
-  "I'm done.",
-  "I'm done.",
-  "I'm done.",
-  "Sorry"
+  "Chat what is",
+  "going on bro?",
+  "What is going",
+  "on?",
+  "my have you",
+  "seen your daily",
+  "heart me 200?",
+  "What is going",
+  "on 200 angle",
+  "like that's a",
+  "bitch box this",
+  "thing.",
+  "I'll do it",
+  "He did it"
  ]
 }
