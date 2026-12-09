@@ -1,0 +1,32 @@
+{
+ "id": "probe_lacy",
+ "vod_url": "https://www.twitch.tv/videos/2951415949",
+ "segments": [
+  [
+   4612.0,
+   4614.0
+  ],
+  [
+   4631.0,
+   4633.0
+  ]
+ ],
+ "hook": "PROBE\nNOT FOR POSTING",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 1.0,
+  "h": 1.0
+ },
+ "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+ "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+ "banner": null,
+ "captions": [
+  "I got one,",
+  "I got one,",
+  "I got one,",
+  "I got one!",
+  "Oh my god,"
+ ]
+}

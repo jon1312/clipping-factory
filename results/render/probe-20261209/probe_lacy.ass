@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.21,0:00:00.67,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE,
+Dialogue: 0,0:00:00.67,0:00:00.77,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE,
+Dialogue: 0,0:00:00.77,0:00:00.91,Cap,I GOT {\c&H00E5FF&}ONE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.99,0:00:01.01,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE,
+Dialogue: 0,0:00:01.01,0:00:01.11,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE,
+Dialogue: 0,0:00:01.11,0:00:01.23,Cap,I GOT {\c&H00E5FF&}ONE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.29,0:00:01.31,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE,
+Dialogue: 0,0:00:01.31,0:00:01.43,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE,
+Dialogue: 0,0:00:01.43,0:00:01.53,Cap,I GOT {\c&H00E5FF&}ONE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.53,0:00:01.61,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT ONE!
+Dialogue: 0,0:00:01.61,0:00:01.71,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} ONE!
+Dialogue: 0,0:00:01.71,0:00:01.95,Cap,I GOT {\c&H00E5FF&}ONE!{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.07,0:00:02.31,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD,
+Dialogue: 0,0:00:02.31,0:00:03.09,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:03.09,0:00:03.35,Cap,OH MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
