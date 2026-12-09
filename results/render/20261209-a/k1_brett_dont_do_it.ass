@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:02.46,0:00:06.84,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ON.
+Dialogue: 0,0:00:06.84,0:00:07.02,Cap,ON {\c&H00E5FF&}ON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.02,0:00:07.18,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} DO IT.
+Dialogue: 0,0:00:07.18,0:00:07.30,Cap,DON'T {\c&H00E5FF&}DO{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:07.30,0:00:07.40,Cap,DON'T DO {\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.40,0:00:07.52,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} DO IT.
+Dialogue: 0,0:00:07.52,0:00:07.64,Cap,DON'T {\c&H00E5FF&}DO{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:07.64,0:00:07.86,Cap,DON'T DO {\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.00,0:00:08.44,Cap,{\c&H00E5FF&}GOTCHA.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.44,0:00:08.80,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.82,0:00:09.22,Cap,{\c&H00E5FF&}THAT'S{\c&HFFFFFF&} HE DID
+Dialogue: 0,0:00:09.22,0:00:09.54,Cap,THAT'S {\c&H00E5FF&}HE{\c&HFFFFFF&} DID
+Dialogue: 0,0:00:09.54,0:00:09.78,Cap,THAT'S HE {\c&H00E5FF&}DID{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.78,0:00:11.84,Cap,{\c&H00E5FF&}IT{\c&HFFFFFF&} COME ON
+Dialogue: 0,0:00:11.84,0:00:12.26,Cap,IT {\c&H00E5FF&}COME{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:12.26,0:00:12.60,Cap,IT COME {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.80,0:00:13.12,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} F***ING BETTER
+Dialogue: 0,0:00:13.12,0:00:13.12,Cap,I'M {\c&H00E5FF&}F***ING{\c&HFFFFFF&} BETTER
+Dialogue: 0,0:00:13.12,0:00:13.30,Cap,I'M F***ING {\c&H00E5FF&}BETTER{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.30,0:00:13.42,Cap,{\c&H00E5FF&}THAN{\c&HFFFFFF&} YOU KID
+Dialogue: 0,0:00:13.42,0:00:13.52,Cap,THAN {\c&H00E5FF&}YOU{\c&HFFFFFF&} KID
+Dialogue: 0,0:00:13.52,0:00:14.00,Cap,THAN YOU {\c&H00E5FF&}KID{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.00,0:00:14.78,Cap,{\c&H00E5FF&}WHAT'S{\c&HFFFFFF&} GOOD,
+Dialogue: 0,0:00:14.78,0:00:14.88,Cap,WHAT'S {\c&H00E5FF&}GOOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.08,0:00:15.28,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} IS GOOD
+Dialogue: 0,0:00:15.28,0:00:15.42,Cap,WHAT {\c&H00E5FF&}IS{\c&HFFFFFF&} GOOD
+Dialogue: 0,0:00:15.42,0:00:15.70,Cap,WHAT IS {\c&H00E5FF&}GOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.70,0:00:15.90,Cap,{\c&H00E5FF&}AT{\c&HFFFFFF&} CARTER MADE
+Dialogue: 0,0:00:15.90,0:00:16.26,Cap,AT {\c&H00E5FF&}CARTER{\c&HFFFFFF&} MADE
+Dialogue: 0,0:00:16.26,0:00:17.08,Cap,AT CARTER {\c&H00E5FF&}MADE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.08,0:00:17.22,Cap,{\c&H00E5FF&}THIS{\c&HFFFFFF&} KID RAGE
+Dialogue: 0,0:00:17.22,0:00:17.36,Cap,THIS {\c&H00E5FF&}KID{\c&HFFFFFF&} RAGE
+Dialogue: 0,0:00:17.36,0:00:17.68,Cap,THIS KID {\c&H00E5FF&}RAGE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.88,0:00:18.24,Cap,{\c&H00E5FF&}BRO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.58,0:00:18.74,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} FOOT OH
+Dialogue: 0,0:00:18.74,0:00:19.46,Cap,RIGHT {\c&H00E5FF&}FOOT{\c&HFFFFFF&} OH
+Dialogue: 0,0:00:19.46,0:00:19.76,Cap,RIGHT FOOT {\c&H00E5FF&}OH{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.76,0:00:20.08,Cap,{\c&H00E5FF&}WALKING{\c&HFFFFFF&} WITH
+Dialogue: 0,0:00:20.08,0:00:20.28,Cap,WALKING {\c&H00E5FF&}WITH{\c&HFFFFFF&}

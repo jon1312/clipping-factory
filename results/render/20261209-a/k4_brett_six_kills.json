@@ -1,0 +1,32 @@
+{
+ "id": "k4_brett_six_kills",
+ "segments": [
+  [
+   5309.5,
+   5312.0
+  ],
+  [
+   5298.0,
+   5322.0
+  ]
+ ],
+ "hook": "SOLO AGAINST\nTHE WHOLE LOBBY",
+ "vod_url": "https://www.twitch.tv/videos/2952618727",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "campaign": "BrettLiftsXP GTA VI",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "layout": "split",
+ "banner": "assets/brett_banner.png",
+ "captions": [
+  "-s -s -s"
+ ]
+}
