@@ -1,0 +1,99 @@
+{
+ "batch": "20261209",
+ "clips": [
+  {
+   "id": "m1_core_lacy_infinite_trio",
+   "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+   "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209/m1_core_lacy_infinite_trio.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "#Fortnite\nLacy's squad goes #1 in Infinite Royale... then Drake shows up\n#Lacy #fortniteclips #fortniteinfinite #fortnitechapter8",
+    "instagram": "#Fortnite\nLacy and the squad take the #1 Infinite Royale in the new Fortnite season, and right after the win Drake drops in.\n#Lacy #fortniteclips #fortniteinfinite #fortnitechapter8",
+    "first_comment": "Did you see Drake coming? 👇",
+    "youtube": "#Fortnite\nLacy's squad wins Infinite Royale, then Drake appears\n#Lacy #fortniteclips #fortniteinfinite #shorts",
+    "youtube_title": "Lacy Wins Fortnite Infinite Royale... Then Drake Appears"
+   },
+   "status": "ready",
+   "length_s": 25.5,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2951415949",
+    "vod_url": "https://www.twitch.tv/videos/2951415949",
+    "segments": [
+     [
+      4631.0,
+      4633.0
+     ],
+     [
+      4609.5,
+      4624.0
+     ],
+     [
+      4626.3,
+      4635.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m3_brett_1v1_lobby",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209/m3_brett_1v1_lobby.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nJust a normal Fortnite 1v1 lobby... until it wasn't\n#fortnite #fortniteclips #brettliftsxp #boxfight",
+    "instagram": "@BrettLiftsXP\nBrett loads into a Fortnite 1v1 box fight lobby and it escalates fast - watch the last edit.\n#fortnite #fortniteclips #brettliftsxp #boxfight #1v1",
+    "first_comment": "Who takes this box fight? 👇",
+    "youtube": "@BrettLiftsXP\nA Fortnite 1v1 box fight lobby that got out of hand\n#fortnite #fortniteclips #brettliftsxp #boxfight #shorts",
+    "youtube_title": "BrettLiftsXP Fortnite 1v1 Box Fight Gets Out of Hand"
+   },
+   "status": "ready",
+   "length_s": 26.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      1186.5,
+      1212.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "m2_core_ron_lacy_1v1",
+   "campaign": "CORE Gaming (Reach) - Lacy / Stableronaldo Fortnite Ch8",
+   "cr_id": "229a8097-20f5-4cb6-9cc9-1441ab073836",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209/m2_core_ron_lacy_1v1.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "#Fortnite\nLacy in the final 1v1 while Stableronaldo watches... how did it end?\n#Lacy #Stableronaldo #fortniteclips #fortniteinfinite",
+    "instagram": "#Fortnite\nStableronaldo spectates Lacy in the final 1v1 of a Fortnite Infinite game with the whole chat watching.\n#Lacy #Stableronaldo #fortniteclips #fortniteinfinite #1v1",
+    "first_comment": "Would you have won that 1v1? 👇",
+    "youtube": "#Fortnite\nStableronaldo watches Lacy's final 1v1 in Fortnite Infinite\n#Lacy #Stableronaldo #fortniteclips #fortniteinfinite #shorts",
+    "youtube_title": "Stableronaldo Watches Lacy's Final 1v1 for the Fortnite Win"
+   },
+   "status": "ready",
+   "length_s": 24.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2951372661",
+    "vod_url": "https://www.twitch.tv/videos/2951372661",
+    "segments": [
+     [
+      11108.8,
+      11110.8
+     ],
+     [
+      11090.0,
+      11112.0
+     ]
+    ]
+   }
+  }
+ ],
+ "note": "PREP 2026-12-09 21:47. CR campaign pages not checked (no browser in this run). Spare render m4_core_lacy_squad_wipe exists but is not planned (weaker payoff)."
+}
