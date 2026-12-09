@@ -1,0 +1,67 @@
+{
+ "batch": "20261209-a",
+ "clips": [
+  {
+   "id": "k1b_brett_dont_do_it",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209-a/k1b_brett_dont_do_it.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nHe was told DON'T do it... the kid did it anyway in Fortnite\n#fortnite #fortniteclips #brettliftsxp #fortnitewin",
+    "instagram": "@BrettLiftsXP\nBrett gets told \"don't do it\" mid Fortnite fight, does it anyway and walks out with the Victory Royale.\n#fortnite #fortniteclips #brettliftsxp #victoryroyale #twitchclips",
+    "first_comment": "Would you have done it too? 👇",
+    "youtube": "@BrettLiftsXP\nTold not to do it, did it anyway and took the Fortnite win\n#fortnite #fortniteclips #brettliftsxp #victoryroyale #shorts",
+    "youtube_title": "BrettLiftsXP Was Told Don't Do It in Fortnite... He Won Anyway"
+   },
+   "status": "ready",
+   "length_s": 17.9,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      237.6,
+      239.0
+     ],
+     [
+      226.5,
+      242.9
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k2_brett_slide_back",
+   "campaign": "BrettLiftsXP GTA VI",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209-a/k2_brett_slide_back.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nNobody told him you can move like this in Fortnite\n#fortnite #fortniteclips #brettliftsxp #fortnitemovement",
+    "instagram": "@BrettLiftsXP\nBrett pulls off a Fortnite slide-back move most players have never seen, right on his own map.\n#fortnite #fortniteclips #brettliftsxp #fortnitemovement #twitchclips",
+    "first_comment": "Did you know you could do this? 👇",
+    "youtube": "@BrettLiftsXP\nThe Fortnite slide-back move nobody told you about\n#fortnite #fortniteclips #brettliftsxp #fortnitemovement #shorts",
+    "youtube_title": "BrettLiftsXP Shows a Fortnite Movement Trick Nobody Told You"
+   },
+   "status": "ready",
+   "length_s": 24.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2952618727",
+    "vod_url": "https://www.twitch.tv/videos/2952618727",
+    "segments": [
+     [
+      2365.5,
+      2368.0
+     ],
+     [
+      2358.5,
+      2380.0
+     ]
+    ]
+   }
+  }
+ ]
+}
