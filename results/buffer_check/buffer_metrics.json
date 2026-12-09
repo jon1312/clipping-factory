@@ -64,7 +64,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgbJ4wvhdj6/",
      "sentAt": "2026-12-01T23:26:05.553Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.796Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.544Z",
      "metrics": [
       {
        "type": "reactions",
@@ -80,7 +80,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 2
       },
       {
        "type": "shares",
@@ -92,15 +92,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0.02
+       "value": 0.36
       },
       {
        "type": "averageTimeWatched",
-       "value": 1.3
+       "value": 10.7
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -172,7 +172,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgbedr0hHot/",
      "sentAt": "2026-12-02T02:25:49.364Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.769Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -188,7 +188,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1
       },
       {
        "type": "shares",
@@ -200,15 +200,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0.01
+       "value": 0.02
       },
       {
        "type": "averageTimeWatched",
-       "value": 0.57
+       "value": 0.6
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -351,7 +351,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgduqC_BeP7/",
      "sentAt": "2026-12-02T23:25:53.676Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.781Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -367,7 +367,7 @@
       },
       {
        "type": "views",
-       "value": 126
+       "value": 127
       },
       {
        "type": "shares",
@@ -379,15 +379,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 27.7
+       "value": 27.74
       },
       {
        "type": "averageTimeWatched",
-       "value": 15.53
+       "value": 15.41
       },
       {
        "type": "reach",
-       "value": 107
+       "value": 108
       }
      ]
     }
@@ -459,7 +459,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgeDQxdstku/",
      "sentAt": "2026-12-03T02:25:57.082Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.757Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -471,11 +471,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.89
+       "value": 0.88
       },
       {
        "type": "views",
-       "value": 136
+       "value": 137
       },
       {
        "type": "shares",
@@ -487,15 +487,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 15.78
+       "value": 15.89
       },
       {
        "type": "averageTimeWatched",
-       "value": 8.53
+       "value": 8.44
       },
       {
        "type": "reach",
-       "value": 112
+       "value": 113
       }
      ]
     }
@@ -567,7 +567,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgd8eZdqPiy/",
      "sentAt": "2026-12-03T01:26:34.008Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.778Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -583,7 +583,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1
       },
       {
        "type": "shares",
@@ -595,15 +595,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0
+       "value": 0.01
       },
       {
        "type": "averageTimeWatched",
-       "value": 0
+       "value": 0.34
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -675,7 +675,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DggTcOKBB6Q/",
      "sentAt": "2026-12-03T23:25:38.401Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.760Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -691,7 +691,7 @@
       },
       {
        "type": "views",
-       "value": 129
+       "value": 130
       },
       {
        "type": "shares",
@@ -703,15 +703,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 22.42
+       "value": 22.45
       },
       {
        "type": "averageTimeWatched",
-       "value": 12.69
+       "value": 12.59
       },
       {
        "type": "reach",
-       "value": 106
+       "value": 107
       }
      ]
     }
@@ -783,7 +783,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgghLMqiz1X/",
      "sentAt": "2026-12-04T01:25:46.615Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.746Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.543Z",
      "metrics": [
       {
        "type": "reactions",
@@ -799,7 +799,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1
       },
       {
        "type": "shares",
@@ -811,15 +811,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0
+       "value": 0.01
       },
       {
        "type": "averageTimeWatched",
-       "value": 0.29
+       "value": 0.18
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -891,7 +891,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DggoDyTPxft/",
      "sentAt": "2026-12-04T02:25:53.191Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.763Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
      "metrics": [
       {
        "type": "reactions",
@@ -907,7 +907,7 @@
       },
       {
        "type": "views",
-       "value": 123
+       "value": 124
       },
       {
        "type": "shares",
@@ -919,15 +919,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 21.65
+       "value": 21.69
       },
       {
        "type": "averageTimeWatched",
-       "value": 12.37
+       "value": 12.28
       },
       {
        "type": "reach",
-       "value": 106
+       "value": 107
       }
      ]
     }
@@ -999,7 +999,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgi4N-sB-R3/",
      "sentAt": "2026-12-04T23:25:38.765Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.752Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1015,7 +1015,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1
       },
       {
        "type": "shares",
@@ -1027,15 +1027,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0
+       "value": 0.02
       },
       {
        "type": "averageTimeWatched",
-       "value": 0
+       "value": 0.94
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -1107,7 +1107,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgjM0vZRAN5/",
      "sentAt": "2026-12-05T02:25:38.556Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.784Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1123,7 +1123,7 @@
       },
       {
        "type": "views",
-       "value": 0
+       "value": 1
       },
       {
        "type": "shares",
@@ -1135,15 +1135,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 0.48
+       "value": 0.5
       },
       {
        "type": "averageTimeWatched",
-       "value": 28.89
+       "value": 15.12
       },
       {
        "type": "reach",
-       "value": 0
+       "value": 1
       }
      ]
     }
@@ -1215,7 +1215,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgjF76cB_D2/",
      "sentAt": "2026-12-05T01:25:31.593Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.766Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1227,11 +1227,11 @@
       },
       {
        "type": "engagementRate",
-       "value": 0.89
+       "value": 0.88
       },
       {
        "type": "views",
-       "value": 134
+       "value": 136
       },
       {
        "type": "shares",
@@ -1243,15 +1243,15 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 20.56
+       "value": 20.61
       },
       {
        "type": "averageTimeWatched",
-       "value": 10.91
+       "value": 10.75
       },
       {
        "type": "reach",
-       "value": 112
+       "value": 114
       }
      ]
     }
@@ -1307,7 +1307,7 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgldQvXTbcF/",
      "sentAt": "2026-12-05T23:27:47.434Z",
-     "metricsUpdatedAt": "2026-12-06T15:47:55.743Z",
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
      "metrics": [
       {
        "type": "reactions",
@@ -1323,7 +1323,7 @@
       },
       {
        "type": "views",
-       "value": 130
+       "value": 132
       },
       {
        "type": "shares",
@@ -1335,7 +1335,7 @@
       },
       {
        "type": "totalTimeWatched",
-       "value": 18.93
+       "value": 19.29
       },
       {
        "type": "averageTimeWatched",
@@ -1343,7 +1343,7 @@
       },
       {
        "type": "reach",
-       "value": 104
+       "value": 105
       }
      ]
     }
@@ -1363,8 +1363,45 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
      "sentAt": "2026-12-06T17:30:25.969Z",
-     "metricsUpdatedAt": "2026-12-06T17:29:25.011Z",
-     "metrics": null
+     "metricsUpdatedAt": "2026-12-09T15:53:42.542Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 146
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "saves",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 15.46
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 7.67
+      },
+      {
+       "type": "reach",
+       "value": 120
+      }
+     ]
     }
    }
   }
@@ -1418,8 +1455,45 @@
      "channelService": "instagram",
      "externalLink": "https://www.instagram.com/reel/Dgnfb1eMcae/",
      "sentAt": "2026-12-06T18:25:18.994Z",
-     "metricsUpdatedAt": "2026-12-06T18:24:19.652Z",
-     "metrics": null
+     "metricsUpdatedAt": "2026-12-09T15:53:42.541Z",
+     "metrics": [
+      {
+       "type": "reactions",
+       "value": 0
+      },
+      {
+       "type": "comments",
+       "value": 0
+      },
+      {
+       "type": "engagementRate",
+       "value": 0
+      },
+      {
+       "type": "views",
+       "value": 137
+      },
+      {
+       "type": "shares",
+       "value": 0
+      },
+      {
+       "type": "saves",
+       "value": 0
+      },
+      {
+       "type": "totalTimeWatched",
+       "value": 14.61
+      },
+      {
+       "type": "averageTimeWatched",
+       "value": 7.37
+      },
+      {
+       "type": "reach",
+       "value": 117
+      }
+     ]
     }
    }
   }
@@ -1676,6 +1750,44 @@
        "value": 523
       }
      ]
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261209-a",
+  "clip_id": "k1b_brett_dont_do_it",
+  "service": "instagram",
+  "post_id": "6b197a42a8fc8e54a05880b9",
+  "link": "https://www.instagram.com/reel/Dgu88O9z1R2/",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b197a42a8fc8e54a05880b9",
+     "channelService": "instagram",
+     "externalLink": "https://www.instagram.com/reel/Dgu88O9z1R2/",
+     "sentAt": "2026-12-09T15:57:45.473Z",
+     "metricsUpdatedAt": "2026-12-09T15:56:50.368Z",
+     "metrics": null
+    }
+   }
+  }
+ },
+ {
+  "batch": "20261209-a",
+  "clip_id": "k2_brett_slide_back",
+  "service": "instagram",
+  "post_id": "6b197b602d62a638297308d2",
+  "link": "https://www.instagram.com/reel/Dgu9fxoPWRV/",
+  "resp": {
+   "data": {
+    "post": {
+     "id": "6b197b602d62a638297308d2",
+     "channelService": "instagram",
+     "externalLink": "https://www.instagram.com/reel/Dgu9fxoPWRV/",
+     "sentAt": "2026-12-09T16:02:25.344Z",
+     "metricsUpdatedAt": "2026-12-09T16:01:36.467Z",
+     "metrics": null
     }
    }
   }
