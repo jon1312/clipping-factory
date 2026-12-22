@@ -6,7 +6,8 @@ All heavy work runs on GitHub Actions; outputs land on the `results` branch (thi
 Actions API, so always poll `git ls-remote origin results` and fetch with
 `git fetch --depth 1 origin +results:refs/remotes/origin/results`).
 
-Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
+Batch id (Europe/Ljubljana date the PREP run starts): evening = `YYYYMMDD` (3 clips, slots 1–3),
+afternoon = `YYYYMMDD-a` (2 clips, slots 4–5). "All clips" below means that batch's number.
 
 ## Growth rules (read every run; goal = maximum views)
 - Read `insights.md` (weekly learnings from real metrics) and follow it; it overrides the defaults below.
@@ -16,7 +17,8 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 - Search keywords everywhere: on-screen hook, caption and YouTube title contain "GTA 6" (or the game
   actually played), the creator name and what happens ("police chase", "fail", "crash", "rage").
 - Instagram gets a first comment that invites replies (a short question about the clip, e.g.
-  "Would you survive that chase? 👇"); put it in the post as `first_comment`.
+  "Would you survive that chase? 👇"); store it in the plan as `first_comment`.
+  Leave it out of `post.json` while `insights.md` says Buffer's free plan rejects it.
 - Respect `platforms_paused` in campaigns.json: do not post to a paused platform before its `until` date.
 - Never repost or recycle a clip; never delete posts.
 - Banners come ONLY from campaigns.json (render.py enforces it) — never put one creator's banner on another creator's clip.
@@ -43,16 +45,15 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    read-only buffer-check workflow, which writes `results/buffer_check/buffer_metrics.json` (views, likes, avg watch
    time per published post; never posts or changes anything). Buffer's TikTok numbers are usually 0 (Buffer gets no
    TikTok analytics) — ignore TikTok, use Instagram. If the file does not arrive, carry on without it.
-4. Pick the **3 best moments** across all channels, like a professional clipper:
+4. Pick the **best moments** (3 evening, 2 afternoon) across all channels, like a professional clipper:
    - Past performance (`buffer_metrics.json`) is only a **light hint**, never the main criterion: the moment's own
      quality (reaction, action, payoff) always decides. Use it at most as a tie-breaker between equally good moments
      (e.g. which creator/type of moment holds viewers longer). Never drop a campaign or a strong moment because of it.
-   - Prefer moments that also appear in `top_clips_7d` (viewer-made Twitch clips, by views), then loudness
-     peaks with a strong reaction in the transcript (laughs, shouting, crash, fail, chase, insane outcome).
+   - Look first at loudness peaks with a strong reaction in the transcript (laughs, shouting, crash, fail, chase, insane outcome). Use `top_clips_7d` as in the growth rules: skip the most-clipped moments.
    - Each moment must be from a stream inside the campaign's allowed date range, never already in `used.json`.
    - Banned: anything sexual / strip club / nudity, slurs, hate, drugs or vaping, gambling, real violence,
      negativity about the creator, politics, fake reactions. When unsure, skip the moment.
-   - 15–35 s final length. Cut dead air (menus, loading, silence) with a cut list. Start on the action:
+   - Length as in the growth rules (15–25 s, max 30). Cut dead air (menus, loading, silence) with a cut list. Start on the action:
      optionally a 1–2 s cold open of the payoff as the first segment, then the build-up.
    - Write a curiosity hook (max 2 lines, ≤ 22 characters per line, no emojis) that does not spoil the payoff.
 5. For each clip decide the layout from a frame: `split` (facecam in a corner + gameplay) with facecam box
@@ -65,15 +66,15 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    seam and readable, no dead air, nothing banned, audio present. Fix + re-render at most 2 times; drop a clip
    that still fails. Never ship a clip you are not sure about.
 8. Write `results/plan/<batch>.json` on the results branch:
-   `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1|2|3, "texts": {"tiktok", "instagram", "youtube", "youtube_title"}, "status": "ready"}]}`
+   `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1-5, "first_comment", "texts": {"tiktok", "instagram", "youtube", "youtube_title"}, "status": "ready"}]}`
    - `video_url` = `https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/<batch>/<id>.mp4`
    - Caption: line 1 = the campaign's required tag (`tag_first_line`, per platform if it is an object),
-     line 2 = a short hook sentence in English, then 3–5 hashtags (#gta6 #gta6clips #<creator> #gaming #fyp).
+     line 2 = a short hook sentence in English, then 3–5 specific hashtags for the game actually played and the creator (see growth rules; no #fyp).
      Unique caption per clip. No emojis spam, no links. If the campaign has `creator_hashtags`, add the hashtag of
      every creator who appears in the clip (CORE: #Fortnite + #Lacy / #Stableronaldo is required).
    - Spread the 2-3 clips of a batch across the active campaigns (e.g. Brett + CORE) instead of all from one.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
-10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
+10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which clips, from which campaigns
     (optionally one short line with total Instagram views so far).
 
 ## Mode POST (slots: 00:23 = 1, 02:23 = 2, 03:23 = 3 → batch = yesterday YYYYMMDD; 17:23 = 4, 19:23 = 5 → batch = today YYYYMMDD-a; Europe/Ljubljana)
@@ -116,7 +117,7 @@ Batch: see the slot table above.
    from the linked accounts; pick the one just published.
 5. Update the plan entry (`status: posted`, links, submitted true/false) on the results branch.
 6. Short report (SendUserMessage + PushNotification), in Slovenian: what was posted, links, submitted or not.
-   Slot 3 also summarises the whole night.
+   Slots 3 and 5 also summarise their batch.
 
 ## Mode REVIEW (weekly, Sunday)
 1. Push `triggers/metrics.txt` (any new content) → wait for `results/metrics/<UTC date>/metrics.json`.

@@ -26,8 +26,8 @@ Last review: 2026-12-06 (data: 13 clips posted 01.–06.12., Buffer metrics pull
   If you use a top clip at all, take a different part of it and re-cut heavily.
 - Hook = concrete situation + tension ("OUT OF BULLETS / AT THE WORST TIME" worked). Avoid vague hooks
   and clichés ("HE FOUND A SHORTCUT", "HE HAD ONE JOB", "HE HAD ONE SIMPLE TASK" all got 0).
-- Post every clip to Instagram + YouTube Shorts (both campaigns pay YouTube) + TikTok natively.
-- Keep both campaigns (Brett + Boeshi) in rotation; check Boeshi budget (~$516 left) each PREP.
+- Post every clip to each platform its campaign pays for (`campaigns.json`); TikTok natively.
+- Rotate between the campaigns that are active in `campaigns.json` (Boeshi is paused: out of budget since 5 Dec).
 
 ## Don't
 - Don't clip the same moment dozens of others posted (helicopter, plane, rooftop -> 0 views).
