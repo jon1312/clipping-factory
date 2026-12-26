@@ -1,0 +1,44 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/prospering/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2969362591",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2969362591",
+  "duration": 8858.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968479472",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2968479472",
+  "duration": 21994.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968229073",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2968229073",
+  "duration": 4256.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2967753744",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2967753744",
+  "duration": 46413.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2966777298",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2966777298",
+  "duration": 31056.0,
+  "timestamp": null
+ }
+]
+vod status [{'id': '2969362591', 'status': 'RECORDING'}, {'id': '2968479472', 'status': 'RECORDED'}, {'id': '2968229073', 'status': 'RECORDED'}, {'id': '2967753744', 'status': 'RECORDED'}, {'id': '2966777298', 'status': 'RECORDED'}]
+chosen {'id': 'v2968479472', 'title': 'NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner', 'url': 'https://www.twitch.tv/videos/2968479472', 'duration': 21994.0, 'timestamp': None, 'window': [4398, 7998]}
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *4398-7998 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2968479472
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-26 18:04:44.308521313 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 213 segments
