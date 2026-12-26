@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.55,0:00:01.79,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} ME GET
+Dialogue: 0,0:00:01.79,0:00:01.81,Cap,LET {\c&H00E5FF&}ME{\c&HFFFFFF&} GET
+Dialogue: 0,0:00:01.81,0:00:01.93,Cap,LET ME {\c&H00E5FF&}GET{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.93,0:00:02.05,Cap,{\c&H00E5FF&}RID{\c&HFFFFFF&} OF THAT.
+Dialogue: 0,0:00:02.05,0:00:02.15,Cap,RID {\c&H00E5FF&}OF{\c&HFFFFFF&} THAT.
+Dialogue: 0,0:00:02.15,0:00:02.51,Cap,RID OF {\c&H00E5FF&}THAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.60,0:00:04.86,Cap,{\c&H00E5FF&}WHERE{\c&HFFFFFF&} THE F***
+Dialogue: 0,0:00:04.86,0:00:05.08,Cap,WHERE {\c&H00E5FF&}THE{\c&HFFFFFF&} F***
+Dialogue: 0,0:00:05.08,0:00:05.42,Cap,WHERE THE {\c&H00E5FF&}F***{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.42,0:00:05.84,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} THE CHAT?
+Dialogue: 0,0:00:05.84,0:00:06.04,Cap,IS {\c&H00E5FF&}THE{\c&HFFFFFF&} CHAT?
+Dialogue: 0,0:00:06.04,0:00:06.38,Cap,IS THE {\c&H00E5FF&}CHAT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.68,0:00:08.00,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY I
+Dialogue: 0,0:00:08.00,0:00:10.14,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} I
+Dialogue: 0,0:00:10.14,0:00:10.42,Cap,OH MY {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.42,0:00:10.72,Cap,{\c&H00E5FF&}BROKE{\c&HFFFFFF&} THE TIKTOK.
+Dialogue: 0,0:00:10.72,0:00:10.96,Cap,BROKE {\c&H00E5FF&}THE{\c&HFFFFFF&} TIKTOK.
+Dialogue: 0,0:00:10.96,0:00:11.40,Cap,BROKE THE {\c&H00E5FF&}TIKTOK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.62,0:00:12.70,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DO I
+Dialogue: 0,0:00:12.70,0:00:12.78,Cap,HOW {\c&H00E5FF&}DO{\c&HFFFFFF&} I
+Dialogue: 0,0:00:12.78,0:00:12.90,Cap,HOW DO {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.90,0:00:13.16,Cap,{\c&H00E5FF&}ALWAYS{\c&HFFFFFF&} DO THIS,
+Dialogue: 0,0:00:13.16,0:00:13.42,Cap,ALWAYS {\c&H00E5FF&}DO{\c&HFFFFFF&} THIS,
+Dialogue: 0,0:00:13.42,0:00:13.70,Cap,ALWAYS DO {\c&H00E5FF&}THIS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.70,0:00:14.02,Cap,{\c&H00E5FF&}BRO?{\c&HFFFFFF&}
