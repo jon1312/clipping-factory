@@ -1,4 +1,30 @@
-{"batch":"test-prospering","clips":[
- {"id":"test_p1","vod_url":"https://www.twitch.tv/videos/2968479472","segments":[[5888.0,5903.0]],"hook":"TEST CLIP\nNOT FOR POSTING","layout":"split","facecam":{"x":0.0,"y":0.0,"w":1.0,"h":1.0},"game":{"x":0.2,"w":0.6},"campaign":"Prospering Fortnite","cr_id":"5dd14cc9-fb9f-4e96-8927-110e90f9e6ad","banner":null},
- {"id":"test_p2","vod_url":"https://www.twitch.tv/videos/2967753744","segments":[[30396.0,30416.0]],"hook":"TEST CLIP\nNOT FOR POSTING","layout":"split","facecam":{"x":0.0,"y":0.0,"w":1.0,"h":1.0},"game":{"x":0.2,"w":0.6},"campaign":"Prospering Fortnite","cr_id":"5dd14cc9-fb9f-4e96-8927-110e90f9e6ad","banner":null}
-]}
+{
+ "batch": "test-final",
+ "clips": [
+  {
+   "id": "test_prospering",
+   "vod_url": "https://www.twitch.tv/videos/2967753744",
+   "segments": [
+    [
+     30396.0,
+     30411.0
+    ]
+   ],
+   "hook": "TEST CLIP\nNOT FOR POSTING",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null
+  }
+ ]
+}

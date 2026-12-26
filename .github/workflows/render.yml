@@ -22,7 +22,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q yt-dlp faster-whisper gdown
+          pip install -q yt-dlp faster-whisper
       - name: Render clips
         run: |
           python scripts/render.py 2>&1 | tee render_log.txt || true

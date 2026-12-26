@@ -22,7 +22,9 @@ Last review: 2026-12-06 (data: 13 clips posted 01.–06.12., Buffer metrics pull
 - YouTube Shorts is now clearly the best platform: bench 2,292, slide_back 1,569, cyclops_visor 1,385, wall_vanish 1,214,
   dont_do_it 1,212, lag_top3 942, titanium 605, turn_crash 571, galaxy_gift 560. Every clip must go to YouTube with a strong title.
 - Instagram still stops at ~115-146 views per reel; TikTok via Buffer got 82-93 on 2026-12-09 (0-3 in week 1).
-- Only Brett pays right now (budget $468 / $1,000 used). CORE and Boeshi are out of budget -> take all clips of the batch from Brett.
+- Paying campaigns now: Prospering Fortnite (new, $598 left) and Brett ($532 left). All GTA 6 / CORE / Boeshi / Foltyn campaigns
+  are out of budget -> ignore older advice below about Boeshi and GTA 6.
+- TikTok Studio real numbers: natively and Buffer-posted TikToks from Dec 6 on got 82-106 views and 2-6 likes each.
 - Brett's newest streams on 2026-12-26: 2026-12-18 (1h50, "New Fortnite update, grinding to Unreal") and several 2026-12-17.
   Nothing newer unless he streams tonight. Use the newest first; never the already mined v2952618727.
 
@@ -34,8 +36,8 @@ Last review: 2026-12-06 (data: 13 clips posted 01.–06.12., Buffer metrics pull
   If you use a top clip at all, take a different part of it and re-cut heavily.
 - Hook = concrete situation + tension ("OUT OF BULLETS / AT THE WORST TIME" worked). Avoid vague hooks
   and clichés ("HE FOUND A SHORTCUT", "HE HAD ONE JOB", "HE HAD ONE SIMPLE TASK" all got 0).
-- Post every clip to Instagram + YouTube Shorts (both campaigns pay YouTube) + TikTok natively.
-- Keep both campaigns (Brett + Boeshi) in rotation; check Boeshi budget (~$516 left) each PREP.
+- Post every clip to YouTube Shorts + Instagram + TikTok natively (both campaigns pay all three).
+- Keep both active campaigns (Prospering + Brett) in rotation; check their budget on the CR page each PREP when a browser is available.
 
 ## Don't
 - Don't clip the same moment dozens of others posted (helicopter, plane, rooftop -> 0 views).

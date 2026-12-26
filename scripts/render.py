@@ -2,7 +2,7 @@
 
 Reads triggers/render.json:
 {"clips": [{
-   "id": "c1", "vod_url": "...",                       # Twitch VOD, or "drive_id": "<Google Drive file id>"
+   "id": "c1", "vod_url": "...",
    "segments": [[1234.0, 1236.0], [1210.0, 1240.0]],   # cut list in VOD seconds, played in order
                                                        # (first one can be a 1-2 s cold open of the payoff)
    "hook": "LINE ONE\\nLINE TWO",
@@ -63,16 +63,8 @@ for c in cfg["clips"]:
         lo = max(min(s for s, _ in segs_in) - 1, 0)
         hi = max(e for _, e in segs_in) + 1
         raw = f"{OUT}/{cid}_raw.mp4"
-        if c.get("drive_id"):  # campaign footage from a public Google Drive file (segments = seconds in that file)
-            import gdown
-            full = f"/tmp/{cid}_full.mp4"
-            gdown.download(id=c["drive_id"], output=full, quiet=True)
-            run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(lo), "-i", full, "-t", str(hi - lo),
-                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-c:a", "aac", "-b:a", "192k", raw])
-            os.remove(full)
-        else:
-            run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections", f"*{lo}-{hi}",
-                 "--force-keyframes-at-cuts", "-o", raw, c["vod_url"]])
+        run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections", f"*{lo}-{hi}",
+             "--force-keyframes-at-cuts", "-o", raw, c["vod_url"]])
 
         # 1. cut list -> one continuous source
         parts = []

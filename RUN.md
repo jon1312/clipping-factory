@@ -1,7 +1,7 @@
 # Clipping factory – nightly run book
 
 Owner: Aleš (reports in Slovenian). Posting account: **@bestclips.4you** (TikTok + Instagram) and YouTube channel **peak moments gt6** (Shorts).
-Niche: GTA 6 streamer clips. Campaigns and their rules: `campaigns.json` (read it every run).
+Niche (since 2026-12-26): Fortnite / gaming streamer clips. Campaigns and their rules: `campaigns.json` (read it every run).
 All heavy work runs on GitHub Actions; outputs land on the `results` branch (this session cannot read the
 Actions API, so always poll `git ls-remote origin results` and fetch with
 `git fetch --depth 1 origin +results:refs/remotes/origin/results`).
@@ -13,8 +13,8 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 - Length 15–25 s (max 30). Open on the action (cold open of the payoff 1–2 s), cut every dead second
   (menus, loading, silence, pause screens), end on a frame that flows back into the first one (loop).
 - Freshness first: prefer the newest stream; a moment from the last 24 h beats a better one from 4 days ago.
-- Search keywords everywhere: on-screen hook, caption and YouTube title contain "GTA 6" (or the game
-  actually played), the creator name and what happens ("police chase", "fail", "crash", "rage").
+- Search keywords everywhere: on-screen hook, caption and YouTube title contain the game actually
+  played ("Fortnite", "GTA 6"), the creator name and what happens ("police chase", "fail", "crash", "rage").
 - Instagram gets a first comment that invites replies (a short question about the clip, e.g.
   "Would you survive that chase? 👇"); put it in the post as `first_comment`.
 - Respect `platforms_paused` in campaigns.json: do not post to a paused platform before its `until` date.
@@ -24,9 +24,12 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
   crowded campaigns (many clippers, e.g. Brett) skip the top 3 most-viewed moments — dozens of clippers post the same
   ones and Instagram/TikTok suppress near-duplicates. Prefer strong moments others are unlikely to have cut.
 - Make every clip visibly transformed (own hook, captions, split layout, cut list) so it is not a duplicate.
-- Hashtags: 3–5 specific ones (#gta6 #gtavi #gta6clips #<creator> #<what happens, e.g. #policechase>); no #fyp/#viral.
+- Hashtags: 3–5 specific ones for the game actually played (#fortnite #fortniteclips #<creator> #<what happens, e.g. #squadwipe>); no #fyp/#viral.
 - Captions differ per platform: TikTok short and punchy (hook question + tags), Instagram one more sentence + the
-  first_comment question, YouTube title ≤ 70 chars with "GTA 6" + creator name + what happens.
+  first_comment question, YouTube title ≤ 70 chars with game + creator name + what happens.
+- ENGAGEMENT decides approval, not only views (Prospering: min 2 %; Brett rejected a 2,294-view clip for "Low engagement").
+  Prefer moments people argue about or react to (clutch, robbery, fail, funny line), and close every caption with a
+  specific question about the clip. Never ask for or fake engagement in other ways.
 
 ## Mode PREP (21:47 evening = 3 clips for slots 1–3, batch YYYYMMDD; 14:47 afternoon = 2 clips for slots 4–5, batch YYYYMMDD-a)
 
@@ -39,6 +42,9 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    Also set `max_seconds=5400`, `batch=<batch>` and push to main. Twitch only (YouTube sources such as Foltyn are
    skipped until YouTube download is verified). Wait for `results/analyze/<batch>/analysis_<channel>.json`
    (poll every 60 s, up to 90 min).
+   analyze.py skips a VOD that is still being recorded (streamer live) and takes the newest finished one; for long streams
+   it analyses a window around the most viewed viewer clip (`vod.window`), timestamps stay in VOD seconds. To analyse another
+   part or VOD use `channel@<vod_id>:<start>-<end>`. A new push to analyze.txt CANCELS a running analysis - push once, then wait.
    In the same push (or right after), also write `triggers/buffer_check.txt` = `run=<batch> metrics` — this runs the
    read-only buffer-check workflow, which writes `results/buffer_check/buffer_metrics.json` (views, likes, avg watch
    time per published post; never posts or changes anything). Buffer's TikTok numbers are usually 0 (Buffer gets no
@@ -68,10 +74,12 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1|2|3, "texts": {"tiktok", "instagram", "youtube", "youtube_title"}, "status": "ready"}]}`
    - `video_url` = `https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/<batch>/<id>.mp4`
    - Caption: line 1 = the campaign's required tag (`tag_first_line`, per platform if it is an object),
-     line 2 = a short hook sentence in English, then 3–5 hashtags (#gta6 #gta6clips #<creator> #gaming #fyp).
+     line 2 = a short hook sentence in English, then 3–5 hashtags for the game played (see Growth rules).
      Unique caption per clip. No emojis spam, no links. If the campaign has `creator_hashtags`, add the hashtag of
      every creator who appears in the clip (CORE: #Fortnite + #Lacy / #Stableronaldo is required).
-   - Spread the 2-3 clips of a batch across the active campaigns (e.g. Brett + CORE) instead of all from one.
+   - Spread the 2-3 clips of a batch across the active campaigns instead of all from one.
+     Current split for 3 clips: 2 × Prospering (fresh daily streams, YouTube pays $1/1K from 1,500 views) + 1 × Brett;
+     for 2 clips: 1 + 1. If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
     (optionally one short line with total Instagram views so far).
@@ -88,7 +96,7 @@ Batch: see the slot table above.
    they are no longer fresh). Mention every caught-up clip in the report.
 2. Channel ids (second Buffer account, key is GitHub secret BUFFER_API_KEY):
    TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8`, YouTube `6b142df48541f09ecb576ba4`.
-   YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and "GTA 6">}` (published as a public Short, category Gaming).
+   YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and the game>}` (published as a public Short, category Gaming).
    Only post to platforms the campaign pays for (`campaigns.json` → platforms).
 3. Write `triggers/post.json` (`draft: false`, `batch`, `clip_id`, `video_url`, `posts` with service,
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).

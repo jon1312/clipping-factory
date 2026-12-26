@@ -65,7 +65,7 @@
     "instagram": "@prosperingfn",
     "youtube": "@TimeToProsperTv"
    },
-   "layout": "check the frame (facecam position not measured yet)",
+   "layout": "facecam_split",
    "rules": [
     "MINIMUM 2% ENGAGEMENT RATE for approval -> end on something people react to, ask a real question",
     "tag the right handle per platform (tag_first_line)",
@@ -77,8 +77,19 @@
     "keep posts public, never delete or private them",
     "no fake views, bots or engagement manipulation"
    ],
-   "drive_folder": "https://drive.google.com/drive/folders/1LcrEQ56YxT3h_dfpe0ZCBd8XJUISu0yu",
-   "joined": "2026-12-26"
+   "drive_folder": "https://drive.google.com/drive/folders/1LcrEQ56YxT3h_dfpe0ZCBd8XJUISu0yu (downloads blocked by Google's quota on 2026-12-26 -> use Twitch VODs)",
+   "joined": "2026-12-26",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "layout_note": "measured 2026-12-26 on VODs 2968479472 + 2967753744; this box leaves out his 'USE CODE' overlay. No banner. Still check one frame per VOD."
   },
   {
    "name": "GTA 6 x Foltyn",
