@@ -18,6 +18,14 @@ Last review: 2026-12-06 (data: 13 clips posted 01.–06.12., Buffer metrics pull
 - YouTube Shorts: first one posted 06.12. (bench), 0 views after <24 h; too early to judge.
 - Content Rewards: no clip near a payout minimum (Brett IG needs ~2,000 views). Approval status not checked this week.
 
+## Update 2026-12-26 (before the restart; real views read from Buffer + Content Rewards)
+- YouTube Shorts is now clearly the best platform: bench 2,292, slide_back 1,569, cyclops_visor 1,385, wall_vanish 1,214,
+  dont_do_it 1,212, lag_top3 942, titanium 605, turn_crash 571, galaxy_gift 560. Every clip must go to YouTube with a strong title.
+- Instagram still stops at ~115-146 views per reel; TikTok via Buffer got 82-93 on 2026-12-09 (0-3 in week 1).
+- Only Brett pays right now (budget $468 / $1,000 used). CORE and Boeshi are out of budget -> take all clips of the batch from Brett.
+- Brett's newest streams on 2026-12-26: 2026-12-18 (1h50, "New Fortnite update, grinding to Unreal") and several 2026-12-17.
+  Nothing newer unless he streams tonight. Use the newest first; never the already mined v2952618727.
+
 ## Do (PREP)
 - Pick moments with an instant, visual payoff (fail, chase, crash, ammo/death, insane outcome) that a viewer
   understands with sound OFF in the first 2 s. Put the payoff (or its first frame) at 0.0 s.

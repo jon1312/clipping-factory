@@ -106,6 +106,9 @@ Batch: see the slot table above.
    - Click **Objavi / Post**, wait for success, then open https://www.tiktok.com/@bestclips.4you, take the newest
      video's URL as the TikTok link. Close the tabs you opened.
    - If a CAPTCHA, login or anything unexpected appears: stop TikTok for this slot, report it, continue with the rest.
+   - FALLBACK if the Claude in Chrome tools are not available at all: post TikTok through Buffer instead (add
+     `{"service": "tiktok", "channelId": "6b0ef3238541f09ecb0b724f", "text": <TikTok caption>}` to post.json).
+     Never do both for the same clip. Say in the report that it went out through Buffer, without a trending sound.
 4. As soon as each `externalLink` is there, submit it to Content Rewards **within 30 minutes of publishing**,
    in the built-in browser (Claude_Browser tools; Aleš is signed in with Google):
    open `https://contentrewards.com/c/campaigns/<cr_id>`, click **Submit clip**, paste the link (or pick the
