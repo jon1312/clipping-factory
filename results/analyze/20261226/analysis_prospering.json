@@ -1,0 +1,1397 @@
+{
+"channel": "prospering",
+"vod": {
+"id": "v2968479472",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2968479472",
+"duration": 21994.0,
+"timestamp": null,
+"window": [
+4398,
+9798
+]
+},
+"vods": [
+{
+"id": "v2969362591",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2969362591",
+"duration": 19036.0,
+"timestamp": null
+},
+{
+"id": "v2968479472",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2968479472",
+"duration": 21994.0,
+"timestamp": null,
+"window": [
+4398,
+9798
+]
+},
+{
+"id": "v2968229073",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2968229073",
+"duration": 4256.0,
+"timestamp": null
+},
+{
+"id": "v2967753744",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2967753744",
+"duration": 46413.0,
+"timestamp": null
+},
+{
+"id": "v2966777298",
+"title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+"url": "https://www.twitch.tv/videos/2966777298",
+"duration": 31056.0,
+"timestamp": null
+}
+],
+"peaks": [
+{
+"t": 5895,
+"db_over_median": 24.9
+},
+{
+"t": 7334,
+"db_over_median": 19.9
+},
+{
+"t": 5570,
+"db_over_median": 19.2
+},
+{
+"t": 9245,
+"db_over_median": 17.9
+},
+{
+"t": 4937,
+"db_over_median": 17.7
+},
+{
+"t": 4457,
+"db_over_median": 17.5
+},
+{
+"t": 7499,
+"db_over_median": 17.1
+},
+{
+"t": 7596,
+"db_over_median": 17.1
+},
+{
+"t": 7120,
+"db_over_median": 16.8
+},
+{
+"t": 9501,
+"db_over_median": 16.4
+},
+{
+"t": 5048,
+"db_over_median": 16.1
+},
+{
+"t": 7441,
+"db_over_median": 15.7
+},
+{
+"t": 7202,
+"db_over_median": 15.6
+},
+{
+"t": 4728,
+"db_over_median": 15.6
+},
+{
+"t": 7058,
+"db_over_median": 15.6
+},
+{
+"t": 4407,
+"db_over_median": 15.4
+},
+{
+"t": 9786,
+"db_over_median": 15.3
+},
+{
+"t": 6822,
+"db_over_median": 15.3
+},
+{
+"t": 5802,
+"db_over_median": 15.2
+},
+{
+"t": 6155,
+"db_over_median": 15.2
+},
+{
+"t": 9365,
+"db_over_median": 15.1
+},
+{
+"t": 6635,
+"db_over_median": 14.7
+},
+{
+"t": 6520,
+"db_over_median": 14.7
+},
+{
+"t": 8936,
+"db_over_median": 14.6
+},
+{
+"t": 5511,
+"db_over_median": 14.5
+}
+],
+"top_clips_7d": [
+{
+"title": "squad wipe",
+"views": 340,
+"duration": 60,
+"vod_id": "2964030771",
+"vod_offset": 3576,
+"url": "https://www.twitch.tv/prospering/clip/RockyCrepuscularKoupreyBudStar-yEHNKvsH4mz70syV",
+"created": "2026-12-20T15:34:33Z"
+},
+{
+"title": "P Always Making Plays!",
+"views": 127,
+"duration": 22,
+"vod_id": "2964946080",
+"vod_offset": 49623,
+"url": "https://www.twitch.tv/prospering/clip/DelightfulAntsyHabaneroCmonBruh-lYS5tvJVUtTdGAjB",
+"created": "2026-12-22T04:39:38Z"
+},
+{
+"title": "Super stretch Kardashian",
+"views": 65,
+"duration": 14,
+"vod_id": "2964946080",
+"vod_offset": 24176,
+"url": "https://www.twitch.tv/prospering/clip/TransparentKindCrowSeemsGood-iomn9BfssbJJf8kv",
+"created": "2026-12-21T21:35:55Z"
+},
+{
+"title": "Aim for the bushes",
+"views": 59,
+"duration": 30,
+"vod_id": "2963115324",
+"vod_offset": 20524,
+"url": "https://www.twitch.tv/prospering/clip/HardTastyKeyboardMau5-IPIZ_ZRsGH7_1ywJ",
+"created": "2026-12-19T21:14:21Z"
+},
+{
+"title": "Disappearing Shotty Magic Trick",
+"views": 42,
+"duration": 20,
+"vod_id": "2964946080",
+"vod_offset": 15569,
+"url": "https://www.twitch.tv/prospering/clip/PolishedSmoggyRhinocerosKappaWealth-H4BOFTAarxQ32Iuu",
+"created": "2026-12-21T19:11:41Z"
+},
+{
+"title": "ankles!!",
+"views": 35,
+"duration": 25,
+"vod_id": "2964946080",
+"vod_offset": 31679,
+"url": "https://www.twitch.tv/prospering/clip/ImportantDoubtfulPuffinDatBoi-Q7NwFYi_lMXg8lRz",
+"created": "2026-12-21T23:39:47Z"
+},
+{
+"title": "im hurt!!",
+"views": 34,
+"duration": 60,
+"vod_id": "2967753744",
+"vod_offset": 30396,
+"url": "https://www.twitch.tv/prospering/clip/JollyScaryPotRalpherZ-fS1Gr4K1jyFBJfNS",
+"created": "2026-12-25T00:30:05Z"
+},
+{
+"title": "We BOTH gotta go!!",
+"views": 30,
+"duration": 30,
+"vod_id": "2963115324",
+"vod_offset": 20170,
+"url": "https://www.twitch.tv/prospering/clip/AnnoyingCrunchyMangetoutOSfrog-YIPcv0o6goXQbkgG",
+"created": "2026-12-19T21:08:12Z"
+},
+{
+"title": "triple kill",
+"views": 29,
+"duration": 23,
+"vod_id": "2964946080",
+"vod_offset": 34547,
+"url": "https://www.twitch.tv/prospering/clip/SweetTrustworthyKuduShadyLulu-k3IW3elTizoXjPru",
+"created": "2026-12-22T00:28:30Z"
+},
+{
+"title": "W CLUTCH!",
+"views": 26,
+"duration": 56,
+"vod_id": "2966777298",
+"vod_offset": 12396,
+"url": "https://www.twitch.tv/prospering/clip/SpunkyCautiousWrenOSkomodo-zQVboOD6o8x4hlh9",
+"created": "2026-12-23T18:00:21Z"
+},
+{
+"title": "crazy squad wipe",
+"views": 23,
+"duration": 60,
+"vod_id": "2964946080",
+"vod_offset": 49660,
+"url": "https://www.twitch.tv/prospering/clip/PlainHumbleGoosePipeHype-NtGJBZhzO8sTvY0o",
+"created": "2026-12-22T04:40:35Z"
+},
+{
+"title": "Nasty  Knocks",
+"views": 21,
+"duration": 30,
+"vod_id": "2964946080",
+"vod_offset": 34560,
+"url": "https://www.twitch.tv/prospering/clip/AlluringPoisedGarageTwitchRaid-uhbJi2SvZCn2___C",
+"created": "2026-12-22T00:27:31Z"
+},
+{
+"title": "\ud83d\ude24\ud83d\udd25\ud83d\udc90",
+"views": 17,
+"duration": 38,
+"vod_id": "2967753744",
+"vod_offset": 34490,
+"url": "https://www.twitch.tv/prospering/clip/EsteemedTawdryCattleSSSsss-8fyG4SSxLKrc5cpz",
+"created": "2026-12-25T01:38:09Z"
+},
+{
+"title": "Don't Look Up",
+"views": 14,
+"duration": 22,
+"vod_id": "2966777298",
+"vod_offset": 27395,
+"url": "https://www.twitch.tv/prospering/clip/AmusedDeadSashimiArsonNoSexy-P-JvjfJkQS0lpa2f",
+"created": "2026-12-23T22:09:42Z"
+},
+{
+"title": "what a shot",
+"views": 13,
+"duration": 30,
+"vod_id": "2967753744",
+"vod_offset": 21380,
+"url": "https://www.twitch.tv/prospering/clip/TentativeSmilingLouseWTRuck-TrfkYL_HJyBSWTU3",
+"created": "2026-12-24T21:59:53Z"
+},
+{
+"title": "\u201cI win these?\u201d",
+"views": 13,
+"duration": 35,
+"vod_id": "2967753744",
+"vod_offset": 30842,
+"url": "https://www.twitch.tv/prospering/clip/CrispyVenomousWallabyOptimizePrime-B4iDk9yo_2D-ZBK-",
+"created": "2026-12-25T00:37:21Z"
+},
+{
+"title": "End game clutch",
+"views": 13,
+"duration": 33,
+"vod_id": "2969362591",
+"vod_offset": 6304,
+"url": "https://www.twitch.tv/prospering/clip/InquisitivePunchyDragonANELE-rzErxb0vWZr4Igr9",
+"created": "2026-12-26T17:22:11Z"
+},
+{
+"title": "Anither end game clutch",
+"views": 8,
+"duration": 55,
+"vod_id": "2969362591",
+"vod_offset": 8674,
+"url": "https://www.twitch.tv/prospering/clip/LitigiousDependableBisonSuperVinlin-isvdZdyXCHhXCbMC",
+"created": "2026-12-26T18:01:33Z"
+},
+{
+"title": "why would bro go down there \ud83d\ude2d",
+"views": 6,
+"duration": 50,
+"vod_id": "2966777298",
+"vod_offset": 23272,
+"url": "https://www.twitch.tv/prospering/clip/MoralPeacefulPuppyPastaThat-clRX-Hs7GKrhT_AN",
+"created": "2026-12-23T21:01:13Z"
+},
+{
+"title": "COMING IN HOT OUT DA AIR",
+"views": 6,
+"duration": 34,
+"vod_id": "2964946080",
+"vod_offset": 34790,
+"url": "https://www.twitch.tv/prospering/clip/HyperRoughOrcaKAPOW-aKSo-HOgu2PvDK7m",
+"created": "2026-12-22T00:32:31Z"
+},
+{
+"title": "Mind Your Bizness!",
+"views": 6,
+"duration": 30,
+"vod_id": "2964946080",
+"vod_offset": 52052,
+"url": "https://www.twitch.tv/prospering/clip/BoldCheerfulWrenchPanicBasket-Nx_i1y4Qa6w0wXHO",
+"created": "2026-12-22T05:19:25Z"
+},
+{
+"title": "Bro Just YOLO\"D Across The Entrance! LOL",
+"views": 6,
+"duration": 21,
+"vod_id": "2964946080",
+"vod_offset": 52161,
+"url": "https://www.twitch.tv/prospering/clip/AltruisticBlazingDogePoooound-hHi4SLS0fnx0ThKK",
+"created": "2026-12-22T05:25:32Z"
+},
+{
+"title": "Double kill!",
+"views": 5,
+"duration": 21,
+"vod_id": "2966777298",
+"vod_offset": 11191,
+"url": "https://www.twitch.tv/prospering/clip/ChillyNimbleFerretTBTacoRight-OrxJJH9vVzPQjHvR",
+"created": "2026-12-23T17:40:21Z"
+},
+{
+"title": "Sheeesh",
+"views": 5,
+"duration": 30,
+"vod_id": "2964946080",
+"vod_offset": 50224,
+"url": "https://www.twitch.tv/prospering/clip/ArborealBlushingPuppyPRChase-uCcxeCLvi_5O8Hl0",
+"created": "2026-12-22T04:48:55Z"
+}
+],
+"transcript": [
+{
+"s": 4398.0,
+"e": 4424.1,
+"t": "things in the game, wider one or two wide on that, I think that's so low over there, well on the"
+},
+{
+"s": 4424.1,
+"e": 4449.1,
+"t": "left, I'm trying to take a one, kill one, we have numbers now, I need that crown, focus"
+},
+{
+"s": 4449.1,
+"e": 4488.1,
+"t": "on you, wider than that bush they got as marked, they pop splashes though, 60 on that, geez,"
+},
+{
+"s": 4488.1,
+"e": 4502.7,
+"t": "still running, we got set up there, no infinite, oh you're out of here bitch I'm not enjoying"
+},
+{
+"s": 4502.7,
+"e": 4638.0,
+"t": "up and running again, join up on the twist shot, and type in gratitude, about 15 more seconds,"
+},
+{
+"s": 4638.0,
+"e": 4652.1,
+"t": "winners will be Kwai Man to Winski, oh they don't need to use the name I need as Kwai Man,"
+},
+{
+"s": 4652.1,
+"e": 4658.2,
+"t": "if you can type the epic username into the chat I'll get you added and let's run it, crimping"
+},
+{
+"s": 4658.2,
+"e": 4704.7,
+"t": "a little Twinski just send me a drawer request, they send you a misoptimized, oh not 100% sure"
+},
+{
+"s": 4704.7,
+"e": 4725.2,
+"t": "as lords apart, probably type it into google, go for an answer or not, oh you have one"
+},
+{
+"s": 4725.2,
+"e": 4729.9,
+"t": "auto decline firm request joker, if you go to your settings and then go to the far"
+},
+{
+"s": 4729.9,
+"e": 4783.9,
+"t": "right tab, you'll see auto decline firm request, make sure you turn that off, they would not"
+},
+{
+"s": 4783.9,
+"e": 4799.4,
+"t": "do that auto already, you still have it turned on, you should see a thing that says don't auto"
+},
+{
+"s": 4799.4,
+"e": 4877.7,
+"t": "decline firm request, you still have it on, there we go, just prime, there we go, ready"
+},
+{
+"s": 4877.7,
+"e": 4926.4,
+"t": "up and running, let's get, promoting the chat is insane, what is, what is the YT in your username"
+},
+{
+"s": 4926.4,
+"e": 5047.6,
+"t": "stand for labs, right let that games be game, somebody sub-grid on the twitch, no sub today,"
+},
+{
+"s": 5047.6,
+"e": 5054.0,
+"t": "doing all the viewer games for free today as a Christmas gift to you, thank y'all for those of"
+},
+{
+"s": 5054.0,
+"e": 5057.4,
+"t": "you who do be making them video games happen throughout the year, appreciate the love and support,"
+},
+{
+"s": 5057.4,
+"e": 5067.8,
+"t": "and we'll run them all today for free, it's a gift from me to you, get better support"
+},
+{
+"s": 5067.8,
+"e": 5079.9,
+"t": "throughout 2026, let's go even harder in 2027, and get to the places we deserve to be,"
+},
+{
+"s": 5079.9,
+"e": 5161.9,
+"t": "go to them, go joker, most of my long drops of purple AR, if anybody want more, for my"
+},
+{
+"s": 5161.9,
+"e": 5242.3,
+"t": "thing, purple, I prefer to showcase one of splashes, purple sculptor, y'all be seeing nothing but the"
+},
+{
+"s": 5242.3,
+"e": 5249.5,
+"t": "light in me, inside of me, y'all know I got a big heart, which I'm messing up the song man,"
+},
+{
+"s": 5249.5,
+"e": 5255.3,
+"t": "channeling, thank you so much for that saying gift in the 12, give this episode a"
+},
+{
+"s": 5255.3,
+"e": 5258.4,
+"t": "channel, thank you so much, thank you for the little shit in there, thank you for the time,"
+},
+{
+"s": 5258.4,
+"e": 5317.3,
+"t": "thank you for doing it, hmm, there's my shark doing it, push out of it, it's dead, he's"
+},
+{
+"s": 5317.3,
+"e": 5326.0,
+"t": "someone's in the ground, it's dead, it's dead, it's back up, oh you're in the water, in the basement,"
+},
+{
+"s": 5326.0,
+"e": 5418.7,
+"t": "oh no they're pulling up on him, more footsteps, these ones in the basement, I got about 38"
+},
+{
+"s": 5418.7,
+"e": 5461.6,
+"t": "seconds until maybe the infinite's coming, I'm going to take you home, I don't think we're"
+},
+{
+"s": 5461.6,
+"e": 5512.1,
+"t": "getting no infinite, team right here, on 36, push out, pushing you, on the mountain, on the mountain,"
+},
+{
+"s": 5512.1,
+"e": 5526.7,
+"t": "shield keg in my bush, if you need help, one shot on the nice, don't worry about resin,"
+},
+{
+"s": 5526.7,
+"e": 5531.9,
+"t": "just get the people on the mountain, just cover the people on the mountain or drive the"
+},
+{
+"s": 5531.9,
+"e": 5545.9,
+"t": "reboot man, that'll be college, somebody drive the reboot, go go go go go go go, keep"
+},
+{
+"s": 5545.9,
+"e": 5550.0,
+"t": "driving, keep driving, just get out of there, that's a whole nother team that pulled up,"
+},
+{
+"s": 5550.0,
+"e": 5553.4,
+"t": "you just got to keep getting the help, you could buy reboot on paint,"
+},
+{
+"s": 5553.4,
+"e": 5559.0,
+"t": "but you probably completely out of that, apparently, nah nah, there's a whole team on him, he's dead,"
+},
+{
+"s": 5559.0,
+"e": 5570.4,
+"t": "you got to go reboot on paint, there's a whole nother 4.19 measure though, maybe you can"
+},
+{
+"s": 5570.4,
+"e": 5576.6,
+"t": "try to get his car, KW, KW, look at the car to the right crimp's car, you're not going"
+},
+{
+"s": 5576.6,
+"e": 5582.5,
+"t": "to get res, there's no reason to run away, try to get to crimp's car, yeah, you might be"
+},
+{
+"s": 5582.5,
+"e": 5590.9,
+"t": "able to clutch that, there's literally two teams brought in, hold on on the reboot because"
+},
+{
+"s": 5590.9,
+"e": 5600.9,
+"t": "he might be able to get this car, they're not focusing them at the moment, oh, he pebble"
+},
+{
+"s": 5601.8,
+"e": 5679.9,
+"t": "nice, good clutch, all right, you can reboot, way back again, so once I go on to a 2-2,"
+},
+{
+"s": 5679.9,
+"e": 5726.0,
+"t": "but I need the bandages, I got bandages for you crimp, we're going to meet up at a house on tour,"
+},
+{
+"s": 5737.6,
+"e": 5750.9,
+"t": "two of them right outside, he's trying to better do it, I'll throw a showcase on you too,"
+},
+{
+"s": 5752.4,
+"e": 5776.8,
+"t": "I get this other reboot, they're flying in, yeah, that was only one though,"
+},
+{
+"s": 5780.4,
+"e": 5783.2,
+"t": "it's playing that ridge way over there, we could play this side of zone here,"
+},
+{
+"s": 5784.8,
+"e": 5788.2,
+"t": "yeah, I think he's a solo looking for a rebooted blow, that's why I think he was coming over here,"
+},
+{
+"s": 5790.7,
+"e": 5796.9,
+"t": "on our teammates right here, coming up, yeah, they're inside the POI with me,"
+},
+{
+"s": 5801.8,
+"e": 5811.4,
+"t": "wide it on that, dead, dead on one, get in the thirst, got the thirst, watch your background,"
+},
+{
+"s": 5817.0,
+"e": 5861.0,
+"t": "on twins, hold on, ride it, I don't know how is that guy alive, I don't know, you should"
+},
+{
+"s": 5861.0,
+"e": 5872.2,
+"t": "die to the storm too, but it's a 1v3, are they going for reds, oh I got no ammo either,"
+},
+{
+"s": 5872.9,
+"e": 5889.4,
+"t": "they're yelling, dead on two, 1v1, I just don't have any heals bro, oh what up,"
+},
+{
+"s": 5891.7,
+"e": 5900.6,
+"t": "I don't call it yet, I'm out of shotty, oh my god, oh my god, oh my god, zero shot all of it,"
+},
+{
+"s": 5901.4,
+"e": 6059.9,
+"t": "let's get him, grab that 1v3 speak, let's go, that one wasn't asked, it's why we're right straight to"
+},
+{
+"s": 6059.9,
+"e": 6080.1,
+"t": "an infinite showdown with no infinite weapons, we love the season's matchmaking, finish showdown,"
+},
+{
+"s": 6081.9,
+"e": 6108.5,
+"t": "with zero infinite weapons, I'll be seeing nothing but the light in me, inside of me,"
+},
+{
+"s": 6108.5,
+"e": 6113.7,
+"t": "y'all know why I got a big heart, let me know if you go ride with me, don't hide from me,"
+},
+{
+"s": 6113.7,
+"e": 6120.3,
+"t": "I'm just trying to find out where to start, competitive or that family grind, at the end of the day I just"
+},
+{
+"s": 6120.3,
+"e": 6127.1,
+"t": "want to be happy, grinding day in day out, bless my all the smiles that y'all all share with me,"
+},
+{
+"s": 6127.1,
+"e": 6133.1,
+"t": "big bag go, thank you so much for the 12, give yourselves on the channel, thank you so much"
+},
+{
+"s": 6133.1,
+"e": 6155.1,
+"t": "big bag go thank you, it'll be a knock tally shot on a thunder pump shot, it'll be a purple"
+},
+{
+"s": 6155.1,
+"e": 6216.1,
+"t": "shieldbreaker AR on me, you better knock that, you're right too, I guess we'll go post up on paint"
+},
+{
+"s": 6217.5,
+"e": 6228.0,
+"t": "and hopefully we can get a pick on an infinite team, yeah so much I thought there were no scores, yeah"
+},
+{
+"s": 6229.3,
+"e": 6239.2,
+"t": "another one of the updates they made since chapter six season for tankier bosses based on game mode,"
+},
+{
+"s": 6239.2,
+"e": 6437.7,
+"t": "till combat against solo versus squads, and zoo do them, watch past me, on the reboot van,"
+},
+{
+"s": 6437.8,
+"e": 6500.8,
+"t": "trying to do it, y'all down, one two, look at that guy on the roof, yeah, the shot there, 100,"
+},
+{
+"s": 6511.5,
+"e": 6521.6,
+"t": "wider than knocked him, took damage on the body, but I gotta get on,"
+},
+{
+"s": 6527.5,
+"e": 6532.4,
+"t": "y'all know why I got a big heart, let me know if you go ride with me, don't hide from me,"
+},
+{
+"s": 6532.4,
+"e": 6539.4,
+"t": "I'm just trying to find out where to start, they do have good infinite weapons too, so be careful,"
+},
+{
+"s": 6540.0,
+"e": 6566.9,
+"t": "the body's uh flying in, white in, that guy's flying his white HP, no, he's dead he's out,"
+},
+{
+"s": 6567.9,
+"e": 6587.4,
+"t": "let's check all these guns, that guy has a shieldbreaker EMP if anybody want that, sure"
+},
+{
+"s": 6587.4,
+"e": 6602.9,
+"t": "whether the body's up though, I guess I'll grab it, it's a 4G2, yeah it's two,"
+},
+{
+"s": 6602.9,
+"e": 6635.6,
+"t": "so there he is on the left, literally a bullet, one bullet, nice, he does have an infinite gun,"
+},
+{
+"s": 6635.6,
+"e": 6640.7,
+"t": "you have to come check, that's a DMR when you're worried about a gold knockout if you want that,"
+},
+{
+"s": 6641.2,
+"e": 6697.6,
+"t": "another one, yeah, any time you win you get to keep all your guns,"
+},
+{
+"s": 6699.7,
+"e": 6738.1,
+"t": "your guns, your heals, your mobility, all that stuff, where are you holding the grapple,"
+},
+{
+"s": 6739.2,
+"e": 6742.2,
+"t": "you need to play a single match this season, not one match,"
+},
+{
+"s": 6762.4,
+"e": 6767.9,
+"t": "you'll be seeing nothing but the light in me inside of me, y'all know why I got a big heart,"
+},
+{
+"s": 6767.9,
+"e": 6773.5,
+"t": "hey doctor Karen, thank you for the $20 super chat and the words of encouragement thank you,"
+},
+{
+"s": 6773.5,
+"e": 6776.7,
+"t": "thank you, thank you, you know we got a choice, dollars in the building, thank you for the tier"
+},
+{
+"s": 6776.7,
+"e": 6795.0,
+"t": "one's up of 14 months as we will, thank y'all for the love on youtube thank you, couldn't find"
+},
+{
+"s": 6817.7,
+"e": 6825.7,
+"t": "it's pretty cool when y'all share a bible verses, usually a verse will hit you in a certain way,"
+},
+{
+"s": 6825.7,
+"e": 6830.5,
+"t": "it's like different verses for different times in your life and they kind of hit you different"
+},
+{
+"s": 6830.5,
+"e": 6834.9,
+"t": "and I know that feeling, so I think it's pretty cool whenever y'all share the ones that hit for"
+},
+{
+"s": 6834.9,
+"e": 6849.7,
+"t": "you during that day, seeing the spirit inside you, y'all be seeing nothing but the light in me"
+},
+{
+"s": 6849.7,
+"e": 6855.6,
+"t": "inside of me y'all know why I got a big heart, CPA, you better get this out to the channel,"
+},
+{
+"s": 6924.1,
+"e": 6929.7,
+"t": "y'all be seeing nothing but the light in me inside of me y'all know why I got a big heart,"
+},
+{
+"s": 6929.7,
+"e": 6934.8,
+"t": "let me know if you go ride with me, don't hide from me, I'm just trying to find out where to start"
+},
+{
+"s": 6934.8,
+"e": 6940.7,
+"t": "take a look at it, where that family's trying, at the end of the day I just want to be happy,"
+},
+{
+"s": 6940.7,
+"e": 6945.9,
+"t": "driving day in day out, let's buy all the smiles that y'all are sharing with me,"
+},
+{
+"s": 6946.9,
+"e": 6953.6,
+"t": "CPA's dropping 10, I don't think it's on y'all boo, thank you so much for the solid CPS, thank you"
+},
+{
+"s": 6953.6,
+"e": 7000.0,
+"t": "you, it's myself I could love in the chat form, someone who's gonna take as long as we get back to the lobby"
+},
+{
+"s": 7001.5,
+"e": 7010.9,
+"t": "P.S. 4, you on P.S. 4, or 5, you on 5?"
+},
+{
+"s": 7015.2,
+"e": 7053.0,
+"t": "Yeah, good morning slobs, more than a guys pick girl characters all the time,"
+},
+{
+"s": 7053.0,
+"e": 7058.3,
+"t": "you know what the guys do with a lot but they aren't gay, you just don't like looking at"
+},
+{
+"s": 7058.3,
+"e": 7061.1,
+"t": "male booty all day, you know what I'm saying, when you're grinding playing Fortnite a lot,"
+},
+{
+"s": 7062.7,
+"e": 7066.7,
+"t": "you know what I'm saying, nobody just want to be looking at male with cheeks for hours and hours"
+},
+{
+"s": 7066.7,
+"e": 7074.2,
+"t": "and hours, you don't matter whether you're gay or not gay but just don't want to be staring at"
+},
+{
+"s": 7074.2,
+"e": 7094.6,
+"t": "the cheeks, are you even looking at pixels like that anyway, we not, it just be on the screen,"
+},
+{
+"s": 7094.6,
+"e": 7098.9,
+"t": "it just is just there, like whenever you're playing the game, you only look at the person"
+},
+{
+"s": 7098.9,
+"e": 7101.3,
+"t": "like this, you know what I'm saying, I try to keep it covered too, you know what I'm saying,"
+},
+{
+"s": 7101.3,
+"e": 7107.6,
+"t": "the skins I'd be wearing, but if you whip out something like, you know what I'm saying, it ain't"
+},
+{
+"s": 7107.6,
+"e": 7117.7,
+"t": "no helping, it's like you got an imprint cheek right, some skins just can't help it, the cheeks be out"
+},
+{
+"s": 7119.4,
+"e": 7126.6,
+"t": "and then only get me started on the new ones, Speedo, even got the imprint there,"
+},
+{
+"s": 7127.1,
+"e": 7189.0,
+"t": "Speedo, even got the imprint there, Speedo, even got the, you know what I'm saying, there we go,"
+},
+{
+"s": 7189.0,
+"e": 7234.9,
+"t": "into a infancy as mine, that was a long queue, you can last somewhere around 10, you look correct,"
+},
+{
+"s": 7234.9,
+"e": 7252.5,
+"t": "you can hit these bolts, hurry, both the weapons are trashed, yeah I don't love it, but to hurry up"
+},
+{
+"s": 7252.5,
+"e": 7258.9,
+"t": "and try to hit these other balls to try to get some good guns, we got these ones over here too,"
+},
+{
+"s": 7264.8,
+"e": 7267.8,
+"t": "alright somebody just opened the vault on pink so we can fight this team, they might help get"
+},
+{
+"s": 7267.8,
+"e": 7272.9,
+"t": "infinite weapons, or also might be the level 18 team, maybe we can get them out quick,"
+},
+{
+"s": 7272.9,
+"e": 7280.6,
+"t": "on pink mart, pink mart, pink mart, so we can make a major come up on weapons before"
+},
+{
+"s": 7282.3,
+"e": 7288.1,
+"t": "the shenanigans start, yeah they're just leaving, they're going to the city now,"
+},
+{
+"s": 7290.0,
+"e": 7298.5,
+"t": "saw one go that way, not sure how many went to the vault, it might have been just him,"
+},
+{
+"s": 7299.5,
+"e": 7307.6,
+"t": "oh no no teammates in the back, y'all coming right at us, we got a crash pass at all,"
+},
+{
+"s": 7315.7,
+"e": 7325.7,
+"t": "dead on one, oh they in the same boat as us, don't worry about them, they in the same boat as us,"
+},
+{
+"s": 7326.4,
+"e": 7331.6,
+"t": "they just trying to find infinite weapons for the level 18 team, let's dip, let's see if we can"
+},
+{
+"s": 7331.6,
+"e": 7342.8,
+"t": "hit this wall here, they in the same boat as us, they trying to find infinite weapons for the 18 team,"
+},
+{
+"s": 7345.8,
+"e": 7349.5,
+"t": "and now they might get it worse than us, that guy didn't even have an infinite weapon, so I think"
+},
+{
+"s": 7349.5,
+"e": 7384.4,
+"t": "he coming off a level 1, level 1 straight to 18, they might got it worse than us, now what we got,"
+},
+{
+"s": 7385.3,
+"e": 7390.6,
+"t": "infinite knock tally shotgun, that'll be good for somebody to take, lands head pistol, complete trash,"
+},
+{
+"s": 7391.7,
+"e": 7403.0,
+"t": "let's group up, oh I guess you can take a slug juice, everybody take a slug, let's get to the next vault,"
+},
+{
+"s": 7403.1,
+"e": 7418.0,
+"t": "oh for Nolio, over the last grass pistols and infinite crown ARs, you should be able to hit"
+},
+{
+"s": 7418.0,
+"e": 7443.1,
+"t": "these two bolts before coming in, there's some more bull in there, there's a scar inside that one,"
+},
+{
+"s": 7478.7,
+"e": 7492.0,
+"t": "I would do have a AR here, dropping a shield breaker AR, and that's about it, SMG, somebody"
+},
+{
+"s": 7492.0,
+"e": 7499.7,
+"t": "could start going to pink, that one is in zone, we might have some luck on pink, if you need a"
+},
+{
+"s": 7499.7,
+"e": 7505.0,
+"t": "wide HP, there's slopes inside this vault, two slopes inside the vault, if you need a wide HP,"
+},
+{
+"s": 7505.0,
+"e": 7564.3,
+"t": "get in the zone, and there's some barrels here, there's marble rivals that they do just for use,"
+},
+{
+"s": 7566.1,
+"e": 7571.4,
+"t": "everybody believe marble rivals started the trend of using skins as for like sex sales,"
+},
+{
+"s": 7572.3,
+"e": 7579.3,
+"t": "like following the marketing of sex sales, they found a huge success doing that with the skins though,"
+},
+{
+"s": 7579.3,
+"e": 7584.8,
+"t": "I think that's why we might be, or that's why people think we're seeing it a lot more"
+},
+{
+"s": 7586.2,
+"e": 7601.8,
+"t": "in a Fortnite team above us, another AR here, somebody come get this, and another knock tower,"
+},
+{
+"s": 7610.1,
+"e": 7618.8,
+"t": "a lot of chests in there too, so there should be some wide HP if you need, and it'll be us probably"
+},
+{
+"s": 7620.2,
+"e": 7625.2,
+"t": "versus the infinite team for the though, team is getting rebooted at the moment though,"
+},
+{
+"s": 7625.2,
+"e": 7636.8,
+"t": "we got people going foot right here, knock one, oh that's good, but yeah yeah this is the team"
+},
+{
+"s": 7636.8,
+"e": 7643.6,
+"t": "most likely, they're right outside draw vault, and yeah they do have the AR, and the pistol,"
+},
+{
+"s": 7645.5,
+"e": 7672.6,
+"t": "already almost did, that's crazy, built one, got all four right here,"
+},
+{
+"s": 7673.5,
+"e": 7686.1,
+"t": "becomes resin, I really lost my love, gotta have a real noise, gj, I love the matchmaking,"
+},
+{
+"s": 7687.6,
+"e": 7691.5,
+"t": "yeah, their entire team has last gas pistols and infinite crown AR,"
+},
+{
+"s": 7699.0,
+"e": 7704.3,
+"t": "if you like the join on, join up on the twist chat, and type in grata too,"
+},
+{
+"s": 7785.7,
+"e": 7791.3,
+"t": "y'all be seeing nothing but the light in me, inside of me, y'all know why I got a big heart,"
+},
+{
+"s": 7791.3,
+"e": 7796.5,
+"t": "let me know if you go ride with me, don't hide from me, I'm just trying to find out where to start,"
+},
+{
+"s": 7796.5,
+"e": 7823.1,
+"t": "shines and no, I think if I get this all to the chat, thank you shars, you'll be action jocks,"
+},
+{
+"s": 7825.4,
+"e": 7833.9,
+"t": "I made this to you, and crap, they won that thing again, crimp 58, oh I think all the y'all have"
+},
+{
+"s": 7833.9,
+"e": 7853.9,
+"t": "played before, but you just send me a join request, let's get the games on the road, oh boy you're ready,"
+},
+{
+"s": 7868.5,
+"e": 8108.8,
+"t": "hold up, take a good morning, good morning, good morning, come on, come on in, I think they're"
+},
+{
+"s": 8108.8,
+"e": 8167.8,
+"t": "trying to get the cards, team are here again, I don't know where the team is, probably hit the"
+},
+{
+"s": 8167.8,
+"e": 8212.3,
+"t": "riff most likely, yeah, wind into the city, and the last one used the riff and dip to the city,"
+},
+{
+"s": 8212.3,
+"e": 8225.8,
+"t": "they would do so, come back to bloom in the game for better aim, yeah just play on controller,"
+},
+{
+"s": 8227.5,
+"e": 8277.5,
+"t": "if you have issues with bloom or aim just play on control, we got team right here in front of the"
+},
+{
+"s": 8277.5,
+"e": 8333.1,
+"t": "reboot, I think it's Aado, they didn't level up my AR and gave me slopes, team on me and on this"
+},
+{
+"s": 8333.1,
+"e": 8356.9,
+"t": "hill, 140 on one, good beam, 86 white on him, get my mount, no, his teammate was ahead a little bit,"
+},
+{
+"s": 8356.9,
+"e": 8387.5,
+"t": "I'm not sure where he wanted it, he was just in this area, this might be done down there, I'm not"
+},
+{
+"s": 8387.5,
+"e": 8391.8,
+"t": "sure that's a different team, but there's like three guys running around down there, get a kimke"
+},
+{
+"s": 8392.4,
+"e": 8409.0,
+"t": "hmm yeah one of them is, yeah that's why you're done, they split off so one of them's alone by the boat"
+},
+{
+"s": 8410.0,
+"e": 8450.7,
+"t": "I see one right here too, they said we are too, well that's not that one, probably the last"
+},
+{
+"s": 8450.7,
+"e": 8457.6,
+"t": "that you get, maybe that would be on, no I just take nose man, whenever you're trying to get to the"
+},
+{
+"s": 8457.6,
+"e": 8494.5,
+"t": "places you're trying to be, especially if you're a man, I guess we're not getting infamous this"
+},
+{
+"s": 8494.5,
+"e": 8500.4,
+"t": "match either, now flying in over here, this is going to be that team actually, they're definitely"
+},
+{
+"s": 8502.8,
+"e": 8520.2,
+"t": "yeah, see two of them, yep, you got three of them back there, one there, yep, have to fall back and"
+},
+{
+"s": 8520.2,
+"e": 8552.1,
+"t": "heal, 40 on one, nice, one more, 65 so good job, maybe get a res, that's two knocks, make sure"
+},
+{
+"s": 8552.1,
+"e": 8611.2,
+"t": "I get them thirst, those are the four kills, yep, oh, green tower jump turn, no problem,"
+},
+{
+"s": 8624.2,
+"e": 8634.2,
+"t": "spider leg somewhere over here, oh that's weird, it's the same team, I don't think I got them thirst,"
+},
+{
+"s": 8637.5,
+"e": 8661.7,
+"t": "I'm a roof on the roof, this might be a whole good team to be honest, it is, yeah, it's a herd,"
+},
+{
+"s": 8661.7,
+"e": 8674.7,
+"t": "off down two, ride that, ride that guy way back there, like as far as that,"
+},
+{
+"s": 8675.7,
+"e": 8730.4,
+"t": "coming out, I got splashes, we can group up at the reboot in here,"
+},
+{
+"s": 8747.6,
+"e": 8758.5,
+"t": "4v3v1 or 4v2v2, yeah, any other reboots in the home behind us, I think it's one more,"
+},
+{
+"s": 8758.5,
+"e": 8787.5,
+"t": "oh, from that, yep, ride him, from that tower, yep, knock on, knock two, 3v, 4v3, 4v2, they're both"
+},
+{
+"s": 8787.5,
+"e": 8807.7,
+"t": "up there, one on each side, last two, let me know if you hit one, if you hit one, call left or"
+},
+{
+"s": 8807.7,
+"e": 8821.5,
+"t": "right, I'm near the one there, oh, I'll get one on three on, they'll call one on three on right,"
+},
+{
+"s": 8823.6,
+"e": 8937.1,
+"t": "then, all right, GG, all right, we give something to our college show, thank you, man, let's run it,"
+},
+{
+"s": 8937.1,
+"e": 8947.3,
+"t": "then, and we gotta showdown, bring it into a showdown with zero, infinite, lord binge,"
+},
+{
+"s": 8952.7,
+"e": 8956.1,
+"t": "that's where this would have never happened with the prior employees, I promise you,"
+},
+{
+"s": 8956.6,
+"e": 8973.0,
+"t": "these circumstances would have never happened, enemy enemy enemy enemy, gotta get to us,"
+},
+{
+"s": 8973.0,
+"e": 8988.4,
+"t": "we're at the ball, come to the ball, come to the ball, just hold down the ball here y'all,"
+},
+{
+"s": 8988.4,
+"e": 9028.5,
+"t": "make sure you crouch, shot these out on me, on me on me, shot these out, think they're over there"
+},
+{
+"s": 9028.5,
+"e": 9107.3,
+"t": "at that other ball right now, should be a reboot behind us, yeah, how can I go to the void,"
+},
+{
+"s": 9108.1,
+"e": 9116.6,
+"t": "it's at the very bottom, oh, if you take that zip line right here, right on my mark,"
+},
+{
+"s": 9141.1,
+"e": 9157.7,
+"t": "oh, team right here, because of real team two, he has extra shield kegs and shocks, if you need that,"
+},
+{
+"s": 9195.9,
+"e": 9206.8,
+"t": "y'all three on me, this teammates, man, it's good, no, I'm gonna push that guy to the tree,"
+},
+{
+"s": 9213.3,
+"e": 9224.5,
+"t": "they have crown hater, there you are, so be careful, there's the one,"
+},
+{
+"s": 9224.5,
+"e": 9248.2,
+"t": "the shot, looking for a angle, on me, on me, on me, on me, you didn't get hit by it, he's right,"
+},
+{
+"s": 9251.2,
+"e": 9264.9,
+"t": "probably double rest here, that guy ran, I have a crown, I have a crown, good job, action Jackson,"
+},
+{
+"s": 9273.8,
+"e": 9314.6,
+"t": "I'll come get that, I'll put a crash by me, that part was gonna be the most difficult team"
+},
+{
+"s": 9314.6,
+"e": 9344.8,
+"t": "yeah, mechanic of that attack, I'm even nerdy in it, pulling me already, we should be able to rotate"
+},
+{
+"s": 9344.8,
+"e": 9377.9,
+"t": "over here, all right, they're going to be coming from this mountain here, 47, one guy's still behind the"
+},
+{
+"s": 9378.5,
+"e": 9448.4,
+"t": "rock, like big for this rock, knock one, 42, not two, I'll take a star and go, there'll be two for the"
+},
+{
+"s": 9454.1,
+"e": 9464.5,
+"t": "42, 49 on that line, he's going in the tree, letting his fire turn one, one on this way,"
+},
+{
+"s": 9464.5,
+"e": 9472.4,
+"t": "yeah, he has crown, a R2, it's two solos, yeah, you can break that branch, y'all can break and"
+},
+{
+"s": 9473.3,
+"e": 9488.7,
+"t": "I'm going to solve that, I don't know, thank you Lord, right here, I can distract him with a star"
+},
+{
+"s": 9488.7,
+"e": 9501.4,
+"t": "if you guys want, a one guy left on you, yeah, just pull up on him, do you want, he has a AR here,"
+},
+{
+"s": 9501.4,
+"e": 9539.8,
+"t": "crown holder here, he's here, he's here, he's here, he's here, he's here, he's here, he's here,"
+},
+{
+"s": 9539.8,
+"e": 9546.8,
+"t": "cross pulling, what has been the highest peak for a sport to go with you, three, four years,"
+},
+{
+"s": 9547.3,
+"e": 9604.7,
+"t": "mm-hmm, we've been four years today, right, I think so, which pair was we swelly even,"
+},
+{
+"s": 9627.1,
+"e": 9640.5,
+"t": "by jump around the mountain, I got a shotgun, that's it, whoa,"
+},
+{
+"s": 9675.7,
+"e": 9679.9,
+"t": "level, level three, the bolts will have the scatter shotgun,"
+},
+{
+"s": 9679.9,
+"e": 9689.4,
+"t": "but anyone wants a crown weapon, who has less pin than me, down he has,"
+},
+{
+"s": 9691.0,
+"e": 9697.0,
+"t": "carrot, he's asking that anybody wants the infinite crown holder, you are,"
+},
+{
+"s": 9697.9,
+"e": 9708.8,
+"t": "oh yeah, yeah, I want it, okay, you can take this one, carrot open, and then you get the shotgun,"
+},
+{
+"s": 9710.9,
+"e": 9714.0,
+"t": "I will take the dead sword, you can get the sword sitting here,"
+},
+{
+"s": 9714.6,
+"e": 9722.4,
+"t": "a little crossbow in this one, you can check the pink for a scatter shot,"
+},
+{
+"s": 9728.2,
+"e": 9732.6,
+"t": "the joke joke seems, I don't think anybody still wants that, six months, thank you, JoJo,"
+},
+{
+"s": 9757.3,
+"e": 9763.9,
+"t": "where they at, we got him, it was just a solo, oh, buddy, oh, shooting at us too,"
+},
+{
+"s": 9764.4,
+"e": 9769.5,
+"t": "do I go to the world or not, yeah, you can check if it's a scatter shot, yeah,"
+},
+{
+"s": 9770.7,
+"e": 9786.6,
+"t": "right there, right there, 14, yeah, it's a little too long, there's still one, 90 on that, 33 white,"
+},
+{
+"s": 9786.6,
+"e": 9796.4,
+"t": "not, what, hit, on the roof, I got a mark, 60, 32,"
+}
+]
+}

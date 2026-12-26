@@ -1,0 +1,86 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/prospering/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2969362591",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2969362591",
+  "duration": 19036.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968479472",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2968479472",
+  "duration": 21994.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968229073",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2968229073",
+  "duration": 4256.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2967753744",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2967753744",
+  "duration": 46413.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2966777298",
+  "title": "NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2966777298",
+  "duration": 31056.0,
+  "timestamp": null
+ }
+]
+vod status [{'id': '2969362591', 'status': 'RECORDING'}, {'id': '2968479472', 'status': 'RECORDED'}, {'id': '2968229073', 'status': 'RECORDED'}, {'id': '2967753744', 'status': 'RECORDED'}, {'id': '2966777298', 'status': 'RECORDED'}]
+chosen {'id': 'v2968479472', 'title': 'NEW FORTNITE INFINITE! | God Loves You! | Use Code: Prospering #EpicPartner', 'url': 'https://www.twitch.tv/videos/2968479472', 'duration': 21994.0, 'timestamp': None, 'window': [4398, 9798]}
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *4398-9798 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2968479472
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-26 20:54:24.468006528 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 204 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2961861719",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! GRINIDNG TO UNREAL!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2961861719",
+  "duration": 6650.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2961028700",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2961028700",
+  "duration": 9990.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960912936",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960912936",
+  "duration": 3652.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960906782",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960906782",
+  "duration": 480.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960906197",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960906197",
+  "duration": 10.0,
+  "timestamp": null
+ }
+]
+vod status [{'id': '2961861719', 'status': 'RECORDED'}, {'id': '2961028700', 'status': 'RECORDED'}, {'id': '2960912936', 'status': 'RECORDED'}, {'id': '2960906782', 'status': 'RECORDED'}, {'id': '2960906197', 'status': 'RECORDED'}]
+chosen {'id': 'v2961861719', 'title': '🔴NEW FORTNITE UPDATE! GRINIDNG TO UNREAL!🔴 !discord !socials', 'url': 'https://www.twitch.tv/videos/2961861719', 'duration': 6650.0, 'timestamp': None, 'window': [0, 5400]}
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2961861719
+done 1215 segments
