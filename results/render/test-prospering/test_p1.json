@@ -1,0 +1,32 @@
+{
+ "id": "test_p1",
+ "vod_url": "https://www.twitch.tv/videos/2968479472",
+ "segments": [
+  [
+   5888.0,
+   5903.0
+  ]
+ ],
+ "hook": "TEST CLIP\nNOT FOR POSTING",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.0,
+  "w": 1.0,
+  "h": 1.0
+ },
+ "game": {
+  "x": 0.2,
+  "w": 0.6
+ },
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "captions": [
+  "what Don't call",
+  "it yet,",
+  "I'm out shotty",
+  "Oh my shotty",
+  "bullets Let's get"
+ ]
+}

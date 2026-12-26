@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.03,0:00:03.91,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} DON'T CALL
+Dialogue: 0,0:00:03.91,0:00:04.17,Cap,WHAT {\c&H00E5FF&}DON'T{\c&HFFFFFF&} CALL
+Dialogue: 0,0:00:04.17,0:00:04.35,Cap,WHAT DON'T {\c&H00E5FF&}CALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.35,0:00:04.47,Cap,{\c&H00E5FF&}IT{\c&HFFFFFF&} YET,
+Dialogue: 0,0:00:04.47,0:00:04.73,Cap,IT {\c&H00E5FF&}YET,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.85,0:00:05.03,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} OUT SHOTTY
+Dialogue: 0,0:00:05.03,0:00:05.25,Cap,I'M {\c&H00E5FF&}OUT{\c&HFFFFFF&} SHOTTY
+Dialogue: 0,0:00:05.25,0:00:06.45,Cap,I'M OUT {\c&H00E5FF&}SHOTTY{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.07,0:00:09.13,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY SHOTTY
+Dialogue: 0,0:00:09.13,0:00:11.93,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} SHOTTY
+Dialogue: 0,0:00:11.93,0:00:12.43,Cap,OH MY {\c&H00E5FF&}SHOTTY{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.43,0:00:14.03,Cap,{\c&H00E5FF&}BULLETS{\c&HFFFFFF&} LET'S GET
+Dialogue: 0,0:00:14.03,0:00:14.57,Cap,BULLETS {\c&H00E5FF&}LET'S{\c&HFFFFFF&} GET
+Dialogue: 0,0:00:14.57,0:00:14.71,Cap,BULLETS LET'S {\c&H00E5FF&}GET{\c&HFFFFFF&}
