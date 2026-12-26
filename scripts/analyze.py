@@ -15,9 +15,27 @@ OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 
 
-def run(cmd):
+def run(cmd, timeout=1500):
     print("+", " ".join(cmd), flush=True)
-    return subprocess.run(cmd, check=True, capture_output=True, text=True).stdout
+    return subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=timeout).stdout
+
+
+def recording_ids(channel):
+    """VODs that are still being recorded (streamer is live): downloading them hangs until the stream ends."""
+    import urllib.request
+    q = {"query": 'query { user(login: "%s") { videos(first: 5, type: ARCHIVE, sort: TIME) '
+                  '{ edges { node { id status } } } } }' % channel}
+    try:
+        req = urllib.request.Request("https://gql.twitch.tv/gql", data=json.dumps(q).encode(),
+                                     headers={"Client-Id": "kimne78kx3ncx6brgo4mv6wki5h1ko",
+                                              "Content-Type": "application/json"})
+        d = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        nodes = [e["node"] for e in d["data"]["user"]["videos"]["edges"]]
+        print("vod status", nodes, flush=True)
+        return {n["id"] for n in nodes if n["status"] == "RECORDING"}
+    except Exception as exc:
+        print("vod status check failed", exc, flush=True)
+        return None
 
 
 def top_clips(channel):
@@ -66,7 +84,25 @@ def analyze(SPEC):
     print(json.dumps(vods, indent=1))
     if not vods and not pin:
         raise RuntimeError("no VODs found")
+    clips = top_clips(CHANNEL)
     vod = vods[0] if vods else None
+    if vods and not pin:
+        rec = recording_ids(CHANNEL)
+        if rec is None:  # status unknown: be safe when more than one VOD exists
+            rec = {str(vods[0]["id"]).lstrip("v")} if len(vods) > 1 else set()
+        done = [v for v in vods if str(v["id"]).lstrip("v") not in rec]
+        # newest finished stream of useful length (skip 1-2 minute stubs)
+        vod = next((v for v in done if (v["duration"] or 0) >= 900), done[0] if done else None)
+        if vod is None:
+            raise RuntimeError("streamer is live and has no finished VOD")
+        dur = vod["duration"] or 0
+        if dur > MAX_SECONDS:  # long stream: analyse the part around its most viewed viewer clip, else from 20 %
+            hits = [c for c in clips if str(c["vod_id"]) == str(vod["id"]).lstrip("v") and c["vod_offset"]]
+            START = int(hits[0]["vod_offset"] - MAX_SECONDS / 2) if hits else int(dur * 0.2)
+            START = max(0, min(START, int(dur - MAX_SECONDS)))
+            END = START + MAX_SECONDS
+        vod["window"] = [START, END]
+        print("chosen", vod, flush=True)
     if pin:
         vid, _, win = pin.partition(":")
         if win:
@@ -106,7 +142,6 @@ def analyze(SPEC):
     segments, _ = model.transcribe(wav, vad_filter=True, word_timestamps=False)
     transcript = [{"s": round(s.start + START, 1), "e": round(s.end + START, 1), "t": s.text.strip()} for s in segments]
     
-    clips = top_clips(CHANNEL)
     json.dump({"channel": CHANNEL, "vod": vod, "vods": vods, "peaks": peaks, "top_clips_7d": clips,
                "transcript": transcript}, open(f"{OUT}/analysis_{CHANNEL}.json", "w"), indent=0)
     os.remove(wav)

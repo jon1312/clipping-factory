@@ -8,7 +8,9 @@ on:
 permissions:
   contents: write
 
-concurrency: results-branch-analyze
+concurrency:
+  group: results-branch-analyze
+  cancel-in-progress: true  # a new trigger replaces a stuck run
 
 jobs:
   analyze:
