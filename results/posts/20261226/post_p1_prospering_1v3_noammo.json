@@ -1,0 +1,39 @@
+{
+ "clip_id": "p1_prospering_1v3_noammo",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b304eed6a8dfd2bf770d3f8",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b304eed6a8dfd2bf770d3f8",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/Dhbi0atMgM0/"
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b304ef8eecc05c0d3b88417",
+       "status": "sent",
+       "externalLink": "https://www.youtube.com/watch?v=45x9JUHtAbk"
+      }
+     }
+    }
+   },
+   "post_id": "6b304ef8eecc05c0d3b88417",
+   "status": "sent",
+   "externalLink": "https://www.youtube.com/watch?v=45x9JUHtAbk"
+  }
+ ]
+}
