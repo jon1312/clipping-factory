@@ -56,36 +56,11 @@
    "vod_url": "https://www.twitch.tv/videos/2968479472"
   },
   {
-   "id": "p3_prospering_two_teams",
-   "segments": [
-    [
-     5562.0,
-     5591.0
-    ]
-   ],
-   "hook": "TWO TEAMS PULLED UP\nON HIS TEAMMATE",
-   "campaign": "Prospering Fortnite",
-   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.315,
-    "w": 0.252,
-    "h": 0.252
-   },
-   "game": {
-    "x": 0.27,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2968479472"
-  },
-  {
    "id": "b1_brett_houdini",
    "segments": [
     [
      2054.0,
-     2080.0
+     2077.5
     ]
    ],
    "hook": "HIS ENEMY VANISHED\nMID FIGHT",
@@ -109,11 +84,11 @@
    "id": "b2_brett_doom",
    "segments": [
     [
-     2850.0,
-     2874.0
+     2849.0,
+     2866.0
     ]
    ],
-   "hook": "DOCTOR DOOM\nFOUND HIM",
+   "hook": "DOCTOR DOOM\nHUNTED HIM DOWN",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
