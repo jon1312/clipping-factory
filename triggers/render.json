@@ -1,16 +1,22 @@
 {
- "batch": "test-final",
+ "batch": "20261226",
  "clips": [
   {
-   "id": "test_prospering",
-   "vod_url": "https://www.twitch.tv/videos/2967753744",
+   "id": "p1_prospering_1v3_noammo",
    "segments": [
     [
-     30396.0,
-     30411.0
+     5893.5,
+     5895.5
+    ],
+    [
+     5875.0,
+     5899.0
     ]
    ],
-   "hook": "TEST CLIP\nNOT FOR POSTING",
+   "hook": "1V3 WITH NO AMMO\nAND NO HEALS",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
    "layout": "split",
    "facecam": {
     "x": 0.0,
@@ -22,9 +28,107 @@
     "x": 0.27,
     "w": 0.6
    },
+   "vod_url": "https://www.twitch.tv/videos/2968479472"
+  },
+  {
+   "id": "p2_prospering_crown",
+   "segments": [
+    [
+     9236.0,
+     9262.0
+    ]
+   ],
+   "hook": "ONE KNOCK AWAY\nFROM THE CROWN",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2968479472"
+  },
+  {
+   "id": "p3_prospering_two_teams",
+   "segments": [
+    [
+     5562.0,
+     5591.0
+    ]
+   ],
+   "hook": "TWO TEAMS PULLED UP\nON HIS TEAMMATE",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2968479472"
+  },
+  {
+   "id": "b1_brett_houdini",
+   "segments": [
+    [
+     2054.0,
+     2080.0
+    ]
+   ],
+   "hook": "HIS ENEMY VANISHED\nMID FIGHT",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
+  },
+  {
+   "id": "b2_brett_doom",
+   "segments": [
+    [
+     2850.0,
+     2874.0
+    ]
+   ],
+   "hook": "DOCTOR DOOM\nFOUND HIM",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
   }
  ]
 }
