@@ -1,0 +1,91 @@
+{
+ "batch": "20261226",
+ "clips": [
+  {
+   "id": "p1_prospering_1v3_noammo",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226/p1_prospering_1v3_noammo.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "@jprospering\n1v3 with no ammo and no heals... how did Prospering win this?\n#fortnite #fortniteclips #prospering #fortniteinfinite #clutch",
+    "instagram": "@prosperingfn\nProspering is out of shotgun ammo, has zero heals and still takes the 1v3 for the Infinite Royale win in Fortnite.\n#fortnite #fortniteclips #prospering #fortniteinfinite #clutch\nWould you have pushed or run with no ammo?",
+    "first_comment": "Push or run with no ammo? 👇",
+    "youtube": "@TimeToProsperTv\nProspering clutches a 1v3 with no ammo and no heals in Fortnite Infinite Royale\n#fortnite #prospering #fortniteclips #shorts",
+    "youtube_title": "Prospering 1v3 Clutch With NO Ammo in Fortnite Infinite Royale"
+   },
+   "status": "ready",
+   "length_s": 26.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2968479472",
+    "vod_url": "https://www.twitch.tv/videos/2968479472",
+    "segments": [
+     [
+      5893.5,
+      5895.5
+     ],
+     [
+      5875.0,
+      5899.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b1_brett_houdini",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226/b1_brett_houdini.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett was mid fight in Fortnite and the enemy just vanished\nlag or Houdini?\n#fortnite #fortniteclips #brettliftsxp #fortnitelag",
+    "instagram": "@BrettLiftsXP\nBrett hits the shotgun, the enemy teleports away mid fight and Brett is left fighting Houdini in Fortnite.\n#fortnite #fortniteclips #brettliftsxp #fortnitelag\nLag or Houdini, what do you think happened?",
+    "first_comment": "Lag or Houdini? 👇",
+    "youtube": "@BrettLiftsXP\nBrett's Fortnite enemy vanishes mid fight - lag or Houdini?\n#fortnite #brettliftsxp #fortniteclips #shorts",
+    "youtube_title": "BrettLiftsXP Fights Houdini in Fortnite (Enemy Vanished Mid Fight)"
+   },
+   "status": "ready",
+   "length_s": 23.6,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2961861719",
+    "vod_url": "https://www.twitch.tv/videos/2961861719",
+    "segments": [
+     [
+      2054.0,
+      2077.5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p2_prospering_crown",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226/p2_prospering_crown.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@jprospering\nOne knock away from the crown... does Prospering get it?\n#fortnite #fortniteclips #prospering #fortnitecrown #fortniteinfinite",
+    "instagram": "@prosperingfn\nProspering's squad fights for the Infinite Crown in Fortnite, one knock decides who walks away with it.\n#fortnite #fortniteclips #prospering #fortnitecrown #fortniteinfinite\nWho should have picked up the crown?",
+    "first_comment": "Would you grab the crown or play safe? 👇",
+    "youtube": "@TimeToProsperTv\nProspering is one knock away from the Infinite Crown in Fortnite\n#fortnite #prospering #fortniteclips #shorts",
+    "youtube_title": "Prospering Fights for the Infinite Crown in Fortnite"
+   },
+   "status": "ready",
+   "length_s": 26.1,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2968479472",
+    "vod_url": "https://www.twitch.tv/videos/2968479472",
+    "segments": [
+     [
+      9236.0,
+      9262.0
+     ]
+    ]
+   }
+  }
+ ],
+ "notes": "PREP 20261226: 5 candidates rendered; dropped p3 (spectating, weak) and b2 Doom (garbled/crude captions). b1 Brett is medium-strength (punchline is spoken while looting); shipped because face+banner+reaction ok."
+}
