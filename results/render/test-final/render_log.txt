@@ -1,0 +1,318 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
++ yt-dlp -f best[height<=1080]/best --download-sections *30395.0-30412.0 --force-keyframes-at-cuts -o out/test_prospering_raw.mp4 https://www.twitch.tv/videos/2967753744
+[twitch:vod] Extracting URL: https://www.twitch.tv/videos/2967753744
+[twitch:vod] 2967753744: Downloading stream metadata GraphQL
+[twitch:vod] 2967753744: Downloading video access token GraphQL
+[twitch:vod] 2967753744: Downloading m3u8 information
+[twitch:vod] 2967753744: Downloading storyboard metadata JSON
+[info] v2967753744: Downloading 1 format(s): 1080p60
+[info] v2967753744: Downloading 1 time ranges: 30395.0-30412.0
+[download] Destination: out/test_prospering_raw.mp4
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/init-0.mp4' for reading
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/0.mp4' for reading
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/1.mp4' for reading
+Input #0, hls, from 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/index-dvr.m3u8':
+  Duration: 12:53:33.32, start: 62.017000, bitrate: 0 kb/s
+  Program 0 
+    Metadata:
+      variant_bitrate : 0
+  Stream #0:0(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s, start 62.017000 (default)
+    Metadata:
+      variant_bitrate : 0
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+      major_brand     : mp42
+      minor_version   : 1
+      compatible_brands: isommp42dashavc1iso6hlsf
+  Stream #0:1(und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709), 1920x1080 [SAR 1:1 DAR 16:9], 9643 kb/s, 60 fps, 60 tbr, 1000k tbn, start 62.033000 (default)
+    Metadata:
+      variant_bitrate : 0
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:1 -> #0:0 (h264 (native) -> h264 (libx264))
+  Stream #0:0 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/init-0.mp4' for reading
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/3039.mp4' for reading
+[hls @ 0x55bfa1f1d000] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/3040.mp4' for reading
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x55bfa2331100] Found duplicated MOOV Atom. Skipped it
+[libx264 @ 0x55bfa262d480] using SAR=1/1
+[libx264 @ 0x55bfa262d480] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x55bfa262d480] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 0x55bfa262d480] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'file:out/test_prospering_raw.mp4.part':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 60 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libx264
+      variant_bitrate : 0
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 aac
+      variant_bitrate : 0
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+      major_brand     : mp42
+      minor_version   : 1
+      compatible_brands: isommp42dashavc1iso6hlsf
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.00    frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:01.50    frame=   10 fps=5.0 q=31.0 size=     256KiB time=00:00:00.15 bitrate=13983.6kbits/s speed=0.0749x elapsed=0:00:02.00    frame=   26 fps= 10 q=31.0 size=     512KiB time=00:00:00.41 bitrate=10067.2kbits/s speed=0.166x elapsed=0:00:02.50    frame=   38 fps= 13 q=31.0 size=    1024KiB time=00:00:00.61 bitrate=13603.8kbits/s speed=0.205x elapsed=0:00:03.00    frame=   50 fps= 14 q=31.0 size=    1280KiB time=00:00:00.81 bitrate=12840.2kbits/s speed=0.233x elapsed=0:00:03.51    frame=   63 fps= 16 q=31.0 size=    1536KiB time=00:00:01.03 bitrate=12177.4kbits/s speed=0.258x elapsed=0:00:04.01    frame=   81 fps= 18 q=31.0 size=    1792KiB time=00:00:01.33 bitrate=11010.3kbits/s speed=0.296x elapsed=0:00:04.51    frame=   95 fps= 19 q=31.0 size=    2048KiB time=00:00:01.56 bitrate=10709.1kbits/s speed=0.313x elapsed=0:00:05.01    frame=  110 fps= 20 q=31.0 size=    2304KiB time=00:00:01.81 bitrate=10389.8kbits/s speed=0.33x elapsed=0:00:05.51    frame=  124 fps= 21 q=31.0 size=    2304KiB time=00:00:02.05 bitrate=9207.2kbits/s speed=0.341x elapsed=0:00:06.01    frame=  138 fps= 21 q=31.0 size=    2560KiB time=00:00:02.28 bitrate=9184.8kbits/s speed=0.351x elapsed=0:00:06.51    frame=  153 fps= 22 q=31.0 size=    3072KiB time=00:00:02.53 bitrate=9934.0kbits/s speed=0.361x elapsed=0:00:07.01    frame=  165 fps= 22 q=31.0 size=    3328KiB time=00:00:02.73 bitrate=9974.4kbits/s speed=0.364x elapsed=0:00:07.51    frame=  177 fps= 22 q=31.0 size=    3584KiB time=00:00:02.93 bitrate=10009.3kbits/s speed=0.366x elapsed=0:00:08.01    frame=  189 fps= 22 q=31.0 size=    3840KiB time=00:00:03.13 bitrate=10039.7kbits/s speed=0.368x elapsed=0:00:08.51    frame=  200 fps= 22 q=31.0 size=    3840KiB time=00:00:03.31 bitrate=9484.7kbits/s speed=0.368x elapsed=0:00:09.01    frame=  211 fps= 22 q=31.0 size=    4096KiB time=00:00:03.50 bitrate=9587.1kbits/s speed=0.368x elapsed=0:00:09.51    [https @ 0x7efec026c740] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/3041.mp4' for reading
+frame=  227 fps= 23 q=31.0 size=    4352KiB time=00:00:03.76 bitrate=9465.1kbits/s speed=0.376x elapsed=0:00:10.01    frame=  238 fps= 23 q=31.0 size=    4864KiB time=00:00:03.95 bitrate=10087.7kbits/s speed=0.376x elapsed=0:00:10.51    frame=  255 fps= 23 q=31.0 size=    5120KiB time=00:00:04.23 bitrate=9907.9kbits/s speed=0.384x elapsed=0:00:11.01    frame=  271 fps= 24 q=31.0 size=    5376KiB time=00:00:04.50 bitrate=9786.8kbits/s speed=0.391x elapsed=0:00:11.52    frame=  284 fps= 24 q=31.0 size=    5632KiB time=00:00:04.71 bitrate=9781.8kbits/s speed=0.392x elapsed=0:00:12.02    frame=  296 fps= 24 q=31.0 size=    5888KiB time=00:00:04.91 bitrate=9810.5kbits/s speed=0.393x elapsed=0:00:12.52    frame=  308 fps= 24 q=31.0 size=    6144KiB time=00:00:05.13 bitrate=9804.9kbits/s speed=0.394x elapsed=0:00:13.02    frame=  323 fps= 24 q=31.0 size=    6656KiB time=00:00:05.36 bitrate=10160.2kbits/s speed=0.397x elapsed=0:00:13.52    frame=  339 fps= 24 q=31.0 size=    6912KiB time=00:00:05.63 bitrate=10051.5kbits/s speed=0.402x elapsed=0:00:14.02    frame=  353 fps= 24 q=31.0 size=    7168KiB time=00:00:05.86 bitrate=10009.2kbits/s speed=0.404x elapsed=0:00:14.52    frame=  370 fps= 25 q=31.0 size=    7424KiB time=00:00:06.15 bitrate=9889.1kbits/s speed=0.409x elapsed=0:00:15.02    frame=  385 fps= 25 q=31.0 size=    7680KiB time=00:00:06.40 bitrate=9830.5kbits/s speed=0.412x elapsed=0:00:15.52    frame=  399 fps= 25 q=31.0 size=    7936KiB time=00:00:06.63 bitrate=9800.8kbits/s speed=0.414x elapsed=0:00:16.02    frame=  412 fps= 25 q=31.0 size=    8192KiB time=00:00:06.85 bitrate=9797.0kbits/s speed=0.415x elapsed=0:00:16.52    frame=  426 fps= 25 q=31.0 size=    8448KiB time=00:00:07.08 bitrate=9770.3kbits/s speed=0.416x elapsed=0:00:17.02    frame=  439 fps= 25 q=31.0 size=    8960KiB time=00:00:07.30 bitrate=10054.9kbits/s speed=0.417x elapsed=0:00:17.52    frame=  455 fps= 25 q=31.0 size=    9216KiB time=00:00:07.56 bitrate=9977.7kbits/s speed=0.42x elapsed=0:00:18.02    frame=  469 fps= 25 q=31.0 size=    9472KiB time=00:00:07.80 bitrate=9948.1kbits/s speed=0.421x elapsed=0:00:18.52    frame=  481 fps= 25 q=31.0 size=    9728KiB time=00:00:08.00 bitrate=9961.5kbits/s speed=0.42x elapsed=0:00:19.02    frame=  492 fps= 25 q=31.0 size=    9984KiB time=00:00:08.18 bitrate=9994.6kbits/s speed=0.419x elapsed=0:00:19.52    frame=  505 fps= 25 q=31.0 size=   10240KiB time=00:00:08.40 bitrate=9986.5kbits/s speed=0.419x elapsed=0:00:20.02    frame=  517 fps= 25 q=31.0 size=   10496KiB time=00:00:08.60 bitrate=9998.1kbits/s speed=0.419x elapsed=0:00:20.52    frame=  528 fps= 25 q=31.0 size=   10752KiB time=00:00:08.78 bitrate=10028.2kbits/s speed=0.418x elapsed=0:00:21.02    frame=  539 fps= 25 q=31.0 size=   11008KiB time=00:00:08.96 bitrate=10057.0kbits/s speed=0.416x elapsed=0:00:21.52    frame=  553 fps= 25 q=31.0 size=   11520KiB time=00:00:09.20 bitrate=10257.9kbits/s speed=0.418x elapsed=0:00:22.03    frame=  566 fps= 25 q=31.0 size=   12032KiB time=00:00:09.41 bitrate=10467.2kbits/s speed=0.418x elapsed=0:00:22.53    frame=  578 fps= 25 q=31.0 size=   12288KiB time=00:00:09.61 bitrate=10467.6kbits/s speed=0.418x elapsed=0:00:23.03    frame=  593 fps= 25 q=31.0 size=   12544KiB time=00:00:09.86 bitrate=10414.9kbits/s speed=0.419x elapsed=0:00:23.53    frame=  606 fps= 25 q=31.0 size=   12800KiB time=00:00:10.10 bitrate=10382.0kbits/s speed=0.42x elapsed=0:00:24.03    frame=  621 fps= 25 q=31.0 size=   13312KiB time=00:00:10.33 bitrate=10553.4kbits/s speed=0.421x elapsed=0:00:24.53    frame=  635 fps= 25 q=31.0 size=   13568KiB time=00:00:10.56 bitrate=10518.9kbits/s speed=0.422x elapsed=0:00:25.03    frame=  649 fps= 25 q=31.0 size=   14080KiB time=00:00:10.80 bitrate=10680.0kbits/s speed=0.423x elapsed=0:00:25.53    frame=  660 fps= 25 q=31.0 size=   14336KiB time=00:00:10.98 bitrate=10692.6kbits/s speed=0.422x elapsed=0:00:26.03    frame=  675 fps= 25 q=31.0 size=   14592KiB time=00:00:11.23 bitrate=10641.4kbits/s speed=0.423x elapsed=0:00:26.53    frame=  691 fps= 26 q=31.0 size=   15104KiB time=00:00:11.50 bitrate=10759.3kbits/s speed=0.425x elapsed=0:00:27.03    frame=  702 fps= 25 q=31.0 size=   15360KiB time=00:00:11.68 bitrate=10770.0kbits/s speed=0.424x elapsed=0:00:27.53    frame=  717 fps= 26 q=31.0 size=   15616KiB time=00:00:11.93 bitrate=10720.1kbits/s speed=0.426x elapsed=0:00:28.03    frame=  729 fps= 26 q=31.0 size=   16128KiB time=00:00:12.13 bitrate=10889.1kbits/s speed=0.425x elapsed=0:00:28.53    frame=  740 fps= 25 q=31.0 size=   16384KiB time=00:00:12.31 bitrate=10897.3kbits/s speed=0.424x elapsed=0:00:29.03    frame=  755 fps= 26 q=31.0 size=   16896KiB time=00:00:12.56 bitrate=11014.3kbits/s speed=0.425x elapsed=0:00:29.53    frame=  768 fps= 26 q=31.0 size=   17152KiB time=00:00:12.78 bitrate=10991.6kbits/s speed=0.426x elapsed=0:00:30.03    frame=  780 fps= 26 q=31.0 size=   17664KiB time=00:00:12.98 bitrate=11145.4kbits/s speed=0.425x elapsed=0:00:30.54    frame=  794 fps= 26 q=31.0 size=   17920KiB time=00:00:13.21 bitrate=11107.3kbits/s speed=0.426x elapsed=0:00:31.04    frame=  808 fps= 26 q=31.0 size=   18432KiB time=00:00:13.45 bitrate=11226.4kbits/s speed=0.426x elapsed=0:00:31.54    [https @ 0x7efec002d540] Opening 'https://d1m7jfoe9zdc1j.cloudfront.net/8e17ee79ff97a76681fb_prospering_323004030555_1798128164/chunked/3042.mp4' for reading
+frame=  822 fps= 26 q=31.0 size=   18688KiB time=00:00:13.68 bitrate=11188.2kbits/s speed=0.427x elapsed=0:00:32.04    frame=  836 fps= 26 q=31.0 size=   18944KiB time=00:00:13.91 bitrate=11151.4kbits/s speed=0.428x elapsed=0:00:32.54    frame=  850 fps= 26 q=31.0 size=   19456KiB time=00:00:14.15 bitrate=11263.9kbits/s speed=0.428x elapsed=0:00:33.04    frame=  864 fps= 26 q=31.0 size=   19712KiB time=00:00:14.38 bitrate=11227.0kbits/s speed=0.429x elapsed=0:00:33.54    frame=  877 fps= 26 q=31.0 size=   19968KiB time=00:00:14.60 bitrate=11204.0kbits/s speed=0.429x elapsed=0:00:34.04    frame=  892 fps= 26 q=31.0 size=   20480KiB time=00:00:14.85 bitrate=11297.8kbits/s speed=0.43x elapsed=0:00:34.54    frame=  904 fps= 26 q=31.0 size=   20736KiB time=00:00:15.05 bitrate=11287.0kbits/s speed=0.429x elapsed=0:00:35.04    frame=  917 fps= 26 q=31.0 size=   20992KiB time=00:00:15.26 bitrate=11264.2kbits/s speed=0.429x elapsed=0:00:35.54    frame=  932 fps= 26 q=31.0 size=   21504KiB time=00:00:15.51 bitrate=11353.0kbits/s speed=0.43x elapsed=0:00:36.04    frame=  946 fps= 26 q=31.0 size=   22016KiB time=00:00:15.75 bitrate=11451.1kbits/s speed=0.431x elapsed=0:00:36.54    frame=  959 fps= 26 q=31.0 size=   22272KiB time=00:00:15.96 bitrate=11427.1kbits/s speed=0.431x elapsed=0:00:37.04    frame=  973 fps= 26 q=31.0 size=   22528KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:37.54    frame=  988 fps= 26 q=31.0 size=   23040KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:38.04    frame= 1006 fps= 26 q=31.0 size=   23552KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:38.54    [out#0/mp4 @ 0x55bfa24d2540] video:23819KiB audio:269KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.110143%
+frame= 1020 fps= 26 q=-1.0 Lsize=   24115KiB time=00:00:16.98 bitrate=11631.8kbits/s speed=0.437x elapsed=0:00:38.87    
+[libx264 @ 0x55bfa262d480] frame I:5     Avg QP:23.22  size: 96639
+[libx264 @ 0x55bfa262d480] frame P:432   Avg QP:25.79  size: 31536
+[libx264 @ 0x55bfa262d480] frame B:583   Avg QP:27.38  size: 17639
+[libx264 @ 0x55bfa262d480] consecutive B-frames: 14.1% 22.2% 20.6% 43.1%
+[libx264 @ 0x55bfa262d480] mb I  I16..4: 31.7% 51.6% 16.6%
+[libx264 @ 0x55bfa262d480] mb P  I16..4: 26.0% 27.6%  1.9%  P16..4: 19.6%  3.8%  1.4%  0.0%  0.0%    skip:19.6%
+[libx264 @ 0x55bfa262d480] mb B  I16..4:  6.0%  6.4%  0.3%  B16..8: 37.5%  3.0%  0.4%  direct: 9.7%  skip:36.7%  L0:49.2% L1:46.8% BI: 4.0%
+[libx264 @ 0x55bfa262d480] 8x8 transform intra:49.9% inter:77.0%
+[libx264 @ 0x55bfa262d480] coded y,uvDC,uvAC intra: 17.3% 67.9% 22.1% inter: 6.6% 32.8% 4.8%
+[libx264 @ 0x55bfa262d480] i16 v,h,dc,p: 29% 23% 17% 32%
+[libx264 @ 0x55bfa262d480] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 39% 15% 28%  2%  5%  6%  3%  1%  2%
+[libx264 @ 0x55bfa262d480] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 16% 22%  4%  8%  9%  4%  4%  3%
+[libx264 @ 0x55bfa262d480] i8c dc,h,v,p: 39% 18% 27% 16%
+[libx264 @ 0x55bfa262d480] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x55bfa262d480] ref P L0: 68.6%  8.3% 15.1%  8.0%
+[libx264 @ 0x55bfa262d480] ref B L0: 82.6% 14.2%  3.2%
+[libx264 @ 0x55bfa262d480] ref B L1: 97.1%  2.9%
+[libx264 @ 0x55bfa262d480] kb/s:11477.76
+[aac @ 0x55bfa2593100] Qavg: 467.150
+[download] 100% of   23.55MiB in 00:00:39 at 604.08KiB/s
++ ffmpeg -y -i out/test_prospering_raw.mp4 -filter_complex [0:v]trim=start=1.0:end=16.0,setpts=PTS-STARTPTS[v0];[0:a]atrim=start=1.0:end=16.0,asetpts=PTS-STARTPTS[a0];[v0][a0]concat=n=1:v=1:a=1[v][a] -map [v] -map [a] -c:v libx264 -preset veryfast -crf 18 -c:a aac -b:a 192k out/test_prospering_src.mp4
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/test_prospering_raw.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Duration: 00:00:17.02, start: 0.000000, bitrate: 11609 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 11478 kb/s, 60 fps, 60 tbr, 15360 tbn, start 0.016016 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc62.11.100 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 129 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 (h264) -> trim:default
+  Stream #0:1 (aac) -> atrim:default
+  concat -> Stream #0:0 (libx264)
+  concat -> Stream #0:1 (aac)
+Press [q] to stop, [?] for help
+[libx264 @ 0x55d01fa255c0] using SAR=1/1
+[libx264 @ 0x55d01fa255c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x55d01fa255c0] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 0x55d01fa255c0] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=6 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'out/test_prospering_src.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 60 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 aac
+frame=    9 fps=0.0 q=26.0 size=     256KiB time=00:00:00.11 bitrate=17978.8kbits/s speed=0.232x elapsed=0:00:00.50    frame=   43 fps= 43 q=26.0 size=     512KiB time=00:00:00.68 bitrate=6138.6kbits/s speed=0.682x elapsed=0:00:01.00    frame=   71 fps= 47 q=26.0 size=    1280KiB time=00:00:01.15 bitrate=9118.4kbits/s speed=0.765x elapsed=0:00:01.50    frame=   99 fps= 49 q=26.0 size=    2048KiB time=00:00:01.61 bitrate=10377.9kbits/s speed=0.806x elapsed=0:00:02.00    frame=  126 fps= 50 q=26.0 size=    2816KiB time=00:00:02.06 bitrate=11162.4kbits/s speed=0.825x elapsed=0:00:02.50    frame=  152 fps= 51 q=26.0 size=    3584KiB time=00:00:02.50 bitrate=11744.2kbits/s speed=0.832x elapsed=0:00:03.00    frame=  181 fps= 52 q=26.0 size=    4352KiB time=00:00:02.98 bitrate=11950.4kbits/s speed=0.851x elapsed=0:00:03.50    frame=  213 fps= 53 q=26.0 size=    5120KiB time=00:00:03.51 bitrate=11927.0kbits/s speed=0.878x elapsed=0:00:04.00    frame=  238 fps= 53 q=26.0 size=    5888KiB time=00:00:03.93 bitrate=12263.1kbits/s speed=0.873x elapsed=0:00:04.50    frame=  267 fps= 53 q=26.0 size=    6912KiB time=00:00:04.41 bitrate=12820.4kbits/s speed=0.882x elapsed=0:00:05.00    frame=  296 fps= 54 q=26.0 size=    7680KiB time=00:00:04.90 bitrate=12839.8kbits/s speed=0.889x elapsed=0:00:05.51    frame=  326 fps= 54 q=26.0 size=    8448KiB time=00:00:05.40 bitrate=12816.0kbits/s speed=0.898x elapsed=0:00:06.01    frame=  352 fps= 54 q=26.0 size=    9216KiB time=00:00:05.83 bitrate=12942.5kbits/s speed=0.896x elapsed=0:00:06.51    frame=  378 fps= 54 q=26.0 size=    9984KiB time=00:00:06.26 bitrate=13051.5kbits/s speed=0.894x elapsed=0:00:07.01    frame=  408 fps= 54 q=26.0 size=   10752KiB time=00:00:06.76 bitrate=13016.9kbits/s speed=0.901x elapsed=0:00:07.51    frame=  436 fps= 54 q=26.0 size=   11520KiB time=00:00:07.23 bitrate=13046.9kbits/s speed=0.903x elapsed=0:00:08.01    frame=  463 fps= 54 q=26.0 size=   12288KiB time=00:00:07.68 bitrate=13101.6kbits/s speed=0.903x elapsed=0:00:08.51    frame=  490 fps= 54 q=26.0 size=   13568KiB time=00:00:08.13 bitrate=13665.9kbits/s speed=0.902x elapsed=0:00:09.01    frame=  517 fps= 54 q=26.0 size=   14336KiB time=00:00:08.58 bitrate=13682.4kbits/s speed=0.902x elapsed=0:00:09.51    frame=  548 fps= 55 q=26.0 size=   15360KiB time=00:00:09.10 bitrate=13827.4kbits/s speed=0.909x elapsed=0:00:10.01    frame=  575 fps= 55 q=26.0 size=   16384KiB time=00:00:09.55 bitrate=14054.3kbits/s speed=0.908x elapsed=0:00:10.51    frame=  604 fps= 55 q=26.0 size=   17408KiB time=00:00:10.03 bitrate=14213.3kbits/s speed=0.911x elapsed=0:00:11.01    frame=  632 fps= 55 q=26.0 size=   18432KiB time=00:00:10.50 bitrate=14380.5kbits/s speed=0.912x elapsed=0:00:11.51    frame=  658 fps= 55 q=26.0 size=   19200KiB time=00:00:10.93 bitrate=14386.0kbits/s speed=0.91x elapsed=0:00:12.01    frame=  686 fps= 55 q=26.0 size=   20480KiB time=00:00:11.40 bitrate=14716.9kbits/s speed=0.911x elapsed=0:00:12.52    frame=  712 fps= 55 q=26.0 size=   21504KiB time=00:00:11.83 bitrate=14886.9kbits/s speed=0.909x elapsed=0:00:13.02    frame=  739 fps= 55 q=26.0 size=   22528KiB time=00:00:12.28 bitrate=15024.4kbits/s speed=0.909x elapsed=0:00:13.52    frame=  767 fps= 55 q=26.0 size=   23552KiB time=00:00:12.75 bitrate=15132.4kbits/s speed=0.909x elapsed=0:00:14.02    frame=  797 fps= 55 q=26.0 size=   24576KiB time=00:00:13.25 bitrate=15194.5kbits/s speed=0.912x elapsed=0:00:14.52    frame=  825 fps= 55 q=26.0 size=   25600KiB time=00:00:13.71 bitrate=15289.1kbits/s speed=0.913x elapsed=0:00:15.02    frame=  854 fps= 55 q=26.0 size=   26624KiB time=00:00:14.20 bitrate=15359.5kbits/s speed=0.915x elapsed=0:00:15.52    frame=  885 fps= 55 q=26.0 size=   27648KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:16.02    [out#0/mp4 @ 0x55d01fa1b500] video:28002KiB audio:354KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.082734%
+frame=  900 fps= 56 q=-1.0 Lsize=   28379KiB time=00:00:14.96 bitrate=15533.3kbits/s speed=0.925x elapsed=0:00:16.18    
+[libx264 @ 0x55d01fa255c0] frame I:4     Avg QP:19.01  size:115562
+[libx264 @ 0x55d01fa255c0] frame P:409   Avg QP:20.45  size: 41602
+[libx264 @ 0x55d01fa255c0] frame B:487   Avg QP:21.95  size: 22989
+[libx264 @ 0x55d01fa255c0] consecutive B-frames: 15.9% 28.9% 21.0% 34.2%
+[libx264 @ 0x55d01fa255c0] mb I  I16..4: 24.0% 51.5% 24.5%
+[libx264 @ 0x55d01fa255c0] mb P  I16..4: 23.0% 35.1%  1.9%  P16..4: 15.5%  4.9%  2.5%  0.0%  0.0%    skip:17.1%
+[libx264 @ 0x55d01fa255c0] mb B  I16..4:  6.5%  9.6%  0.3%  B16..8: 29.0%  5.7%  0.7%  direct:11.1%  skip:37.0%  L0:44.9% L1:47.5% BI: 7.6%
+[libx264 @ 0x55d01fa255c0] 8x8 transform intra:58.4% inter:28.2%
+[libx264 @ 0x55d01fa255c0] coded y,uvDC,uvAC intra: 30.6% 76.6% 28.7% inter: 5.0% 36.5% 5.5%
+[libx264 @ 0x55d01fa255c0] i16 v,h,dc,p: 43% 21% 19% 17%
+[libx264 @ 0x55d01fa255c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 34% 22% 22%  2%  6%  7%  4%  2%  2%
+[libx264 @ 0x55d01fa255c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 19% 17%  5%  9% 10%  4%  4%  3%
+[libx264 @ 0x55d01fa255c0] i8c dc,h,v,p: 36% 20% 27% 17%
+[libx264 @ 0x55d01fa255c0] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x55d01fa255c0] kb/s:15292.29
+[aac @ 0x55d01fae9ec0] Qavg: 501.553
+[0;93m2026-12-26 18:15:59.944764200 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
++ ffmpeg -y -i out/test_prospering_src.mp4 -filter_complex [0:v]split=3[a][b][g];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:5,eq=brightness=-0.25[bg];[b]crop=iw*0.252:ih*0.252:iw*0.0:ih*0.315,scale=1080:-2[cam];[g]crop=iw*0.6:ih:iw*0.27:0,scale=1080:-2[gm];[bg][cam]overlay=0:260[v0];[v0][gm]overlay=0:H-h[v1];[v1]drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:textfile=out/test_prospering_hook0.txt:fontsize=66:fontcolor=white:borderw=7:bordercolor=black:x=(w-text_w)/2:y=70,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:textfile=out/test_prospering_hook1.txt:fontsize=66:fontcolor=white:borderw=7:bordercolor=black:x=(w-text_w)/2:y=156[v2];[v2]subtitles=out/test_prospering.ass[v3] -map [v3] -map 0:a? -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:v libx264 -preset veryfast -crf 21 -c:a aac -b:a 160k -r 30 -movflags +faststart out/test_prospering.mp4
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+[Parsed_subtitles_13 @ 0x562f754a7e00] libass API version: 0x1704000
+[Parsed_subtitles_13 @ 0x562f754a7e00] libass source: tarball: 0.17.4
+[Parsed_subtitles_13 @ 0x562f754a7e00] Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 12.3.2 (COMPLEX)
+[Parsed_subtitles_13 @ 0x562f754a7e00] Using font provider fontconfig
+[Parsed_subtitles_13 @ 0x562f754a7e00] Track has custom format line(s). 'ScaledBorderAndShadow' will default to 'yes'.
+[Parsed_subtitles_13 @ 0x562f754a7e00] Track has custom format line(s). 'ScaledBorderAndShadow' will default to 'yes'.
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/test_prospering_src.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Duration: 00:00:15.00, start: 0.000000, bitrate: 15498 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 15292 kb/s, 60 fps, 60 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc62.11.100 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 193 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 (h264) -> split:default
+  subtitles:default -> Stream #0:0 (libx264)
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] libass API version: 0x1704000
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] libass source: tarball: 0.17.4
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] Shaper: FriBidi 1.0.16 (SIMPLE) HarfBuzz-ng 12.3.2 (COMPLEX)
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] Using font provider fontconfig
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] Track has custom format line(s). 'ScaledBorderAndShadow' will default to 'yes'.
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] Track has custom format line(s). 'ScaledBorderAndShadow' will default to 'yes'.
+[libx264 @ 0x562f754de380] using SAR=1/1
+[libx264 @ 0x562f754de380] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x562f754de380] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0x562f754de380] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=1 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=2 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=6 lookahead_threads=2 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=10 rc=crf mbtree=1 crf=21.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+[Parsed_subtitles_13 @ 0x7f6b3402fb40] fontselect: (DejaVu Sans, 700, 0) -> /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf, 0, DejaVuSans-Bold
+Output #0, mp4, to 'out/test_prospering.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 10240:10239 DAR 1920:3413], q=2-31, 30 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc62.11.100 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 96000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 aac
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+frame=   65 fps= 10 q=27.0 size=     256KiB time=00:00:00.17 bitrate=12290.2kbits/s dup=0 drop=81 speed=0.0262x elapsed=0:00:06.50    frame=   72 fps= 10 q=27.0 size=     256KiB time=00:00:00.37 bitrate=5618.4kbits/s dup=0 drop=88 speed=0.0533x elapsed=0:00:07.00    frame=   78 fps= 10 q=27.0 size=     512KiB time=00:00:00.57 bitrate=7282.4kbits/s dup=0 drop=94 speed=0.0768x elapsed=0:00:07.50    frame=   85 fps= 11 q=27.0 size=     512KiB time=00:00:00.87 bitrate=4795.8kbits/s dup=0 drop=101 speed=0.109x elapsed=0:00:08.00    frame=   91 fps= 11 q=27.0 size=     768KiB time=00:00:01.07 bitrate=5840.2kbits/s dup=0 drop=107 speed=0.127x elapsed=0:00:08.50    frame=   97 fps= 11 q=27.0 size=    1024KiB time=00:00:01.26 bitrate=6609.0kbits/s dup=0 drop=113 speed=0.141x elapsed=0:00:09.00    frame=  103 fps= 11 q=27.0 size=    1024KiB time=00:00:01.47 bitrate=5699.0kbits/s dup=0 drop=119 speed=0.155x elapsed=0:00:09.50    frame=  110 fps= 11 q=27.0 size=    1280KiB time=00:00:01.67 bitrate=6261.6kbits/s dup=0 drop=126 speed=0.167x elapsed=0:00:10.00    frame=  116 fps= 11 q=27.0 size=    1536KiB time=00:00:01.87 bitrate=6702.8kbits/s dup=0 drop=132 speed=0.179x elapsed=0:00:10.50    frame=  122 fps= 11 q=27.0 size=    1792KiB time=00:00:02.06 bitrate=7094.3kbits/s dup=0 drop=138 speed=0.188x elapsed=0:00:11.00    frame=  129 fps= 11 q=27.0 size=    2048KiB time=00:00:02.27 bitrate=7384.5kbits/s dup=0 drop=145 speed=0.198x elapsed=0:00:11.50    frame=  135 fps= 11 q=27.0 size=    2048KiB time=00:00:02.47 bitrate=6779.7kbits/s dup=0 drop=151 speed=0.206x elapsed=0:00:12.00    frame=  142 fps= 11 q=27.0 size=    2304KiB time=00:00:02.77 bitrate=6805.8kbits/s dup=0 drop=158 speed=0.222x elapsed=0:00:12.50    frame=  148 fps= 11 q=27.0 size=    2560KiB time=00:00:02.97 bitrate=7047.0kbits/s dup=0 drop=164 speed=0.229x elapsed=0:00:13.00    frame=  155 fps= 11 q=27.0 size=    2816KiB time=00:00:03.16 bitrate=7281.9kbits/s dup=0 drop=171 speed=0.235x elapsed=0:00:13.50    frame=  161 fps= 11 q=27.0 size=    3072KiB time=00:00:03.37 bitrate=7466.2kbits/s dup=0 drop=177 speed=0.241x elapsed=0:00:14.00    frame=  168 fps= 12 q=27.0 size=    3072KiB time=00:00:03.57 bitrate=7042.8kbits/s dup=0 drop=184 speed=0.246x elapsed=0:00:14.50    frame=  174 fps= 12 q=27.0 size=    3328KiB time=00:00:03.77 bitrate=7220.2kbits/s dup=0 drop=190 speed=0.252x elapsed=0:00:15.00    frame=  180 fps= 12 q=27.0 size=    3584KiB time=00:00:03.96 bitrate=7399.3kbits/s dup=0 drop=196 speed=0.256x elapsed=0:00:15.50    frame=  187 fps= 12 q=27.0 size=    3840KiB time=00:00:04.27 bitrate=7354.5kbits/s dup=0 drop=203 speed=0.267x elapsed=0:00:16.00    frame=  193 fps= 12 q=27.0 size=    4096KiB time=00:00:04.46 bitrate=7507.8kbits/s dup=0 drop=209 speed=0.271x elapsed=0:00:16.50    frame=  200 fps= 12 q=27.0 size=    4352KiB time=00:00:04.67 bitrate=7631.0kbits/s dup=0 drop=216 speed=0.275x elapsed=0:00:17.00    frame=  206 fps= 12 q=27.0 size=    4352KiB time=00:00:04.87 bitrate=7313.7kbits/s dup=0 drop=222 speed=0.278x elapsed=0:00:17.50    frame=  213 fps= 12 q=27.0 size=    4608KiB time=00:00:05.07 bitrate=7434.8kbits/s dup=0 drop=229 speed=0.282x elapsed=0:00:18.00    frame=  219 fps= 12 q=27.0 size=    4864KiB time=00:00:05.26 bitrate=7561.9kbits/s dup=0 drop=235 speed=0.285x elapsed=0:00:18.50    frame=  225 fps= 12 q=27.0 size=    4864KiB time=00:00:05.47 bitrate=7281.8kbits/s dup=0 drop=241 speed=0.288x elapsed=0:00:19.00    frame=  231 fps= 12 q=27.0 size=    5120KiB time=00:00:05.77 bitrate=7268.4kbits/s dup=0 drop=247 speed=0.296x elapsed=0:00:19.50    frame=  238 fps= 12 q=27.0 size=    5376KiB time=00:00:05.97 bitrate=7372.9kbits/s dup=0 drop=254 speed=0.299x elapsed=0:00:20.00    frame=  244 fps= 12 q=27.0 size=    5632KiB time=00:00:06.17 bitrate=7470.5kbits/s dup=0 drop=260 speed=0.301x elapsed=0:00:20.50    frame=  250 fps= 12 q=27.0 size=    5888KiB time=00:00:06.36 bitrate=7574.6kbits/s dup=0 drop=267 speed=0.303x elapsed=0:00:21.00    frame=  257 fps= 12 q=27.0 size=    5888KiB time=00:00:06.57 bitrate=7340.9kbits/s dup=0 drop=273 speed=0.305x elapsed=0:00:21.50    frame=  263 fps= 12 q=27.0 size=    6144KiB time=00:00:06.77 bitrate=7430.9kbits/s dup=0 drop=279 speed=0.308x elapsed=0:00:22.00    frame=  270 fps= 12 q=27.0 size=    6400KiB time=00:00:06.97 bitrate=7515.7kbits/s dup=0 drop=286 speed=0.31x elapsed=0:00:22.50    frame=  276 fps= 12 q=27.0 size=    6400KiB time=00:00:07.16 bitrate=7314.3kbits/s dup=0 drop=293 speed=0.312x elapsed=0:00:23.00    frame=  283 fps= 12 q=27.0 size=    6656KiB time=00:00:07.47 bitrate=7292.2kbits/s dup=0 drop=299 speed=0.318x elapsed=0:00:23.50    frame=  290 fps= 12 q=27.0 size=    6912KiB time=00:00:07.66 bitrate=7383.1kbits/s dup=0 drop=306 speed=0.319x elapsed=0:00:24.00    frame=  296 fps= 12 q=27.0 size=    7168KiB time=00:00:07.87 bitrate=7459.4kbits/s dup=0 drop=312 speed=0.321x elapsed=0:00:24.50    frame=  303 fps= 12 q=27.0 size=    7424KiB time=00:00:08.07 bitrate=7531.9kbits/s dup=0 drop=319 speed=0.323x elapsed=0:00:25.00    frame=  309 fps= 12 q=27.0 size=    7936KiB time=00:00:08.27 bitrate=7854.2kbits/s dup=0 drop=325 speed=0.324x elapsed=0:00:25.50    frame=  316 fps= 12 q=27.0 size=    8192KiB time=00:00:08.51 bitrate=7884.1kbits/s dup=0 drop=332 speed=0.327x elapsed=0:00:26.00    frame=  322 fps= 12 q=27.0 size=    8448KiB time=00:00:08.76 bitrate=7893.1kbits/s dup=0 drop=338 speed=0.331x elapsed=0:00:26.50    frame=  329 fps= 12 q=27.0 size=    8704KiB time=00:00:08.97 bitrate=7948.5kbits/s dup=0 drop=345 speed=0.332x elapsed=0:00:27.00    frame=  335 fps= 12 q=27.0 size=    8704KiB time=00:00:09.17 bitrate=7772.9kbits/s dup=0 drop=351 speed=0.333x elapsed=0:00:27.50    frame=  342 fps= 12 q=27.0 size=    8960KiB time=00:00:09.37 bitrate=7828.6kbits/s dup=0 drop=358 speed=0.335x elapsed=0:00:28.00    frame=  348 fps= 12 q=27.0 size=    9216KiB time=00:00:09.56 bitrate=7890.7kbits/s dup=0 drop=365 speed=0.336x elapsed=0:00:28.51    frame=  355 fps= 12 q=27.0 size=    9472KiB time=00:00:09.77 bitrate=7941.6kbits/s dup=0 drop=371 speed=0.337x elapsed=0:00:29.01    frame=  362 fps= 12 q=27.0 size=    9728KiB time=00:00:10.06 bitrate=7914.3kbits/s dup=0 drop=378 speed=0.341x elapsed=0:00:29.51    frame=  368 fps= 12 q=27.0 size=    9984KiB time=00:00:10.27 bitrate=7962.4kbits/s dup=0 drop=384 speed=0.342x elapsed=0:00:30.01    frame=  375 fps= 12 q=27.0 size=   10240KiB time=00:00:10.57 bitrate=7935.8kbits/s dup=0 drop=391 speed=0.346x elapsed=0:00:30.51    frame=  382 fps= 12 q=27.0 size=   10496KiB time=00:00:10.77 bitrate=7981.2kbits/s dup=0 drop=398 speed=0.347x elapsed=0:00:31.01    frame=  389 fps= 12 q=27.0 size=   10496KiB time=00:00:10.97 bitrate=7833.8kbits/s dup=0 drop=405 speed=0.348x elapsed=0:00:31.51    frame=  396 fps= 12 q=27.0 size=   10752KiB time=00:00:11.16 bitrate=7886.9kbits/s dup=0 drop=412 speed=0.349x elapsed=0:00:32.01    frame=  402 fps= 12 q=27.0 size=   11008KiB time=00:00:11.37 bitrate=7930.8kbits/s dup=0 drop=418 speed=0.35x elapsed=0:00:32.51    frame=  409 fps= 12 q=27.0 size=   11264KiB time=00:00:11.66 bitrate=7907.5kbits/s dup=0 drop=425 speed=0.353x elapsed=0:00:33.01    frame=  416 fps= 12 q=27.0 size=   11520KiB time=00:00:11.87 bitrate=7949.1kbits/s dup=0 drop=432 speed=0.354x elapsed=0:00:33.51    frame=  421 fps= 12 q=27.0 size=   13824KiB time=00:00:13.96 bitrate=8108.3kbits/s dup=0 drop=437 speed=0.411x elapsed=0:00:34.01    frame=  428 fps= 12 q=27.0 size=   14080KiB time=00:00:14.20 bitrate=8122.8kbits/s dup=0 drop=444 speed=0.411x elapsed=0:00:34.51    [mp4 @ 0x562f7547b800] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x562f75489a00] video:14619KiB audio:296KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.109595%
+frame=  452 fps= 13 q=-1.0 Lsize=   14932KiB time=00:00:15.00 bitrate=8154.8kbits/s dup=0 drop=448 speed=0.429x elapsed=0:00:34.93    
+[libx264 @ 0x562f754de380] frame I:2     Avg QP:20.64  size:111430
+[libx264 @ 0x562f754de380] frame P:207   Avg QP:22.07  size: 40927
+[libx264 @ 0x562f754de380] frame B:243   Avg QP:23.44  size: 25823
+[libx264 @ 0x562f754de380] consecutive B-frames: 23.9% 10.6%  8.0% 57.5%
+[libx264 @ 0x562f754de380] mb I  I16..4: 23.1% 45.7% 31.2%
+[libx264 @ 0x562f754de380] mb P  I16..4: 23.7% 27.6%  2.3%  P16..4: 15.9%  6.4%  3.0%  0.0%  0.0%    skip:21.2%
+[libx264 @ 0x562f754de380] mb B  I16..4:  7.9% 11.8%  0.5%  B16..8: 16.7%  6.4%  0.8%  direct:15.1%  skip:40.7%  L0:42.6% L1:46.7% BI:10.7%
+[libx264 @ 0x562f754de380] 8x8 transform intra:53.5% inter:24.9%
+[libx264 @ 0x562f754de380] coded y,uvDC,uvAC intra: 28.9% 77.4% 38.0% inter: 7.8% 35.2% 5.5%
+[libx264 @ 0x562f754de380] i16 v,h,dc,p: 50% 25% 13% 12%
+[libx264 @ 0x562f754de380] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 21% 22%  3%  8%  8%  5%  3%  3%
+[libx264 @ 0x562f754de380] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 20% 17%  5%  9%  9%  5%  5%  4%
+[libx264 @ 0x562f754de380] i8c dc,h,v,p: 41% 21% 23% 16%
+[libx264 @ 0x562f754de380] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x562f754de380] kb/s:7948.50
+[aac @ 0x562f7548a080] Qavg: 454.415
++ ffmpeg -y -i out/test_prospering.mp4 -vf scale=720:1280 -c:v libx264 -preset slow -b:v 1792k -maxrate 1792k -bufsize 3584k -c:a aac -b:a 96k -movflags +faststart out/test_prospering_tt.mp4
+ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 15 (Ubuntu 15.2.0-13ubuntu3)
+  configuration: --prefix=/usr --extra-version=3ubuntu2 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-librsvg --enable-shared
+  libavutil      60.  8.100 / 60.  8.100
+  libavcodec     62. 11.100 / 62. 11.100
+  libavformat    62.  3.100 / 62.  3.100
+  libavdevice    62.  1.100 / 62.  1.100
+  libavfilter    11.  4.100 / 11.  4.100
+  libswscale      9.  1.100 /  9.  1.100
+  libswresample   6.  1.100 /  6.  1.100
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'out/test_prospering.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Duration: 00:00:15.10, start: 0.000000, bitrate: 8100 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 7948 kb/s, SAR 10240:10239 DAR 1920:3413, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+      encoder         : Lavc62.11.100 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 96000 Hz, stereo, fltp, 160 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[libx264 @ 0x558651b05940] using SAR=1/1
+[libx264 @ 0x558651b05940] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x558651b05940] profile High, level 3.1, 4:2:0, 8-bit
+[libx264 @ 0x558651b05940] 264 - core 165 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=5 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=8 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=2 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=3 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=50 rc=cbr mbtree=1 bitrate=1792 ratetol=1.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 vbv_maxrate=1792 vbv_bufsize=3584 nal_hrd=none filler=0 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'out/test_prospering_tt.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf62.3.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 720x1280 [SAR 10240:10239 DAR 1920:3413], q=2-31, 1792 kb/s, 30 fps, 15360 tbn (default)
+    Metadata:
+      encoder         : Lavc62.11.100 libx264
+      handler_name    : VideoHandler
+      vendor_id       : [0][0][0][0]
+    Side data:
+      cpb: bitrate max/min/avg: 1792000/0/1792000 buffer size: 3584000 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 96000 Hz, stereo, fltp, 96 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.11.100 aac
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.50    frame=   19 fps= 19 q=32.0 size=       0KiB time=00:00:00.56 bitrate=   0.7kbits/s speed=0.567x elapsed=0:00:01.00    frame=   43 fps= 29 q=33.0 size=     256KiB time=00:00:01.36 bitrate=1534.8kbits/s speed=0.909x elapsed=0:00:01.50    frame=   61 fps= 30 q=34.0 size=     512KiB time=00:00:01.96 bitrate=2132.9kbits/s speed=0.982x elapsed=0:00:02.00    frame=   81 fps= 32 q=35.0 size=     512KiB time=00:00:02.63 bitrate=1592.9kbits/s speed=1.05x elapsed=0:00:02.50    frame=  106 fps= 35 q=32.0 size=     768KiB time=00:00:03.46 bitrate=1815.0kbits/s speed=1.15x elapsed=0:00:03.00    frame=  127 fps= 36 q=34.0 size=     768KiB time=00:00:04.16 bitrate=1510.0kbits/s speed=1.19x elapsed=0:00:03.50    frame=  154 fps= 38 q=34.0 size=    1024KiB time=00:00:05.06 bitrate=1655.7kbits/s speed=1.26x elapsed=0:00:04.00    frame=  177 fps= 39 q=34.0 size=    1280KiB time=00:00:05.83 bitrate=1797.6kbits/s speed=1.29x elapsed=0:00:04.50    frame=  198 fps= 40 q=34.0 size=    1536KiB time=00:00:06.53 bitrate=1926.0kbits/s speed= 1.3x elapsed=0:00:05.00    frame=  217 fps= 39 q=34.0 size=    1536KiB time=00:00:07.16 bitrate=1755.8kbits/s speed= 1.3x elapsed=0:00:05.50    frame=  236 fps= 39 q=35.0 size=    1792KiB time=00:00:07.80 bitrate=1882.1kbits/s speed= 1.3x elapsed=0:00:06.01    frame=  259 fps= 40 q=36.0 size=    2048KiB time=00:00:08.56 bitrate=1958.5kbits/s speed=1.32x elapsed=0:00:06.51    frame=  286 fps= 41 q=35.0 size=    2304KiB time=00:00:09.46 bitrate=1993.8kbits/s speed=1.35x elapsed=0:00:07.01    frame=  309 fps= 41 q=35.0 size=    2304KiB time=00:00:10.23 bitrate=1844.4kbits/s speed=1.36x elapsed=0:00:07.51    frame=  335 fps= 42 q=35.0 size=    2560KiB time=00:00:11.13 bitrate=1883.7kbits/s speed=1.39x elapsed=0:00:08.01    frame=  359 fps= 42 q=35.0 size=    2816KiB time=00:00:11.90 bitrate=1938.6kbits/s speed= 1.4x elapsed=0:00:08.51    frame=  386 fps= 43 q=35.0 size=    3072KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:09.01    frame=  419 fps= 44 q=35.0 size=    3072KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:09.51    [mp4 @ 0x558651ae5c00] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x558651ae5f40] video:3388KiB audio:178KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.465365%
+frame=  452 fps= 45 q=-1.0 Lsize=    3583KiB time=00:00:15.00 bitrate=1956.6kbits/s speed=1.51x elapsed=0:00:09.93    
+[libx264 @ 0x558651b05940] frame I:2     Avg QP:26.84  size: 44468
+[libx264 @ 0x558651b05940] frame P:189   Avg QP:29.62  size: 10939
+[libx264 @ 0x558651b05940] frame B:261   Avg QP:31.29  size:  5029
+[libx264 @ 0x558651b05940] consecutive B-frames: 16.6% 15.5% 11.3% 56.6%
+[libx264 @ 0x558651b05940] mb I  I16..4: 26.2% 57.9% 15.9%
+[libx264 @ 0x558651b05940] mb P  I16..4: 23.6% 20.1%  1.1%  P16..4: 22.4%  4.7%  2.1%  0.0%  0.0%    skip:25.9%
+[libx264 @ 0x558651b05940] mb B  I16..4:  4.2%  4.2%  0.1%  B16..8: 23.2%  2.4%  0.3%  direct:10.1%  skip:55.5%  L0:43.3% L1:52.8% BI: 4.0%
+[libx264 @ 0x558651b05940] 8x8 transform intra:46.0% inter:78.5%
+[libx264 @ 0x558651b05940] direct mvs  spatial:98.9% temporal:1.1%
+[libx264 @ 0x558651b05940] coded y,uvDC,uvAC intra: 12.3% 66.6% 20.5% inter: 5.8% 26.3% 2.8%
+[libx264 @ 0x558651b05940] i16 v,h,dc,p: 34% 25% 14% 27%
+[libx264 @ 0x558651b05940] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 18%  9% 30%  4% 12% 11%  7%  4%  4%
+[libx264 @ 0x558651b05940] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19% 16% 25%  5% 11% 10%  5%  4%  4%
+[libx264 @ 0x558651b05940] i8c dc,h,v,p: 37% 20% 18% 24%
+[libx264 @ 0x558651b05940] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x558651b05940] ref P L0: 66.1% 12.2% 12.5%  4.0%  4.2%  1.1%
+[libx264 @ 0x558651b05940] ref B L0: 84.7% 10.2%  4.1%  1.1%
+[libx264 @ 0x558651b05940] ref B L1: 96.8%  3.2%
+[libx264 @ 0x558651b05940] kb/s:1841.87
+[aac @ 0x558651b3b140] Qavg: 287.269
+done ['test_prospering']
