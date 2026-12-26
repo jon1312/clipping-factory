@@ -1,13 +1,19 @@
 {
- "batch": "20261209-a",
- "clip_id": "k2_brett_slide_back",
+ "batch": "20261226",
+ "clip_id": "p1_prospering_1v3_noammo",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261209-a/k2_brett_slide_back.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226/p1_prospering_1v3_noammo.mp4",
  "posts": [
   {
    "service": "instagram",
    "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@BrettLiftsXP\nBrett pulls off a Fortnite slide-back move most players have never seen, right on his own map.\n#fortnite #fortniteclips #brettliftsxp #fortnitemovement #twitchclips"
+   "text": "@prosperingfn\nProspering is out of shotgun ammo, has zero heals and still takes the 1v3 for the Infinite Royale win in Fortnite.\n#fortnite #fortniteclips #prospering #fortniteinfinite #clutch\nWould you have pushed or run with no ammo?"
+  },
+  {
+   "service": "youtube",
+   "channelId": "6b142df48541f09ecb576ba4",
+   "text": "@TimeToProsperTv\nProspering clutches a 1v3 with no ammo and no heals in Fortnite Infinite Royale\n#fortnite #prospering #fortniteclips #shorts",
+   "title": "Prospering 1v3 Clutch With NO Ammo in Fortnite Infinite Royale"
   }
  ]
 }
