@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:08.48,0:00:08.66,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.98,0:00:09.12,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:09.12,0:00:09.46,Cap,ON {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.56,0:00:09.56,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:09.56,0:00:09.70,Cap,ON {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.80,0:00:09.80,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:09.80,0:00:10.02,Cap,ON {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.40,0:00:10.56,Cap,{\c&H00E5FF&}48{\c&HFFFFFF&} AGAIN.
+Dialogue: 0,0:00:10.56,0:00:10.86,Cap,48 {\c&H00E5FF&}AGAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.04,0:00:11.12,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} DIDN'T GET
+Dialogue: 0,0:00:11.12,0:00:11.28,Cap,YOU {\c&H00E5FF&}DIDN'T{\c&HFFFFFF&} GET
+Dialogue: 0,0:00:11.28,0:00:11.42,Cap,YOU DIDN'T {\c&H00E5FF&}GET{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.42,0:00:11.56,Cap,{\c&H00E5FF&}HERE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.76,0:00:11.84,Cap,{\c&H00E5FF&}WIDE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.00,0:00:12.14,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} WIDE.
+Dialogue: 0,0:00:12.14,0:00:12.70,Cap,HE'S {\c&H00E5FF&}WIDE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.54,0:00:15.94,Cap,{\c&H00E5FF&}DOUBLE{\c&HFFFFFF&} HERE.
+Dialogue: 0,0:00:15.94,0:00:16.18,Cap,DOUBLE {\c&H00E5FF&}HERE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.26,0:00:17.36,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} GUY RAN.
+Dialogue: 0,0:00:17.36,0:00:17.50,Cap,THAT {\c&H00E5FF&}GUY{\c&HFFFFFF&} RAN.
+Dialogue: 0,0:00:17.50,0:00:17.80,Cap,THAT GUY {\c&H00E5FF&}RAN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.52,0:00:19.58,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE A
+Dialogue: 0,0:00:19.58,0:00:19.66,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:19.66,0:00:19.78,Cap,I HAVE {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.78,0:00:19.90,Cap,{\c&H00E5FF&}CROWN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.04,0:00:20.06,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE A
+Dialogue: 0,0:00:20.06,0:00:20.14,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:20.14,0:00:20.28,Cap,I HAVE {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.28,0:00:20.52,Cap,{\c&H00E5FF&}CROWN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.88,0:00:24.10,Cap,{\c&H00E5FF&}GOOD{\c&HFFFFFF&} JOB,
+Dialogue: 0,0:00:24.10,0:00:24.42,Cap,GOOD {\c&H00E5FF&}JOB,{\c&HFFFFFF&}

@@ -1,0 +1,38 @@
+{
+ "id": "b1_brett_houdini",
+ "segments": [
+  [
+   2054.0,
+   2080.0
+  ]
+ ],
+ "hook": "HIS ENEMY VANISHED\nMID FIGHT",
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "banner": "assets/brett_banner.png",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2961861719",
+ "captions": [
+  "my god.",
+  "Oh my god.",
+  "I'm lagging.",
+  "Okay.",
+  "What the fuck",
+  "vanished shotgun to",
+  "his dome.",
+  "I'm fighting Houdini",
+  "he fucking teleported",
+  "he's gone.",
+  "a buddy"
+ ]
+}

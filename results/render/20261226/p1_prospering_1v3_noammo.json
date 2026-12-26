@@ -1,0 +1,36 @@
+{
+ "id": "p1_prospering_1v3_noammo",
+ "segments": [
+  [
+   5893.5,
+   5895.5
+  ],
+  [
+   5875.0,
+   5899.0
+  ]
+ ],
+ "hook": "1V3 WITH NO AMMO\nAND NO HEALS",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2968479472",
+ "captions": [
+  "don't don't one.",
+  "I just don't",
+  "have any heels",
+  "bro I'm out",
+  "of shotty"
+ ]
+}

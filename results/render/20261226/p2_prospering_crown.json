@@ -1,0 +1,43 @@
+{
+ "id": "p2_prospering_crown",
+ "segments": [
+  [
+   9236.0,
+   9262.0
+  ]
+ ],
+ "hook": "ONE KNOCK AWAY\nFROM THE CROWN",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2968479472",
+ "captions": [
+  "me.",
+  "On me.",
+  "On me.",
+  "On me.",
+  "48 again.",
+  "You didn't get",
+  "here.",
+  "wide.",
+  "He's wide.",
+  "double here.",
+  "That guy ran.",
+  "I have a",
+  "crown.",
+  "I have a",
+  "crown.",
+  "Good job,"
+ ]
+}

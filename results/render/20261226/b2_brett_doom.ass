@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,960
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.02,0:00:03.45,Cap,{\c&H00E5FF&}HELP{\c&HFFFFFF&} IT'S DOOM.
+Dialogue: 0,0:00:03.45,0:00:03.97,Cap,HELP {\c&H00E5FF&}IT'S{\c&HFFFFFF&} DOOM.
+Dialogue: 0,0:00:03.97,0:00:04.29,Cap,HELP IT'S {\c&H00E5FF&}DOOM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.41,0:00:04.83,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} F***ING DR.
+Dialogue: 0,0:00:04.83,0:00:05.05,Cap,IT'S {\c&H00E5FF&}F***ING{\c&HFFFFFF&} DR.
+Dialogue: 0,0:00:05.05,0:00:05.37,Cap,IT'S F***ING {\c&H00E5FF&}DR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.49,0:00:05.71,Cap,{\c&H00E5FF&}DOOM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.71,0:00:06.07,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} SHOOTING ON
+Dialogue: 0,0:00:06.07,0:00:06.19,Cap,HE'S {\c&H00E5FF&}SHOOTING{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:06.19,0:00:06.35,Cap,HE'S SHOOTING {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.35,0:00:06.93,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} DO ME
+Dialogue: 0,0:00:06.93,0:00:07.07,Cap,ME {\c&H00E5FF&}DO{\c&HFFFFFF&} ME
+Dialogue: 0,0:00:07.07,0:00:07.17,Cap,ME DO {\c&H00E5FF&}ME{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.17,0:00:07.39,Cap,{\c&H00E5FF&}S***TING{\c&HFFFFFF&} ON ME.
+Dialogue: 0,0:00:07.39,0:00:07.55,Cap,S***TING {\c&H00E5FF&}ON{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:07.55,0:00:07.79,Cap,S***TING ON {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.29,0:00:10.81,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD
+Dialogue: 0,0:00:10.81,0:00:11.03,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:11.03,0:00:11.59,Cap,OH MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.59,0:00:12.49,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT S***
+Dialogue: 0,0:00:12.49,0:00:12.61,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} S***
+Dialogue: 0,0:00:12.61,0:00:12.83,Cap,I GOT {\c&H00E5FF&}S***{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.83,0:00:12.99,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} BY DAUGHTER
+Dialogue: 0,0:00:12.99,0:00:13.17,Cap,ON {\c&H00E5FF&}BY{\c&HFFFFFF&} DAUGHTER
+Dialogue: 0,0:00:13.17,0:00:13.49,Cap,ON BY {\c&H00E5FF&}DAUGHTER{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.39,0:00:23.31,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} YOUR COOLER
+Dialogue: 0,0:00:23.31,0:00:23.59,Cap,IN {\c&H00E5FF&}YOUR{\c&HFFFFFF&} COOLER
+Dialogue: 0,0:00:23.59,0:00:23.91,Cap,IN YOUR {\c&H00E5FF&}COOLER{\c&HFFFFFF&}

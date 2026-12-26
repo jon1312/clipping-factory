@@ -1,0 +1,55 @@
+{
+ "id": "p3_prospering_two_teams",
+ "segments": [
+  [
+   5562.0,
+   5591.0
+  ]
+ ],
+ "hook": "TWO TEAMS PULLED UP\nON HIS TEAMMATE",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2968479472",
+ "captions": [
+  "There a whole",
+  "nother team showed",
+  "up.",
+  "Maybe you can",
+  "try to get",
+  "his car,",
+  "KW.",
+  "KW,",
+  "look at the",
+  "car to the",
+  "right.",
+  "Krimp's car,",
+  "you're not going",
+  "to get rezzed.",
+  "There's no reason",
+  "to run away.",
+  "Try to get",
+  "to Krimp's car.",
+  "Yeah.",
+  "You might be",
+  "able to clutch",
+  "that.",
+  "There's literally two",
+  "teams Hold on",
+  "on the reboot,",
+  "because he might",
+  "be able to",
+  "get this car."
+ ]
+}
