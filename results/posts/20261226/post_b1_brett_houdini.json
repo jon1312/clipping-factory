@@ -1,0 +1,33 @@
+{
+ "clip_id": "b1_brett_houdini",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b3140404276e63d639b1bfe",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b3140404276e63d639b1bfe",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DhdYpc_vl8H/"
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "message": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+     }
+    }
+   },
+   "post_id": null
+  }
+ ]
+}
