@@ -1,23 +1,19 @@
 {
- "batch": "20261228-a",
+ "batch": "20261228",
  "clips": [
   {
-   "id": "p1_prospering_chased",
+   "id": "p1_prospering_broken_gun",
    "segments": [
     [
-     38766.0,
-     38768.0
+     37844.0,
+     37846.5
     ],
     [
-     38746.5,
-     38757.5
-    ],
-    [
-     38763.5,
-     38778.0
+     37829.0,
+     37851.0
     ]
    ],
-   "hook": "NO MOBILITY\nAND A TEAM ON HIM",
+   "hook": "THIS FORTNITE GUN\nIS NOT FAIR",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "banner": null,
@@ -35,22 +31,18 @@
    "vod_url": "https://www.twitch.tv/videos/2970275038"
   },
   {
-   "id": "b1_brett_doom_shotgun",
+   "id": "b1_brett_itch_nose",
    "segments": [
     [
-     3760.5,
-     3772.0
+     6599.5,
+     6603.5
     ],
     [
-     3774.0,
-     3779.0
-    ],
-    [
-     3785.0,
-     3791.8
+     6525.3,
+     6545.5
     ]
    ],
-   "hook": "CALLED HIM A BOT\nTWO SECONDS LATER",
+   "hook": "HE LOOKED AWAY\nFOR ONE SECOND",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
@@ -66,6 +58,35 @@
     "w": 0.6
    },
    "vod_url": "https://www.twitch.tv/videos/2961861719"
+  },
+  {
+   "id": "p2_prospering_position",
+   "segments": [
+    [
+     38619.5,
+     38621.5
+    ],
+    [
+     38601.5,
+     38625.5
+    ]
+   ],
+   "hook": "WHAT A POSITION\nIN FORTNITE",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2970275038"
   }
  ]
 }
