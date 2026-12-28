@@ -35,35 +35,6 @@
    "vod_url": "https://www.twitch.tv/videos/2970275038"
   },
   {
-   "id": "p2_prospering_tree",
-   "segments": [
-    [
-     37774.0,
-     37788.5
-    ],
-    [
-     37811.8,
-     37822.5
-    ]
-   ],
-   "hook": "FOUR OF THEM\nHIDING IN ONE TREE",
-   "campaign": "Prospering Fortnite",
-   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.315,
-    "w": 0.252,
-    "h": 0.252
-   },
-   "game": {
-    "x": 0.27,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2970275038"
-  },
-  {
    "id": "b1_brett_doom_shotgun",
    "segments": [
     [
@@ -79,36 +50,7 @@
      3791.8
     ]
    ],
-   "hook": "THE DOOM SHOTGUN\nMADE HIM FLY",
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "banner": "assets/brett_banner.png",
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.362,
-    "w": 0.277,
-    "h": 0.278
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2961861719"
-  },
-  {
-   "id": "b2_brett_landed_on",
-   "segments": [
-    [
-     1360.5,
-     1383.0
-    ],
-    [
-     1400.5,
-     1403.5
-    ]
-   ],
-   "hook": "LANDED ON BY\nTHREE SHOTGUNS",
+   "hook": "CALLED HIM A BOT\nTWO SECONDS LATER",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
