@@ -15,7 +15,7 @@
     "youtube": "@TimeToProsperTv\nProspering wipes a team in Fortnite Infinite, then another squad flies in. Hold the roof or run?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Wipes a Team, Then Another Squad Flies In | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 24.1,
    "game": "Fortnite",
@@ -28,7 +28,18 @@
       5712.0
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-28T01:29Z",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724161006821362947",
+    "instagram": "https://www.instagram.com/reel/DheVKGMhu74/"
+   },
+   "tiktok_sound": "Final Game Showdown (ProdByLucK), -18 dB (~12 %), original audio 100 %",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "YouTube skipped (youtube_skip). Instagram first_comment rejected by Buffer free plan -> reposted without it (first attempt created no post)."
   },
   {
    "id": "b1_brett_one_vs_four",
