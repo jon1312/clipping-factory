@@ -1,0 +1,22 @@
+{
+ "clip_id": "p2_crown_v2",
+ "results": [
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b31aa1531208f43e1c340e6",
+       "status": "sent",
+       "externalLink": "https://www.youtube.com/watch?v=a_KeMOtLBSE"
+      }
+     }
+    }
+   },
+   "post_id": "6b31aa1531208f43e1c340e6",
+   "status": "sent",
+   "externalLink": "https://www.youtube.com/watch?v=a_KeMOtLBSE"
+  }
+ ]
+}
