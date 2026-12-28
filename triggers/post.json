@@ -1,13 +1,20 @@
 {
- "batch": "20261228-a",
- "clip_id": "b1_brett_doom_shotgun",
+ "batch": "20261228",
+ "clip_id": "bb1_trailer",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228-a/b1_brett_doom_shotgun.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb1_trailer.mp4",
  "posts": [
   {
    "service": "instagram",
    "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@BrettLiftsXP\nBrett is in a Fortnite box fight with the Doom shotgun and calls his opponent a bot, two seconds before it all goes wrong.\n#fortnite #fortniteclips #brettliftsxp #boxfight\nDid he deserve that one?"
+   "text": "Map code 9873-7595-3830\nSomebody built real basketball inside Fortnite: crossovers, putbacks and deep threes.\n#BullseyeBasketball #fortnite #fortnitemaps #fortnitecreative #ad\nWhich basket was the cleanest?",
+   "first_comment": "Which basket was the cleanest? 👇"
+  },
+  {
+   "service": "youtube",
+   "channelId": "6b142df48541f09ecb576ba4",
+   "text": "Map code 9873-7595-3830\nBullseye Basketball is a Fortnite map with crossovers, putbacks and deep threes. Which basket was the cleanest?\n#BullseyeBasketball #fortnite #fortnitemaps #ad #shorts",
+   "title": "Fortnite Basketball Looks Way Too Real | Bullseye Basketball"
   }
  ]
 }
