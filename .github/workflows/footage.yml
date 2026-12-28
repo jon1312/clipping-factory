@@ -1,0 +1,36 @@
+name: footage
+# Lists a campaign's supplied footage (Google Drive folder) and publishes contact sheets, so clips can be picked by eye.
+on:
+  push:
+    branches: [main]
+    paths: ["triggers/footage.json"]
+
+permissions:
+  contents: write
+
+concurrency: results-branch-footage
+
+jobs:
+  footage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q gdown
+      - run: python scripts/footage.py 2>&1 | tee /tmp/footage_log.txt || true
+      - name: Publish
+        run: |
+          git config user.name "clip-bot" && git config user.email "clip-bot@users.noreply.github.com"
+          NAME=$(python3 -c "import json;print(json.load(open('triggers/footage.json'))['name'])")
+          DIR=results/footage/$NAME
+          cp -r out_footage /tmp/ff && cp /tmp/footage_log.txt /tmp/ff/
+          git fetch -q origin results
+          git checkout -q -f -B results origin/results
+          rm -rf "$DIR" && mkdir -p "$DIR" && cp -r /tmp/ff/* "$DIR"/
+          git add -f "$DIR" && git commit -q -m "footage $NAME"
+          for i in 1 2 3; do git push origin results && break; git pull -q --rebase origin results; done
