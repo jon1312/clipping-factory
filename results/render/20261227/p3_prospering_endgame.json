@@ -1,0 +1,53 @@
+{
+ "id": "p3_prospering_endgame",
+ "segments": [
+  [
+   8538.0,
+   8540.0
+  ],
+  [
+   8527.0,
+   8551.0
+  ]
+ ],
+ "hook": "LAST TEAMS LEFT\nAND NO WAY TO ZONE",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2969362591",
+ "captions": [
+  "to provide as",
+  "much cover as",
+  "possible.",
+  "white at Man,",
+  "that's us versus",
+  "them for the",
+  "4v4.",
+  "I just don't",
+  "know how we",
+  "make it to",
+  "the zone.",
+  "try to provide",
+  "as much cover",
+  "as possible.",
+  "Knocked on one,",
+  "knocked on one.",
+  "They're gonna be",
+  "going for the",
+  "rez,",
+  "now would be",
+  "the time to",
+  "move."
+ ]
+}

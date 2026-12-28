@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:06.26,0:00:06.34,Cap,{\c&H00E5FF&}TRYING{\c&HFFFFFF&} TO DRIVE
+Dialogue: 0,0:00:06.34,0:00:06.44,Cap,TRYING {\c&H00E5FF&}TO{\c&HFFFFFF&} DRIVE
+Dialogue: 0,0:00:06.44,0:00:06.60,Cap,TRYING TO {\c&H00E5FF&}DRIVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.60,0:00:06.82,Cap,{\c&H00E5FF&}AWAY{\c&HFFFFFF&} IN THE
+Dialogue: 0,0:00:06.82,0:00:06.92,Cap,AWAY {\c&H00E5FF&}IN{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:06.92,0:00:07.02,Cap,AWAY IN {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.02,0:00:07.36,Cap,{\c&H00E5FF&}VAN{\c&HFFFFFF&} EMP'D THE
+Dialogue: 0,0:00:07.36,0:00:07.76,Cap,VAN {\c&H00E5FF&}EMP'D{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:07.76,0:00:07.82,Cap,VAN EMP'D {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.82,0:00:07.98,Cap,{\c&H00E5FF&}MAN{\c&HFFFFFF&} RIGHT HERE.
+Dialogue: 0,0:00:07.98,0:00:08.16,Cap,MAN {\c&H00E5FF&}RIGHT{\c&HFFFFFF&} HERE.
+Dialogue: 0,0:00:08.16,0:00:08.56,Cap,MAN RIGHT {\c&H00E5FF&}HERE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.09,0:00:12.45,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} INSIDE THIS
+Dialogue: 0,0:00:12.45,0:00:12.65,Cap,HE'S {\c&H00E5FF&}INSIDE{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:12.65,0:00:12.83,Cap,HE'S INSIDE {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.83,0:00:13.05,Cap,{\c&H00E5FF&}VAN{\c&HFFFFFF&} BY ONE
+Dialogue: 0,0:00:13.05,0:00:13.21,Cap,VAN {\c&H00E5FF&}BY{\c&HFFFFFF&} ONE
+Dialogue: 0,0:00:13.21,0:00:13.41,Cap,VAN BY {\c&H00E5FF&}ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.41,0:00:15.23,Cap,{\c&H00E5FF&}SHOT{\c&HFFFFFF&} A BULLET
+Dialogue: 0,0:00:15.23,0:00:15.45,Cap,SHOT {\c&H00E5FF&}A{\c&HFFFFFF&} BULLET
+Dialogue: 0,0:00:15.45,0:00:15.69,Cap,SHOT A {\c&H00E5FF&}BULLET{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.69,0:00:16.17,Cap,{\c&H00E5FF&}BEHIND{\c&HFFFFFF&} THAT ROCK
+Dialogue: 0,0:00:16.17,0:00:16.33,Cap,BEHIND {\c&H00E5FF&}THAT{\c&HFFFFFF&} ROCK
+Dialogue: 0,0:00:16.33,0:00:16.87,Cap,BEHIND THAT {\c&H00E5FF&}ROCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.57,0:00:19.93,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} OKAY,
+Dialogue: 0,0:00:19.93,0:00:20.09,Cap,IT'S {\c&H00E5FF&}OKAY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.21,0:00:20.29,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} JUST JUST
+Dialogue: 0,0:00:20.29,0:00:20.73,Cap,HE {\c&H00E5FF&}JUST{\c&HFFFFFF&} JUST
+Dialogue: 0,0:00:20.73,0:00:20.85,Cap,HE JUST {\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.85,0:00:20.97,Cap,{\c&H00E5FF&}HERE{\c&HFFFFFF&} FOR A
+Dialogue: 0,0:00:20.97,0:00:21.09,Cap,HERE {\c&H00E5FF&}FOR{\c&HFFFFFF&} A
+Dialogue: 0,0:00:21.09,0:00:21.19,Cap,HERE FOR {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.19,0:00:21.27,Cap,{\c&H00E5FF&}GOOD{\c&HFFFFFF&} TIME
+Dialogue: 0,0:00:21.27,0:00:21.53,Cap,GOOD {\c&H00E5FF&}TIME{\c&HFFFFFF&}

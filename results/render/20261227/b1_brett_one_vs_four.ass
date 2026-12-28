@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:07.82,0:00:08.10,Cap,{\c&H00E5FF&}THEY'RE{\c&HFFFFFF&} ALL LOW
+Dialogue: 0,0:00:08.10,0:00:08.38,Cap,THEY'RE {\c&H00E5FF&}ALL{\c&HFFFFFF&} LOW
+Dialogue: 0,0:00:08.38,0:00:08.76,Cap,THEY'RE ALL {\c&H00E5FF&}LOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.76,0:00:08.94,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} JUST GETTING
+Dialogue: 0,0:00:08.94,0:00:09.04,Cap,I'M {\c&H00E5FF&}JUST{\c&HFFFFFF&} GETTING
+Dialogue: 0,0:00:09.04,0:00:09.24,Cap,I'M JUST {\c&H00E5FF&}GETTING{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.24,0:00:09.72,Cap,{\c&H00E5FF&}ATTACKED{\c&HFFFFFF&} BY FOUR
+Dialogue: 0,0:00:09.72,0:00:09.94,Cap,ATTACKED {\c&H00E5FF&}BY{\c&HFFFFFF&} FOUR
+Dialogue: 0,0:00:09.94,0:00:10.20,Cap,ATTACKED BY {\c&H00E5FF&}FOUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.20,0:00:10.80,Cap,{\c&H00E5FF&}PEOPLE{\c&HFFFFFF&} DISABLED WAIT,
+Dialogue: 0,0:00:10.80,0:00:13.90,Cap,PEOPLE {\c&H00E5FF&}DISABLED{\c&HFFFFFF&} WAIT,
+Dialogue: 0,0:00:13.90,0:00:14.46,Cap,PEOPLE DISABLED {\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.60,0:00:14.70,Cap,{\c&H00E5FF&}DID{\c&HFFFFFF&} I JUST
+Dialogue: 0,0:00:14.70,0:00:14.82,Cap,DID {\c&H00E5FF&}I{\c&HFFFFFF&} JUST
+Dialogue: 0,0:00:14.82,0:00:15.02,Cap,DID I {\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.02,0:00:15.48,Cap,{\c&H00E5FF&}DIE?{\c&HFFFFFF&}

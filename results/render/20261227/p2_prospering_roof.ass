@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:02.03,0:00:02.11,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} LOBBY AS
+Dialogue: 0,0:00:02.11,0:00:02.31,Cap,THE {\c&H00E5FF&}LOBBY{\c&HFFFFFF&} AS
+Dialogue: 0,0:00:02.31,0:00:02.45,Cap,THE LOBBY {\c&H00E5FF&}AS{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.45,0:00:02.97,Cap,{\c&H00E5FF&}WELL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.01,0:00:03.23,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} THINK HE'S
+Dialogue: 0,0:00:03.23,0:00:03.25,Cap,I {\c&H00E5FF&}THINK{\c&HFFFFFF&} HE'S
+Dialogue: 0,0:00:03.25,0:00:03.39,Cap,I THINK {\c&H00E5FF&}HE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.39,0:00:03.47,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} THIS BUILDING.
+Dialogue: 0,0:00:03.47,0:00:03.59,Cap,IN {\c&H00E5FF&}THIS{\c&HFFFFFF&} BUILDING.
+Dialogue: 0,0:00:03.59,0:00:04.19,Cap,IN THIS {\c&H00E5FF&}BUILDING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.85,0:00:07.31,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} ONE SHORT
+Dialogue: 0,0:00:07.31,0:00:07.45,Cap,OH {\c&H00E5FF&}ONE{\c&HFFFFFF&} SHORT
+Dialogue: 0,0:00:07.45,0:00:08.17,Cap,OH ONE {\c&H00E5FF&}SHORT{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.74,0:00:10.94,Cap,{\c&H00E5FF&}HIM{\c&HFFFFFF&} ANOTHER TEAM
+Dialogue: 0,0:00:10.94,0:00:11.28,Cap,HIM {\c&H00E5FF&}ANOTHER{\c&HFFFFFF&} TEAM
+Dialogue: 0,0:00:11.28,0:00:11.46,Cap,HIM ANOTHER {\c&H00E5FF&}TEAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.46,0:00:11.70,Cap,{\c&H00E5FF&}FLYING{\c&HFFFFFF&} IN BEHIND
+Dialogue: 0,0:00:11.70,0:00:12.02,Cap,FLYING {\c&H00E5FF&}IN{\c&HFFFFFF&} BEHIND
+Dialogue: 0,0:00:12.02,0:00:12.24,Cap,FLYING IN {\c&H00E5FF&}BEHIND{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.78,0:00:16.08,Cap,{\c&H00E5FF&}HIM{\c&HFFFFFF&} LET HIM
+Dialogue: 0,0:00:16.08,0:00:16.16,Cap,HIM {\c&H00E5FF&}LET{\c&HFFFFFF&} HIM
+Dialogue: 0,0:00:16.16,0:00:16.28,Cap,HIM LET {\c&H00E5FF&}HIM{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.28,0:00:16.52,Cap,{\c&H00E5FF&}UP{\c&HFFFFFF&} 140 THE
+Dialogue: 0,0:00:16.52,0:00:19.90,Cap,UP {\c&H00E5FF&}140{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:19.90,0:00:20.00,Cap,UP 140 {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.00,0:00:20.20,Cap,{\c&H00E5FF&}ROOF{\c&HFFFFFF&} ON THE
+Dialogue: 0,0:00:20.20,0:00:20.32,Cap,ROOF {\c&H00E5FF&}ON{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:20.32,0:00:20.48,Cap,ROOF ON {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.48,0:00:20.66,Cap,{\c&H00E5FF&}ROOF{\c&HFFFFFF&} Y 'ALL
+Dialogue: 0,0:00:20.66,0:00:20.78,Cap,ROOF {\c&H00E5FF&}Y{\c&HFFFFFF&} 'ALL
+Dialogue: 0,0:00:20.78,0:00:20.84,Cap,ROOF Y {\c&H00E5FF&}'ALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.84,0:00:20.98,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THE ROOF
+Dialogue: 0,0:00:20.98,0:00:21.10,Cap,ON {\c&H00E5FF&}THE{\c&HFFFFFF&} ROOF
+Dialogue: 0,0:00:21.10,0:00:21.38,Cap,ON THE {\c&H00E5FF&}ROOF{\c&HFFFFFF&}

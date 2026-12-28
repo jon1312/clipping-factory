@@ -1,0 +1,45 @@
+{
+ "id": "p1_prospering_reboot_van",
+ "segments": [
+  [
+   6046.0,
+   6048.0
+  ],
+  [
+   6033.0,
+   6056.0
+  ]
+ ],
+ "hook": "HE TRIED A REBOOT\nRIGHT IN FRONT OF US",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2969362591",
+ "captions": [
+  "he can't run?",
+  "can on him.",
+  "Yeah,",
+  "we need to",
+  "get man's still",
+  "I think that's",
+  "AI on you.",
+  "He just started",
+  "it.",
+  "where he can't",
+  "run.",
+  "you going?",
+  "heh heh heh.",
+  "All right."
+ ]
+}

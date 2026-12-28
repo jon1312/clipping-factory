@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.08,0:00:00.14,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} CAN'T RUN?
+Dialogue: 0,0:00:00.14,0:00:00.34,Cap,HE {\c&H00E5FF&}CAN'T{\c&HFFFFFF&} RUN?
+Dialogue: 0,0:00:00.34,0:00:00.78,Cap,HE CAN'T {\c&H00E5FF&}RUN?{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.20,0:00:02.60,Cap,{\c&H00E5FF&}CAN{\c&HFFFFFF&} ON HIM.
+Dialogue: 0,0:00:02.60,0:00:03.18,Cap,CAN {\c&H00E5FF&}ON{\c&HFFFFFF&} HIM.
+Dialogue: 0,0:00:03.18,0:00:03.46,Cap,CAN ON {\c&H00E5FF&}HIM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.74,0:00:03.78,Cap,{\c&H00E5FF&}YEAH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.84,0:00:03.86,Cap,{\c&H00E5FF&}WE{\c&HFFFFFF&} NEED TO
+Dialogue: 0,0:00:03.86,0:00:03.96,Cap,WE {\c&H00E5FF&}NEED{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:03.96,0:00:04.06,Cap,WE NEED {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.06,0:00:04.84,Cap,{\c&H00E5FF&}GET{\c&HFFFFFF&} MAN'S STILL
+Dialogue: 0,0:00:04.84,0:00:05.04,Cap,GET {\c&H00E5FF&}MAN'S{\c&HFFFFFF&} STILL
+Dialogue: 0,0:00:05.04,0:00:05.14,Cap,GET MAN'S {\c&H00E5FF&}STILL{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.64,0:00:05.70,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} THINK THAT'S
+Dialogue: 0,0:00:05.70,0:00:05.80,Cap,I {\c&H00E5FF&}THINK{\c&HFFFFFF&} THAT'S
+Dialogue: 0,0:00:05.80,0:00:05.96,Cap,I THINK {\c&H00E5FF&}THAT'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.96,0:00:06.16,Cap,{\c&H00E5FF&}AI{\c&HFFFFFF&} ON YOU.
+Dialogue: 0,0:00:06.16,0:00:06.36,Cap,AI {\c&H00E5FF&}ON{\c&HFFFFFF&} YOU.
+Dialogue: 0,0:00:06.36,0:00:06.58,Cap,AI ON {\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.52,0:00:09.62,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} JUST STARTED
+Dialogue: 0,0:00:09.62,0:00:09.76,Cap,HE {\c&H00E5FF&}JUST{\c&HFFFFFF&} STARTED
+Dialogue: 0,0:00:09.76,0:00:10.04,Cap,HE JUST {\c&H00E5FF&}STARTED{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.04,0:00:10.68,Cap,{\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.96,0:00:15.04,Cap,{\c&H00E5FF&}WHERE{\c&HFFFFFF&} HE CAN'T
+Dialogue: 0,0:00:15.04,0:00:15.14,Cap,WHERE {\c&H00E5FF&}HE{\c&HFFFFFF&} CAN'T
+Dialogue: 0,0:00:15.14,0:00:15.32,Cap,WHERE HE {\c&H00E5FF&}CAN'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.32,0:00:15.66,Cap,{\c&H00E5FF&}RUN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.48,0:00:17.62,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} GOING?
+Dialogue: 0,0:00:17.62,0:00:17.82,Cap,YOU {\c&H00E5FF&}GOING?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.06,0:00:20.22,Cap,{\c&H00E5FF&}HEH{\c&HFFFFFF&} HEH HEH.
+Dialogue: 0,0:00:20.22,0:00:20.64,Cap,HEH {\c&H00E5FF&}HEH{\c&HFFFFFF&} HEH.
+Dialogue: 0,0:00:20.64,0:00:21.22,Cap,HEH HEH {\c&H00E5FF&}HEH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.26,0:00:23.42,Cap,{\c&H00E5FF&}ALL{\c&HFFFFFF&} RIGHT.
+Dialogue: 0,0:00:23.42,0:00:23.72,Cap,ALL {\c&H00E5FF&}RIGHT.{\c&HFFFFFF&}
