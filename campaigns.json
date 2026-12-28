@@ -1,5 +1,5 @@
 {
- "_note": "Reviewed 2026-12-26. Page niche = Fortnite/gaming streamer clips. ACTIVE: BrettLiftsXP and Prospering. Everything whose status starts with 'paused' is skipped. YouTube Shorts is the platform that brings views, so campaigns must pay YouTube and have a low minimum (<= ~2,000 views). Checked and rejected: Caylus GTA 6 and the new Foltyn GTA 6 (min $30-37.50 = 20k+ views), Lacy $30K (prize pool, 1,195 clippers), Alex Tripod (needs his own fan account), SSundee/Elliot (min $5, YouTube source).",
+ "_note": "Reviewed 2026-12-28 (all 464 open clipping campaigns listed, about 36 opened). Page niche = Fortnite/gaming clips. ACTIVE: Bullseye Basketball, Prospering, BrettLiftsXP. Everything whose status starts with 'paused' is skipped. What decides: low minimum (we reach about 1,000-2,300 views on YouTube, 250 on TikTok, 80-150 on Instagram) + YouTube paid + footage we can download. Bullseye: Google refuses downloads of its 28 Drive clips from GitHub's servers; more clips need the files to be downloaded in Aleš's signed-in browser (ask him first). Rejected: Lacy/YourRAGE/Jason pools (250K+ total views), Caylus and new Foltyn GTA 6 (min $30-37.50), ArthurTV GTA (TikTok only, min $15), Jarvis & Kay (min $10, gambling tag), Persona 4 (own commentary), Tesana/YoDogg (no YouTube), DirectorICY (min $5, risky), Skin.Club/BC/casino (gambling), Roblox maps (own gameplay), finance/crypto.",
  "campaigns": [
   {
    "name": "Bullseye Basketball (Fortnite map)",
@@ -33,7 +33,7 @@
      "url": "https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/references/videos/0dc0a638-7ee2-49a6-822b-8c6b4086bc33.mp4",
      "name": "basketball trailer",
      "seconds": 20.1,
-     "status": "free"
+     "status": "used in bb1_trailer (planned 20261228 slot 1)"
     }
    ],
    "drive_folder": "https://drive.google.com/drive/folders/10y-3qyu6Ft9-5oq3uFVueQKrUHSnxskc (28 clips; Google refuses downloads from GitHub, see _note)",
@@ -84,12 +84,12 @@
     "when a clip reaches min views Aleš must send an analytics screen recording",
     "must be in whop.com/clips-by-jai; Brett Twitch + YouTube links in bio"
    ],
-   "status": "active (checked 2026-12-26: $532 of $1,000 left)"
+   "status": "active (checked 2026-12-28: $505 of $1,000 left, 95 clippers)"
   },
   {
    "name": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "status": "active (joined 2026-12-26; $598 of $2,000 left)",
+   "status": "active (checked 2026-12-28: about $564 of $2,000 left, 46 clippers)",
    "source": "twitch",
    "channel": "prospering",
    "platforms": {
@@ -325,7 +325,7 @@
   {
    "name": "Chicken Wrap ENT Christmas Movies",
    "cr_id": "ae0daf70-c68c-4f94-b2dd-14f7aee26057",
-   "status": "paused: $1.50/1K from 1,000 views and $3,684 left, but MOVIE THEME PAGES ONLY - a gaming page is rejected. Would need a separate movie account.",
+   "status": "paused: submissions closed (seen 2026-12-28)",
    "joined": "2026-12-26"
   },
   {
@@ -351,6 +351,213 @@
    "cr_id": "c08b9c17-0f26-4a76-9dec-c58865c9a78c",
    "status": "paused: bans AI edits/captions and its streamer list says submissions closed Dec 19. Do not use (one strike = ban from all Reach campaigns).",
    "joined": "2026-12-26"
+  },
+  {
+   "name": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "status": "paused: RESERVE, joined 2026-12-28 ($3,503 left, 3 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "joined": "2026-12-28",
+   "source": "twitch",
+   "analyze_specs": [
+    "xchocobars@2966101790:360-8160",
+    "joshseki@2965886603:16920-",
+    "astabush@2966088493:1372-8660"
+   ],
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 10.0
+    }
+   },
+   "tag_first_line": "#fortnitecreative #uefn",
+   "layout": "facecam_split",
+   "rules": [
+    "caption/overlay must name at least one of the creators; every caption has the required hashtags",
+    "the creators are the main focus; only the listed VOD parts (analyze_specs)",
+    "at least 50% native-English audience (US/CA/AU/UK/NZ)",
+    "NO logos of any kind (no banner), English only, no AI-generated video",
+    "never show the creators, Fortnite or Epic negatively; no hate farming",
+    "submit within 30 minutes of posting"
+   ]
+  },
+  {
+   "name": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "status": "paused: RESERVE, joined 2026-12-28 ($3,605 left, 16 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "joined": "2026-12-28",
+   "source": "twitch",
+   "analyze_specs": [
+    "sydeon@2965361933:2040-9753",
+    "quarterjade@2965352724:2750-9345",
+    "masayoshi@2965367354:1610-9270"
+   ],
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 10.0
+    }
+   },
+   "tag_first_line": "#fortnitecreative #uefn",
+   "layout": "facecam_split",
+   "rules": [
+    "caption/overlay must name at least one of the creators; every caption has the required hashtags",
+    "the creators are the main focus; only the listed VOD parts (analyze_specs)",
+    "at least 50% native-English audience (US/CA/AU/UK/NZ)",
+    "NO logos of any kind (no banner), English only, no AI-generated video",
+    "never show the creators, Fortnite or Epic negatively; no hate farming",
+    "submit within 30 minutes of posting"
+   ]
+  },
+  {
+   "name": "Reach - Nalopia / Jacque Fortnite",
+   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+   "status": "paused: RESERVE, joined 2026-12-28 ($3,625 left, 12 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "joined": "2026-12-28",
+   "source": "twitch",
+   "analyze_specs": [
+    "nalopia@2960924612:8604-16547",
+    "jacque@2960995237:925-15505"
+   ],
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 10.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 10.0
+    }
+   },
+   "tag_first_line": "#fortnite #uefn",
+   "layout": "facecam_split",
+   "rules": [
+    "caption/overlay must name at least one of the creators; every caption has the required hashtags",
+    "the creators are the main focus; only the listed VOD parts (analyze_specs)",
+    "at least 50% native-English audience (US/CA/AU/UK/NZ)",
+    "NO logos of any kind (no banner), English only, no AI-generated video",
+    "never show the creators, Fortnite or Epic negatively; no hate farming",
+    "submit within 30 minutes of posting"
+   ]
+  },
+  {
+   "name": "SEGA Stranger Than Heaven - Prologue Demo",
+   "cr_id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "status": "paused: joined 2026-12-28, but only US views are paid (Instagram: by the page's US audience) and we have no US-audience data yet; footage is on frame.io (download untested)",
+   "joined": "2026-12-28",
+   "source": "supplied",
+   "platforms": {
+    "tiktok": {
+     "cpm": 2.0,
+     "min": 2.0
+    },
+    "instagram": {
+     "cpm": 1.5,
+     "min": 1.5
+    },
+    "youtube": {
+     "cpm": 2.0,
+     "min": 2.0
+    }
+   },
+   "footage": "https://f.io/TyinWUba",
+   "layout": "wide",
+   "rules": [
+    "caption word for word: Play the STRANGER THAN HEAVEN Prologue Demo now on XBOX Series X|S or PlayStation 5 and carry over your save to the full game launching January 15th, 2027. @sth_game  #Ad  (YouTube: @SEGA_West instead)",
+    "official logo on every video + on-screen text",
+    "only footage from the official folder; no added music (so no TikTok sound), no AI voices",
+    "min 0.5% engagement, likes visible"
+   ]
+  },
+  {
+   "name": "TrollHeim: Gnomes",
+   "cr_id": "8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
+   "status": "paused: joined 2026-12-28, does not fit the automation (on-screen text must be in TikTok's Classic 2 font, only their campaign sounds, raw footage shows a developer menu that must never be seen; Instagram analytics by form)",
+   "joined": "2026-12-28",
+   "source": "supplied",
+   "platforms": {
+    "tiktok": {
+     "cpm": 2.0,
+     "min": 4.0
+    },
+    "instagram": {
+     "cpm": 2.0,
+     "min": 4.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 2.0
+    }
+   },
+   "layout": "wide",
+   "rules": [
+    "see https://docs.google.com/document/d/1uJEZdE07wd1QKXJalEcpOFXinlUYnm08EU-wWxI6_AA"
+   ]
+  },
+  {
+   "name": "Tyr Gameplay",
+   "cr_id": "206c3009-e2eb-4e9f-bfc8-9270efdd382c",
+   "status": "paused: DO NOT USE. The brief requires staged questions under our own posts from a second account (fake engagement)",
+   "joined": "2026-12-28",
+   "source": "supplied",
+   "platforms": {
+    "tiktok": {
+     "cpm": 2.0,
+     "min": 2.0
+    },
+    "instagram": {
+     "cpm": 2.0,
+     "min": 2.0
+    },
+    "youtube": {
+     "cpm": 2.0,
+     "min": 2.0
+    }
+   },
+   "layout": "wide",
+   "rules": []
+  },
+  {
+   "name": "Rescue Drone Simulator",
+   "cr_id": "bca8247f-c57c-419f-bca6-e5e5f370653c",
+   "status": "paused: DO NOT USE. The brief requires staged questions under our own posts from a second account (fake engagement)",
+   "joined": "2026-12-28",
+   "source": "supplied",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.0,
+     "min": 1.0
+    },
+    "instagram": {
+     "cpm": 1.0,
+     "min": 1.0
+    },
+    "youtube": {
+     "cpm": 1.0,
+     "min": 1.0
+    }
+   },
+   "layout": "wide",
+   "rules": []
   }
  ],
  "platforms_paused": {},

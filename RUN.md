@@ -72,7 +72,8 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    hook readable and centered, face visible (Brett campaign: Brett's face + banner required), captions on the
    seam and readable, no dead air, nothing banned, audio present. Fix + re-render at most 2 times; drop a clip
    that still fails. Never ship a clip you are not sure about.
-8. Write `results/plan/<batch>.json` on the results branch:
+8. Write `results/plan/<batch>.json` on the results branch. If that file ALREADY EXISTS, clips in it were prepared in advance:
+   keep them exactly as they are and only fill the free slots (one prepared clip in slot 1 -> make 2 more for slots 2 and 3).
    `{"batch", "clips": [{"id", "campaign", "cr_id", "video_url", "slot": 1|2|3, "texts": {"tiktok", "instagram", "youtube", "youtube_title"}, "status": "ready"}]}`
    - `video_url` = `https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/<batch>/<id>.mp4`
    - Caption: line 1 = the campaign's required tag (`tag_first_line`, per platform if it is an object),
@@ -80,7 +81,12 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
      Unique caption per clip. No emojis spam, no links. If the campaign has `creator_hashtags`, add the hashtag of
      every creator who appears in the clip (CORE: #Fortnite + #Lacy / #Stableronaldo is required).
    - Spread the 2-3 clips of a batch across the active campaigns instead of all from one.
-     Current split for 3 clips: 2 × Prospering (fresh daily streams, YouTube pays $1/1K from 1,500 views) + 1 × Brett;
+     `source: supplied` campaigns (Bullseye Basketball) have no Twitch channel: leave them out of analyze.txt and use only
+     `sources` entries with `status: free` ("source_url", layout "wide", "captions": false; render.py adds the map code by itself).
+     Mark a used source in campaigns.json. No free source = no Bullseye clip. Bullseye pays best and from about 670 views, so when
+     there is a Bullseye clip it gets the day's single YouTube slot (all others `youtube_skip: true`). Its caption always has the
+     map code, #BullseyeBasketball, #fortnite and #ad, and never mentions V-Bucks, XP, skins or rewards.
+     Current split for the remaining clips, for 3 clips: 2 × Prospering (fresh daily streams, YouTube pays $1/1K from 1,500 views) + 1 × Brett;
      for 2 clips: 1 + 1. If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
