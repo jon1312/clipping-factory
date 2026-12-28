@@ -30,6 +30,8 @@ def campaign_banner(c):
     return None
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
+# iPhone safe zone (1080x1920): the camera cut-out and the app's top tabs cover roughly y < 280, so no text goes there.
+CAM_Y, HOOK_Y_SPLIT, GAME_Y, HOOK_Y_FULL = 150, 778, 960, 300
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SWEARS = ["fuck", "shit", "bitch", "nigga", "nigger", "cunt", "dick", "pussy", "hoe", "whore", "slut"]
 
@@ -92,7 +94,7 @@ for c in cfg["clips"]:
             chunks.append(cur)
         chunks = [ch for ch in chunks if sum(w.probability for w in ch) / len(ch) >= 0.65]
         layout = c.get("layout", "split")
-        caption_y = 960 if layout == "split" else 700
+        caption_y = 770 if layout == "split" else 700
         ass = f"{OUT}/{cid}.ass"
         with open(ass, "w") as f:
             f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n"
@@ -115,7 +117,7 @@ for c in cfg["clips"]:
             open(hf, "w").write(line)
             hook_filters.append(
                 f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
-                f"bordercolor=black:x=(w-text_w)/2:y={70 + i * 86}")
+                f"bordercolor=black:x=(w-text_w)/2:y={(HOOK_Y_SPLIT if layout == 'split' else HOOK_Y_FULL) + i * 86}")
         hooks = ",".join(hook_filters) or "null"
         if layout == "split":
             cam = c.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
@@ -125,12 +127,12 @@ for c in cfg["clips"]:
                 "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
                 "boxblur=30:5,eq=brightness=-0.25[bg];"
                 f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=1080:-2[cam];"
-                f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2[gm];"
-                "[bg][cam]overlay=0:260[v0];[v0][gm]overlay=0:H-h[v1];"
+                f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2,crop=1080:'min(ih,{1920 - GAME_Y})':0:'ih-oh'[gm];"
+                f"[bg][cam]overlay=0:{CAM_Y}[v0];[v0][gm]overlay=0:H-h[v1];"
             )
         else:
             fc = ("[0:v]scale=-2:1920,crop=1080:1920[v0];"
-                  "[v0]drawbox=x=0:y=0:w=iw:h=260:color=black@0.55:t=fill[v1];")
+                  f"[v0]drawbox=x=0:y={HOOK_Y_FULL - 30}:w=iw:h=220:color=black@0.55:t=fill[v1];")
         fc += f"[v1]{hooks}[v2];[v2]subtitles={ass}[v3]"
         inputs = ["-i", src]
         last = "[v3]"

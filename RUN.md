@@ -61,6 +61,8 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
    - 15–35 s final length. Cut dead air (menus, loading, silence) with a cut list. Start on the action:
      optionally a 1–2 s cold open of the payoff as the first segment, then the build-up.
    - Write a curiosity hook (max 2 lines, ≤ 22 characters per line, no emojis) that does not spoil the payoff.
+     Text position is fixed in render.py (Aleš, 2026-12-28): never at the top, the iPhone camera and the app's tabs cover it
+     (y < 280 of 1920). Split layout: hook in the band between facecam and gameplay; full layout: hook at y ≈ 300.
 5. For each clip decide the layout from a frame: `split` (facecam in a corner + gameplay) with facecam box
    fractions, or `full` (IRL / no facecam). To check: render once, look at frames, adjust and re-render.
 6. Write `triggers/render.json` = `{"batch": "<batch>", "clips": [...]}` (fields documented in
