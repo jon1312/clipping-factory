@@ -15,6 +15,10 @@ cfg = json.load(open("triggers/footage.json"))
 OUT = "out_footage"
 os.makedirs(OUT, exist_ok=True)
 index = []
+model = None
+if cfg.get("speech"):  # write down what is said in the footage, to catch slurs or banned words before posting
+    from faster_whisper import WhisperModel
+    model = WhisperModel("small.en", device="cpu", compute_type="int8")
 for n, (fid, name) in enumerate(cfg["files"].items()):
     item = {"n": n, "drive_id": fid, "name": name}
     index.append(item)
@@ -35,6 +39,9 @@ for n, (fid, name) in enumerate(cfg["files"].items()):
         v = next(s for s in info["streams"] if s["codec_type"] == "video")
         item.update(seconds=round(dur, 1), size=f"{v['width']}x{v['height']}", fps=v["r_frame_rate"],
                     audio=any(s["codec_type"] == "audio" for s in info["streams"]), mb=int(info["format"]["size"]) // 1048576)
+        if model:
+            item["speech"] = [[round(x.start, 1), round(x.end, 1), x.text.strip(), round(x.no_speech_prob, 2)]
+                              for x in model.transcribe(tmp, vad_filter=True)[0]]
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-vf",
                         f"fps=12/{dur},scale=480:-2,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:"
                         "text='%{pts\\:flt}':fontsize=26:fontcolor=yellow:borderw=3:x=8:y=8,tile=4x3",

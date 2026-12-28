@@ -81,11 +81,11 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
      Unique caption per clip. No emojis spam, no links. If the campaign has `creator_hashtags`, add the hashtag of
      every creator who appears in the clip (CORE: #Fortnite + #Lacy / #Stableronaldo is required).
    - Spread the 2-3 clips of a batch across the active campaigns instead of all from one.
-     `source: supplied` campaigns (Bullseye Basketball) have no Twitch channel: leave them out of analyze.txt and use only
-     `sources` entries with `status: free` ("source_url", layout "wide", "captions": false; render.py adds the map code by itself).
-     Mark a used source in campaigns.json. No free source = no Bullseye clip. Bullseye pays best and from about 670 views, so when
-     there is a Bullseye clip it gets the day's single YouTube slot (all others `youtube_skip: true`). Its caption always has the
-     map code, #BullseyeBasketball, #fortnite and #ad, and never mentions V-Bucks, XP, skins or rewards.
+     BULLSEYE BASKETBALL (`stock` in campaigns.json): the clips are already finished. Leave it out of analyze.txt and render.json.
+     In the EVENING batch take the FIRST clip with `status: free` from `results/stock/bullseye.json`, copy it unchanged into the
+     plan as slot 1 (`status: ready`, `youtube_skip: false`) and set its status there to `planned <batch>` in the same push.
+     Bullseye pays best and from about 670 views, so it gets the day's single YouTube slot (all others `youtube_skip: true`).
+     One per day. No free clip left or budget gone = say so in the report and make a normal clip instead.
      Current split for the remaining clips, for 3 clips: 2 × Prospering (fresh daily streams, YouTube pays $1/1K from 1,500 views) + 1 × Brett;
      for 2 clips: 1 + 1. If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
@@ -96,7 +96,7 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 
 Batch: see the slot table above.
 1. Fetch the results branch, read `results/plan/<batch>.json`, take the clip with this run's slot and
-   `status: ready`. If none, report and stop.
+   `status: ready` (never before its `post_not_before`, if set). If none, report and stop.
 1b. CATCH-UP (Aleš asked for this on 2026-12-08): also check the plans of the last 48 h for clips that are still
    `status: ready` although their slot time has already passed (a POST run did not happen). Post them in this same run,
    after this slot's clip, one at a time (own post.json push, wait for the result, TikTok + Content Rewards as below),
@@ -110,7 +110,7 @@ Batch: see the slot table above.
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).
 3b. TIKTOK is posted NATIVELY through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you), not Buffer
    (leave TikTok out of post.json). Load the chrome-browser skill, then the Claude in Chrome tools in one ToolSearch.
-   - Download `results/render/<batch>/<id>_tt.mp4` (≤ 3.8 MB copy) into the session's start folder (e.g. /home/claude).
+   - Download the clip's `tt_path` from the plan if it has one, else `results/render/<batch>/<id>_tt.mp4` (≤ 3.8 MB copy) into the session's start folder (e.g. /home/claude).
    - tabs_context_mcp(createIfEmpty) → new tab → https://www.tiktok.com/tiktokstudio/upload → `find` the hidden
      file input → `file_upload` with origin https://www.tiktok.com.
    - Popups: "automatic content check" → Prekliči/Cancel; tips ("Phone mode") → Razumem/Got it.

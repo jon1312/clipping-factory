@@ -1,5 +1,5 @@
 {
- "_note": "Reviewed 2026-12-28 (all 464 open clipping campaigns listed, about 36 opened). Page niche = Fortnite/gaming clips. ACTIVE: Bullseye Basketball, Prospering, BrettLiftsXP. Everything whose status starts with 'paused' is skipped. What decides: low minimum (we reach about 1,000-2,300 views on YouTube, 250 on TikTok, 80-150 on Instagram) + YouTube paid + footage we can download. Bullseye: Google refuses downloads of its 28 Drive clips from GitHub's servers; more clips need the files to be downloaded in Aleš's signed-in browser (ask him first). Rejected: Lacy/YourRAGE/Jason pools (250K+ total views), Caylus and new Foltyn GTA 6 (min $30-37.50), ArthurTV GTA (TikTok only, min $15), Jarvis & Kay (min $10, gambling tag), Persona 4 (own commentary), Tesana/YoDogg (no YouTube), DirectorICY (min $5, risky), Skin.Club/BC/casino (gambling), Roblox maps (own gameplay), finance/crypto.",
+ "_note": "Reviewed 2026-12-28 (all 464 open clipping campaigns listed, about 36 opened). Page niche = Fortnite/gaming clips. ACTIVE: Bullseye Basketball, Prospering, BrettLiftsXP. Everything whose status starts with 'paused' is skipped. What decides: low minimum (we reach about 1,000-2,300 views on YouTube, 250 on TikTok, 80-150 on Instagram) + YouTube paid + footage we can download. Bullseye: Google refuses downloads of its 28 Drive clips from GitHub's servers; so 24 of them were downloaded through Aleš's Chrome (with his OK) and 10 finished clips are in stock. Rejected: Lacy/YourRAGE/Jason pools (250K+ total views), Caylus and new Foltyn GTA 6 (min $30-37.50), ArthurTV GTA (TikTok only, min $15), Jarvis & Kay (min $10, gambling tag), Persona 4 (own commentary), Tesana/YoDogg (no YouTube), DirectorICY (min $5, risky), Skin.Club/BC/casino (gambling), Roblox maps (own gameplay), finance/crypto.",
  "campaigns": [
   {
    "name": "Bullseye Basketball (Fortnite map)",
@@ -36,16 +36,17 @@
      "status": "used in bb1_trailer (planned 20261228 slot 1)"
     }
    ],
-   "drive_folder": "https://drive.google.com/drive/folders/10y-3qyu6Ft9-5oq3uFVueQKrUHSnxskc (28 clips; Google refuses downloads from GitHub, see _note)",
+   "drive_folder": "https://drive.google.com/drive/folders/10y-3qyu6Ft9-5oq3uFVueQKrUHSnxskc (24 of 28 clips downloaded through Aleš's Chrome on 2026-12-28; Google refuses downloads from GitHub)",
    "rules": [
     "map code 9873-7595-3830 clearly at the top of EVERY video (render.py adds top_graphic by itself)",
     "caption must include #BullseyeBasketball (also add #fortnite and #ad)",
-    "never mention V-Bucks, XP, free skins or rewards (not in caption, hook or on screen)",
-    "no Marvel/DC/other licensed crossover skins; no added Fortnite or Epic Games logos",
+    "never mention V-Bucks, XP, free skins or rewards (not in caption, hook or on screen: some raw clips show a purple '+7,266 XP' popup, e.g. 'Steal into buzzer beater 3' at 12.8-14.8 s)",
+    "no Marvel/DC/other licensed crossover skins; no added Fortnite or Epic Games logos. Do not use the raw clips with the LeBron (Space Jam) skin: Steal into buzzer beater 3, steal into corner 3, self pass into fullcourt 3, alley oop into jelly layup",
     "own edit of supplied footage or own gameplay; never repost another clipper's video",
     "no slurs, sexual content, gambling; no bought or botted views",
     "ideas: ankle breakers, poster dunks, full-court threes, buzzer beaters, how real it looks for Fortnite"
-   ]
+   ],
+   "stock": "results/stock/bullseye.json on the results branch: 10 finished clips (2026-12-28), one per day"
   },
   {
    "name": "BrettLiftsXP Fortnite",

@@ -1,6 +1,17 @@
 {
- "name": "bullseye",
+ "name": "bullseye-speech",
+ "speech": true,
  "files": {
-  "https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/references/videos/0dc0a638-7ee2-49a6-822b-8c6b4086bc33.mp4": "basketball trailer.mp4"
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb1_trailer.mp4": "bb1_trailer.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb4_poster.mp4": "bb4_poster.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb5_ankles.mp4": "bb5_ankles.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb6_block.mp4": "bb6_block.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb7_dribble.mp4": "bb7_dribble.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb8_putback.mp4": "bb8_putback.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb9_revenge.mp4": "bb9_revenge.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb10_handles.mp4": "bb10_handles.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb11_spin.mp4": "bb11_spin.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb12_threes.mp4": "bb12_threes.mp4",
+  "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb13_nochance.mp4": "bb13_nochance.mp4"
  }
 }
