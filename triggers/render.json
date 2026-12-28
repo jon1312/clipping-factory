@@ -1,15 +1,19 @@
 {
- "batch": "20261226-yt",
+ "batch": "20261227",
  "clips": [
   {
-   "id": "p2_crown_v2",
+   "id": "p1_prospering_reboot_van",
    "segments": [
     [
-     9236.0,
-     9262.0
+     6046.0,
+     6048.0
+    ],
+    [
+     6033.0,
+     6056.0
     ]
    ],
-   "hook": "ONE KNOCK AWAY\nFROM THE CROWN",
+   "hook": "HE TRIED A REBOOT\nRIGHT IN FRONT OF US",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "banner": null,
@@ -24,7 +28,136 @@
     "x": 0.27,
     "w": 0.6
    },
-   "vod_url": "https://www.twitch.tv/videos/2968479472"
+   "vod_url": "https://www.twitch.tv/videos/2969362591"
+  },
+  {
+   "id": "p2_prospering_roof",
+   "segments": [
+    [
+     5688.0,
+     5712.0
+    ]
+   ],
+   "hook": "ONE TEAM DOWN\nANOTHER FLYING IN",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2969362591"
+  },
+  {
+   "id": "p3_prospering_endgame",
+   "segments": [
+    [
+     8538.0,
+     8540.0
+    ],
+    [
+     8527.0,
+     8551.0
+    ]
+   ],
+   "hook": "LAST TEAMS LEFT\nAND NO WAY TO ZONE",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2969362591"
+  },
+  {
+   "id": "p4_prospering_van_escape",
+   "segments": [
+    [
+     6706.0,
+     6729.0
+    ]
+   ],
+   "hook": "HE TRIED TO ESCAPE\nIN A VAN",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2969362591"
+  },
+  {
+   "id": "b1_brett_one_vs_four",
+   "segments": [
+    [
+     3187.0,
+     3206.0
+    ]
+   ],
+   "hook": "1 VS 4 AND\nREBOOTS DISABLED",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
+  },
+  {
+   "id": "b2_brett_reload",
+   "segments": [
+    [
+     2897.0,
+     2922.0
+    ]
+   ],
+   "hook": "DEAD BEFORE\nTHE RELOAD",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
   }
  ]
 }
