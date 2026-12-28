@@ -1,13 +1,13 @@
 {
  "batch": "20261227",
- "notes": "PREP 20261227 (evening run fired late, 01:04 on 28.12. -> batch dated 27.12. so the 02:23/03:23 POST runs and catch-up use it). 6 candidates rendered with the new hook band; dropped p3 endgame (no payoff), p4 van escape (distant, weak end), b2 reload (ends on dark reboot screen). YouTube: only p2 (strongest). Brett has no stream newer than v2961861719; CR budget not checked (no browser in cloud run).",
+ "notes": "Per Aleš's extra run: only 2 clips, slot 2 = p2_prospering_roof, slot 3 = b1_brett_one_vs_four. POST runs must send both ONLY to TikTok and Instagram (youtube_skip: true; today's YouTube post is p2_prospering_crown). p1_prospering_reboot_van is a rendered spare (status spare, not in used.json) - do not post it in this batch. PREP 20261227 (evening run fired late, 01:04 on 28.12. -> batch dated 27.12. so the 02:23/03:23 POST runs and catch-up use it). 6 candidates rendered with the new hook band; dropped p3 endgame (no payoff), p4 van escape (distant, weak end), b2 reload (ends on dark reboot screen). YouTube: only p2 (strongest). Brett has no stream newer than v2961861719; CR budget not checked (no browser in cloud run).",
  "clips": [
   {
    "id": "p2_prospering_roof",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261227/p2_prospering_roof.mp4",
-   "slot": 1,
+   "slot": 2,
    "texts": {
     "tiktok": "@jprospering\nTriple elim, then another team flies in behind him... could you hold this roof?\n#fortnite #fortniteclips #prospering #fortniteinfinite #squadwipe",
     "instagram": "@prosperingfn\nProspering wipes a whole team in Fortnite and another squad lands right behind him before he can heal.\n#fortnite #fortniteclips #prospering #fortniteinfinite #squadwipe\nWould you stay on the roof or rotate out?",
@@ -16,7 +16,7 @@
     "youtube_title": "Prospering Wipes a Team, Then Another Squad Flies In | Fortnite"
    },
    "status": "ready",
-   "youtube_skip": false,
+   "youtube_skip": true,
    "length_s": 24.1,
    "game": "Fortnite",
    "source": {
@@ -35,7 +35,7 @@
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261227/b1_brett_one_vs_four.mp4",
-   "slot": 2,
+   "slot": 3,
    "texts": {
     "tiktok": "@BrettLiftsXP\n1 vs 4 with reboots disabled... did Brett make it out?\n#fortnite #fortniteclips #brettliftsxp #1v4",
     "instagram": "@BrettLiftsXP\nBrett gets jumped by four players at once in Fortnite, and reboots are disabled.\n#fortnite #fortniteclips #brettliftsxp #1v4\nWhat would you have done here: fight or run?",
@@ -63,7 +63,7 @@
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261227/p1_prospering_reboot_van.mp4",
-   "slot": 3,
+   "slot": null,
    "texts": {
     "tiktok": "@jprospering\nHe tried to reboot his team right in front of Prospering... brave or a throw?\n#fortnite #fortniteclips #prospering #fortniteinfinite #rebootvan",
     "instagram": "@prosperingfn\nAn enemy jumps into the reboot van right in front of Prospering in Fortnite, and it does not go to plan.\n#fortnite #fortniteclips #prospering #fortniteinfinite #rebootvan\nWas that a brave move or a total throw?",
@@ -71,7 +71,7 @@
     "youtube": "@TimeToProsperTv\nAn enemy tries the reboot van right in front of Prospering in Fortnite Infinite. Brave or a throw?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Enemy Tries a Reboot Right in Front of Prospering | Fortnite"
    },
-   "status": "ready",
+   "status": "spare",
    "youtube_skip": true,
    "length_s": 25.1,
    "game": "Fortnite",
