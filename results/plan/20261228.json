@@ -14,7 +14,7 @@
     "youtube": "Map code 9873-7595-3830\nBullseye Basketball is a Fortnite map with crossovers, putbacks and deep threes. Which basket was the cleanest?\n#BullseyeBasketball #fortnite #fortnitemaps #ad #shorts",
     "youtube_title": "Fortnite Basketball Looks Way Too Real | Bullseye Basketball"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 17.8,
    "game": "Fortnite",
@@ -40,7 +40,18 @@
     ]
    },
    "post_not_before": "2026-12-29T00:20+01:00",
-   "tt_path": "results/stock/bullseye/bb1_trailer_tt.mp4"
+   "tt_path": "results/stock/bullseye/bb1_trailer_tt.mp4",
+   "posted_at": "2026-12-29T00:35+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724500989813722390",
+    "instagram": "https://www.instagram.com/reel/DhgsPZRONcX/"
+   },
+   "submitted": {
+    "tiktok": false,
+    "instagram": false
+   },
+   "tiktok_sound": "NBA Finals (Memê no Beat), -18 dB (~12 %)",
+   "post_notes": "YouTube refused by Buffer: 'maximum number of posts YouTube allows in a day (0)'; not retried. Instagram first_comment rejected (free plan), reposted without it. Content Rewards: submit panel now opens with a 'Hold to confirm' requirements step that the built-in browser tool refused to press -> Aleš must submit both links manually."
   },
   {
    "id": "p1_prospering_broken_gun",
