@@ -62,7 +62,7 @@
     "youtube": "@BrettLiftsXP\nBrett calls his opponent a bot in a Fortnite box fight, then this happens. Did he deserve it?\n#fortnite #brettliftsxp #fortniteclips #shorts",
     "youtube_title": "BrettLiftsXP Calls Him a Bot, Two Seconds Later | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 23.4,
    "game": "Fortnite",
@@ -83,7 +83,18 @@
       3791.8
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-28T19:29+01:00 (Instagram via Buffer), ~19:32 (TikTok native)",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724423536261025046",
+    "instagram": "https://www.instagram.com/reel/DhgJQPJx17B/"
+   },
+   "tiktok_sound": "Esportivo Lentassa (JRXVV), -17 dB (~14 %), original audio 0 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "YouTube skipped (youtube_skip). Instagram first_comment left out on purpose (Buffer free plan rejects it, see slot 4 + insights.md). Both posts submitted together on CR at ~19:37 (2 clips submitted)."
   }
  ]
 }
