@@ -1,6 +1,7 @@
 """Contact sheets for footage a campaign supplies on Google Drive.
 
-Reads triggers/footage.json: {"name": "bullseye", "files": {"<drive file id>": "<file name>", ...}}
+Reads triggers/footage.json: {"name": "bullseye", "files": {"<drive file id or https url>": "<file name>", ...}}
+Google refuses anonymous Drive downloads from GitHub's servers (tested 2026-12-26 and 2026-12-28), so Drive ids usually fail here.
 Writes out_footage/<n>_<name>.jpg (12 frames with timestamps), images as they are, and index.json (id, name, seconds, size).
 """
 import json
@@ -23,7 +24,9 @@ for n, (fid, name) in enumerate(cfg["files"].items()):
             gdown.download(id=fid, output=f"{OUT}/{slug}.{name.rsplit('.', 1)[1].lower()}", quiet=True)
             continue
         tmp = "footage_tmp.mp4"
-        if not gdown.download(id=fid, output=tmp, quiet=True):
+        if fid.startswith("https://"):
+            subprocess.run(["curl", "-fsSL", "-o", tmp, fid], check=True)
+        elif not gdown.download(id=fid, output=tmp, quiet=True):
             raise RuntimeError("download refused")
         info = json.loads(subprocess.run(
             ["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=codec_type,width,height,r_frame_rate",
@@ -37,8 +40,8 @@ for n, (fid, name) in enumerate(cfg["files"].items()):
                         "text='%{pts\\:flt}':fontsize=26:fontcolor=yellow:borderw=3:x=8:y=8,tile=4x3",
                         "-frames:v", "1", "-q:v", "4", f"{OUT}/{slug}.jpg"], check=True)
     except Exception as exc:
-        item["error"] = str(exc)
-        print("FAILED", name, exc, flush=True)
+        item["error"] = " ".join(str(exc).split())[:120]
+        print("FAILED", name, item["error"], flush=True)
     finally:
         if os.path.exists("footage_tmp.mp4"):
             os.remove("footage_tmp.mp4")
