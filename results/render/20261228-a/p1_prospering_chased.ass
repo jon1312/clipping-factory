@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.20,0:00:00.62,Cap,{\c&H00E5FF&}SHOOTING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.32,0:00:01.86,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} NEED HELP.
+Dialogue: 0,0:00:01.86,0:00:02.36,Cap,I {\c&H00E5FF&}NEED{\c&HFFFFFF&} HELP.
+Dialogue: 0,0:00:02.36,0:00:02.62,Cap,I NEED {\c&H00E5FF&}HELP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.90,0:00:03.08,Cap,{\c&H00E5FF&}LIGHT{\c&HFFFFFF&} UP.
+Dialogue: 0,0:00:03.08,0:00:03.28,Cap,LIGHT {\c&H00E5FF&}UP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.48,0:00:03.48,Cap,{\c&H00E5FF&}LIGHT{\c&HFFFFFF&} EM UP.
+Dialogue: 0,0:00:03.48,0:00:03.60,Cap,LIGHT {\c&H00E5FF&}EM{\c&HFFFFFF&} UP.
+Dialogue: 0,0:00:03.60,0:00:03.82,Cap,LIGHT EM {\c&H00E5FF&}UP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.90,0:00:03.94,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DON'T HAVE
+Dialogue: 0,0:00:03.94,0:00:04.02,Cap,I {\c&H00E5FF&}DON'T{\c&HFFFFFF&} HAVE
+Dialogue: 0,0:00:04.02,0:00:04.18,Cap,I DON'T {\c&H00E5FF&}HAVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.18,0:00:04.62,Cap,{\c&H00E5FF&}MOBILITY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.42,0:00:05.50,Cap,{\c&H00E5FF&}THEY{\c&HFFFFFF&} CHASING ME.
+Dialogue: 0,0:00:05.50,0:00:05.88,Cap,THEY {\c&H00E5FF&}CHASING{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:05.88,0:00:06.30,Cap,THEY CHASING {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.94,0:00:07.00,Cap,{\c&H00E5FF&}HELP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.60,0:00:07.96,Cap,{\c&H00E5FF&}HELP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.40,0:00:08.94,Cap,{\c&H00E5FF&}HELP{\c&HFFFFFF&} ME PLEASE.
+Dialogue: 0,0:00:08.94,0:00:09.08,Cap,HELP {\c&H00E5FF&}ME{\c&HFFFFFF&} PLEASE.
+Dialogue: 0,0:00:09.08,0:00:09.48,Cap,HELP ME {\c&H00E5FF&}PLEASE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.74,0:00:09.74,Cap,{\c&H00E5FF&}HELP{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:09.74,0:00:10.72,Cap,HELP {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.17,0:00:13.47,Cap,{\c&H00E5FF&}KEEP{\c&HFFFFFF&} SHOOTING.
+Dialogue: 0,0:00:13.47,0:00:15.43,Cap,KEEP {\c&H00E5FF&}SHOOTING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.63,0:00:15.73,Cap,{\c&H00E5FF&}KEEP{\c&HFFFFFF&} SHOOTING.
+Dialogue: 0,0:00:15.73,0:00:16.03,Cap,KEEP {\c&H00E5FF&}SHOOTING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.15,0:00:17.35,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HIT EM.
+Dialogue: 0,0:00:17.35,0:00:18.21,Cap,I {\c&H00E5FF&}HIT{\c&HFFFFFF&} EM.
+Dialogue: 0,0:00:18.21,0:00:18.35,Cap,I HIT {\c&H00E5FF&}EM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.09,0:00:19.55,Cap,{\c&H00E5FF&}60.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.35,0:00:20.89,Cap,{\c&H00E5FF&}60{\c&HFFFFFF&} AGAIN.
+Dialogue: 0,0:00:20.89,0:00:21.21,Cap,60 {\c&H00E5FF&}AGAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.34,0:00:25.74,Cap,{\c&H00E5FF&}NICE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.90,0:00:26.02,Cap,{\c&H00E5FF&}ALL{\c&HFFFFFF&} DEAD.
+Dialogue: 0,0:00:26.02,0:00:26.20,Cap,ALL {\c&H00E5FF&}DEAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.30,0:00:26.42,Cap,{\c&H00E5FF&}LET'S{\c&HFFFFFF&} GO.
+Dialogue: 0,0:00:26.42,0:00:26.56,Cap,LET'S {\c&H00E5FF&}GO.{\c&HFFFFFF&}
