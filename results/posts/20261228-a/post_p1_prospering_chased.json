@@ -1,0 +1,16 @@
+{
+ "clip_id": "p1_prospering_chased",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."
+     }
+    }
+   },
+   "post_id": null
+  }
+ ]
+}
