@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:08.48,0:00:08.70,Cap,{\c&H00E5FF&}ME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.86,0:00:09.14,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME,
+Dialogue: 0,0:00:09.14,0:00:09.50,Cap,ON {\c&H00E5FF&}ME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.50,0:00:09.58,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME,
+Dialogue: 0,0:00:09.58,0:00:09.70,Cap,ON {\c&H00E5FF&}ME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.70,0:00:09.80,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} ME DIDN'T
+Dialogue: 0,0:00:09.80,0:00:11.00,Cap,ON {\c&H00E5FF&}ME{\c&HFFFFFF&} DIDN'T
+Dialogue: 0,0:00:11.00,0:00:11.30,Cap,ON ME {\c&H00E5FF&}DIDN'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.30,0:00:11.42,Cap,{\c&H00E5FF&}GET{\c&HFFFFFF&} HERE DOUBLE
+Dialogue: 0,0:00:11.42,0:00:15.52,Cap,GET {\c&H00E5FF&}HERE{\c&HFFFFFF&} DOUBLE
+Dialogue: 0,0:00:15.52,0:00:15.74,Cap,GET HERE {\c&H00E5FF&}DOUBLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.94,0:00:16.54,Cap,{\c&H00E5FF&}HERE{\c&HFFFFFF&} THAT GUY
+Dialogue: 0,0:00:16.54,0:00:17.36,Cap,HERE {\c&H00E5FF&}THAT{\c&HFFFFFF&} GUY
+Dialogue: 0,0:00:17.36,0:00:17.50,Cap,HERE THAT {\c&H00E5FF&}GUY{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.50,0:00:19.12,Cap,{\c&H00E5FF&}RAN{\c&HFFFFFF&} I HAVE
+Dialogue: 0,0:00:19.12,0:00:19.58,Cap,RAN {\c&H00E5FF&}I{\c&HFFFFFF&} HAVE
+Dialogue: 0,0:00:19.58,0:00:19.66,Cap,RAN I {\c&H00E5FF&}HAVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.66,0:00:19.78,Cap,{\c&H00E5FF&}A{\c&HFFFFFF&} CROWN,
+Dialogue: 0,0:00:19.78,0:00:19.92,Cap,A {\c&H00E5FF&}CROWN,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.02,0:00:20.06,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE A
+Dialogue: 0,0:00:20.06,0:00:20.14,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:20.14,0:00:20.26,Cap,I HAVE {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.26,0:00:23.92,Cap,{\c&H00E5FF&}CROWN{\c&HFFFFFF&} GOOD JOB
+Dialogue: 0,0:00:23.92,0:00:24.10,Cap,CROWN {\c&H00E5FF&}GOOD{\c&HFFFFFF&} JOB
+Dialogue: 0,0:00:24.10,0:00:24.42,Cap,CROWN GOOD {\c&H00E5FF&}JOB{\c&HFFFFFF&}
