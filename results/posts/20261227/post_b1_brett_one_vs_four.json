@@ -1,0 +1,22 @@
+{
+ "clip_id": "b1_brett_one_vs_four",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b31c93865381f754b7c6c59",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b31c93865381f754b7c6c59",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DhebgFJqm7p/"
+  }
+ ]
+}
