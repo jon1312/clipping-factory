@@ -1,0 +1,78 @@
+{
+ "batch": "20261228-a",
+ "notes": "PREP afternoon 20261228-a (automatic run 14:49). Slot 4 = Prospering (newest VOD v2970275038, Dec 28), slot 5 = Brett (no stream newer than v2961861719). Both youtube_skip: true: the day's YouTube post goes to Bullseye in the evening batch (00:23 on 29.12.), and a YouTube post at 17:23/19:23 would hit the 1-per-day limit before it. Rendered 4 candidates; dropped p2_prospering_tree (weak, garbled captions) and b2_brett_landed_on (messy, ends in storm). b1 re-rendered once with a hook that matches the payoff. CR budget not checked (no browser in cloud run).",
+ "clips": [
+  {
+   "id": "p1_prospering_chased",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228-a/p1_prospering_chased.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@jprospering\nNo mobility, a full team chasing him... so Prospering turns around and fights.\n#fortnite #fortniteclips #prospering #fortniteinfinite #clutch",
+    "instagram": "@prosperingfn\nProspering has no mobility and a whole team chasing him in Fortnite, so he stops running and starts shooting.\n#fortnite #fortniteclips #prospering #fortniteinfinite #clutch\nWould you have turned around or kept running?",
+    "first_comment": "Turn and fight or keep running? 👇",
+    "youtube": "@TimeToProsperTv\nProspering has no mobility and a full team chasing him in Fortnite Infinite. Turn and fight or run?\n#fortnite #prospering #fortniteclips #shorts",
+    "youtube_title": "Prospering Gets Chased With No Mobility, Then Turns Around | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 27.6,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2970275038",
+    "vod_url": "https://www.twitch.tv/videos/2970275038",
+    "segments": [
+     [
+      38766.0,
+      38768.0
+     ],
+     [
+      38746.5,
+      38757.5
+     ],
+     [
+      38763.5,
+      38778.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b1_brett_doom_shotgun",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228-a/b1_brett_doom_shotgun.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett called him a bot mid box fight... guess what happened next?\n#fortnite #fortniteclips #brettliftsxp #boxfight",
+    "instagram": "@BrettLiftsXP\nBrett is in a Fortnite box fight with the Doom shotgun and calls his opponent a bot, two seconds before it all goes wrong.\n#fortnite #fortniteclips #brettliftsxp #boxfight\nDid he deserve that one?",
+    "first_comment": "Did Brett deserve that? 👇",
+    "youtube": "@BrettLiftsXP\nBrett calls his opponent a bot in a Fortnite box fight, then this happens. Did he deserve it?\n#fortnite #brettliftsxp #fortniteclips #shorts",
+    "youtube_title": "BrettLiftsXP Calls Him a Bot, Two Seconds Later | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 23.4,
+   "game": "Fortnite",
+   "source": {
+    "vod": "v2961861719",
+    "vod_url": "https://www.twitch.tv/videos/2961861719",
+    "segments": [
+     [
+      3760.5,
+      3772.0
+     ],
+     [
+      3774.0,
+      3779.0
+     ],
+     [
+      3785.0,
+      3791.8
+     ]
+    ]
+   }
+  }
+ ]
+}
