@@ -1,0 +1,23 @@
+{
+ "id": "bb1_trailer",
+ "source_url": "https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/references/videos/0dc0a638-7ee2-49a6-822b-8c6b4086bc33.mp4",
+ "segments": [
+  [
+   17.6,
+   19.6
+  ],
+  [
+   0.0,
+   20.0
+  ]
+ ],
+ "hook": "FORTNITE BASKETBALL\nLOOKS TOO REAL",
+ "campaign": "Bullseye Basketball (Fortnite map)",
+ "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
+ "layout": "wide",
+ "captions": [],
+ "game": {
+  "x": 0.19,
+  "w": 0.62
+ }
+}
