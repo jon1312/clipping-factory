@@ -1,13 +1,12 @@
 {
  "batch": "20261228",
- "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer). Slot 1 = 00:23 on 29 December; the 17:23 and 19:23 runs on 28 December must not post it as a catch-up.",
+ "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer). Slot 1 = 00:23 on 29 December; the 17:23 and 19:23 runs on 28 December must not post it as a catch-up. Clip shortened on 2026-12-28: the part with the LeBron (Space Jam) skin was removed; use tt_path for the TikTok upload.",
  "clips": [
   {
    "id": "bb1_trailer",
    "campaign": "Bullseye Basketball (Fortnite map)",
    "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
-   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228-bb/bb1_trailer.mp4",
-   "tt_url": "results/render/20261228-bb/bb1_trailer_tt.mp4",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb1_trailer.mp4",
    "slot": 1,
    "texts": {
     "tiktok": "Map code 9873-7595-3830\nThis is Fortnite, not 2K... which basket was the cleanest?\n#BullseyeBasketball #fortnite #fortnitemaps #fortnitecreative #ad",
@@ -17,7 +16,7 @@
    },
    "status": "ready",
    "youtube_skip": false,
-   "length_s": 21.2,
+   "length_s": 17.8,
    "game": "Fortnite",
    "source": {
     "source_url": "campaign reference video (see campaigns.json sources)",
@@ -35,16 +34,13 @@
       5.9
      ],
      [
-      6.2,
-      9.6
-     ],
-     [
       15.0,
       20.0
      ]
     ]
    },
-   "post_not_before": "2026-12-29T00:20+01:00"
+   "post_not_before": "2026-12-29T00:20+01:00",
+   "tt_path": "results/stock/bullseye/bb1_trailer_tt.mp4"
   }
  ]
 }
