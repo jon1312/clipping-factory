@@ -6,11 +6,17 @@
    "create": {
     "data": {
      "createPost": {
-      "message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."
+      "post": {
+       "id": "6b31bc12463a1e3678a6df44",
+       "status": "sending",
+       "externalLink": null
+      }
      }
     }
    },
-   "post_id": null
+   "post_id": "6b31bc12463a1e3678a6df44",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DheVKGMhu74/"
   }
  ]
 }
