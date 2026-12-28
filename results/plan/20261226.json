@@ -82,8 +82,8 @@
     "instagram": true,
     "youtube": false
    },
-   "youtube_pending": true,
-   "notes": "Posted 2026-12-27 on Aleš's request. YouTube NOT posted: daily limit of 1 post reached (p1 the same day). Post to YouTube only if Aleš asks."
+   "youtube_pending": false,
+   "notes": "Posted to TikTok + IG only (YouTube daily limit). Do not post it again."
   },
   {
    "id": "p2_prospering_crown",
@@ -114,16 +114,16 @@
    "posted_at": "2026-12-27T16:50Z",
    "links": {
     "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724028094276717846",
-    "instagram": "https://www.instagram.com/reel/DhdZPTUMFC0/"
+    "instagram": "https://www.instagram.com/reel/DhdZPTUMFC0/",
+    "youtube": "https://www.youtube.com/watch?v=a_KeMOtLBSE"
    },
    "tiktok_sound": "Aura Infinita Lenta - HXLB DARK (-18 dB)",
    "submitted": {
     "tiktok": true,
     "instagram": true,
-    "youtube": false
+    "youtube": true
    },
-   "youtube_pending": true,
-   "notes": "Posted 2026-12-27 on Aleš's request. YouTube NOT posted: daily limit of 1 post reached (p1 the same day). Post to YouTube only if Aleš asks."
+   "notes": "TikTok + IG posted 2026-12-27; YouTube 2026-12-28 with the new layout (render 20261226-yt/p2_crown_v2)."
   }
  ],
  "notes": "PREP 20261226: 5 candidates rendered; dropped p3 (spectating, weak) and b2 Doom (garbled/crude captions). b1 Brett is medium-strength (punchline is spoken while looting); shipped because face+banner+reaction ok."
