@@ -1,6 +1,6 @@
 {
  "batch": "20261228",
- "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer). Slot 1 = 00:23 on 29 December; the 17:23 and 19:23 runs on 28 December must not post it as a catch-up. Clip shortened on 2026-12-28: the part with the LeBron (Space Jam) skin was removed; use tt_path for the TikTok upload.",
+ "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer). Slot 1 = 00:23 on 29 December; the 17:23 and 19:23 runs on 28 December must not post it as a catch-up. Clip shortened on 2026-12-28: the part with the LeBron (Space Jam) skin was removed; use tt_path for the TikTok upload. | PREP evening run 21:49 (2026-12-28): slot 1 kept unchanged; added slot 2 = Prospering (v2970275038, newest finished VOD; v2971278804 still recording) and slot 3 = Brett (tail 5350-6650 of v2961861719, analysed as batch 20261228-b because the first 5400 s were mined). Both youtube_skip: true. Rendered 3 candidates, dropped p2_prospering_position (weaker payoff); b1 re-rendered once (first cut opened on a lobby menu). Instagram first_comment kept in the plan but Buffer free plan rejects it (see insights). CR budget not checked (no browser in cloud run).",
  "clips": [
   {
    "id": "bb1_trailer",
@@ -41,6 +41,80 @@
    },
    "post_not_before": "2026-12-29T00:20+01:00",
    "tt_path": "results/stock/bullseye/bb1_trailer_tt.mp4"
+  },
+  {
+   "id": "p1_prospering_broken_gun",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228/p1_prospering_broken_gun.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "@jprospering\nProspering will not stop spamming the noob tube in Fortnite... is this gun broken?\n#fortnite #fortniteclips #prospering #fortniteinfinite #noobtube",
+    "instagram": "@prosperingfn\nProspering gets the noob tube in Fortnite Infinite and refuses to stop spamming it. His verdict at the end says it all.\n#fortnite #fortniteclips #prospering #fortniteinfinite #noobtube\nShould this gun get nerfed?",
+    "first_comment": "Nerf it or leave it? 👇",
+    "youtube": "@TimeToProsperTv\nProspering spams the noob tube in Fortnite Infinite. Should this gun get nerfed?\n#fortnite #prospering #fortniteclips #shorts",
+    "youtube_title": "Prospering Says This Fortnite Gun Is Broken | Noob Tube Spam"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 24.6,
+   "game": "Fortnite",
+   "hook": "THIS FORTNITE GUN\nIS NOT FAIR",
+   "source": {
+    "vod": "v2970275038",
+    "vod_url": "https://www.twitch.tv/videos/2970275038",
+    "segments": [
+     [
+      37844.0,
+      37846.5
+     ],
+     [
+      37829.0,
+      37851.0
+     ]
+    ]
+   },
+   "post_not_before": "2026-12-29T02:20+01:00",
+   "tt_path": "results/render/20261228/p1_prospering_broken_gun_tt.mp4"
+  },
+  {
+   "id": "b1_brett_itch_nose",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228/b1_brett_itch_nose.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett itched his nose for one second and got picked up by a stream sniper... would you be mad?\n#fortnite #fortniteclips #brettliftsxp #streamsniper",
+    "instagram": "@BrettLiftsXP\nBrett looks away for one second to itch his nose in Fortnite and a stream sniper picks him up and carries him off.\n#fortnite #fortniteclips #brettliftsxp #streamsniper\nWhat would you do if a stream sniper carried you?",
+    "first_comment": "Worst way to get caught? 👇",
+    "youtube": "@BrettLiftsXP\nBrett itched his nose for one second in Fortnite and got carried off by a stream sniper. Would you be mad?\n#fortnite #brettliftsxp #fortniteclips #shorts",
+    "youtube_title": "BrettLiftsXP Itched His Nose and Got Carried Away | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 23.8,
+   "game": "Fortnite",
+   "hook": "HE ITCHED HIS NOSE\nFOR ONE SECOND",
+   "source": {
+    "vod": "v2961861719",
+    "vod_url": "https://www.twitch.tv/videos/2961861719",
+    "segments": [
+     [
+      6534.0,
+      6536.0
+     ],
+     [
+      6525.3,
+      6541.5
+     ],
+     [
+      6554.5,
+      6560.0
+     ]
+    ]
+   },
+   "post_not_before": "2026-12-29T03:20+01:00",
+   "tt_path": "results/render/20261228/b1_brett_itch_nose_tt.mp4"
   }
  ]
 }
