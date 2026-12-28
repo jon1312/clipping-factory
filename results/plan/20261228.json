@@ -1,0 +1,49 @@
+{
+ "batch": "20261228",
+ "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer).",
+ "clips": [
+  {
+   "id": "bb1_trailer",
+   "campaign": "Bullseye Basketball (Fortnite map)",
+   "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261228-bb/bb1_trailer.mp4",
+   "tt_url": "results/render/20261228-bb/bb1_trailer_tt.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "Map code 9873-7595-3830\nThis is Fortnite, not 2K... which basket was the cleanest?\n#BullseyeBasketball #fortnite #fortnitemaps #fortnitecreative #ad",
+    "instagram": "Map code 9873-7595-3830\nSomebody built real basketball inside Fortnite: crossovers, putbacks and deep threes.\n#BullseyeBasketball #fortnite #fortnitemaps #fortnitecreative #ad\nWhich basket was the cleanest?",
+    "youtube": "Map code 9873-7595-3830\nBullseye Basketball is a Fortnite map with crossovers, putbacks and deep threes. Which basket was the cleanest?\n#BullseyeBasketball #fortnite #fortnitemaps #ad #shorts",
+    "youtube_title": "Fortnite Basketball Looks Way Too Real | Bullseye Basketball"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 21.2,
+   "game": "Fortnite",
+   "source": {
+    "source_url": "campaign reference video (see campaigns.json sources)",
+    "segments": [
+     [
+      17.6,
+      19.6
+     ],
+     [
+      10.0,
+      14.8
+     ],
+     [
+      0.0,
+      5.9
+     ],
+     [
+      6.2,
+      9.6
+     ],
+     [
+      15.0,
+      20.0
+     ]
+    ]
+   }
+  }
+ ]
+}
