@@ -54,7 +54,7 @@
     "youtube": "@BrettLiftsXP\nBrett gets attacked by four players with reboots disabled in Fortnite. Fight or run?\n#fortnite #brettliftsxp #fortniteclips #shorts",
     "youtube_title": "BrettLiftsXP Gets Jumped 1v4 With Reboots Disabled | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 19.1,
    "game": "Fortnite",
@@ -67,7 +67,18 @@
       3206.0
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-28T02:31Z",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724176298670607638",
+    "instagram": "https://www.instagram.com/reel/DhebgFJqm7p/"
+   },
+   "tiktok_sound": "Run The Block (Clint Moser), -18 dB (~12 %), original audio 100 %",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "YouTube skipped (youtube_skip). Instagram posted without first_comment (Buffer free plan rejects it, see insights). Both submitted on CR ~25 min after publishing."
   },
   {
    "id": "p1_prospering_reboot_van",
