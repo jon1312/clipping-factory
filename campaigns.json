@@ -2,6 +2,52 @@
  "_note": "Reviewed 2026-12-26. Page niche = Fortnite/gaming streamer clips. ACTIVE: BrettLiftsXP and Prospering. Everything whose status starts with 'paused' is skipped. YouTube Shorts is the platform that brings views, so campaigns must pay YouTube and have a low minimum (<= ~2,000 views). Checked and rejected: Caylus GTA 6 and the new Foltyn GTA 6 (min $30-37.50 = 20k+ views), Lacy $30K (prize pool, 1,195 clippers), Alex Tripod (needs his own fan account), SSundee/Elliot (min $5, YouTube source).",
  "campaigns": [
   {
+   "name": "Bullseye Basketball (Fortnite map)",
+   "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
+   "status": "active (joined 2026-12-28; $955 of $1,000 left, 11 clippers)",
+   "joined": "2026-12-28",
+   "source": "supplied",
+   "platforms": {
+    "tiktok": {
+     "cpm": 1.5,
+     "min": 1.0
+    },
+    "instagram": {
+     "cpm": 1.5,
+     "min": 1.0
+    },
+    "youtube": {
+     "cpm": 1.5,
+     "min": 1.0
+    }
+   },
+   "tag_first_line": "Map code 9873-7595-3830",
+   "top_graphic": "bullseye_code.png",
+   "layout": "wide",
+   "game": {
+    "x": 0.19,
+    "w": 0.62
+   },
+   "sources": [
+    {
+     "url": "https://crusercontent.com/organizations/bc3ab709-6ca3-4cd5-84c2-14c3b3286146/campaigns/references/videos/0dc0a638-7ee2-49a6-822b-8c6b4086bc33.mp4",
+     "name": "basketball trailer",
+     "seconds": 20.1,
+     "status": "free"
+    }
+   ],
+   "drive_folder": "https://drive.google.com/drive/folders/10y-3qyu6Ft9-5oq3uFVueQKrUHSnxskc (28 clips; Google refuses downloads from GitHub, see _note)",
+   "rules": [
+    "map code 9873-7595-3830 clearly at the top of EVERY video (render.py adds top_graphic by itself)",
+    "caption must include #BullseyeBasketball (also add #fortnite and #ad)",
+    "never mention V-Bucks, XP, free skins or rewards (not in caption, hook or on screen)",
+    "no Marvel/DC/other licensed crossover skins; no added Fortnite or Epic Games logos",
+    "own edit of supplied footage or own gameplay; never repost another clipper's video",
+    "no slurs, sexual content, gambling; no bought or botted views",
+    "ideas: ankle breakers, poster dunks, full-court threes, buzzer beaters, how real it looks for Fortnite"
+   ]
+  },
+  {
    "name": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "source": "twitch",

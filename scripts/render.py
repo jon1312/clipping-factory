@@ -10,6 +10,11 @@ Reads triggers/render.json:
    "facecam": {"x":0,"y":0,"w":0.28,"h":0.29},          # optional, fractions of the source frame
    "game": {"x":0.30,"w":0.60},                         # optional
    "banner": "path/to/banner.png" | null}]}
+Footage a campaign supplies: use "source_url" (direct video file) or "drive_id" instead of "vod_url"
+(segments = seconds in that file). Google refuses most Drive downloads from GitHub's servers.
+"layout": "wide" = gameplay crop ("game" box) in the middle on a blurred background, for clips without a facecam.
+"captions": false skips the speech captions (footage without talking).
+A campaign's "top_graphic" in campaigns.json (e.g. a required map code) is placed below the iPhone camera zone.
 Writes out/<id>.mp4 and out/<id>.json.
 """
 import json
@@ -28,10 +33,24 @@ def campaign_banner(c):
             b = camp.get("banner")
             return f"assets/{b}" if b else None
     return None
+
+
+def campaign_top_graphic(c):
+    for camp in CAMPAIGNS:
+        if (c.get("cr_id") == camp["cr_id"] or c.get("campaign") == camp["name"]) and camp.get("top_graphic"):
+            path = f"assets/{camp['top_graphic']}"
+            if not os.path.exists(path):  # it is a campaign requirement: a clip without it would be rejected
+                raise RuntimeError(f"required graphic missing: {path}")
+            return path
+    return None
+
+
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 # iPhone safe zone (1080x1920): the camera cut-out and the app's top tabs cover roughly y < 280, so no text goes there.
 CAM_Y, HOOK_Y_SPLIT, GAME_Y, HOOK_Y_FULL = 150, 778, 960, 300
+# wide layout: top graphic (y 290-450), hook, then the gameplay crop
+TOP_Y, HOOK_Y_WIDE, GAME_Y_WIDE = 290, 480, 680
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SWEARS = ["fuck", "shit", "bitch", "nigga", "nigger", "cunt", "dick", "pussy", "hoe", "whore", "slut"]
 
@@ -65,8 +84,15 @@ for c in cfg["clips"]:
         lo = max(min(s for s, _ in segs_in) - 1, 0)
         hi = max(e for _, e in segs_in) + 1
         raw = f"{OUT}/{cid}_raw.mp4"
-        run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections", f"*{lo}-{hi}",
-             "--force-keyframes-at-cuts", "-o", raw, c["vod_url"]])
+        if c.get("source_url"):  # direct video file from the campaign page
+            lo = 0
+            run(["curl", "-fsSL", "-o", raw, c["source_url"]])
+        elif c.get("drive_id"):
+            lo = 0
+            run(["gdown", "--quiet", "-O", raw, f"https://drive.google.com/uc?id={c['drive_id']}"])
+        else:
+            run(["yt-dlp", "-f", "best[height<=1080]/best", "--download-sections", f"*{lo}-{hi}",
+                 "--force-keyframes-at-cuts", "-o", raw, c["vod_url"]])
 
         # 1. cut list -> one continuous source
         parts = []
@@ -81,7 +107,7 @@ for c in cfg["clips"]:
         os.remove(raw)
 
         # 2. word-by-word captions: 3-word chunks, the spoken word highlighted yellow
-        segs, _ = model.transcribe(src, word_timestamps=True, vad_filter=True)
+        segs = model.transcribe(src, word_timestamps=True, vad_filter=True)[0] if c.get("captions", True) else []
         words = [w for s in segs for w in (s.words or [])
                  if (w.probability or 0) >= 0.55 and w.word.strip()]  # unsure words (game noise) are not shown
         chunks, cur = [], []
@@ -112,12 +138,13 @@ for c in cfg["clips"]:
         # 3. layout
         lines = [l.strip().upper() for l in c.get("hook", "").split("\n") if l.strip()]
         hook_filters = []
+        HOOK_Y = {"split": HOOK_Y_SPLIT, "wide": HOOK_Y_WIDE}
         for i, line in enumerate(lines):
             hf = f"{OUT}/{cid}_hook{i}.txt"
             open(hf, "w").write(line)
             hook_filters.append(
                 f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
-                f"bordercolor=black:x=(w-text_w)/2:y={(HOOK_Y_SPLIT if layout == 'split' else HOOK_Y_FULL) + i * 86}")
+                f"bordercolor=black:x=(w-text_w)/2:y={HOOK_Y.get(layout, HOOK_Y_FULL) + i * 86}")
         hooks = ",".join(hook_filters) or "null"
         if layout == "split":
             cam = c.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
@@ -130,6 +157,15 @@ for c in cfg["clips"]:
                 f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2,crop=1080:'min(ih,{1920 - GAME_Y})':0:'ih-oh'[gm];"
                 f"[bg][cam]overlay=0:{CAM_Y}[v0];[v0][gm]overlay=0:H-h[v1];"
             )
+        elif layout == "wide":
+            game = c.get("game", {"x": 0.20, "w": 0.60})
+            fc = (
+                "[0:v]split=2[a][g];"
+                "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+                "boxblur=30:5,eq=brightness=-0.25[bg];"
+                f"[g]crop=iw*{game['w']}:ih*{game.get('h', 1)}:iw*{game['x']}:ih*{game.get('y', 0)},scale=1080:-2[gm];"
+                f"[bg][gm]overlay=0:{GAME_Y_WIDE}[v1];"
+            )
         else:
             fc = ("[0:v]scale=-2:1920,crop=1080:1920[v0];"
                   f"[v0]drawbox=x=0:y={HOOK_Y_FULL - 30}:w=iw:h=220:color=black@0.55:t=fill[v1];")
@@ -141,6 +177,12 @@ for c in cfg["clips"]:
             inputs += ["-i", banner]
             fc += ";[1:v]scale=560:-2[bn];[v3][bn]overlay=(W-w)/2:H-h-60[v4]"
             last = "[v4]"
+        graphic = campaign_top_graphic(c)
+        if graphic:
+            inputs += ["-i", graphic]
+            fc += (f";[{inputs.count('-i') - 1}:v]scale=900:160:force_original_aspect_ratio=decrease[tg];"
+                   f"{last}[tg]overlay=(W-w)/2:{TOP_Y}[v5]")
+            last = "[v5]"
         out = f"{OUT}/{cid}.mp4"
         run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", last, "-map", "0:a?",
              "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
