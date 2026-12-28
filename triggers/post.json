@@ -1,13 +1,14 @@
 {
  "batch": "20261226",
- "clip_id": "p2_prospering_crown",
+ "clip_id": "p2_crown_v2",
  "draft": false,
- "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226/p2_prospering_crown.mp4",
+ "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261226-yt/p2_crown_v2.mp4",
  "posts": [
   {
-   "service": "instagram",
-   "channelId": "6b0ef1ea8541f09ecb0b5fb8",
-   "text": "@prosperingfn\nProspering's squad fights for the Infinite Crown in Fortnite, one knock decides who walks away with it.\n#fortnite #fortniteclips #prospering #fortnitecrown #fortniteinfinite\nWho should have picked up the crown?"
+   "service": "youtube",
+   "channelId": "6b142df48541f09ecb576ba4",
+   "text": "@TimeToProsperTv\nProspering is one knock away from the Infinite Crown in Fortnite\n#fortnite #prospering #fortniteclips #shorts",
+   "title": "Prospering Fights for the Infinite Crown in Fortnite"
   }
  ]
 }

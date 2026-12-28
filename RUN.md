@@ -131,6 +131,7 @@ Batch: see the slot table above.
    deselect any clip of another creator (seen 2026-12-27: a Prospering post was preselected in Brett's campaign).
 4b. YOUTUBE LIMIT: since 2026-12-27 the channel accepts only 1 post per day ("maximum number of posts YouTube allows in a
    day (1)"). Send only the strongest clip of the day to YouTube; do not try to get around the limit.
+   Skip YouTube for a clip marked `youtube_skip: true` in the plan. PREP marks every clip of the day except the strongest one.
 5. Update the plan entry (`status: posted`, links, submitted true/false) on the results branch.
 6. Short report (SendUserMessage + PushNotification), in Slovenian: what was posted, links, submitted or not.
    Slot 3 also summarises the whole night.
