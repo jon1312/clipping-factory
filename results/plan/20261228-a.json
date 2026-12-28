@@ -15,7 +15,7 @@
     "youtube": "@TimeToProsperTv\nProspering has no mobility and a full team chasing him in Fortnite Infinite. Turn and fight or run?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Gets Chased With No Mobility, Then Turns Around | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 27.6,
    "game": "Fortnite",
@@ -36,7 +36,18 @@
       38778.0
      ]
     ]
-   }
+   },
+   "posted_at": "2026-12-28T17:30+01:00 (TikTok), ~17:42 (Instagram)",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724393234461478166",
+    "instagram": "https://www.instagram.com/reel/Dhf8X8zzQLq/"
+   },
+   "tiktok_sound": "Final Game Showdown (ProdByLucK), -17 dB (~14 %), original audio 0 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "YouTube skipped (youtube_skip). Instagram first_comment rejected by Buffer free plan -> reposted without it (first attempt created nothing)."
   },
   {
    "id": "b1_brett_doom_shotgun",
