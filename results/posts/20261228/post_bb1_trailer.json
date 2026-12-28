@@ -1,0 +1,27 @@
+{
+ "clip_id": "bb1_trailer",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."
+     }
+    }
+   },
+   "post_id": null
+  },
+  {
+   "service": "youtube",
+   "create": {
+    "data": {
+     "createPost": {
+      "message": "You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+     }
+    }
+   },
+   "post_id": null
+  }
+ ]
+}
