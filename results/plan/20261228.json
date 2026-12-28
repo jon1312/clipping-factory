@@ -1,6 +1,6 @@
 {
  "batch": "20261228",
- "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer).",
+ "notes": "Slot 1 was prepared in advance (2026-12-28 afternoon): first Bullseye Basketball clip. PREP: keep it as it is, add only slots 2 and 3 and mark both youtube_skip: true (the day's single YouTube post is bb1_trailer). Slot 1 = 00:23 on 29 December; the 17:23 and 19:23 runs on 28 December must not post it as a catch-up.",
  "clips": [
   {
    "id": "bb1_trailer",
@@ -43,7 +43,8 @@
       20.0
      ]
     ]
-   }
+   },
+   "post_not_before": "2026-12-29T00:20+01:00"
   }
  ]
 }
