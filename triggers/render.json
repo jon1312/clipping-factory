@@ -34,15 +34,19 @@
    "id": "b1_brett_itch_nose",
    "segments": [
     [
-     6599.5,
-     6603.5
+     6534.0,
+     6536.0
     ],
     [
      6525.3,
-     6545.5
+     6541.5
+    ],
+    [
+     6554.5,
+     6560.0
     ]
    ],
-   "hook": "HE LOOKED AWAY\nFOR ONE SECOND",
+   "hook": "HE ITCHED HIS NOSE\nFOR ONE SECOND",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
@@ -58,35 +62,6 @@
     "w": 0.6
    },
    "vod_url": "https://www.twitch.tv/videos/2961861719"
-  },
-  {
-   "id": "p2_prospering_position",
-   "segments": [
-    [
-     38619.5,
-     38621.5
-    ],
-    [
-     38601.5,
-     38625.5
-    ]
-   ],
-   "hook": "WHAT A POSITION\nIN FORTNITE",
-   "campaign": "Prospering Fortnite",
-   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.315,
-    "w": 0.252,
-    "h": 0.252
-   },
-   "game": {
-    "x": 0.27,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2970275038"
   }
  ]
 }
