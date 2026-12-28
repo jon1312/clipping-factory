@@ -1,0 +1,131 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[
+ {
+  "n": 0,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb1_trailer.mp4",
+  "name": "bb1_trailer.mp4",
+  "seconds": 17.8,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 24,
+  "speech": []
+ },
+ {
+  "n": 1,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb4_poster.mp4",
+  "name": "bb4_poster.mp4",
+  "seconds": 16.3,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 24,
+  "speech": []
+ },
+ {
+  "n": 2,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb5_ankles.mp4",
+  "name": "bb5_ankles.mp4",
+  "seconds": 13.4,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 20,
+  "speech": []
+ },
+ {
+  "n": 3,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb6_block.mp4",
+  "name": "bb6_block.mp4",
+  "seconds": 15.1,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 25,
+  "speech": []
+ },
+ {
+  "n": 4,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb7_dribble.mp4",
+  "name": "bb7_dribble.mp4",
+  "seconds": 19.3,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 31,
+  "speech": [
+   [
+    9.2,
+    12.2,
+    "on himself folks",
+    0.28
+   ]
+  ]
+ },
+ {
+  "n": 5,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb8_putback.mp4",
+  "name": "bb8_putback.mp4",
+  "seconds": 14.1,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 24,
+  "speech": []
+ },
+ {
+  "n": 6,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb9_revenge.mp4",
+  "name": "bb9_revenge.mp4",
+  "seconds": 14.3,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 19,
+  "speech": []
+ },
+ {
+  "n": 7,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb10_handles.mp4",
+  "name": "bb10_handles.mp4",
+  "seconds": 13.3,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 22,
+  "speech": []
+ },
+ {
+  "n": 8,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb11_spin.mp4",
+  "name": "bb11_spin.mp4",
+  "seconds": 13.5,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 22,
+  "speech": []
+ },
+ {
+  "n": 9,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb12_threes.mp4",
+  "name": "bb12_threes.mp4",
+  "seconds": 15.3,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 22,
+  "speech": []
+ },
+ {
+  "n": 10,
+  "drive_id": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb13_nochance.mp4",
+  "name": "bb13_nochance.mp4",
+  "seconds": 15.7,
+  "size": "1080x1920",
+  "fps": "30/1",
+  "audio": true,
+  "mb": 27,
+  "speech": []
+ }
+]
