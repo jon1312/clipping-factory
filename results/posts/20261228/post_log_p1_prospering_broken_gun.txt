@@ -1,0 +1,20 @@
+instagram {"data": {"createPost": {"post": {"id": "6b330c677cf40506c866d05e", "status": "sending", "externalLink": null}}}}
+[
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "post": {
+      "id": "6b330c677cf40506c866d05e",
+      "status": "sending",
+      "externalLink": null
+     }
+    }
+   }
+  },
+  "post_id": "6b330c677cf40506c866d05e",
+  "status": "sent",
+  "externalLink": "https://www.instagram.com/reel/Dhg5TTvAwpq/"
+ }
+]
