@@ -15,7 +15,7 @@
     "youtube": "@TimeToProsperTv\nProspering pushes the final zone in Fortnite Infinite Royale for the win. Would you have pushed or waited?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Clutches the Final Zone in Fortnite Infinite Royale"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 26.4,
    "game": "Fortnite",
@@ -34,7 +34,18 @@
      ]
     ]
    },
-   "tt_path": "results/render/20261229-a/p1_prospering_final_zone_tt.mp4"
+   "tt_path": "results/render/20261229-a/p1_prospering_final_zone_tt.mp4",
+   "posted_at": "2026-12-29T17:30+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724764174533823766",
+    "instagram": "https://www.instagram.com/reel/DhigdUmhotW/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "PHONK AURA SUK (DBLN), -18 dB under original audio",
+   "post_notes": "Slot 4. YouTube skipped (youtube_skip). Instagram via Buffer without first_comment (Buffer free plan rejects it, see insights.md). TikTok native via Chrome. Both submitted to CR in one panel submit (~20 min after publishing)."
   },
   {
    "id": "b1_brett_storm_1v1",
