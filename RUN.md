@@ -106,6 +106,8 @@ Batch: see the slot table above.
    TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8`, YouTube `6b142df48541f09ecb576ba4`.
    YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and the game>}` (published as a public Short, category Gaming).
    Only post to platforms the campaign pays for (`campaigns.json` → platforms).
+   Since 2026-12-30 Buffer is used for Instagram only: YouTube goes through Chrome (3c), and leave `first_comment` out
+   (Buffer free plan rejects the whole Instagram post with it).
 3. Write `triggers/post.json` (`draft: false`, `batch`, `clip_id`, `video_url`, `posts` with service,
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).
 3b. TIKTOK is posted NATIVELY through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you), not Buffer
@@ -135,6 +137,19 @@ Batch: see the slot table above.
    from the linked accounts; pick the one just published.
    CAREFUL: the panel preselects the newest post, whatever its campaign. Before submitting, look at the ticked posts and
    deselect any clip of another creator (seen 2026-12-27: a Prospering post was preselected in Brett's campaign).
+3c. YOUTUBE is posted NATIVELY through Claude in Chrome (Aleš decided 2026-12-30: Buffer free plan now rejects
+   "Automatic publishing to YouTube"). Leave YouTube out of post.json. Only for the clip without `youtube_skip`.
+   - Download the clip's full `video_url`; the upload tool takes max 10 MB, so re-encode if bigger
+     (`ffmpeg -c:v libx264 -preset veryfast -b:v 2800k -maxrate 3200k -bufsize 6000k -c:a aac -b:a 160k -movflags +faststart`,
+     stays 1080x1920) and put it in /mnt/user-data/outputs/ (only files there can be uploaded).
+   - Chrome's default Google account is Jon Zupančič (wrong channel). Open https://studio.youtube.com/?authuser=1 and check
+     the channel name is **peak moments gt6** (channel UCMlXUUlgGZVLT7kPLbRA2BA, account clips.cladue@gmail.com) before anything else.
+   - Open https://studio.youtube.com/channel/UCMlXUUlgGZVLT7kPLbRA2BA/videos/upload?d=ud&authuser=1 → `find` the hidden file input → `file_upload`.
+   - Title = `youtube_title`; description = plan's YouTube text (pick the @TimeToProsperTv / creator mention from the suggestion list).
+   - "Made for kids": the radio click via coordinates does not register — click `tp-yt-paper-radio-button` "Ne, vsebina ni
+     namenjena otrokom" with javascript and check aria-checked=true. Category is already Gaming ("Igre").
+   - Next ×3 → Vidnost: **Javen** → Objavi. Take the https://youtube.com/shorts/<id> link from the share dialog. Close the tab.
+   - Submit on Content Rewards by pasting the link (YouTube posts do not appear in the panel list).
 4b. YOUTUBE LIMIT: since 2026-12-27 the channel accepts only 1 post per day ("maximum number of posts YouTube allows in a
    day (1)"). Send only the strongest clip of the day to YouTube; do not try to get around the limit.
    Skip YouTube for a clip marked `youtube_skip: true` in the plan. PREP marks every clip of the day except the strongest one.
