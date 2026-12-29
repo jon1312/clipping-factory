@@ -1,0 +1,26 @@
+instagram {"data": {"createPost": {"message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."}}}
+youtube {"data": {"createPost": {"message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."}}}
+[
+ {
+  "service": "instagram",
+  "create": {
+   "data": {
+    "createPost": {
+     "message": "Invalid post: First comment requires a paid plan. Please upgrade to use this feature."
+    }
+   }
+  },
+  "post_id": null
+ },
+ {
+  "service": "youtube",
+  "create": {
+   "data": {
+    "createPost": {
+     "message": "Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+    }
+   }
+  },
+  "post_id": null
+ }
+]
