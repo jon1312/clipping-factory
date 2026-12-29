@@ -112,7 +112,7 @@
     "youtube": "@BrettLiftsXP\nBrett itched his nose for one second in Fortnite and got carried off by a stream sniper. Would you be mad?\n#fortnite #brettliftsxp #fortniteclips #shorts",
     "youtube_title": "BrettLiftsXP Itched His Nose and Got Carried Away | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 23.8,
    "game": "Fortnite",
@@ -136,7 +136,18 @@
     ]
    },
    "post_not_before": "2026-12-29T03:20+01:00",
-   "tt_path": "results/render/20261228/b1_brett_itch_nose_tt.mp4"
+   "tt_path": "results/render/20261228/b1_brett_itch_nose_tt.mp4",
+   "posted_at": "2026-12-29T03:31+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724547892882443542",
+    "instagram": "https://www.instagram.com/reel/DhhAfmExc00/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "Funny Sound (Mikz Moments), -18 dB (~12 %), original audio 0 dB",
+   "post_notes": "YouTube skipped (youtube_skip). Instagram via Buffer without first_comment (free plan rejects it, per insights). TikTok native via Chrome. Both submitted on Content Rewards (panel, '2 clips submitted') ~03:54, within 30 min."
   }
  ]
 }
