@@ -112,6 +112,9 @@ for c in cfg["clips"]:
                  if (w.probability or 0) >= 0.55 and w.word.strip()]  # unsure words (game noise) are not shown
         chunks, cur = [], []
         for w in words:
+            if cur and w.start - cur[-1].end > 0.8:  # pause: do not keep an old caption on screen until the next word
+                chunks.append(cur)
+                cur = []
             cur.append(w)
             if len(cur) == 3 or w.word.strip().endswith((".", "!", "?", ",")):
                 chunks.append(cur)
@@ -131,6 +134,7 @@ for c in cfg["clips"]:
             for ch in chunks:
                 for j, w in enumerate(ch):
                     end = ch[j + 1].start if j + 1 < len(ch) else w.end
+                    end = min(end, w.start + 1.5)  # whisper sometimes stretches a word over silence
                     txt = " ".join(("{\\c&H00E5FF&}" + censor(x.word.strip()).upper() + "{\\c&HFFFFFF&}")
                                    if k == j else censor(x.word.strip()).upper() for k, x in enumerate(ch))
                     f.write(f"Dialogue: 0,{ts(w.start)},{ts(end)},Cap,{txt}\n")
