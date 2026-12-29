@@ -66,7 +66,7 @@
     "youtube": "@TimeToProsperTv\nProspering spams the noob tube in Fortnite Infinite. Should this gun get nerfed?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Says This Fortnite Gun Is Broken | Noob Tube Spam"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 24.6,
    "game": "Fortnite",
@@ -86,7 +86,18 @@
     ]
    },
    "post_not_before": "2026-12-29T02:20+01:00",
-   "tt_path": "results/render/20261228/p1_prospering_broken_gun_tt.mp4"
+   "tt_path": "results/render/20261228/p1_prospering_broken_gun_tt.mp4",
+   "posted_at": "2026-12-29T02:31+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724532121481514262",
+    "instagram": "https://www.instagram.com/reel/Dhg5TTvAwpq/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "Final Game Showdown (ProdByLucK), -18 dB (~12 %), original audio 0 dB",
+   "post_notes": "YouTube skipped (youtube_skip). Instagram via Buffer without first_comment (free plan rejects it, per insights). TikTok native via Chrome. Both submitted on Content Rewards (panel, '2 clips submitted') ~02:36."
   },
   {
    "id": "b1_brett_itch_nose",
