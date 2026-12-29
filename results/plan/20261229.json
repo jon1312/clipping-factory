@@ -39,14 +39,16 @@
    "posted_at": "2026-12-30T00:29+01:00 (TikTok native), ~00:33 (Instagram via Buffer)",
    "links": {
     "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724872464760687894",
-    "instagram": "https://www.instagram.com/reel/DhjQ-l_B1DT/"
+    "instagram": "https://www.instagram.com/reel/DhjQ-l_B1DT/",
+    "youtube": "https://youtube.com/shorts/ZST-O3NpE8E"
    },
    "submitted": {
     "tiktok": true,
-    "instagram": true
+    "instagram": true,
+    "youtube": true
    },
    "tiktok_sound": "Aura Infinita Lenta (HXLB DARK), -18 dB under original audio",
-   "post_notes": "Slot 1. YouTube NOT posted: Buffer rejected it (\"Automatic publishing to YouTube is not available on the Free plan right now\"). First Instagram attempt with first_comment rejected (paid plan only), retried without it. Both TikTok + Instagram submitted to CR in one panel submit at ~00:38 (within 30 min)."
+   "post_notes": "Slot 1. YouTube: Buffer rejected it (\"Automatic publishing to YouTube is not available on the Free plan right now\"). First Instagram attempt with first_comment rejected (paid plan only), retried without it. Both TikTok + Instagram submitted to CR in one panel submit at ~00:38 (within 30 min). YouTube then uploaded natively in Chrome (YouTube Studio, channel peak moments gt6) at ~00:50 on Ales's request, submitted to CR by pasted link (~5 min after publishing)."
   },
   {
    "id": "b1_brett_became_doom",
