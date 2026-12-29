@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.10,0:00:05.70,Cap,{\c&H00E5FF&}WON'T{\c&HFFFFFF&} DIE I
+Dialogue: 0,0:00:05.70,0:00:06.14,Cap,WON'T {\c&H00E5FF&}DIE{\c&HFFFFFF&} I
+Dialogue: 0,0:00:06.14,0:00:06.92,Cap,WON'T DIE {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.60,0:00:08.74,Cap,{\c&H00E5FF&}GOT{\c&HFFFFFF&} HIM.
+Dialogue: 0,0:00:08.74,0:00:09.54,Cap,GOT {\c&H00E5FF&}HIM.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.32,0:00:10.92,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.94,0:00:11.02,Cap,{\c&H00E5FF&}LET{\c&HFFFFFF&} ME BECOME
+Dialogue: 0,0:00:11.02,0:00:11.10,Cap,LET {\c&H00E5FF&}ME{\c&HFFFFFF&} BECOME
+Dialogue: 0,0:00:11.10,0:00:11.34,Cap,LET ME {\c&H00E5FF&}BECOME{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.34,0:00:11.64,Cap,{\c&H00E5FF&}DOOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.20,0:00:15.80,Cap,{\c&H00E5FF&}MAYBE{\c&HFFFFFF&} COME DOOM
+Dialogue: 0,0:00:15.80,0:00:16.10,Cap,MAYBE {\c&H00E5FF&}COME{\c&HFFFFFF&} DOOM
+Dialogue: 0,0:00:16.10,0:00:17.04,Cap,MAYBE COME {\c&H00E5FF&}DOOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.06,0:00:18.66,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} DOOM
+Dialogue: 0,0:00:18.66,0:00:19.04,Cap,I'M {\c&H00E5FF&}DOOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.68,0:00:20.84,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} NOT DOOM
+Dialogue: 0,0:00:20.84,0:00:21.36,Cap,I'M {\c&H00E5FF&}NOT{\c&HFFFFFF&} DOOM
+Dialogue: 0,0:00:21.36,0:00:21.60,Cap,I'M NOT {\c&H00E5FF&}DOOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.60,0:00:21.88,Cap,{\c&H00E5FF&}THOUGH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.88,0:00:22.06,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DID HE
+Dialogue: 0,0:00:22.06,0:00:22.14,Cap,HOW {\c&H00E5FF&}DID{\c&HFFFFFF&} HE
+Dialogue: 0,0:00:22.14,0:00:22.28,Cap,HOW DID {\c&H00E5FF&}HE{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.28,0:00:22.54,Cap,{\c&H00E5FF&}BECOME{\c&HFFFFFF&} ACTUAL
+Dialogue: 0,0:00:22.54,0:00:23.06,Cap,BECOME {\c&H00E5FF&}ACTUAL{\c&HFFFFFF&}
