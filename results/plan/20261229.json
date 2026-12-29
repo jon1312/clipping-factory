@@ -15,7 +15,7 @@
     "youtube": "@TimeToProsperTv\nProspering heals up and lets his last opponent think he is still hurt in Fortnite Infinite Royale. Would you have pushed?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Baits the Last Player for the Win | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 22.5,
    "game": "Fortnite",
@@ -35,7 +35,18 @@
     ]
    },
    "tt_path": "results/render/20261229/p1_prospering_bait_tt.mp4",
-   "post_not_before": "2026-12-30T00:20+01:00"
+   "post_not_before": "2026-12-30T00:20+01:00",
+   "posted_at": "2026-12-30T00:29+01:00 (TikTok native), ~00:33 (Instagram via Buffer)",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724872464760687894",
+    "instagram": "https://www.instagram.com/reel/DhjQ-l_B1DT/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "Aura Infinita Lenta (HXLB DARK), -18 dB under original audio",
+   "post_notes": "Slot 1. YouTube NOT posted: Buffer rejected it (\"Automatic publishing to YouTube is not available on the Free plan right now\"). First Instagram attempt with first_comment rejected (paid plan only), retried without it. Both TikTok + Instagram submitted to CR in one panel submit at ~00:38 (within 30 min)."
   },
   {
    "id": "b1_brett_became_doom",
