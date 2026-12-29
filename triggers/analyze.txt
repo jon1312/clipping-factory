@@ -1,3 +1,3 @@
-channels=prospering,brettliftsxp
+channels=brettliftsxp@2961028700:0-5400
 max_seconds=5400
-batch=20261229-a
+batch=20261229-ab
