@@ -4,7 +4,7 @@
   {
    "name": "Bullseye Basketball (Fortnite map)",
    "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
-   "status": "active (joined 2026-12-28; $955 of $1,000 left, 11 clippers)",
+   "status": "paused: out of budget, $0 of $1,000 left (seen 2026-12-29). PREP and POST: skip until the CR page shows it active again.",
    "joined": "2026-12-28",
    "source": "supplied",
    "platforms": {
@@ -90,7 +90,7 @@
   {
    "name": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "status": "active (checked 2026-12-28: about $564 of $2,000 left, 46 clippers)",
+   "status": "active (checked 2026-12-29: about $213 of $2,000 left)",
    "source": "twitch",
    "channel": "prospering",
    "platforms": {
