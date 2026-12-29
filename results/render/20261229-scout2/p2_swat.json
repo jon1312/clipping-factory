@@ -1,0 +1,55 @@
+{
+ "id": "p2_swat",
+ "segments": [
+  [
+   43412,
+   43464
+  ]
+ ],
+ "hook": "SCOUT\nSWAT",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2971278804",
+ "captions": [
+  "That hill that",
+  "Oh team team",
+  "here jump this",
+  "guy on the",
+  "jump on the",
+  "left on the",
+  "left 150 on",
+  "60 on another",
+  "get over there",
+  "get over there.",
+  "It's only two.",
+  "They're mine.",
+  "They all got",
+  "That's back over",
+  "there for half",
+  "a second just",
+  "just flashlights looking",
+  "like the SWAT",
+  "team Just straight",
+  "flashlights god right",
+  "about thing needs",
+  "to be vaulted",
+  "man.",
+  "That is crazy",
+  "Why does the",
+  "whole team have",
+  "one in a",
+  "level?"
+ ]
+}
