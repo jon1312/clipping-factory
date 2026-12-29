@@ -1,0 +1,74 @@
+{
+ "batch": "20261229-a",
+ "notes": "PREP afternoon 20261229-a (automatic run 14:49). Slot 4 = Prospering (newest finished VOD v2971278804, Dec 28 stream), slot 5 = Brett (no stream newer than the mined v2961861719; v2961028700 is a non-Fortnite interactive ice game stream -> skipped; used unmined Fortnite zone wars VOD v2960912936). Both youtube_skip: true (the day's single YouTube post goes to Bullseye in the evening batch). Scouted 7 candidates via two scout renders (20261229-a-scout, -scout2), dropped double reboot (no visual payoff), statue fight, EMP wipe, Brett flying bodies (he is spectating). Both final clips passed review on the first render. CR budget not checked (no browser in cloud run).",
+ "clips": [
+  {
+   "id": "p1_prospering_final_zone",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261229-a/p1_prospering_final_zone.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@jprospering\nFinal zone of Fortnite Infinite Royale and Prospering still needs the last team... could you clutch this?\n#fortnite #fortniteclips #prospering #fortniteinfinite #victoryroyale",
+    "instagram": "@prosperingfn\nProspering pushes into the final zone of Fortnite Infinite Royale and has to finish the last team with a shotgun to take the win.\n#fortnite #fortniteclips #prospering #fortniteinfinite #victoryroyale\nWould you have pushed or waited for the zone?",
+    "first_comment": "Push or wait for zone? 👇",
+    "youtube": "@TimeToProsperTv\nProspering pushes the final zone in Fortnite Infinite Royale for the win. Would you have pushed or waited?\n#fortnite #prospering #fortniteclips #shorts",
+    "youtube_title": "Prospering Clutches the Final Zone in Fortnite Infinite Royale"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 26.4,
+   "game": "Fortnite",
+   "hook": "3 KILLS FOR THE WIN\nIN THE FINAL ZONE",
+   "source": {
+    "vod": "v2971278804",
+    "vod_url": "https://www.twitch.tv/videos/2971278804",
+    "segments": [
+     [
+      24673.2,
+      24675.5
+     ],
+     [
+      24652.0,
+      24676.0
+     ]
+    ]
+   },
+   "tt_path": "results/render/20261229-a/p1_prospering_final_zone_tt.mp4"
+  },
+  {
+   "id": "b1_brett_storm_1v1",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261229-a/b1_brett_storm_1v1.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nLast two alive inside the Fortnite storm and both have slurps... who takes it?\n#fortnite #fortniteclips #brettliftsxp #zonewars",
+    "instagram": "@BrettLiftsXP\nBrett ends up in the final 1v1 inside the storm during Fortnite zone wars with his viewers, and the slurps decide everything.\n#fortnite #fortniteclips #brettliftsxp #zonewars\nWhy didn't the other guy pop his slurp?",
+    "first_comment": "Would you have popped the slurp? 👇",
+    "youtube": "@BrettLiftsXP\nBrett's final 1v1 inside the Fortnite storm in zone wars. Would you have popped the slurp?\n#fortnite #brettliftsxp #zonewars #shorts",
+    "youtube_title": "BrettLiftsXP Final 1v1 Inside the Storm | Fortnite Zone Wars"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 26.1,
+   "game": "Fortnite",
+   "hook": "FINAL 1V1 INSIDE\nTHE STORM",
+   "source": {
+    "vod": "v2960912936",
+    "vod_url": "https://www.twitch.tv/videos/2960912936",
+    "segments": [
+     [
+      1546.0,
+      1548.5
+     ],
+     [
+      1526.0,
+      1549.5
+     ]
+    ]
+   },
+   "tt_path": "results/render/20261229-a/b1_brett_storm_1v1_tt.mp4"
+  }
+ ]
+}
