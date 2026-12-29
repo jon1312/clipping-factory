@@ -1,33 +1,13 @@
 {
  "batch": "20261229",
- "notes": "PREP evening 20261229 (automatic run 21:50). Slot 1 = first free Bullseye stock clip (bb4_poster, gets the day's single YouTube post), slot 2 = Prospering (v2971278804, stream of Dec 28-29; today's v2972287939 was still recording), slot 3 = Brett (no stream newer than v2961861719). Slots 2-3 youtube_skip: true. Scouted 6 moments; dropped Brett 'empty lobby' win (no visible fight), Brett storm fight (messy) and Prospering SWAT team (payoff over menu screens). p2_prospering_house is a reviewed spare (status spare, not in used.json): do NOT post it in this batch; good for the next PREP. render.py: captions no longer stay on screen over long pauses. CR budget not checked (no browser in cloud run).",
+ "notes": "PREP evening 20261229 (automatic run 21:50). NO Bullseye clip: its CR page showed 'paused', $0 of $1,000 left (checked 2026-12-29 ~23:10), so bb4_poster went back to free in stock. Slot 1 = Prospering bait (strongest, gets the day's single YouTube post), slot 2 = Brett (no stream newer than v2961861719), slot 3 = Prospering house. Prospering clips from v2971278804 (Dec 28-29; today's v2972287939 was still recording). Prospering budget about $213 of $2,000 left; Brett page only available as an old copy, budget not verified. Dropped after scouting: Brett 'empty lobby' win (no visible fight), Brett storm fight (messy), Prospering SWAT team (payoff over menu screens). render.py: captions no longer stay on screen over long pauses.",
  "clips": [
-  {
-   "id": "bb4_poster",
-   "campaign": "Bullseye Basketball (Fortnite map)",
-   "cr_id": "78767c21-2f19-4025-8ef2-e6feacee42fc",
-   "status": "ready",
-   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/stock/bullseye/bb4_poster.mp4",
-   "tt_path": "results/stock/bullseye/bb4_poster_tt.mp4",
-   "length_s": 16.3,
-   "hook": "POSTERIZED TWICE\nIN FORTNITE",
-   "texts": {
-    "tiktok": "Map code 9873-7595-3830\nTwo poster dunks in one game. Which one was colder, the first or the second?\n#BullseyeBasketball #fortnite #fortnitemaps #dunk #ad",
-    "instagram": "Map code 9873-7595-3830\nTwo poster dunks, one Fortnite map. The defender never had a chance.\n#BullseyeBasketball #fortnite #fortnitemaps #dunk #ad\nWhich dunk was colder, first or second?",
-    "youtube": "Map code 9873-7595-3830\nTwo poster dunks, one Fortnite map. The defender never had a chance. Which dunk was colder, first or second?\n#BullseyeBasketball #fortnite #fortnitemaps #dunk #ad #shorts",
-    "youtube_title": "Posterized Twice in Fortnite | Bullseye Basketball"
-   },
-   "game": "Fortnite",
-   "slot": 1,
-   "youtube_skip": false,
-   "post_not_before": "2026-12-30T00:20+01:00"
-  },
   {
    "id": "p1_prospering_bait",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261229/p1_prospering_bait.mp4",
-   "slot": 2,
+   "slot": 1,
    "texts": {
     "tiktok": "@jprospering\nHe thinks Prospering is one shot in the final Fortnite fight, so he pushes... would you have fallen for it?\n#fortnite #fortniteclips #prospering #fortniteinfinite #victoryroyale",
     "instagram": "@prosperingfn\nProspering trades shots in the last fight of Fortnite Infinite Royale, heals behind a tree and lets his opponent think he is still hurt.\n#fortnite #fortniteclips #prospering #fortniteinfinite #victoryroyale\nWould you have pushed him there or waited?",
@@ -36,7 +16,7 @@
     "youtube_title": "Prospering Baits the Last Player for the Win | Fortnite"
    },
    "status": "ready",
-   "youtube_skip": true,
+   "youtube_skip": false,
    "length_s": 22.5,
    "game": "Fortnite",
    "hook": "HE THINKS I'M HURT\nBIG MISTAKE",
@@ -55,14 +35,14 @@
     ]
    },
    "tt_path": "results/render/20261229/p1_prospering_bait_tt.mp4",
-   "post_not_before": "2026-12-30T02:20+01:00"
+   "post_not_before": "2026-12-30T00:20+01:00"
   },
   {
    "id": "b1_brett_became_doom",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261229/b1_brett_became_doom.mp4",
-   "slot": 3,
+   "slot": 2,
    "texts": {
     "tiktok": "@BrettLiftsXP\nBrett takes down Doom in Fortnite to become Doom himself... so why did it not work?\n#fortnite #fortniteclips #brettliftsxp #doom",
     "instagram": "@BrettLiftsXP\nBrett finally takes down Doom in Fortnite and grabs the power for himself, but it is not quite what he expected.\n#fortnite #fortniteclips #brettliftsxp #doom\nWhat did he do wrong here?",
@@ -90,14 +70,14 @@
     ]
    },
    "tt_path": "results/render/20261229/b1_brett_became_doom_tt.mp4",
-   "post_not_before": "2026-12-30T03:20+01:00"
+   "post_not_before": "2026-12-30T02:20+01:00"
   },
   {
    "id": "p2_prospering_house",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261229/p2_prospering_house.mp4",
-   "slot": null,
+   "slot": 3,
    "texts": {
     "tiktok": "@jprospering\nA full squad with crown ARs hides in one Fortnite house... would you push it?\n#fortnite #fortniteclips #prospering #fortniteinfinite #squadwipe",
     "instagram": "@prosperingfn\nA full squad with crown ARs rotates into one house in Fortnite Infinite, and Prospering calls the push from a bush.\n#fortnite #fortniteclips #prospering #fortniteinfinite #squadwipe\nWould you push that house or hold the bush?",
@@ -105,7 +85,7 @@
     "youtube": "@TimeToProsperTv\nA full squad with crown ARs hides in one house in Fortnite Infinite. Push it or hold?\n#fortnite #prospering #fortniteclips #shorts",
     "youtube_title": "Prospering Pushes a House With 4 Crown ARs | Fortnite"
    },
-   "status": "spare",
+   "status": "ready",
    "youtube_skip": true,
    "length_s": 24.2,
    "game": "Fortnite",
@@ -124,7 +104,8 @@
      ]
     ]
    },
-   "tt_path": "results/render/20261229/p2_prospering_house_tt.mp4"
+   "tt_path": "results/render/20261229/p2_prospering_house_tt.mp4",
+   "post_not_before": "2026-12-30T03:20+01:00"
   }
  ]
 }
