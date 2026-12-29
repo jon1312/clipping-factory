@@ -1,0 +1,22 @@
+{
+ "clip_id": "p1_prospering_final_zone",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b33dfaa83506ddaddcfcc63",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b33dfaa83506ddaddcfcc63",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DhigdUmhotW/"
+  }
+ ]
+}
