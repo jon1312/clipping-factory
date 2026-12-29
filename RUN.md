@@ -113,7 +113,8 @@ Batch: see the slot table above.
 3b. TIKTOK is posted NATIVELY through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you), not Buffer
    (leave TikTok out of post.json). Load the chrome-browser skill, then the Claude in Chrome tools in one ToolSearch.
    - Download the clip's `tt_path` from the plan if it has one, else `results/render/<batch>/<id>_tt.mp4` (≤ 3.8 MB copy) into the session's start folder (e.g. /home/claude).
-   - tabs_context_mcp(createIfEmpty) → new tab → https://www.tiktok.com/tiktokstudio/upload → `find` the hidden
+   - tabs_context_mcp(createIfEmpty) → new tab → https://www.tiktok.com/tiktokstudio/upload → check the signed-in
+     account is @bestclips.4you (see Hard rules) → `find` the hidden
      file input → `file_upload` with origin https://www.tiktok.com.
    - Popups: "automatic content check" → Prekliči/Cancel; tips ("Phone mode") → Razumem/Got it.
    - Click **Zvoki / Sounds** (editor opens). From the "Zate / For you" or popular list pick a trending sound that fits
@@ -143,7 +144,7 @@ Batch: see the slot table above.
      (`ffmpeg -c:v libx264 -preset veryfast -b:v 2800k -maxrate 3200k -bufsize 6000k -c:a aac -b:a 160k -movflags +faststart`,
      stays 1080x1920) and put it in /mnt/user-data/outputs/ (only files there can be uploaded).
    - Chrome's default Google account is Jon Zupančič (wrong channel). Open https://studio.youtube.com/?authuser=1 and check
-     the channel name is **peak moments gt6** (channel UCMlXUUlgGZVLT7kPLbRA2BA, account clips.cladue@gmail.com) before anything else.
+     the channel name is **peak moments gt6** (channel UCMlXUUlgGZVLT7kPLbRA2BA, account clips.cladue@gmail.com) before anything else, and once more on the Vidnost step right before Objavi.
    - Open https://studio.youtube.com/channel/UCMlXUUlgGZVLT7kPLbRA2BA/videos/upload?d=ud&authuser=1 → `find` the hidden file input → `file_upload`.
    - Title = `youtube_title`; description = plan's YouTube text (pick the @TimeToProsperTv / creator mention from the suggestion list).
    - "Made for kids": the radio click via coordinates does not register — click `tp-yt-paper-radio-button` "Ne, vsebina ni
@@ -169,6 +170,11 @@ Batch: see the slot table above.
 5. Report to Aleš in Slovenian: views per platform, best clip, what changes next week, anything he must do.
 
 ## Hard rules
+- ALWAYS check you are on the right account/channel before every upload AND again right before clicking publish
+  (Aleš asked 2026-12-30): YouTube = channel **peak moments gt6** (UCMlXUUlgGZVLT7kPLbRA2BA), TikTok = **@bestclips.4you**,
+  Instagram (Buffer channel 6b0ef1ea8541f09ecb0b5fb8) = **bestclips.4you**. Read the name from the page (javascript/find),
+  not from memory. If it is any other account or channel (e.g. Jon Zupančič), do NOT post: switch with ?authuser=1 /
+  the account switcher if that account is already signed in (never type a password), otherwise skip that platform and report it.
 - Never delete or edit a published post (campaigns claw back payouts). Never repost the same clip.
 - Never type passwords, keys or verification codes; never solve CAPTCHAs. If a login is needed, stop and report.
 - Never join a new campaign or accept terms on your own — propose it in the report instead.
