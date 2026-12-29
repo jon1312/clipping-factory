@@ -60,7 +60,7 @@
     "youtube": "@BrettLiftsXP\nBrett's final 1v1 inside the Fortnite storm in zone wars. Would you have popped the slurp?\n#fortnite #brettliftsxp #zonewars #shorts",
     "youtube_title": "BrettLiftsXP Final 1v1 Inside the Storm | Fortnite Zone Wars"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 26.1,
    "game": "Fortnite",
@@ -79,7 +79,18 @@
      ]
     ]
    },
-   "tt_path": "results/render/20261229-a/b1_brett_storm_1v1_tt.mp4"
+   "tt_path": "results/render/20261229-a/b1_brett_storm_1v1_tt.mp4",
+   "posted_at": "2026-12-29T19:31+01:00",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724795601065495830",
+    "instagram": "https://www.instagram.com/reel/DhiuW0CPbra/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "Esportivo Lentassa (JRXVV), -18 dB under original audio",
+   "post_notes": "Slot 5. YouTube skipped (youtube_skip). Instagram via Buffer without first_comment (Buffer free plan rejects it, see insights.md). TikTok native via Chrome. Both submitted to CR in one panel submit (~5 min after publishing)."
   }
  ]
 }
