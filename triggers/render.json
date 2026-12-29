@@ -1,63 +1,80 @@
 {
- "batch": "20261229-a",
+ "batch": "20261229-scout",
  "clips": [
   {
-   "id": "p1_prospering_final_zone",
+   "id": "s1_building",
    "segments": [
     [
-     24673.2,
-     24675.5
-    ],
-    [
-     24652.0,
-     24676.0
+     4186,
+     4292
     ]
    ],
-   "hook": "3 KILLS FOR THE WIN\nIN THE FINAL ZONE",
-   "campaign": "Prospering Fortnite",
-   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.315,
-    "w": 0.252,
-    "h": 0.252
-   },
-   "game": {
-    "x": 0.27,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2971278804"
-  },
-  {
-   "id": "b1_brett_storm_1v1",
-   "segments": [
-    [
-     1546.0,
-     1548.5
-    ],
-    [
-     1526.0,
-     1549.5
-    ]
-   ],
-   "hook": "FINAL 1V1 INSIDE\nTHE STORM",
+   "hook": "SCOUT\nBUILDING",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
    "layout": "split",
    "facecam": {
-    "x": 0.03,
-    "y": 0.372,
-    "w": 0.25,
-    "h": 0.29
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
    },
    "game": {
     "x": 0.3,
     "w": 0.6
    },
-   "vod_url": "https://www.twitch.tv/videos/2960912936"
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
+  },
+  {
+   "id": "s2_doombox",
+   "segments": [
+    [
+     5886,
+     5972
+    ]
+   ],
+   "hook": "SCOUT\nDOOMBOX",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
+  },
+  {
+   "id": "s3_storm",
+   "segments": [
+    [
+     6286,
+     6352
+    ]
+   ],
+   "hook": "SCOUT\nSTORM",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.362,
+    "w": 0.277,
+    "h": 0.278
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961861719"
   }
  ]
 }
