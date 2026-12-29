@@ -1,0 +1,47 @@
+{
+ "id": "s4_emp",
+ "segments": [
+  [
+   22850,
+   22945
+  ]
+ ],
+ "hook": "SCOUT\nEMP",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2971278804",
+ "captions": [
+  "make sure you",
+  "keep marking them",
+  "for me they're",
+  "pushing up 126",
+  "white on the",
+  "one that's bubbled",
+  "right,",
+  "if you'd like",
+  "to join up",
+  "and run a",
+  "squad game which",
+  "up on the",
+  "twist typing gratitude",
+  "EMP stuns.",
+  "Nah,",
+  "there's just nothing",
+  "I could do",
+  "all four of",
+  "us were dead",
+  "and 4v1"
+ ]
+}

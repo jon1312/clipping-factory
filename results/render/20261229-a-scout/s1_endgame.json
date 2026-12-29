@@ -1,0 +1,52 @@
+{
+ "id": "s1_endgame",
+ "segments": [
+  [
+   24580,
+   24680
+  ]
+ ],
+ "hook": "SCOUT\nENDGAME",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2971278804",
+ "captions": [
+  "Our best we're",
+  "gonna have to",
+  "get to this",
+  "right here here",
+  "I'm shock all",
+  "of us and",
+  "then use your",
+  "grapples We're gonna",
+  "have to get",
+  "to and get",
+  "to the building",
+  "you just got",
+  "to make try",
+  "to do your",
+  "best with your",
+  "shotgun All right,",
+  "let's in the",
+  "zone up last",
+  "one on me",
+  "last one Last",
+  "one I killed",
+  "three put that",
+  "shotty on shotty",
+  "on him Good",
+  "job"
+ ]
+}
