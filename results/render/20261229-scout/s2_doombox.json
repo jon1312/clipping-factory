@@ -1,0 +1,59 @@
+{
+ "id": "s2_doombox",
+ "segments": [
+  [
+   5886,
+   5972
+  ]
+ ],
+ "hook": "SCOUT\nDOOMBOX",
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "banner": "assets/brett_banner.png",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.362,
+  "w": 0.277,
+  "h": 0.278
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2961861719",
+ "captions": [
+  "No way I",
+  "don't get in",
+  "there that whole",
+  "time the clown",
+  "what did I",
+  "just I just",
+  "died a daughter",
+  "doom.",
+  "you just died",
+  "a daughter guys",
+  "can res me",
+  "though.",
+  "Our doom is",
+  "not finishing me.",
+  "I'm outside just",
+  "got clapped by",
+  "daughter doom,",
+  "bro.",
+  "like reload though",
+  "dooms Opie won't",
+  "die I him",
+  "me become doom",
+  "Maybe come doom",
+  "I'm doom I'm",
+  "not doom though,",
+  "how did he",
+  "become actual he's",
+  "in my box.",
+  "He's in my",
+  "box He's only",
+  "in my box",
+  "the whole box"
+ ]
+}
