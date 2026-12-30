@@ -1,67 +1,77 @@
 {
- "batch": "20261230",
+ "batch": "20261230-scout",
  "clips": [
   {
-   "id": "r1_xchocobars_cant_quit",
+   "id": "n1",
    "segments": [
     [
-     4832.3,
-     4840.9
-    ],
-    [
-     5050.9,
-     5054.0
-    ],
-    [
-     5098.3,
-     5108.5
-    ],
-    [
-     5133.1,
-     5141.3
+     15904,
+     15958
     ]
    ],
-   "hook": "THEY PROMISED TO QUIT\nTHIS FORTNITE GAME",
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "banner": null,
-   "layout": "split",
+   "campaign": "Reach - Nalopia / Jacque Fortnite",
+   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+   "vod_url": "https://www.twitch.tv/videos/2960924612",
+   "layout": "wide",
    "game": {
-    "x": 0.21,
-    "w": 0.53
-   },
-   "facecam": {
     "x": 0.0,
-    "y": 0.357,
-    "w": 0.177,
-    "h": 0.181
+    "w": 1.0
    },
-   "vod_url": "https://www.twitch.tv/videos/2966101790"
+   "hook": "SCOUT"
   },
   {
-   "id": "r2_xchocobars_only_one",
+   "id": "n2",
    "segments": [
     [
-     6374.5,
-     6396.5
+     13776,
+     13814
     ]
    ],
-   "hook": "SHE STOLE THE ONLY\nONE THEY HAD",
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "banner": null,
-   "layout": "split",
+   "campaign": "Reach - Nalopia / Jacque Fortnite",
+   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+   "vod_url": "https://www.twitch.tv/videos/2960924612",
+   "layout": "wide",
    "game": {
-    "x": 0.21,
-    "w": 0.53
-   },
-   "facecam": {
     "x": 0.0,
-    "y": 0.357,
-    "w": 0.177,
-    "h": 0.181
+    "w": 1.0
    },
-   "vod_url": "https://www.twitch.tv/videos/2966101790"
+   "hook": "SCOUT"
+  },
+  {
+   "id": "s1",
+   "segments": [
+    [
+     5484,
+     5535
+    ]
+   ],
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "vod_url": "https://www.twitch.tv/videos/2961028700",
+   "layout": "wide",
+   "game": {
+    "x": 0.0,
+    "w": 1.0
+   },
+   "hook": "SCOUT"
+  },
+  {
+   "id": "s2",
+   "segments": [
+    [
+     6682,
+     6716
+    ]
+   ],
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "vod_url": "https://www.twitch.tv/videos/2961028700",
+   "layout": "wide",
+   "game": {
+    "x": 0.0,
+    "w": 1.0
+   },
+   "hook": "SCOUT"
   }
  ]
 }
