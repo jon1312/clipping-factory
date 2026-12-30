@@ -1,87 +1,52 @@
 {
- "batch": "20261230-a-xscout",
+ "batch": "20261230-a-reach",
  "clips": [
   {
-   "id": "x1",
+   "id": "r1_xchocobars_cant_quit",
    "segments": [
     [
-     2622,
-     2650
+     4832.3,
+     4841.0
     ],
     [
-     2668,
-     2716
-    ]
-   ],
-   "hook": "SCOUT",
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "banner": null,
-   "layout": "wide",
-   "game": {
-    "x": 0.0,
-    "w": 1.0
-   },
-   "vod_url": "https://www.twitch.tv/videos/2966101790"
-  },
-  {
-   "id": "x3",
-   "segments": [
-    [
-     5030,
-     5058
+     5051.0,
+     5055.2
     ],
     [
-     5095,
-     5165
-    ]
-   ],
-   "hook": "SCOUT",
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "banner": null,
-   "layout": "wide",
-   "game": {
-    "x": 0.0,
-    "w": 1.0
-   },
-   "vod_url": "https://www.twitch.tv/videos/2966101790"
-  },
-  {
-   "id": "x2",
-   "segments": [
+     5097.0,
+     5098.9
+    ],
     [
-     4812,
-     4850
-    ]
-   ],
-   "hook": "SCOUT",
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "banner": null,
-   "layout": "wide",
-   "game": {
-    "x": 0.0,
-    "w": 1.0
-   },
-   "vod_url": "https://www.twitch.tv/videos/2966101790"
-  },
-  {
-   "id": "x4",
-   "segments": [
+     5101.2,
+     5107.2
+    ],
     [
-     6572,
-     6602
+     5131.6,
+     5135.3
+    ],
+    [
+     5159.8,
+     5162.8
     ]
    ],
-   "hook": "SCOUT",
+   "hook": "THEY PROMISED TO QUIT\nTHIS FORTNITE GAME",
    "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
    "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
    "banner": null,
-   "layout": "wide",
+   "layout": "split",
    "game": {
+    "x": 0.21,
+    "w": 0.53
+   },
+   "facecam": {
     "x": 0.0,
-    "w": 1.0
+    "y": 0.357,
+    "w": 0.177,
+    "h": 0.181
+   },
+   "caption_fix": {
+    "coming": "not coming",
+    "make": "make my"
    },
    "vod_url": "https://www.twitch.tv/videos/2966101790"
   }
