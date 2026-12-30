@@ -1,3 +1,3 @@
-channels=prospering@2972287939:41900-47300,Prospering@2972287939:28000-33400
-max_seconds=5400
-batch=20261230-ab
+channels=xchocobars@2966101790:360-8160
+max_seconds=7800
+batch=20261230-ar
