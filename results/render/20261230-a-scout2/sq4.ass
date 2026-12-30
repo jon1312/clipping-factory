@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.63,0:00:04.81,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} AT THE
+Dialogue: 0,0:00:04.81,0:00:04.89,Cap,HE'S {\c&H00E5FF&}AT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:04.89,0:00:04.97,Cap,HE'S AT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.97,0:00:05.21,Cap,{\c&H00E5FF&}HOOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.27,0:00:05.85,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} THERE,
+Dialogue: 0,0:00:05.85,0:00:05.97,Cap,RIGHT {\c&H00E5FF&}THERE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.97,0:00:06.05,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} THERE,
+Dialogue: 0,0:00:06.05,0:00:06.21,Cap,RIGHT {\c&H00E5FF&}THERE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.21,0:00:06.31,Cap,{\c&H00E5FF&}RIGHT{\c&HFFFFFF&} THERE,
+Dialogue: 0,0:00:06.31,0:00:07.09,Cap,RIGHT {\c&H00E5FF&}THERE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.79,0:00:08.37,Cap,{\c&H00E5FF&}OUT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.37,0:00:09.11,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} SHOT,
+Dialogue: 0,0:00:09.11,0:00:09.29,Cap,ONE {\c&H00E5FF&}SHOT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.39,0:00:09.51,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} SHOT.
+Dialogue: 0,0:00:09.51,0:00:10.63,Cap,ONE {\c&H00E5FF&}SHOT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.67,0:00:11.05,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} HE IN
+Dialogue: 0,0:00:11.05,0:00:11.31,Cap,IS {\c&H00E5FF&}HE{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:11.31,0:00:11.45,Cap,IS HE {\c&H00E5FF&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.45,0:00:11.83,Cap,{\c&H00E5FF&}HERE?{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.28,0:00:21.94,Cap,{\c&H00E5FF&}AND{\c&HFFFFFF&} OVER HERE,
+Dialogue: 0,0:00:21.94,0:00:22.10,Cap,AND {\c&H00E5FF&}OVER{\c&HFFFFFF&} HERE,
+Dialogue: 0,0:00:22.10,0:00:22.26,Cap,AND OVER {\c&H00E5FF&}HERE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.38,0:00:22.52,Cap,{\c&H00E5FF&}LAST{\c&HFFFFFF&} TEAM,
+Dialogue: 0,0:00:22.52,0:00:22.70,Cap,LAST {\c&H00E5FF&}TEAM,{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.07,0:00:27.53,Cap,{\c&H00E5FF&}TEAM,{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.03,0:00:28.77,Cap,{\c&H00E5FF&}AND{\c&HFFFFFF&} NOBODY.
+Dialogue: 0,0:00:28.77,0:00:29.97,Cap,AND {\c&H00E5FF&}NOBODY.{\c&HFFFFFF&}

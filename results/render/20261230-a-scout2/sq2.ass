@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.64,0:00:00.80,Cap,{\c&H00E5FF&}NOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.98,0:00:15.26,Cap,{\c&H00E5FF&}KNOW,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.36,0:00:23.86,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} MIGHT BE
+Dialogue: 0,0:00:26.76,0:00:26.90,Cap,YOU {\c&H00E5FF&}MIGHT{\c&HFFFFFF&} BE
+Dialogue: 0,0:00:26.90,0:00:27.06,Cap,YOU MIGHT {\c&H00E5FF&}BE{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.06,0:00:27.14,Cap,{\c&H00E5FF&}ABLE{\c&HFFFFFF&} TO GET
+Dialogue: 0,0:00:27.14,0:00:28.64,Cap,ABLE {\c&H00E5FF&}TO{\c&HFFFFFF&} GET
+Dialogue: 0,0:00:38.28,0:00:38.28,Cap,ABLE TO {\c&H00E5FF&}GET{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.28,0:00:38.28,Cap,{\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.63,0:00:55.81,Cap,{\c&H00E5FF&}IT{\c&HFFFFFF&}

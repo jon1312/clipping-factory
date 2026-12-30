@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.36,0:00:02.08,Cap,{\c&H00E5FF&}3V2{\c&HFFFFFF&} GET THAT
+Dialogue: 0,0:00:02.08,0:00:02.24,Cap,3V2 {\c&H00E5FF&}GET{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:02.24,0:00:02.40,Cap,3V2 GET {\c&H00E5FF&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.58,0:00:03.72,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.86,0:00:07.04,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} HILL HERE
+Dialogue: 0,0:00:07.04,0:00:07.20,Cap,ON {\c&H00E5FF&}HILL{\c&HFFFFFF&} HERE
+Dialogue: 0,0:00:07.20,0:00:07.36,Cap,ON HILL {\c&H00E5FF&}HERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.36,0:00:07.76,Cap,{\c&H00E5FF&}SOMEBODY{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.81,0:00:10.79,Cap,{\c&H00E5FF&}THEY'RE{\c&HFFFFFF&} BOTH AT
+Dialogue: 0,0:00:10.79,0:00:10.91,Cap,THEY'RE {\c&H00E5FF&}BOTH{\c&HFFFFFF&} AT
+Dialogue: 0,0:00:10.91,0:00:11.07,Cap,THEY'RE BOTH {\c&H00E5FF&}AT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.07,0:00:11.21,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} HILL
+Dialogue: 0,0:00:11.21,0:00:11.81,Cap,THAT {\c&H00E5FF&}HILL{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.48,0:00:14.56,Cap,{\c&H00E5FF&}GO{\c&HFFFFFF&} RIGHT HERE
+Dialogue: 0,0:00:14.56,0:00:14.68,Cap,GO {\c&H00E5FF&}RIGHT{\c&HFFFFFF&} HERE
+Dialogue: 0,0:00:14.68,0:00:15.78,Cap,GO RIGHT {\c&H00E5FF&}HERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.38,0:00:17.62,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} LAST ONE
+Dialogue: 0,0:00:17.62,0:00:17.92,Cap,ONE {\c&H00E5FF&}LAST{\c&HFFFFFF&} ONE
+Dialogue: 0,0:00:17.92,0:00:18.10,Cap,ONE LAST {\c&H00E5FF&}ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.10,0:00:18.28,Cap,{\c&H00E5FF&}FLYING{\c&HFFFFFF&} ACROSS HE'S
+Dialogue: 0,0:00:18.28,0:00:18.62,Cap,FLYING {\c&H00E5FF&}ACROSS{\c&HFFFFFF&} HE'S
+Dialogue: 0,0:00:18.62,0:00:19.64,Cap,FLYING ACROSS {\c&H00E5FF&}HE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.42,0:00:23.52,Cap,{\c&H00E5FF&}GONNA{\c&HFFFFFF&} LOOK FOR
+Dialogue: 0,0:00:23.52,0:00:23.68,Cap,GONNA {\c&H00E5FF&}LOOK{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:23.68,0:00:23.80,Cap,GONNA LOOK {\c&H00E5FF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.80,0:00:23.92,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} BUSH HERE
+Dialogue: 0,0:00:23.92,0:00:24.08,Cap,THE {\c&H00E5FF&}BUSH{\c&HFFFFFF&} HERE
+Dialogue: 0,0:00:24.08,0:00:24.72,Cap,THE BUSH {\c&H00E5FF&}HERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.72,0:00:25.84,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} AT THE
+Dialogue: 0,0:00:25.84,0:00:25.96,Cap,HE'S {\c&H00E5FF&}AT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:25.96,0:00:26.04,Cap,HE'S AT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.04,0:00:26.24,Cap,{\c&H00E5FF&}ROCK{\c&HFFFFFF&} AT THE
+Dialogue: 0,0:00:26.24,0:00:26.38,Cap,ROCK {\c&H00E5FF&}AT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:26.38,0:00:26.50,Cap,ROCK AT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.50,0:00:27.08,Cap,{\c&H00E5FF&}ROCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.58,0:00:30.08,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.97,0:00:39.97,Cap,{\c&H00E5FF&}PUSH{\c&HFFFFFF&}

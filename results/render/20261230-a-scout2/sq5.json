@@ -1,0 +1,50 @@
+{
+ "id": "sq5",
+ "segments": [
+  [
+   28080,
+   28120
+  ]
+ ],
+ "hook": "SCOUT",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2972287939",
+ "captions": [
+  "It was one",
+  "guy there is.",
+  "He's on that",
+  "backside.",
+  "ran pull up",
+  "on pull up",
+  "on him",
+  "long",
+  "he got teammates,",
+  "but we're banging",
+  "them and they",
+  "run and they",
+  "run and love",
+  "guy left guy",
+  "white on that",
+  "good right here",
+  "at this There's",
+  "wrong He's trying",
+  "to run as",
+  "well.",
+  "We got two",
+  "on their team",
+  "dead"
+ ]
+}
