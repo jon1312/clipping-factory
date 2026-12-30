@@ -13,6 +13,7 @@ Reads triggers/render.json:
 Footage a campaign supplies: use "source_url" (direct video file) or "drive_id" instead of "vod_url"
 (segments = seconds in that file). Google refuses most Drive downloads from GitHub's servers.
 "layout": "wide" = gameplay crop ("game" box) in the middle on a blurred background, for clips without a facecam.
+"caption_fix": {"yards": "ARs"} replaces misheard caption words ("" hides the word).
 "captions": false skips the speech captions (footage without talking).
 A campaign's "top_graphic" in campaigns.json (e.g. a required map code) is placed below the iPhone camera zone.
 Writes out/<id>.mp4 and out/<id>.json.
@@ -122,6 +123,12 @@ for c in cfg["clips"]:
         if cur:
             chunks.append(cur)
         chunks = [ch for ch in chunks if sum(w.probability for w in ch) / len(ch) >= 0.65]
+        fixes = {k.lower(): v for k, v in c.get("caption_fix", {}).items()}
+
+        def fix(word):
+            word = word.strip()
+            return fixes.get(word.strip(".,!?").lower(), word)
+
         layout = c.get("layout", "split")
         caption_y = 770 if layout == "split" else 700
         ass = f"{OUT}/{cid}.ass"
@@ -135,8 +142,8 @@ for c in cfg["clips"]:
                 for j, w in enumerate(ch):
                     end = ch[j + 1].start if j + 1 < len(ch) else w.end
                     end = min(end, w.start + 1.5)  # whisper sometimes stretches a word over silence
-                    txt = " ".join(("{\\c&H00E5FF&}" + censor(x.word.strip()).upper() + "{\\c&HFFFFFF&}")
-                                   if k == j else censor(x.word.strip()).upper() for k, x in enumerate(ch))
+                    txt = " ".join(("{\\c&H00E5FF&}" + censor(fix(x.word)).upper() + "{\\c&HFFFFFF&}")
+                                   if k == j else censor(fix(x.word)).upper() for k, x in enumerate(ch) if fix(x.word))
                     f.write(f"Dialogue: 0,{ts(w.start)},{ts(end)},Cap,{txt}\n")
 
         # 3. layout

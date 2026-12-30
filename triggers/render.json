@@ -1,15 +1,19 @@
 {
- "batch": "20261230-a-scout3",
+ "batch": "20261230-a",
  "clips": [
   {
-   "id": "sp5",
+   "id": "p1_prospering_vault",
    "segments": [
     [
-     9484,
-     9542
+     44951.0,
+     44953.0
+    ],
+    [
+     44940.5,
+     44963.0
     ]
    ],
-   "hook": "SCOUT",
+   "hook": "LAST TEAM HID\nIN THE VAULT",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "banner": null,
@@ -23,6 +27,10 @@
    "game": {
     "x": 0.27,
     "w": 0.6
+   },
+   "caption_fix": {
+    "yards": "ARs",
+    "she's": ""
    },
    "vod_url": "https://www.twitch.tv/videos/2972287939"
   },
@@ -39,39 +47,6 @@
     ]
    ],
    "hook": "HUNTING BATMAN\nIN FORTNITE",
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "banner": "assets/brett_banner.png",
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.3755,
-    "w": 0.277,
-    "h": 0.2645
-   },
-   "game": {
-    "x": 0.3,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2960912936"
-  },
-  {
-   "id": "b2_brett_camper",
-   "segments": [
-    [
-     1604.7,
-     1606.6
-    ],
-    [
-     1592.8,
-     1598.2
-    ],
-    [
-     1600.2,
-     1611.8
-    ]
-   ],
-   "hook": "CAMPING ON THE ROOF\nWAS A MISTAKE",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
