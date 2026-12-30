@@ -63,7 +63,7 @@
     "youtube": "@BrettLiftsXP\nBrett takes down Doom in Fortnite to become Doom himself, but something is off. What did he do wrong?\n#fortnite #brettliftsxp #fortniteclips #shorts",
     "youtube_title": "BrettLiftsXP Kills Doom to Become Doom | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 24.1,
    "game": "Fortnite",
@@ -83,7 +83,18 @@
     ]
    },
    "tt_path": "results/render/20261229/b1_brett_became_doom_tt.mp4",
-   "post_not_before": "2026-12-30T02:20+01:00"
+   "post_not_before": "2026-12-30T02:20+01:00",
+   "posted_at": "2026-12-30T02:27+01:00 (TikTok native), ~02:29 (Instagram via Buffer)",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7724902691880684822",
+    "instagram": "https://www.instagram.com/reel/Dhjd4ytsNGK/"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "tiktok_sound": "Final Game Showdown (ProdByLucK), -18 dB under original audio",
+   "post_notes": "Slot 2. YouTube skipped (youtube_skip true, 1/day limit). Instagram via Buffer without first_comment (RUN.md 2026-12-30). TikTok + Instagram submitted to CR in one panel submit at ~02:32 (only these two posts were listed, within 30 min)."
   },
   {
    "id": "p2_prospering_house",
