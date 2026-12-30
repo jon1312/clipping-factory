@@ -1,48 +1,15 @@
 {
- "batch": "20261229",
+ "batch": "20261230-a-scout",
  "clips": [
   {
-   "id": "p1_prospering_bait",
+   "id": "sb1",
    "segments": [
     [
-     41969.1,
-     41971.0
-    ],
-    [
-     41957.5,
-     41978.0
+     574,
+     604
     ]
    ],
-   "hook": "HE THINKS I'M HURT\nBIG MISTAKE",
-   "campaign": "Prospering Fortnite",
-   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.315,
-    "w": 0.252,
-    "h": 0.252
-   },
-   "game": {
-    "x": 0.27,
-    "w": 0.6
-   },
-   "vod_url": "https://www.twitch.tv/videos/2971278804"
-  },
-  {
-   "id": "b1_brett_became_doom",
-   "segments": [
-    [
-     5957.0,
-     5958.6
-    ],
-    [
-     5940.8,
-     5963.2
-    ]
-   ],
-   "hook": "HE KILLED DOOM\nTO BECOME DOOM",
+   "hook": "SCOUT",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "banner": "assets/brett_banner.png",
@@ -57,21 +24,92 @@
     "x": 0.3,
     "w": 0.6
    },
-   "vod_url": "https://www.twitch.tv/videos/2961861719"
+   "vod_url": "https://www.twitch.tv/videos/2960912936"
   },
   {
-   "id": "p2_prospering_house",
+   "id": "sb2",
    "segments": [
     [
-     34138.0,
-     34139.6
-    ],
-    [
-     34130.0,
-     34152.5
+     1292,
+     1326
     ]
    ],
-   "hook": "4 CROWN ARS\nIN ONE HOUSE",
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.3755,
+    "w": 0.277,
+    "h": 0.2645
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2960912936"
+  },
+  {
+   "id": "sb3",
+   "segments": [
+    [
+     1588,
+     1616
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.3755,
+    "w": 0.277,
+    "h": 0.2645
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2960912936"
+  },
+  {
+   "id": "sb4",
+   "segments": [
+    [
+     3128,
+     3156
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "banner": "assets/brett_banner.png",
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.3755,
+    "w": 0.277,
+    "h": 0.2645
+   },
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2960912936"
+  },
+  {
+   "id": "sp1",
+   "segments": [
+    [
+     9535,
+     9604
+    ]
+   ],
+   "hook": "SCOUT",
    "campaign": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
    "banner": null,
@@ -86,7 +124,82 @@
     "x": 0.27,
     "w": 0.6
    },
-   "vod_url": "https://www.twitch.tv/videos/2971278804"
+   "vod_url": "https://www.twitch.tv/videos/2972287939"
+  },
+  {
+   "id": "sp2",
+   "segments": [
+    [
+     14734,
+     14778
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2972287939"
+  },
+  {
+   "id": "sp3",
+   "segments": [
+    [
+     13364,
+     13404
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2972287939"
+  },
+  {
+   "id": "sp4",
+   "segments": [
+    [
+     11240,
+     11275
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Prospering Fortnite",
+   "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.315,
+    "w": 0.252,
+    "h": 0.252
+   },
+   "game": {
+    "x": 0.27,
+    "w": 0.6
+   },
+   "vod_url": "https://www.twitch.tv/videos/2972287939"
   }
  ]
 }
