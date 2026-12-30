@@ -69,7 +69,7 @@ def ts(t):
 
 def censor(text):
     for w in SWEARS:
-        text = re.sub(w, lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), text, flags=re.I)
+        text = re.sub(r"\bhoe" if w == "hoe" else w, lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), text, flags=re.I)
     return text
 
 
