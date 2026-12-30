@@ -86,8 +86,13 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
      plan as slot 1 (`status: ready`, `youtube_skip: false`) and set its status there to `planned <batch>` in the same push.
      Bullseye pays best and from about 670 views, so it gets the day's single YouTube slot (all others `youtube_skip: true`).
      One per day. No free clip left or budget gone = say so in the report and make a normal clip instead.
-     Current split for the remaining clips, for 3 clips: 2 × Prospering (fresh daily streams, YouTube pays $1/1K from 1,500 views) + 1 × Brett;
-     for 2 clips: 1 + 1. If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
+     Current split (since 2026-12-30, Prospering and Bullseye are out of budget): 3 clips = 2 × Reach Fortnite + 1 × Brett;
+     2 clips = 1 × Reach + 1 × Brett. Rotate the three Reach campaigns, fewest clippers first.
+     Reach: analyze only the parts in `analyze_specs` (one VOD per run), measure the facecam box on a frame of each VOD, no banner
+     and no logos at all, name the creator in the hook or caption, use the campaign's two hashtags on every platform, and choose
+     only funny or surprising moments that show the creators in a good light. The strongest Reach clip gets the YouTube slot.
+     If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
+     POST: if the campaign page says "Out of budget" or Submit clip is disabled, check that BEFORE posting and skip the clip.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
 10. Report to Aleš in Slovenian (SendUserMessage + PushNotification): which 3 clips, from which campaigns
     (optionally one short line with total Instagram views so far).

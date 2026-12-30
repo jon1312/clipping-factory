@@ -1,5 +1,5 @@
 {
- "_note": "Reviewed 2026-12-28 (all 464 open clipping campaigns listed, about 36 opened). Page niche = Fortnite/gaming clips. ACTIVE: Bullseye Basketball, Prospering, BrettLiftsXP. Everything whose status starts with 'paused' is skipped. What decides: low minimum (we reach about 1,000-2,300 views on YouTube, 250 on TikTok, 80-150 on Instagram) + YouTube paid + footage we can download. Bullseye: Google refuses downloads of its 28 Drive clips from GitHub's servers; so 24 of them were downloaded through Aleš's Chrome (with his OK) and 10 finished clips are in stock. Rejected: Lacy/YourRAGE/Jason pools (250K+ total views), Caylus and new Foltyn GTA 6 (min $30-37.50), ArthurTV GTA (TikTok only, min $15), Jarvis & Kay (min $10, gambling tag), Persona 4 (own commentary), Tesana/YoDogg (no YouTube), DirectorICY (min $5, risky), Skin.Club/BC/casino (gambling), Roblox maps (own gameplay), finance/crypto.",
+ "_note": "2026-12-30: Prospering and Bullseye are out of budget. ACTIVE now: BrettLiftsXP + the three Reach Fortnite campaigns (they were in reserve for this). Reviewed 2026-12-28 (all 464 open clipping campaigns listed, about 36 opened). Page niche = Fortnite/gaming clips. ACTIVE: Bullseye Basketball, Prospering, BrettLiftsXP. Everything whose status starts with 'paused' is skipped. What decides: low minimum (we reach about 1,000-2,300 views on YouTube, 250 on TikTok, 80-150 on Instagram) + YouTube paid + footage we can download. Bullseye: Google refuses downloads of its 28 Drive clips from GitHub's servers; so 24 of them were downloaded through Aleš's Chrome (with his OK) and 10 finished clips are in stock. Rejected: Lacy/YourRAGE/Jason pools (250K+ total views), Caylus and new Foltyn GTA 6 (min $30-37.50), ArthurTV GTA (TikTok only, min $15), Jarvis & Kay (min $10, gambling tag), Persona 4 (own commentary), Tesana/YoDogg (no YouTube), DirectorICY (min $5, risky), Skin.Club/BC/casino (gambling), Roblox maps (own gameplay), finance/crypto.",
  "campaigns": [
   {
    "name": "Bullseye Basketball (Fortnite map)",
@@ -85,12 +85,12 @@
     "when a clip reaches min views Aleš must send an analytics screen recording",
     "must be in whop.com/clips-by-jai; Brett Twitch + YouTube links in bio"
    ],
-   "status": "active (checked 2026-12-28: $505 of $1,000 left, 95 clippers)"
+   "status": "active (checked 2026-12-30: $493 of $1,000 left)"
   },
   {
    "name": "Prospering Fortnite",
    "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
-   "status": "active (checked 2026-12-29: about $213 of $2,000 left)",
+   "status": "paused: out of budget since 2026-12-30 15:40 ($2,000 of $2,000 used, Submit clip disabled). Do not make or post new clips for it; re-check the CR page, the brand may add budget.",
    "source": "twitch",
    "channel": "prospering",
    "platforms": {
@@ -356,7 +356,7 @@
   {
    "name": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
    "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "status": "paused: RESERVE, joined 2026-12-28 ($3,503 left, 3 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "status": "active (checked 2026-12-30: $3,296 of $4,000 left, 5 clippers). Pays only from 10,000 views per clip.",
    "joined": "2026-12-28",
    "source": "twitch",
    "analyze_specs": [
@@ -392,7 +392,7 @@
   {
    "name": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
    "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
-   "status": "paused: RESERVE, joined 2026-12-28 ($3,605 left, 16 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "status": "active (checked 2026-12-30: $2,290 of $4,000 left, 48 clippers). Pays only from 10,000 views per clip.",
    "joined": "2026-12-28",
    "source": "twitch",
    "analyze_specs": [
@@ -428,7 +428,7 @@
   {
    "name": "Reach - Nalopia / Jacque Fortnite",
    "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "status": "paused: RESERVE, joined 2026-12-28 ($3,625 left, 12 clippers). Min $10 = 10,000 views per clip, about 8x our best clips, so use it only when Prospering or Brett runs out of budget.",
+   "status": "active (checked 2026-12-30: $3,493 of $4,000 left, 16 clippers). Pays only from 10,000 views per clip.",
    "joined": "2026-12-28",
    "source": "twitch",
    "analyze_specs": [
