@@ -1,0 +1,22 @@
+{
+ "clip_id": "b1_brett_batman",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b354c0b2d966fc1e3c1c031",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b354c0b2d966fc1e3c1c031",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DhlSypohcT7/"
+  }
+ ]
+}
