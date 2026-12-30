@@ -1,0 +1,42 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/xchocobars/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2971411843",
+  "title": "POST POST POST MERRY CHRISTMAS AND EARLY EARLY EARLY EARLY HAPPY NEW YEAR :D",
+  "url": "https://www.twitch.tv/videos/2971411843",
+  "duration": 21590.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2969591167",
+  "title": "MERRY POST CHRISTMAS!! :D",
+  "url": "https://www.twitch.tv/videos/2969591167",
+  "duration": 24810.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968792445",
+  "title": "MERRY CHRISTMAAAAAAAAAAAAAS",
+  "url": "https://www.twitch.tv/videos/2968792445",
+  "duration": 21001.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2966919871",
+  "title": "MERRY CHRISTMAS EVE EVE",
+  "url": "https://www.twitch.tv/videos/2966919871",
+  "duration": 29233.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2966101790",
+  "title": "@Fortnite Party Games w/ @AstaBush @joshseki \ud83c\udf89 !Fortnite !GameCodes \ud83c\udf89 #Fortnite #EpicPartner",
+  "url": "https://www.twitch.tv/videos/2966101790",
+  "duration": 14682.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *360-8160 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2966101790
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-30 15:14:50.782036681 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 2647 segments
