@@ -3,11 +3,11 @@
  "segments": [
   [
    6692.0,
-   6700.8
+   6700.85
   ],
   [
-   6702.6,
-   6710.9
+   6702.9,
+   6710.1
   ]
  ],
  "hook": "HE CALLED HIM A BOT\nA BIT TOO EARLY",
@@ -24,26 +24,258 @@
   "x": 0.3,
   "w": 0.6
  },
- "caption_fix": {
-  "tonight": "Fortnite"
- },
  "vod_url": "https://www.twitch.tv/videos/2961028700",
+ "caption_words": [
+  [
+   0.1,
+   0.4,
+   "If"
+  ],
+  [
+   0.4,
+   0.5,
+   "you"
+  ],
+  [
+   0.5,
+   0.6,
+   "guys"
+  ],
+  [
+   0.6,
+   0.75,
+   "come"
+  ],
+  [
+   0.75,
+   0.9,
+   "in"
+  ],
+  [
+   0.9,
+   1.0,
+   "my"
+  ],
+  [
+   1.0,
+   1.3,
+   "stream"
+  ],
+  [
+   1.3,
+   1.5,
+   "and"
+  ],
+  [
+   1.5,
+   1.7,
+   "say"
+  ],
+  [
+   1.7,
+   2.1,
+   "Roblox"
+  ],
+  [
+   2.1,
+   2.2,
+   "better"
+  ],
+  [
+   2.2,
+   2.45,
+   "than"
+  ],
+  [
+   2.45,
+   2.75,
+   "Fortnite,"
+  ],
+  [
+   2.75,
+   2.8,
+   "I"
+  ],
+  [
+   2.8,
+   3.0,
+   "will"
+  ],
+  [
+   3.0,
+   3.2,
+   "ban"
+  ],
+  [
+   3.2,
+   3.3,
+   "you"
+  ],
+  [
+   3.3,
+   3.4,
+   "out"
+  ],
+  [
+   3.4,
+   3.45,
+   "of"
+  ],
+  [
+   3.45,
+   3.6,
+   "my"
+  ],
+  [
+   3.6,
+   4.3,
+   "stream."
+  ],
+  [
+   6.95,
+   7.05,
+   "I'm"
+  ],
+  [
+   7.05,
+   7.15,
+   "not"
+  ],
+  [
+   7.15,
+   7.3,
+   "even"
+  ],
+  [
+   7.3,
+   7.6,
+   "full"
+  ],
+  [
+   7.6,
+   7.8,
+   "sweat"
+  ],
+  [
+   7.8,
+   8.0,
+   "on"
+  ],
+  [
+   8.0,
+   8.1,
+   "a"
+  ],
+  [
+   8.1,
+   8.2,
+   "bot"
+  ],
+  [
+   8.2,
+   8.4,
+   "like"
+  ],
+  [
+   8.4,
+   8.85,
+   "this."
+  ],
+  [
+   9.05,
+   9.35,
+   "Oh"
+  ],
+  [
+   9.35,
+   9.45,
+   "my"
+  ],
+  [
+   9.45,
+   10.15,
+   "god."
+  ],
+  [
+   12.35,
+   12.45,
+   "I'm"
+  ],
+  [
+   12.45,
+   12.6,
+   "gonna"
+  ],
+  [
+   12.6,
+   12.9,
+   "reset"
+  ],
+  [
+   12.9,
+   13.25,
+   "it."
+  ],
+  [
+   13.25,
+   13.45,
+   "He's"
+  ],
+  [
+   13.45,
+   13.6,
+   "gonna"
+  ],
+  [
+   13.6,
+   13.75,
+   "look"
+  ],
+  [
+   13.75,
+   14.35,
+   "silly."
+  ],
+  [
+   14.35,
+   14.65,
+   "Oh,"
+  ],
+  [
+   14.65,
+   14.75,
+   "let"
+  ],
+  [
+   14.75,
+   14.9,
+   "me"
+  ],
+  [
+   14.9,
+   15.6,
+   "reset."
+  ]
+ ],
  "captions": [
-  "you guys come",
-  "my stream and",
-  "say roblox are",
-  "better than tonight,",
+  "If you guys",
+  "come in my",
+  "stream and say",
+  "Roblox better than",
+  "Fortnite,",
   "I will ban",
   "you out of",
-  "my stream",
+  "my stream.",
+  "I'm not even",
   "full sweat on",
   "a bot like",
   "this.",
-  "Oh my god",
-  "I'm reset it.",
-  "He's gonna silly.",
+  "Oh my god.",
+  "I'm gonna reset",
+  "it.",
+  "He's gonna look",
+  "silly.",
   "Oh,",
-  "I didn't let",
-  "me reset"
+  "let me reset."
  ]
 }
