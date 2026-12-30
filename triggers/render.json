@@ -1,42 +1,89 @@
 {
- "batch": "20261230-a",
+ "batch": "20261230-a-xscout",
  "clips": [
   {
-   "id": "b1_brett_camper",
+   "id": "x1",
    "segments": [
     [
-     1604.7,
-     1606.1
+     2622,
+     2650
     ],
     [
-     1592.8,
-     1598.2
-    ],
-    [
-     1600.2,
-     1611.8
+     2668,
+     2716
     ]
    ],
-   "hook": "CAMPING ON THE ROOF\nWAS A MISTAKE",
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "banner": "assets/brett_banner.png",
-   "layout": "split",
-   "facecam": {
-    "x": 0.0,
-    "y": 0.3755,
-    "w": 0.277,
-    "h": 0.2645
-   },
+   "hook": "SCOUT",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "wide",
    "game": {
-    "x": 0.3,
-    "w": 0.6
+    "x": 0.0,
+    "w": 1.0
    },
-   "caption_fix": {
-    "brags": "Brax",
-    "braggs": "Brax"
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
+  },
+  {
+   "id": "x3",
+   "segments": [
+    [
+     5030,
+     5058
+    ],
+    [
+     5095,
+     5165
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "wide",
+   "game": {
+    "x": 0.0,
+    "w": 1.0
    },
-   "vod_url": "https://www.twitch.tv/videos/2960912936"
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
+  },
+  {
+   "id": "x2",
+   "segments": [
+    [
+     4812,
+     4850
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "wide",
+   "game": {
+    "x": 0.0,
+    "w": 1.0
+   },
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
+  },
+  {
+   "id": "x4",
+   "segments": [
+    [
+     6572,
+     6602
+    ]
+   ],
+   "hook": "SCOUT",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "wide",
+   "game": {
+    "x": 0.0,
+    "w": 1.0
+   },
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
   }
  ]
 }
