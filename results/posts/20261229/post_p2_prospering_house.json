@@ -1,0 +1,22 @@
+{
+ "clip_id": "p2_prospering_house",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b3515d4897ea290668a969b",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b3515d4897ea290668a969b",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/Dhk4AHRPwyt/"
+  }
+ ]
+}
