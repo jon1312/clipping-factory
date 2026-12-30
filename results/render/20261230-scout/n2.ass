@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,700
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.67,0:00:05.85,Cap,{\c&H00E5FF&}SEE{\c&HFFFFFF&} YOU HE'S
+Dialogue: 0,0:00:05.85,0:00:06.13,Cap,SEE {\c&H00E5FF&}YOU{\c&HFFFFFF&} HE'S
+Dialogue: 0,0:00:06.13,0:00:07.29,Cap,SEE YOU {\c&H00E5FF&}HE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.29,0:00:07.45,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&} RELOADING HE'S
+Dialogue: 0,0:00:07.45,0:00:08.95,Cap,JUST {\c&H00E5FF&}RELOADING{\c&HFFFFFF&} HE'S
+Dialogue: 0,0:00:09.15,0:00:09.29,Cap,JUST RELOADING {\c&H00E5FF&}HE'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.29,0:00:09.41,Cap,{\c&H00E5FF&}GONNA{\c&HFFFFFF&} RELOAD AGAIN
+Dialogue: 0,0:00:09.41,0:00:09.77,Cap,GONNA {\c&H00E5FF&}RELOAD{\c&HFFFFFF&} AGAIN
+Dialogue: 0,0:00:09.77,0:00:10.05,Cap,GONNA RELOAD {\c&H00E5FF&}AGAIN{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.09,0:00:13.25,Cap,{\c&H00E5FF&}SO{\c&HFFFFFF&} GOOD,
+Dialogue: 0,0:00:13.25,0:00:13.47,Cap,SO {\c&H00E5FF&}GOOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.47,0:00:13.75,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} SO GOOD
+Dialogue: 0,0:00:13.75,0:00:13.87,Cap,YOU'RE {\c&H00E5FF&}SO{\c&HFFFFFF&} GOOD
+Dialogue: 0,0:00:13.87,0:00:14.01,Cap,YOU'RE SO {\c&H00E5FF&}GOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.73,0:00:26.17,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SO PROUD
+Dialogue: 0,0:00:26.17,0:00:26.37,Cap,I'M {\c&H00E5FF&}SO{\c&HFFFFFF&} PROUD
+Dialogue: 0,0:00:26.37,0:00:26.75,Cap,I'M SO {\c&H00E5FF&}PROUD{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.75,0:00:26.91,Cap,{\c&H00E5FF&}OF{\c&HFFFFFF&} YOU.
+Dialogue: 0,0:00:26.91,0:00:27.07,Cap,OF {\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.11,0:00:27.23,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} CRAZY WHOLE
+Dialogue: 0,0:00:27.23,0:00:28.21,Cap,YOU'RE {\c&H00E5FF&}CRAZY{\c&HFFFFFF&} WHOLE
+Dialogue: 0,0:00:28.21,0:00:28.43,Cap,YOU'RE CRAZY {\c&H00E5FF&}WHOLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.43,0:00:28.63,Cap,{\c&H00E5FF&}TIME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.65,0:00:28.73,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DIDN'T KNOW
+Dialogue: 0,0:00:28.73,0:00:28.87,Cap,I {\c&H00E5FF&}DIDN'T{\c&HFFFFFF&} KNOW
+Dialogue: 0,0:00:28.87,0:00:28.99,Cap,I DIDN'T {\c&H00E5FF&}KNOW{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.99,0:00:29.09,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAD A
+Dialogue: 0,0:00:29.09,0:00:29.19,Cap,I {\c&H00E5FF&}HAD{\c&HFFFFFF&} A
+Dialogue: 0,0:00:29.19,0:00:29.35,Cap,I HAD {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.35,0:00:29.87,Cap,{\c&H00E5FF&}GUN{\c&HFFFFFF&} AND I
+Dialogue: 0,0:00:29.87,0:00:30.39,Cap,GUN {\c&H00E5FF&}AND{\c&HFFFFFF&} I
+Dialogue: 0,0:00:30.39,0:00:30.59,Cap,GUN AND {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.59,0:00:30.83,Cap,{\c&H00E5FF&}RAN{\c&HFFFFFF&} AROUND THAT'S
+Dialogue: 0,0:00:30.83,0:00:31.17,Cap,RAN {\c&H00E5FF&}AROUND{\c&HFFFFFF&} THAT'S
+Dialogue: 0,0:00:31.17,0:00:31.43,Cap,RAN AROUND {\c&H00E5FF&}THAT'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.43,0:00:31.51,Cap,{\c&H00E5FF&}ALL{\c&HFFFFFF&} I DID
+Dialogue: 0,0:00:31.51,0:00:31.67,Cap,ALL {\c&H00E5FF&}I{\c&HFFFFFF&} DID
+Dialogue: 0,0:00:31.67,0:00:32.23,Cap,ALL I {\c&H00E5FF&}DID{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.01,0:00:33.43,Cap,{\c&H00E5FF&}AROUND.{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.85,0:00:34.01,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} INSANE
+Dialogue: 0,0:00:34.01,0:00:34.47,Cap,I'M {\c&H00E5FF&}INSANE{\c&HFFFFFF&}
