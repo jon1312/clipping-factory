@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,700
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.68,0:00:01.68,Cap,{\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.60,0:00:03.00,Cap,{\c&H00E5FF&}HOW'S{\c&HFFFFFF&} MY LUCK
+Dialogue: 0,0:00:03.00,0:00:03.14,Cap,HOW'S {\c&H00E5FF&}MY{\c&HFFFFFF&} LUCK
+Dialogue: 0,0:00:03.14,0:00:03.34,Cap,HOW'S MY {\c&H00E5FF&}LUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.72,0:00:03.82,Cap,{\c&H00E5FF&}TOO{\c&HFFFFFF&} LOW.
+Dialogue: 0,0:00:03.82,0:00:04.38,Cap,TOO {\c&H00E5FF&}LOW.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.46,0:00:04.86,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.86,0:00:05.06,Cap,{\c&H00E5FF&}TIER{\c&HFFFFFF&} TEN.
+Dialogue: 0,0:00:05.06,0:00:05.72,Cap,TIER {\c&H00E5FF&}TEN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.68,0:00:09.08,Cap,{\c&H00E5FF&}HAVE{\c&HFFFFFF&} ONE ON
+Dialogue: 0,0:00:09.08,0:00:09.52,Cap,HAVE {\c&H00E5FF&}ONE{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:09.52,0:00:09.66,Cap,HAVE ONE {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.66,0:00:09.82,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} SECOND FLOOR.
+Dialogue: 0,0:00:09.82,0:00:10.04,Cap,THE {\c&H00E5FF&}SECOND{\c&HFFFFFF&} FLOOR.
+Dialogue: 0,0:00:10.04,0:00:10.34,Cap,THE SECOND {\c&H00E5FF&}FLOOR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.34,0:00:10.64,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.64,0:00:10.76,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} OPEN.
+Dialogue: 0,0:00:10.76,0:00:10.96,Cap,IT'S {\c&H00E5FF&}OPEN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.16,0:00:11.56,Cap,{\c&H00E5FF&}THANK{\c&HFFFFFF&} YOU.
+Dialogue: 0,0:00:11.56,0:00:12.18,Cap,THANK {\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.88,0:00:13.42,Cap,{\c&H00E5FF&}-TWO{\c&HFFFFFF&} OH MY
+Dialogue: 0,0:00:13.42,0:00:13.52,Cap,-TWO {\c&H00E5FF&}OH{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:13.52,0:00:13.62,Cap,-TWO OH {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:13.80,Cap,{\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.82,0:00:13.96,Cap,{\c&H00E5FF&}GOOD{\c&HFFFFFF&} EYES.
+Dialogue: 0,0:00:13.96,0:00:14.20,Cap,GOOD {\c&H00E5FF&}EYES.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.22,0:00:14.42,Cap,{\c&H00E5FF&}OKAY,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.42,0:00:14.60,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} SELLING IT.
+Dialogue: 0,0:00:14.60,0:00:14.88,Cap,I'M {\c&H00E5FF&}SELLING{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:14.88,0:00:15.26,Cap,I'M SELLING {\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.15,0:00:19.55,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD.
+Dialogue: 0,0:00:19.55,0:00:19.69,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD.
+Dialogue: 0,0:00:19.69,0:00:19.81,Cap,OH MY {\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.81,0:00:20.11,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} RIGHT.
+Dialogue: 0,0:00:20.11,0:00:20.33,Cap,YOU'RE {\c&H00E5FF&}RIGHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.41,0:00:20.55,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} CAN'T.
+Dialogue: 0,0:00:20.55,0:00:20.75,Cap,I {\c&H00E5FF&}CAN'T.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.91,0:00:20.91,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} NOT GOING
+Dialogue: 0,0:00:20.91,0:00:20.97,Cap,I'M {\c&H00E5FF&}NOT{\c&HFFFFFF&} GOING
+Dialogue: 0,0:00:20.97,0:00:21.19,Cap,I'M NOT {\c&H00E5FF&}GOING{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.19,0:00:21.25,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} MAKE FLIGHT
+Dialogue: 0,0:00:21.25,0:00:21.63,Cap,TO {\c&H00E5FF&}MAKE{\c&HFFFFFF&} FLIGHT
+Dialogue: 0,0:00:21.63,0:00:21.89,Cap,TO MAKE {\c&H00E5FF&}FLIGHT{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.89,0:00:22.21,Cap,{\c&H00E5FF&}TOMORROW,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.27,0:00:22.63,Cap,{\c&H00E5FF&}GUYS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.87,0:00:22.87,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE TO
+Dialogue: 0,0:00:22.87,0:00:23.13,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:23.13,0:00:23.29,Cap,I HAVE {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.29,0:00:24.65,Cap,{\c&H00E5FF&}PLAY{\c&HFFFFFF&} ROT.
+Dialogue: 0,0:00:24.65,0:00:25.01,Cap,PLAY {\c&H00E5FF&}ROT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.31,0:00:25.59,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} NO.
+Dialogue: 0,0:00:25.59,0:00:25.79,Cap,OH {\c&H00E5FF&}NO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.17,0:00:26.29,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WANT TO
+Dialogue: 0,0:00:26.29,0:00:26.41,Cap,I {\c&H00E5FF&}WANT{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:26.41,0:00:26.51,Cap,I WANT {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.51,0:00:26.59,Cap,{\c&H00E5FF&}TELL{\c&HFFFFFF&} MY DAD.
+Dialogue: 0,0:00:26.59,0:00:26.79,Cap,TELL {\c&H00E5FF&}MY{\c&HFFFFFF&} DAD.
+Dialogue: 0,0:00:26.79,0:00:27.07,Cap,TELL MY {\c&H00E5FF&}DAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.17,0:00:27.69,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} COMING HOME
+Dialogue: 0,0:00:27.69,0:00:27.97,Cap,I'M {\c&H00E5FF&}COMING{\c&HFFFFFF&} HOME
+Dialogue: 0,0:00:27.97,0:00:28.25,Cap,I'M COMING {\c&H00E5FF&}HOME{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.25,0:00:28.47,Cap,{\c&H00E5FF&}FOR{\c&HFFFFFF&} CHRISTMAS.
+Dialogue: 0,0:00:28.47,0:00:28.83,Cap,FOR {\c&H00E5FF&}CHRISTMAS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.48,0:00:35.70,Cap,{\c&H00E5FF&}TIER{\c&HFFFFFF&} LUCK.
+Dialogue: 0,0:00:35.70,0:00:36.26,Cap,TIER {\c&H00E5FF&}LUCK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.52,0:00:36.66,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:36.66,0:00:36.86,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&}
