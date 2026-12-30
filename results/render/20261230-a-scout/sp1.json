@@ -1,0 +1,40 @@
+{
+ "id": "sp1",
+ "segments": [
+  [
+   9535,
+   9604
+  ]
+ ],
+ "hook": "SCOUT",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2972287939",
+ "captions": [
+  "them",
+  "one",
+  "means more for",
+  "them than me",
+  "already got ,000",
+  "32 ,000 wins",
+  "another for me",
+  "don't really do",
+  "anything but",
+  "That probably just",
+  "made their day",
+  "made their week",
+  "made their year"
+ ]
+}

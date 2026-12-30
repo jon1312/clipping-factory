@@ -1,0 +1,59 @@
+{
+ "id": "sb2",
+ "segments": [
+  [
+   1292,
+   1326
+  ]
+ ],
+ "hook": "SCOUT",
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "banner": "assets/brett_banner.png",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.3755,
+  "w": 0.277,
+  "h": 0.2645
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2960912936",
+ "captions": [
+  "I'm spectating",
+  "I looked up",
+  "hit a 300",
+  "shot on fucking,",
+  "uh,",
+  "I'm coming straight",
+  "over here in",
+  "the person that",
+  "just sits on",
+  "height right here.",
+  "I'm like literally",
+  "targeting.",
+  "I don't even",
+  "care if I",
+  "win.",
+  "I just want",
+  "to kill whoever",
+  "the fuck camps",
+  "right here.",
+  "I'm camping here",
+  "now.",
+  "looks good.",
+  "Thank you.",
+  "Yeah.",
+  "I'm camping right",
+  "here.",
+  "Please.",
+  "I'm winning this",
+  "game.",
+  "Whoever the fuck",
+  "wants come over",
+  "before,"
+ ]
+}

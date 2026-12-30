@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.67,0:00:01.29,Cap,{\c&H00E5FF&}LIKE{\c&HFFFFFF&} THE BACK
+Dialogue: 0,0:00:01.29,0:00:01.45,Cap,LIKE {\c&H00E5FF&}THE{\c&HFFFFFF&} BACK
+Dialogue: 0,0:00:01.45,0:00:01.63,Cap,LIKE THE {\c&H00E5FF&}BACK{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.29,0:00:05.61,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DON'T LIKE
+Dialogue: 0,0:00:05.61,0:00:05.77,Cap,I {\c&H00E5FF&}DON'T{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:05.77,0:00:05.85,Cap,I DON'T {\c&H00E5FF&}LIKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.21,0:00:15.37,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} SCOPE TIM
+Dialogue: 0,0:00:15.37,0:00:15.53,Cap,NO {\c&H00E5FF&}SCOPE{\c&HFFFFFF&} TIM
+Dialogue: 0,0:00:15.53,0:00:16.17,Cap,NO SCOPE {\c&H00E5FF&}TIM{\c&HFFFFFF&}

@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:07.72,0:00:07.90,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THE TEAM
+Dialogue: 0,0:00:07.90,0:00:08.00,Cap,ON {\c&H00E5FF&}THE{\c&HFFFFFF&} TEAM
+Dialogue: 0,0:00:08.00,0:00:08.18,Cap,ON THE {\c&H00E5FF&}TEAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.18,0:00:08.32,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THE TEAM
+Dialogue: 0,0:00:08.32,0:00:08.42,Cap,ON {\c&H00E5FF&}THE{\c&HFFFFFF&} TEAM
+Dialogue: 0,0:00:08.42,0:00:08.58,Cap,ON THE {\c&H00E5FF&}TEAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.58,0:00:08.72,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.80,0:00:10.90,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} Y 'ALL
+Dialogue: 0,0:00:10.90,0:00:11.04,Cap,ME {\c&H00E5FF&}Y{\c&HFFFFFF&} 'ALL
+Dialogue: 0,0:00:11.04,0:00:11.04,Cap,ME Y {\c&H00E5FF&}'ALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.04,0:00:11.22,Cap,{\c&H00E5FF&}UP{\c&HFFFFFF&} TOP
+Dialogue: 0,0:00:11.22,0:00:11.40,Cap,UP {\c&H00E5FF&}TOP{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.00,0:00:19.50,Cap,{\c&H00E5FF&}AIN'T{\c&HFFFFFF&} ANY THIS
+Dialogue: 0,0:00:19.58,0:00:19.88,Cap,AIN'T {\c&H00E5FF&}ANY{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:19.88,0:00:20.02,Cap,AIN'T ANY {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.02,0:00:21.18,Cap,{\c&H00E5FF&}ROOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.17,0:00:29.53,Cap,{\c&H00E5FF&}TEAM{\c&HFFFFFF&} I'M ON
+Dialogue: 0,0:00:29.53,0:00:29.75,Cap,TEAM {\c&H00E5FF&}I'M{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:29.75,0:00:29.89,Cap,TEAM I'M {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.89,0:00:30.03,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} REAL
+Dialogue: 0,0:00:30.03,0:00:30.71,Cap,IS {\c&H00E5FF&}REAL{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.45,0:00:37.17,Cap,{\c&H00E5FF&}KILLED{\c&HFFFFFF&} THE TEAM
+Dialogue: 0,0:00:37.17,0:00:37.29,Cap,KILLED {\c&H00E5FF&}THE{\c&HFFFFFF&} TEAM
+Dialogue: 0,0:00:37.29,0:00:37.59,Cap,KILLED THE {\c&H00E5FF&}TEAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.59,0:00:38.07,Cap,{\c&H00E5FF&}INFINITE{\c&HFFFFFF&} ALL
+Dialogue: 0,0:00:38.07,0:00:38.55,Cap,INFINITE {\c&H00E5FF&}ALL{\c&HFFFFFF&}

@@ -1,0 +1,34 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.26,0:00:01.78,Cap,{\c&H00E5FF&}IS{\c&HFFFFFF&} THERE AN
+Dialogue: 0,0:00:01.78,0:00:01.86,Cap,IS {\c&H00E5FF&}THERE{\c&HFFFFFF&} AN
+Dialogue: 0,0:00:01.86,0:00:01.96,Cap,IS THERE {\c&H00E5FF&}AN{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.96,0:00:02.12,Cap,{\c&H00E5FF&}ECHO{\c&HFFFFFF&} TALK
+Dialogue: 0,0:00:02.12,0:00:02.60,Cap,ECHO {\c&H00E5FF&}TALK{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.62,0:00:05.32,Cap,{\c&H00E5FF&}WHO{\c&HFFFFFF&} HE'S JUST
+Dialogue: 0,0:00:05.32,0:00:05.46,Cap,WHO {\c&H00E5FF&}HE'S{\c&HFFFFFF&} JUST
+Dialogue: 0,0:00:05.46,0:00:05.60,Cap,WHO HE'S {\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.60,0:00:05.88,Cap,{\c&H00E5FF&}SITTING{\c&HFFFFFF&} THERE HELLO
+Dialogue: 0,0:00:05.88,0:00:06.26,Cap,SITTING {\c&H00E5FF&}THERE{\c&HFFFFFF&} HELLO
+Dialogue: 0,0:00:06.26,0:00:07.30,Cap,SITTING THERE {\c&H00E5FF&}HELLO{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.57,0:00:10.19,Cap,{\c&H00E5FF&}NIGHT{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.33,0:00:12.29,Cap,{\c&H00E5FF&}GOTCHA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.29,0:00:13.19,Cap,{\c&H00E5FF&}COME{\c&HFFFFFF&} HERE BATMAN
+Dialogue: 0,0:00:13.19,0:00:13.29,Cap,COME {\c&H00E5FF&}HERE{\c&HFFFFFF&} BATMAN
+Dialogue: 0,0:00:13.29,0:00:14.09,Cap,COME HERE {\c&H00E5FF&}BATMAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.35,0:00:16.31,Cap,{\c&H00E5FF&}BATMAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.07,0:00:19.03,Cap,{\c&H00E5FF&}BATMAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.85,0:00:22.35,Cap,{\c&H00E5FF&}BATMAN{\c&HFFFFFF&} ZERO PING
+Dialogue: 0,0:00:22.57,0:00:22.89,Cap,BATMAN {\c&H00E5FF&}ZERO{\c&HFFFFFF&} PING
+Dialogue: 0,0:00:22.89,0:00:23.15,Cap,BATMAN ZERO {\c&H00E5FF&}PING{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.15,0:00:23.61,Cap,{\c&H00E5FF&}BATMAN'S{\c&HFFFFFF&} DEAD
+Dialogue: 0,0:00:23.61,0:00:23.79,Cap,BATMAN'S {\c&H00E5FF&}DEAD{\c&HFFFFFF&}

@@ -1,0 +1,41 @@
+{
+ "id": "sp2",
+ "segments": [
+  [
+   14734,
+   14778
+  ]
+ ],
+ "hook": "SCOUT",
+ "campaign": "Prospering Fortnite",
+ "cr_id": "5dd14cc9-fb9f-4e96-8927-110e90f9e6ad",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.315,
+  "w": 0.252,
+  "h": 0.252
+ },
+ "game": {
+  "x": 0.27,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2972287939",
+ "captions": [
+  "moving on that",
+  "y 'all betray",
+  "with me",
+  "one",
+  "dead on that",
+  "one's white in",
+  "there there's resin",
+  "they're in this",
+  "bush here",
+  "talked another last",
+  "here this rock",
+  "was it shooting",
+  "us in the",
+  "back"
+ ]
+}
