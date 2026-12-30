@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.35,0:00:00.75,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} SEE THE
+Dialogue: 0,0:00:00.75,0:00:00.95,Cap,YOU {\c&H00E5FF&}SEE{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:00.95,0:00:01.15,Cap,YOU SEE {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.15,0:00:01.45,Cap,{\c&H00E5FF&}EGG{\c&HFFFFFF&} THAT I
+Dialogue: 0,0:00:01.45,0:00:01.85,Cap,EGG {\c&H00E5FF&}THAT{\c&HFFFFFF&} I
+Dialogue: 0,0:00:01.85,0:00:02.15,Cap,EGG THAT {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.15,0:00:02.35,Cap,{\c&H00E5FF&}GOT{\c&HFFFFFF&} FROM YOU
+Dialogue: 0,0:00:02.35,0:00:02.55,Cap,GOT {\c&H00E5FF&}FROM{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:02.55,0:00:03.20,Cap,GOT FROM {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.20,0:00:03.45,Cap,{\c&H00E5FF&}WAS{\c&HFFFFFF&} MYTHIC.
+Dialogue: 0,0:00:03.45,0:00:04.15,Cap,WAS {\c&H00E5FF&}MYTHIC.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.70,0:00:04.90,Cap,{\c&H00E5FF&}ARE{\c&HFFFFFF&} YOU KIDDING
+Dialogue: 0,0:00:04.90,0:00:05.20,Cap,ARE {\c&H00E5FF&}YOU{\c&HFFFFFF&} KIDDING
+Dialogue: 0,0:00:05.20,0:00:05.50,Cap,ARE YOU {\c&H00E5FF&}KIDDING{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.50,0:00:05.85,Cap,{\c&H00E5FF&}ME?{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.15,0:00:06.45,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} KNEW WHAT
+Dialogue: 0,0:00:06.45,0:00:07.10,Cap,I {\c&H00E5FF&}KNEW{\c&HFFFFFF&} WHAT
+Dialogue: 0,0:00:07.10,0:00:07.40,Cap,I KNEW {\c&H00E5FF&}WHAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.40,0:00:07.70,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} SAW WAS
+Dialogue: 0,0:00:07.70,0:00:08.20,Cap,I {\c&H00E5FF&}SAW{\c&HFFFFFF&} WAS
+Dialogue: 0,0:00:08.20,0:00:08.60,Cap,I SAW {\c&H00E5FF&}WAS{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.60,0:00:09.30,Cap,{\c&H00E5FF&}RED.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.15,0:00:11.55,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.55,0:00:11.85,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} ACTUALLY SO
+Dialogue: 0,0:00:11.85,0:00:12.75,Cap,YOU'RE {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:12.75,0:00:12.95,Cap,YOU'RE ACTUALLY {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.95,0:00:13.65,Cap,{\c&H00E5FF&}RUDE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.05,0:00:14.65,Cap,{\c&H00E5FF&}BECAUSE{\c&HFFFFFF&} YOU ROBBED
+Dialogue: 0,0:00:14.65,0:00:14.95,Cap,BECAUSE {\c&H00E5FF&}YOU{\c&HFFFFFF&} ROBBED
+Dialogue: 0,0:00:14.95,0:00:15.45,Cap,BECAUSE YOU {\c&H00E5FF&}ROBBED{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.45,0:00:15.65,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} OF MY
+Dialogue: 0,0:00:15.65,0:00:15.85,Cap,ME {\c&H00E5FF&}OF{\c&HFFFFFF&} MY
+Dialogue: 0,0:00:15.85,0:00:16.15,Cap,ME OF {\c&H00E5FF&}MY{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.15,0:00:16.55,Cap,{\c&H00E5FF&}ONLY{\c&HFFFFFF&} ANIMALS AND
+Dialogue: 0,0:00:16.55,0:00:17.15,Cap,ONLY {\c&H00E5FF&}ANIMALS{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:17.15,0:00:17.55,Cap,ONLY ANIMALS {\c&H00E5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.55,0:00:18.25,Cap,{\c&H00E5FF&}BRAINROT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.35,0:00:18.65,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} TALK TO
+Dialogue: 0,0:00:18.65,0:00:18.85,Cap,DON'T {\c&H00E5FF&}TALK{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:18.85,0:00:19.05,Cap,DON'T TALK {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.05,0:00:19.75,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.95,0:00:20.25,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} WAS SIMPLY
+Dialogue: 0,0:00:20.25,0:00:20.45,Cap,THAT {\c&H00E5FF&}WAS{\c&HFFFFFF&} SIMPLY
+Dialogue: 0,0:00:20.45,0:00:21.05,Cap,THAT WAS {\c&H00E5FF&}SIMPLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.05,0:00:21.65,Cap,{\c&H00E5FF&}PAYBACK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.65,0:00:22.05,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.05,0:00:22.45,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} TALK TO
+Dialogue: 0,0:00:22.45,0:00:22.65,Cap,DON'T {\c&H00E5FF&}TALK{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:22.65,0:00:22.85,Cap,DON'T TALK {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.85,0:00:23.15,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
