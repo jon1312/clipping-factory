@@ -1,0 +1,70 @@
+{
+ "id": "r1_xchocobars_cant_quit",
+ "segments": [
+  [
+   4832.3,
+   4840.9
+  ],
+  [
+   5050.9,
+   5054.0
+  ],
+  [
+   5098.3,
+   5108.5
+  ],
+  [
+   5133.1,
+   5141.3
+  ]
+ ],
+ "hook": "THEY PROMISED TO QUIT\nTHIS FORTNITE GAME",
+ "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+ "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+ "banner": null,
+ "layout": "split",
+ "game": {
+  "x": 0.21,
+  "w": 0.53
+ },
+ "facecam": {
+  "x": 0.0,
+  "y": 0.357,
+  "w": 0.177,
+  "h": 0.181
+ },
+ "vod_url": "https://www.twitch.tv/videos/2966101790",
+ "captions": [
+  "I haven't seen",
+  "this.",
+  "not to make",
+  "my flight tomorrow",
+  "guys.",
+  "I have to",
+  "play rot.",
+  "to tell my",
+  "dad.",
+  "I'm not coming",
+  "home for Christmas.",
+  "I'm leaving right",
+  "now.",
+  "Did you guys",
+  "leave?",
+  "you guys leave?",
+  "Yeah,",
+  "I left.",
+  "I broke the",
+  "curse.",
+  "You left.",
+  "You did?",
+  "Yes,",
+  "I left.",
+  "Wait,",
+  "so that means",
+  "you guys didn't",
+  "actually leave earlier.",
+  "left.",
+  "was just testing",
+  "you guys."
+ ]
+}
