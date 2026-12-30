@@ -1,6 +1,6 @@
 {
  "batch": "20261230-a",
- "notes": "PREP afternoon 20261230-a (automatic run 14:50). Slot 4 = Brett (no stream newer than v2961861719; unmined part of the Fortnite zone wars VOD v2960912936). Slot 5 = Reach xChocoBars: still being rendered, added in a later commit. Prospering ran out of budget during this run (15:40), so its candidates were dropped. youtube_skip on both: the day's single YouTube post belongs to the evening batch. RESERVES: Brett 'hunting Batman' is rendered and reviewed OK (results/render/20261230-a-scout3/b1_brett_batman.mp4, v2960912936 3135.6-3153.2, not in used.json). Prospering, only if its budget returns: v2972287939 44940.5-44963.0, last team hides in the vault, win and a pile of crown ARs (not rendered as final).",
+ "notes": "PREP afternoon 20261230-a (automatic run 14:50). Slot 4 = Brett (no stream newer than v2961861719; unmined part of the Fortnite zone wars VOD v2960912936). Slot 5 = Reach xChocoBars: still being rendered, added in a later commit. Prospering ran out of budget during this run (15:40), so its candidates were dropped. youtube_skip on both: the day's single YouTube post belongs to the evening batch. RESERVES: Brett 'hunting Batman' is rendered and reviewed OK (results/render/20261230-a-scout3/b1_brett_batman.mp4, v2960912936 3135.6-3153.2, not in used.json). Prospering, only if its budget returns: v2972287939 44940.5-44963.0, last team hides in the vault, win and a pile of crown ARs (not rendered as final). UPDATE 19:25: the Reach xChocoBars render (20261230-a-reach) was NOT used: big FORTNITE logo in the last segment (5159.8-5162.8, Reach bans logos) and wrong caption_fix (\"not not coming\", \"make my my\"). Fix and use it in a later batch. Slot 5 = Brett 'hunting Batman' instead.",
  "clips": [
   {
    "id": "b1_brett_camper",
@@ -43,6 +43,23 @@
     "instagram": "https://www.instagram.com/reel/DhlFGVuCQl3/"
    },
    "post_notes": "Instagram is LIVE since 17:30 (usage limit stopped that run). NEVER post it on Instagram again. TikTok + Content Rewards submission of both links: being finished by hand in Aleš's chat from 19:22 on. Other runs: leave slot 4 alone."
+  },
+  {
+   "id": "b1_brett_batman",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261230-a-scout3/b1_brett_batman.mp4",
+   "tt_path": "results/render/20261230-a-scout3/b1_brett_batman_tt.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett hunts Batman through a Fortnite box fight... did he get him?\n#fortnite #fortniteclips #brettliftsxp #zonewars",
+    "instagram": "@BrettLiftsXP\nBatman picked the wrong box fight. Brett chases him down in Fortnite zone wars.\n#fortnite #fortniteclips #brettliftsxp #zonewars\nWhich skin do you always chase first?"
+   },
+   "status": "claimed",
+   "youtube_skip": true,
+   "length_s": 19.5,
+   "game": "Fortnite",
+   "post_notes": "Being posted by hand in Aleš's chat from 19:25 on 2026-12-30. Other runs: do NOT post it."
   }
  ]
 }
