@@ -15,7 +15,7 @@
     "youtube": "@BrettLiftsXP\nBrett flies up to a roof camper in Fortnite zone wars. Is camping the roof smart or just annoying?\n#fortnite #brettliftsxp #zonewars #shorts",
     "youtube_title": "BrettLiftsXP Catches a Roof Camper | Fortnite Zone Wars"
    },
-   "status": "partly_posted",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 18.5,
    "game": "Fortnite",
@@ -40,9 +40,16 @@
    },
    "tt_path": "results/render/20261230-a/b1_brett_camper_tt.mp4",
    "links": {
-    "instagram": "https://www.instagram.com/reel/DhlFGVuCQl3/"
+    "instagram": "https://www.instagram.com/reel/DhlFGVuCQl3/",
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725166400246992150"
    },
-   "post_notes": "Instagram is LIVE since 17:30 (usage limit stopped that run). NEVER post it on Instagram again. TikTok + Content Rewards submission of both links: being finished by hand in Aleš's chat from 19:22 on. Other runs: leave slot 4 alone."
+   "post_notes": "The 17:23 run was cut off by the usage limit after Instagram, so that link missed the 30-minute window and could not be submitted.",
+   "posted_at": "2026-12-30 17:30 Instagram, 19:31 TikTok",
+   "tiktok_sound": "Esportivo Lentassa (JRXVV), -18 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": false
+   }
   },
   {
    "id": "b1_brett_batman",
@@ -55,11 +62,21 @@
     "tiktok": "@BrettLiftsXP\nBrett hunts Batman through a Fortnite box fight... did he get him?\n#fortnite #fortniteclips #brettliftsxp #zonewars",
     "instagram": "@BrettLiftsXP\nBatman picked the wrong box fight. Brett chases him down in Fortnite zone wars.\n#fortnite #fortniteclips #brettliftsxp #zonewars\nWhich skin do you always chase first?"
    },
-   "status": "claimed",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 19.5,
    "game": "Fortnite",
-   "post_notes": "Being posted by hand in Aleš's chat from 19:25 on 2026-12-30. Other runs: do NOT post it."
+   "post_notes": "Posted by hand in Aleš's chat.",
+   "posted_at": "2026-12-30 19:30 Instagram, 19:42 TikTok",
+   "tiktok_sound": "Brass Braam Onslaught (The Velvet Static Ensemble), -18 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhlSypohcT7/",
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725169218924104982"
+   }
   }
  ]
 }
