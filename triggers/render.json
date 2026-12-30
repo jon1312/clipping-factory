@@ -1,32 +1,24 @@
 {
- "batch": "20261230-a-reach",
+ "batch": "20261230",
  "clips": [
   {
    "id": "r1_xchocobars_cant_quit",
    "segments": [
     [
      4832.3,
-     4841.0
+     4840.9
     ],
     [
-     5051.0,
-     5055.2
+     5050.9,
+     5054.0
     ],
     [
-     5097.0,
-     5098.9
+     5098.3,
+     5108.5
     ],
     [
-     5101.2,
-     5107.2
-    ],
-    [
-     5131.6,
-     5135.3
-    ],
-    [
-     5159.8,
-     5162.8
+     5133.1,
+     5141.3
     ]
    ],
    "hook": "THEY PROMISED TO QUIT\nTHIS FORTNITE GAME",
@@ -44,9 +36,30 @@
     "w": 0.177,
     "h": 0.181
    },
-   "caption_fix": {
-    "coming": "not coming",
-    "make": "make my"
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
+  },
+  {
+   "id": "r2_xchocobars_only_one",
+   "segments": [
+    [
+     6374.5,
+     6396.5
+    ]
+   ],
+   "hook": "SHE STOLE THE ONLY\nONE THEY HAD",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "split",
+   "game": {
+    "x": 0.21,
+    "w": 0.53
+   },
+   "facecam": {
+    "x": 0.0,
+    "y": 0.357,
+    "w": 0.177,
+    "h": 0.181
    },
    "vod_url": "https://www.twitch.tv/videos/2966101790"
   }
