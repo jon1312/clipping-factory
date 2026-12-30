@@ -1,0 +1,49 @@
+{
+ "id": "b1_brett_camper",
+ "segments": [
+  [
+   1604.7,
+   1606.1
+  ],
+  [
+   1592.8,
+   1598.2
+  ],
+  [
+   1600.2,
+   1611.8
+  ]
+ ],
+ "hook": "CAMPING ON THE ROOF\nWAS A MISTAKE",
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "banner": "assets/brett_banner.png",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.3755,
+  "w": 0.277,
+  "h": 0.2645
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "caption_fix": {
+  "brags": "Brax",
+  "braggs": "Brax"
+ },
+ "vod_url": "https://www.twitch.tv/videos/2960912936",
+ "captions": [
+  "always be doing",
+  "that right,",
+  "out,",
+  "at that,",
+  "at that",
+  "camping my god,",
+  "whoever was camping",
+  "just actually became",
+  "free loot for",
+  "me"
+ ]
+}
