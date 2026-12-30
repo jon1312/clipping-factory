@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.40,0:00:00.52,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} GUYS COME
+Dialogue: 0,0:00:00.52,0:00:00.66,Cap,YOU {\c&H00E5FF&}GUYS{\c&HFFFFFF&} COME
+Dialogue: 0,0:00:00.66,0:00:00.82,Cap,YOU GUYS {\c&H00E5FF&}COME{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.92,0:00:01.08,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} STREAM AND
+Dialogue: 0,0:00:01.08,0:00:01.34,Cap,MY {\c&H00E5FF&}STREAM{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:01.34,0:00:01.56,Cap,MY STREAM {\c&H00E5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.56,0:00:01.70,Cap,{\c&H00E5FF&}SAY{\c&HFFFFFF&} ROBLOX ARE
+Dialogue: 0,0:00:01.70,0:00:02.06,Cap,SAY {\c&H00E5FF&}ROBLOX{\c&HFFFFFF&} ARE
+Dialogue: 0,0:00:02.06,0:00:02.16,Cap,SAY ROBLOX {\c&H00E5FF&}ARE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.16,0:00:02.26,Cap,{\c&H00E5FF&}BETTER{\c&HFFFFFF&} THAN FORTNITE
+Dialogue: 0,0:00:02.26,0:00:02.52,Cap,BETTER {\c&H00E5FF&}THAN{\c&HFFFFFF&} FORTNITE
+Dialogue: 0,0:00:02.52,0:00:02.72,Cap,BETTER THAN {\c&H00E5FF&}FORTNITE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.76,0:00:02.86,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WILL BAN
+Dialogue: 0,0:00:02.86,0:00:03.00,Cap,I {\c&H00E5FF&}WILL{\c&HFFFFFF&} BAN
+Dialogue: 0,0:00:03.00,0:00:03.20,Cap,I WILL {\c&H00E5FF&}BAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.20,0:00:03.32,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} OUT OF
+Dialogue: 0,0:00:03.32,0:00:03.42,Cap,YOU {\c&H00E5FF&}OUT{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:03.42,0:00:03.48,Cap,YOU OUT {\c&H00E5FF&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.48,0:00:03.60,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} STREAM
+Dialogue: 0,0:00:03.60,0:00:03.94,Cap,MY {\c&H00E5FF&}STREAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.36,0:00:07.62,Cap,{\c&H00E5FF&}FULL{\c&HFFFFFF&} SWEAT ON
+Dialogue: 0,0:00:07.62,0:00:07.86,Cap,FULL {\c&H00E5FF&}SWEAT{\c&HFFFFFF&} ON
+Dialogue: 0,0:00:07.86,0:00:08.00,Cap,FULL SWEAT {\c&H00E5FF&}ON{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.00,0:00:08.12,Cap,{\c&H00E5FF&}A{\c&HFFFFFF&} BOT LIKE
+Dialogue: 0,0:00:08.12,0:00:08.24,Cap,A {\c&H00E5FF&}BOT{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:08.24,0:00:08.40,Cap,A BOT {\c&H00E5FF&}LIKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.40,0:00:08.74,Cap,{\c&H00E5FF&}THIS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.32,0:00:09.64,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD
+Dialogue: 0,0:00:09.64,0:00:09.78,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:09.78,0:00:09.94,Cap,OH MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.51,0:00:12.83,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} RESET IT.
+Dialogue: 0,0:00:12.83,0:00:13.15,Cap,I'M {\c&H00E5FF&}RESET{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:13.15,0:00:13.49,Cap,I'M RESET {\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.49,0:00:13.71,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} GONNA SILLY.
+Dialogue: 0,0:00:13.71,0:00:14.01,Cap,HE'S {\c&H00E5FF&}GONNA{\c&HFFFFFF&} SILLY.
+Dialogue: 0,0:00:14.01,0:00:14.45,Cap,HE'S GONNA {\c&H00E5FF&}SILLY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.49,0:00:14.79,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.81,0:00:14.81,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} DIDN'T LET
+Dialogue: 0,0:00:14.81,0:00:14.95,Cap,I {\c&H00E5FF&}DIDN'T{\c&HFFFFFF&} LET
+Dialogue: 0,0:00:14.95,0:00:14.99,Cap,I DIDN'T {\c&H00E5FF&}LET{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.99,0:00:15.09,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} RESET
+Dialogue: 0,0:00:15.09,0:00:15.39,Cap,ME {\c&H00E5FF&}RESET{\c&HFFFFFF&}

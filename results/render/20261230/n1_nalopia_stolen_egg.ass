@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.52,0:00:01.80,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} SEE THE
+Dialogue: 0,0:00:01.80,0:00:02.00,Cap,YOU {\c&H00E5FF&}SEE{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:02.00,0:00:02.22,Cap,YOU SEE {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.22,0:00:02.58,Cap,{\c&H00E5FF&}EGG{\c&HFFFFFF&} THAT GOT
+Dialogue: 0,0:00:02.58,0:00:03.26,Cap,EGG {\c&H00E5FF&}THAT{\c&HFFFFFF&} GOT
+Dialogue: 0,0:00:03.26,0:00:03.46,Cap,EGG THAT {\c&H00E5FF&}GOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.46,0:00:03.68,Cap,{\c&H00E5FF&}FROM{\c&HFFFFFF&} YOU ARE
+Dialogue: 0,0:00:03.68,0:00:04.00,Cap,FROM {\c&H00E5FF&}YOU{\c&HFFFFFF&} ARE
+Dialogue: 0,0:00:04.00,0:00:05.50,Cap,FROM YOU {\c&H00E5FF&}ARE{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.62,0:00:06.10,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} KIDDING ME
+Dialogue: 0,0:00:06.10,0:00:07.42,Cap,YOU {\c&H00E5FF&}KIDDING{\c&HFFFFFF&} ME
+Dialogue: 0,0:00:07.42,0:00:07.94,Cap,YOU KIDDING {\c&H00E5FF&}ME{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.94,0:00:08.68,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} KNEW WHAT
+Dialogue: 0,0:00:08.68,0:00:09.04,Cap,I {\c&H00E5FF&}KNEW{\c&HFFFFFF&} WHAT
+Dialogue: 0,0:00:09.04,0:00:09.18,Cap,I KNEW {\c&H00E5FF&}WHAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.18,0:00:09.36,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} SAW SO
+Dialogue: 0,0:00:09.36,0:00:09.70,Cap,I {\c&H00E5FF&}SAW{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:09.70,0:00:10.14,Cap,I SAW {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.14,0:00:10.86,Cap,{\c&H00E5FF&}RUDE{\c&HFFFFFF&} NO YOU'RE
+Dialogue: 0,0:00:10.86,0:00:11.50,Cap,RUDE {\c&H00E5FF&}NO{\c&HFFFFFF&} YOU'RE
+Dialogue: 0,0:00:11.50,0:00:11.94,Cap,RUDE NO {\c&H00E5FF&}YOU'RE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.94,0:00:12.50,Cap,{\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} SO RUDE
+Dialogue: 0,0:00:12.50,0:00:12.98,Cap,ACTUALLY {\c&H00E5FF&}SO{\c&HFFFFFF&} RUDE
+Dialogue: 0,0:00:12.98,0:00:13.54,Cap,ACTUALLY SO {\c&H00E5FF&}RUDE{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.16,0:00:14.74,Cap,{\c&H00E5FF&}BECAUSE{\c&HFFFFFF&} YOU ROBBED
+Dialogue: 0,0:00:14.74,0:00:15.04,Cap,BECAUSE {\c&H00E5FF&}YOU{\c&HFFFFFF&} ROBBED
+Dialogue: 0,0:00:15.04,0:00:15.48,Cap,BECAUSE YOU {\c&H00E5FF&}ROBBED{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.48,0:00:15.94,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&} MY OWN
+Dialogue: 0,0:00:15.94,0:00:16.16,Cap,ME {\c&H00E5FF&}MY{\c&HFFFFFF&} OWN
+Dialogue: 0,0:00:16.16,0:00:16.60,Cap,ME MY {\c&H00E5FF&}OWN{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.46,0:00:19.90,Cap,{\c&H00E5FF&}WAS{\c&HFFFFFF&} SIMPLY PAYBACK
+Dialogue: 0,0:00:19.90,0:00:20.56,Cap,WAS {\c&H00E5FF&}SIMPLY{\c&HFFFFFF&} PAYBACK
+Dialogue: 0,0:00:20.56,0:00:21.20,Cap,WAS SIMPLY {\c&H00E5FF&}PAYBACK{\c&HFFFFFF&}

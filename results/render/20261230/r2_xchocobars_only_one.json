@@ -2,43 +2,40 @@
  "id": "r2_xchocobars_only_one",
  "segments": [
   [
-   6374.5,
-   6396.5
+   6375.2,
+   6394.95
   ]
  ],
- "hook": "SHE STOLE THE ONLY\nONE THEY HAD",
+ "hook": "SHE STOLE MY ONLY ONE\nAND SAID IT WAS BAD",
  "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
  "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
  "banner": null,
  "layout": "split",
- "game": {
-  "x": 0.21,
-  "w": 0.53
- },
  "facecam": {
   "x": 0.0,
   "y": 0.357,
   "w": 0.177,
   "h": 0.181
  },
+ "game": {
+  "x": 0.21,
+  "w": 0.53
+ },
  "vod_url": "https://www.twitch.tv/videos/2966101790",
  "captions": [
   "may I remind",
   "you on the",
   "last game how",
-  "unethical you were.",
+  "unethical you were?",
   "only stole one.",
   "I only stole",
   "one from you.",
   "It was my",
-  "only one,",
-  "by the way,",
-  "that you stole.",
+  "only one by",
+  "the way that",
+  "you stole.",
   "It wasn't even",
   "good.",
-  "It wasn't even",
-  "good.",
-  "Hello,",
-  "it helped you!"
+  "It wasn't"
  ]
 }

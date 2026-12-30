@@ -1,0 +1,54 @@
+{
+ "id": "n1_nalopia_stolen_egg",
+ "segments": [
+  [
+   15916.0,
+   15919.75
+  ],
+  [
+   15921.5,
+   15927.5
+  ],
+  [
+   15933.1,
+   15941.25
+  ],
+  [
+   15942.4,
+   15945.75
+  ]
+ ],
+ "hook": "FRIEND STOLE HER EGG\nTHEN TOLD HER THIS",
+ "campaign": "Reach - Nalopia / Jacque Fortnite",
+ "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+ "banner": null,
+ "layout": "split",
+ "facecam": {
+  "x": 0.0065,
+  "y": 0.385,
+  "w": 0.194,
+  "h": 0.2
+ },
+ "game": {
+  "x": 0.21,
+  "w": 0.53
+ },
+ "caption_fix": {
+  "jackie": "Jacque",
+  "off": "of"
+ },
+ "vod_url": "https://www.twitch.tv/videos/2960924612",
+ "captions": [
+  "you see the",
+  "egg that got",
+  "from you are",
+  "you kidding me",
+  "I knew what",
+  "I saw so",
+  "rude no you're",
+  "actually so rude",
+  "because you robbed",
+  "me my own",
+  "was simply payback"
+ ]
+}
