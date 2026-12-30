@@ -14,6 +14,7 @@ Footage a campaign supplies: use "source_url" (direct video file) or "drive_id" 
 (segments = seconds in that file). Google refuses most Drive downloads from GitHub's servers.
 "layout": "wide" = gameplay crop ("game" box) in the middle on a blurred background, for clips without a facecam.
 "caption_fix": {"yards": "ARs"} replaces misheard caption words ("" hides the word).
+"caption_words": [[0.4, 0.7, "word"], ...] = own checked captions (seconds in the finished clip) instead of automatic ones.
 "captions": false skips the speech captions (footage without talking).
 A campaign's "top_graphic" in campaigns.json (e.g. a required map code) is placed below the iPhone camera zone.
 Writes out/<id>.mp4 and out/<id>.json.
@@ -22,6 +23,7 @@ import json
 import os
 import re
 import subprocess
+from types import SimpleNamespace
 
 cfg = json.load(open("triggers/render.json"))
 CAMPAIGNS = json.load(open("campaigns.json"))["campaigns"]
@@ -108,9 +110,11 @@ for c in cfg["clips"]:
         os.remove(raw)
 
         # 2. word-by-word captions: 3-word chunks, the spoken word highlighted yellow
-        segs = model.transcribe(src, word_timestamps=True, vad_filter=True)[0] if c.get("captions", True) else []
+        segs = model.transcribe(src, word_timestamps=True, vad_filter=True)[0] if c.get("captions", True) and not c.get("caption_words") else []
         words = [w for s in segs for w in (s.words or [])
                  if (w.probability or 0) >= 0.55 and w.word.strip()]  # unsure words (game noise) are not shown
+        if c.get("caption_words"):  # verified words [[start, end, "word"], ...] in seconds of the finished clip
+            words = [SimpleNamespace(start=ws, end=we, word=wt, probability=1.0) for ws, we, wt in c["caption_words"]]
         chunks, cur = [], []
         for w in words:
             if cur and w.start - cur[-1].end > 0.8:  # pause: do not keep an old caption on screen until the next word
