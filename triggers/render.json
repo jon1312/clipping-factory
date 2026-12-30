@@ -1,77 +1,102 @@
 {
- "batch": "20261230-scout",
+ "batch": "20261230",
  "clips": [
   {
-   "id": "n1",
+   "id": "n1_nalopia_stolen_egg",
    "segments": [
     [
-     15904,
-     15958
+     15916.0,
+     15919.75
+    ],
+    [
+     15921.5,
+     15927.5
+    ],
+    [
+     15933.1,
+     15941.25
+    ],
+    [
+     15942.4,
+     15945.75
     ]
    ],
+   "hook": "FRIEND STOLE HER EGG\nTHEN TOLD HER THIS",
    "campaign": "Reach - Nalopia / Jacque Fortnite",
    "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
-   "layout": "wide",
-   "game": {
-    "x": 0.0,
-    "w": 1.0
+   "banner": null,
+   "layout": "split",
+   "facecam": {
+    "x": 0.0065,
+    "y": 0.385,
+    "w": 0.194,
+    "h": 0.2
    },
-   "hook": "SCOUT"
+   "game": {
+    "x": 0.21,
+    "w": 0.53
+   },
+   "caption_fix": {
+    "jackie": "Jacque",
+    "off": "of"
+   },
+   "vod_url": "https://www.twitch.tv/videos/2960924612"
   },
   {
-   "id": "n2",
+   "id": "b1_brett_called_bot",
    "segments": [
     [
-     13776,
-     13814
-    ]
-   ],
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
-   "layout": "wide",
-   "game": {
-    "x": 0.0,
-    "w": 1.0
-   },
-   "hook": "SCOUT"
-  },
-  {
-   "id": "s1",
-   "segments": [
+     6692.0,
+     6700.8
+    ],
     [
-     5484,
-     5535
+     6702.6,
+     6710.9
     ]
    ],
+   "hook": "HE CALLED HIM A BOT\nA BIT TOO EARLY",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "vod_url": "https://www.twitch.tv/videos/2961028700",
-   "layout": "wide",
-   "game": {
+   "layout": "split",
+   "facecam": {
     "x": 0.0,
-    "w": 1.0
+    "y": 0.3755,
+    "w": 0.277,
+    "h": 0.2645
    },
-   "hook": "SCOUT"
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "caption_fix": {
+    "tonight": "Fortnite"
+   },
+   "vod_url": "https://www.twitch.tv/videos/2961028700"
   },
   {
-   "id": "s2",
+   "id": "r2_xchocobars_only_one",
    "segments": [
     [
-     6682,
-     6716
+     6375.2,
+     6394.95
     ]
    ],
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "vod_url": "https://www.twitch.tv/videos/2961028700",
-   "layout": "wide",
-   "game": {
+   "hook": "SHE STOLE MY ONLY ONE\nAND SAID IT WAS BAD",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "banner": null,
+   "layout": "split",
+   "facecam": {
     "x": 0.0,
-    "w": 1.0
+    "y": 0.357,
+    "w": 0.177,
+    "h": 0.181
    },
-   "hook": "SCOUT"
+   "game": {
+    "x": 0.21,
+    "w": 0.53
+   },
+   "vod_url": "https://www.twitch.tv/videos/2966101790"
   }
  ]
 }
