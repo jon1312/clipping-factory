@@ -1,0 +1,120 @@
+{
+ "batch": "20261230",
+ "notes": "PREP evening 20261230 (automatic run 21:50). 2 x Reach + 1 x Brett. Campaign budgets could NOT be checked in this run (no browser): POST must check the CR page before posting. Slot 1 is the day's YouTube clip. No new Brett stream (newest still v2961861719), so slot 3 comes from the previously unanalysed part (5400-9990) of v2961028700. n1: use the 20261230-n render; the copy in results/render/20261230/ shows an in-game Discord logo (Reach bans logos). Dropped: r1_xchocobars_cant_quit (weaker, party list with friends' names on screen). render.py has a new optional field caption_words (own checked captions). RESERVE idea (scouted only): Brett lets an opponent keep his win streak, v2961028700 5502-5530.",
+ "clips": [
+  {
+   "id": "r2_xchocobars_only_one",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261230/r2_xchocobars_only_one.mp4",
+   "tt_path": "results/render/20261230/r2_xchocobars_only_one_tt.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "#fortnitecreative #uefn\nxChocoBars had ONE in this Fortnite game and her friend stole it... then said it wasn't even good. Forgive or revenge?\n#fortnite #xchocobars #fortnitefunny",
+    "instagram": "#fortnitecreative #uefn\nxChocoBars had exactly one in this Fortnite game, her own friend stole it, and the excuse makes it so much worse.\n#fortnite #xchocobars #fortnitefunny\nWould you forgive a friend for this or steal it back?",
+    "first_comment": "Forgive her or steal it back? 👇",
+    "youtube": "#fortnitecreative #uefn\nxChocoBars calls out her friend for stealing the only one she had in Fortnite, and the excuse is even worse. Forgive or revenge?\n#fortnite #xchocobars #shorts",
+    "youtube_title": "xChocoBars' Friend Stole Her ONLY One | Fortnite Funny Moment"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 19.9,
+   "game": "Fortnite",
+   "hook": "SHE STOLE MY ONLY ONE\nAND SAID IT WAS BAD",
+   "source": {
+    "vod": "v2966101790",
+    "vod_url": "https://www.twitch.tv/videos/2966101790",
+    "segments": [
+     [
+      6375.2,
+      6395.05
+     ]
+    ]
+   }
+  },
+  {
+   "id": "n1_nalopia_stolen_egg",
+   "campaign": "Reach - Nalopia / Jacque Fortnite",
+   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261230-n/n1_nalopia_stolen_egg.mp4",
+   "tt_path": "results/render/20261230-n/n1_nalopia_stolen_egg_tt.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "#fortnite #uefn\nNalopia's friend steals her egg in Fortnite, then tells her how rare it was. Fair payback or too far?\n#nalopia #fortnitefunny #stealanegg",
+    "instagram": "#fortnite #uefn\nNalopia finds out the egg her friend stole from her in Fortnite was a mythic one, and the friend calls it simple payback.\n#nalopia #fortnitefunny #stealanegg\nFair payback or did the friend go too far?",
+    "first_comment": "Fair payback or too far? 👇",
+    "youtube": "#fortnite #uefn\nNalopia finds out her friend stole a mythic egg from her in Fortnite. Fair payback or too far?\n#nalopia #fortnitefunny #shorts",
+    "youtube_title": "Nalopia's Friend Stole Her Mythic Egg | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 23.2,
+   "game": "Fortnite",
+   "hook": "FRIEND STOLE HER EGG\nTHEN TOLD HER THIS",
+   "source": {
+    "vod": "v2960924612",
+    "vod_url": "https://www.twitch.tv/videos/2960924612",
+    "segments": [
+     [
+      15915.75,
+      15920.3
+     ],
+     [
+      15921.45,
+      15922.75
+     ],
+     [
+      15923.2,
+      15924.35
+     ],
+     [
+      15924.7,
+      15927.3
+     ],
+     [
+      15931.65,
+      15941.95
+     ],
+     [
+      15942.55,
+      15945.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b1_brett_called_bot",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261230/b1_brett_called_bot.mp4",
+   "tt_path": "results/render/20261230/b1_brett_called_bot_tt.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett calls him a bot mid Fortnite 1v1... and then this happens. Has that ever happened to you?\n#fortnite #fortniteclips #brettliftsxp #fortnite1v1",
+    "instagram": "@BrettLiftsXP\nBrett says he is not even sweating in this Fortnite 1v1 and promises to make his opponent look silly. The timing could not be better.\n#fortnite #fortniteclips #brettliftsxp #fortnite1v1\nBe honest: Fortnite or Roblox?",
+    "first_comment": "Be honest: Fortnite or Roblox? 👇",
+    "youtube": "@BrettLiftsXP\nBrett calls his opponent a bot in a Fortnite 1v1 a bit too early. Has that ever happened to you?\n#fortnite #brettliftsxp #fortnite1v1 #shorts",
+    "youtube_title": "BrettLiftsXP Calls Him a Bot Too Early | Fortnite 1v1"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 16.1,
+   "game": "Fortnite",
+   "hook": "HE CALLED HIM A BOT\nA BIT TOO EARLY",
+   "source": {
+    "vod": "v2961028700",
+    "vod_url": "https://www.twitch.tv/videos/2961028700",
+    "segments": [
+     [
+      6692.0,
+      6700.85
+     ],
+     [
+      6702.9,
+      6710.1
+     ]
+    ]
+   }
+  }
+ ]
+}
