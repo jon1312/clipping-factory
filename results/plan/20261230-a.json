@@ -1,0 +1,44 @@
+{
+ "batch": "20261230-a",
+ "notes": "PREP afternoon 20261230-a (automatic run 14:50). Slot 4 = Brett (no stream newer than v2961861719; unmined part of the Fortnite zone wars VOD v2960912936). Slot 5 = Reach xChocoBars: still being rendered, added in a later commit. Prospering ran out of budget during this run (15:40), so its candidates were dropped. youtube_skip on both: the day's single YouTube post belongs to the evening batch. RESERVES: Brett 'hunting Batman' is rendered and reviewed OK (results/render/20261230-a-scout3/b1_brett_batman.mp4, v2960912936 3135.6-3153.2, not in used.json). Prospering, only if its budget returns: v2972287939 44940.5-44963.0, last team hides in the vault, win and a pile of crown ARs (not rendered as final).",
+ "clips": [
+  {
+   "id": "b1_brett_camper",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261230-a/b1_brett_camper.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nSomebody camps the roof in Fortnite zone wars, so Brett flies up there... fair or not?\n#fortnite #fortniteclips #brettliftsxp #zonewars",
+    "instagram": "@BrettLiftsXP\nSomebody is camping on the roof in Fortnite zone wars, so Brett glides up there and turns the camper into free loot.\n#fortnite #fortniteclips #brettliftsxp #zonewars\nIs camping the roof smart or just annoying?",
+    "first_comment": "Roof campers: smart or annoying? 👇",
+    "youtube": "@BrettLiftsXP\nBrett flies up to a roof camper in Fortnite zone wars. Is camping the roof smart or just annoying?\n#fortnite #brettliftsxp #zonewars #shorts",
+    "youtube_title": "BrettLiftsXP Catches a Roof Camper | Fortnite Zone Wars"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 18.5,
+   "game": "Fortnite",
+   "hook": "CAMPING ON THE ROOF\nWAS A MISTAKE",
+   "source": {
+    "vod": "v2960912936",
+    "vod_url": "https://www.twitch.tv/videos/2960912936",
+    "segments": [
+     [
+      1604.7,
+      1606.1
+     ],
+     [
+      1592.8,
+      1598.2
+     ],
+     [
+      1600.2,
+      1611.8
+     ]
+    ]
+   },
+   "tt_path": "results/render/20261230-a/b1_brett_camper_tt.mp4"
+  }
+ ]
+}
