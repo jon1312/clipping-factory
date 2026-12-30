@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.60,0:00:01.94,Cap,{\c&H00E5FF&}CAMPING{\c&HFFFFFF&} BRAGS ALWAYS
+Dialogue: 0,0:00:01.94,0:00:02.88,Cap,CAMPING {\c&H00E5FF&}BRAGS{\c&HFFFFFF&} ALWAYS
+Dialogue: 0,0:00:02.88,0:00:03.26,Cap,CAMPING BRAGS {\c&H00E5FF&}ALWAYS{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.26,0:00:03.50,Cap,{\c&H00E5FF&}BE{\c&HFFFFFF&} DOING THAT
+Dialogue: 0,0:00:03.50,0:00:03.76,Cap,BE {\c&H00E5FF&}DOING{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:03.76,0:00:04.50,Cap,BE DOING {\c&H00E5FF&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.90,0:00:06.24,Cap,{\c&H00E5FF&}THAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.24,0:00:06.68,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.68,0:00:07.04,Cap,{\c&H00E5FF&}YEAH{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.66,0:00:13.38,Cap,{\c&H00E5FF&}WHO'S{\c&HFFFFFF&} CAMPING OH
+Dialogue: 0,0:00:13.38,0:00:13.74,Cap,WHO'S {\c&H00E5FF&}CAMPING{\c&HFFFFFF&} OH
+Dialogue: 0,0:00:13.74,0:00:14.38,Cap,WHO'S CAMPING {\c&H00E5FF&}OH{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.38,0:00:14.52,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:14.52,0:00:15.44,Cap,MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.44,0:00:16.48,Cap,{\c&H00E5FF&}WHOEVER{\c&HFFFFFF&} WAS CAMPING
+Dialogue: 0,0:00:16.48,0:00:16.66,Cap,WHOEVER {\c&H00E5FF&}WAS{\c&HFFFFFF&} CAMPING
+Dialogue: 0,0:00:16.66,0:00:17.02,Cap,WHOEVER WAS {\c&H00E5FF&}CAMPING{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.02,0:00:17.26,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&} ACTUALLY BECAME
+Dialogue: 0,0:00:17.26,0:00:17.68,Cap,JUST {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} BECAME
+Dialogue: 0,0:00:17.68,0:00:17.98,Cap,JUST ACTUALLY {\c&H00E5FF&}BECAME{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.98,0:00:18.20,Cap,{\c&H00E5FF&}FREE{\c&HFFFFFF&} LOOT FOR
+Dialogue: 0,0:00:18.20,0:00:18.40,Cap,FREE {\c&H00E5FF&}LOOT{\c&HFFFFFF&} FOR
+Dialogue: 0,0:00:18.40,0:00:18.54,Cap,FREE LOOT {\c&H00E5FF&}FOR{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.54,0:00:18.76,Cap,{\c&H00E5FF&}ME{\c&HFFFFFF&}

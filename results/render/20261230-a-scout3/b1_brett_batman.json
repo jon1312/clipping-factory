@@ -1,0 +1,37 @@
+{
+ "id": "b1_brett_batman",
+ "segments": [
+  [
+   3148.6,
+   3150.4
+  ],
+  [
+   3135.6,
+   3153.2
+  ]
+ ],
+ "hook": "HUNTING BATMAN\nIN FORTNITE",
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "banner": "assets/brett_banner.png",
+ "layout": "split",
+ "facecam": {
+  "x": 0.0,
+  "y": 0.3755,
+  "w": 0.277,
+  "h": 0.2645
+ },
+ "game": {
+  "x": 0.3,
+  "w": 0.6
+ },
+ "vod_url": "https://www.twitch.tv/videos/2960912936",
+ "captions": [
+  "Batman",
+  "Gotcha here Batman",
+  "Batman",
+  "Batman",
+  "Batman",
+  "zero Batman dead"
+ ]
+}
