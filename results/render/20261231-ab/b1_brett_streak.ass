@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.13,0:00:00.40,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.40,0:00:00.77,Cap,{\c&H00E5FF&}HERE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.77,0:00:01.03,Cap,{\c&H00E5FF&}BEAT{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:01.03,0:00:01.17,Cap,BEAT {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.17,0:00:01.31,Cap,{\c&H00E5FF&}BEAT{\c&HFFFFFF&} ME,
+Dialogue: 0,0:00:01.31,0:00:01.50,Cap,BEAT {\c&H00E5FF&}ME,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.50,0:00:01.87,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.87,0:00:02.01,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} LOSE YOUR
+Dialogue: 0,0:00:02.01,0:00:02.11,Cap,DON'T {\c&H00E5FF&}LOSE{\c&HFFFFFF&} YOUR
+Dialogue: 0,0:00:02.11,0:00:02.23,Cap,DON'T LOSE {\c&H00E5FF&}YOUR{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.23,0:00:02.70,Cap,{\c&H00E5FF&}STREAK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.80,0:00:03.10,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.10,0:00:03.70,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.85,0:00:04.10,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} COOL.
+Dialogue: 0,0:00:04.10,0:00:04.35,Cap,IT'S {\c&H00E5FF&}COOL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.35,0:00:04.47,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} PROMISE.
+Dialogue: 0,0:00:04.47,0:00:05.07,Cap,I {\c&H00E5FF&}PROMISE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.25,0:00:05.40,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} COOL.
+Dialogue: 0,0:00:05.40,0:00:06.00,Cap,IT'S {\c&H00E5FF&}COOL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.15,0:00:06.55,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&} GO,
+Dialogue: 0,0:00:06.55,0:00:06.89,Cap,JUST {\c&H00E5FF&}GO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.89,0:00:07.21,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} GOOD.
+Dialogue: 0,0:00:07.21,0:00:07.76,Cap,IT'S {\c&H00E5FF&}GOOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.33,0:00:08.55,Cap,{\c&H00E5FF&}KEEP{\c&HFFFFFF&} YOUR STREAK.
+Dialogue: 0,0:00:08.55,0:00:08.75,Cap,KEEP {\c&H00E5FF&}YOUR{\c&HFFFFFF&} STREAK.
+Dialogue: 0,0:00:08.75,0:00:09.35,Cap,KEEP YOUR {\c&H00E5FF&}STREAK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.40,0:00:09.55,Cap,{\c&H00E5FF&}KEEP{\c&HFFFFFF&} YOUR STREAK.
+Dialogue: 0,0:00:09.55,0:00:09.70,Cap,KEEP {\c&H00E5FF&}YOUR{\c&HFFFFFF&} STREAK.
+Dialogue: 0,0:00:09.70,0:00:10.25,Cap,KEEP YOUR {\c&H00E5FF&}STREAK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.53,0:00:13.81,Cap,{\c&H00E5FF&}GO{\c&HFFFFFF&} ON.
+Dialogue: 0,0:00:13.81,0:00:14.36,Cap,GO {\c&H00E5FF&}ON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.35,0:00:16.46,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} WAS CHILL,
+Dialogue: 0,0:00:16.46,0:00:16.58,Cap,THAT {\c&H00E5FF&}WAS{\c&HFFFFFF&} CHILL,
+Dialogue: 0,0:00:16.58,0:00:16.82,Cap,THAT WAS {\c&H00E5FF&}CHILL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.82,0:00:17.04,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.04,0:00:17.12,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} LIKE THAT
+Dialogue: 0,0:00:17.12,0:00:17.26,Cap,I {\c&H00E5FF&}LIKE{\c&HFFFFFF&} THAT
+Dialogue: 0,0:00:17.26,0:00:17.40,Cap,I LIKE {\c&H00E5FF&}THAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.40,0:00:17.80,Cap,{\c&H00E5FF&}GUY.{\c&HFFFFFF&}
