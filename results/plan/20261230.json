@@ -120,7 +120,7 @@
     "youtube": "@BrettLiftsXP\nBrett calls his opponent a bot in a Fortnite 1v1 a bit too early. Has that ever happened to you?\n#fortnite #brettliftsxp #fortnite1v1 #shorts",
     "youtube_title": "BrettLiftsXP Calls Him a Bot Too Early | Fortnite 1v1"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 16.1,
    "game": "Fortnite",
@@ -138,7 +138,18 @@
       6710.1
      ]
     ]
-   }
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhmJ6Kwhsc9/",
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725290137281678614"
+   },
+   "posted_at": "2026-12-31 03:30 TikTok (native), ~03:31 Instagram (Buffer); YouTube skipped (youtube_skip)",
+   "tiktok_sound": "Signal Detector Overdrive (Mort Beasley), -18 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "CR budget checked before posting: $507 of $1,000 left. Instagram picked from the panel (only this clip ticked), TikTok pasted as link; both 'Clip submitted' ~03:35. Instagram first_comment left out (Buffer free plan)."
   }
  ]
 }
