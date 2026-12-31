@@ -1,6 +1,6 @@
 {
  "batch": "20261231-a",
- "notes": "PREP afternoon 20261231-a (automatic run 14:50). Slot 4 = Reach Sydeon/QuarterJade (QuarterJade VOD), slot 5 = Brett. No new Brett stream (newest still v2961861719), so the clip comes from v2961028700.  Brett: use the 20261231-ab render; the copy in results/render/20261231-a/ shows a lobby board with TikTok/YouTube/Instagram logos (banned). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. RESERVES (scouted only, 20261231-a-scout): QuarterJade 'John, why do you have a gun?' murder mystery v2965352724 6428-6466 (avoid 6390-6400, Instagram/Discord board); a random kid leaves her a giant egg 8833-8906. UPDATE 17:10 (Aleš): both clips ALSO go to YouTube natively through Chrome (RUN.md 3c + 4b). Check the channel is 'peak moments gt6' before the upload and right before Objavi; switch if it is not. If YouTube Studio itself reports a daily limit on slot 4, stop, note the exact message here and skip YouTube for slot 5.",
+ "notes": "PREP afternoon 20261231-a (automatic run 14:50). Slot 4 = Reach Sydeon/QuarterJade (QuarterJade VOD), slot 5 = Brett. No new Brett stream (newest still v2961861719), so the clip comes from v2961028700.  Brett: use the 20261231-ab render; the copy in results/render/20261231-a/ shows a lobby board with TikTok/YouTube/Instagram logos (banned). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. RESERVES (scouted only, 20261231-a-scout): QuarterJade 'John, why do you have a gun?' murder mystery v2965352724 6428-6466 (avoid 6390-6400, Instagram/Discord board); a random kid leaves her a giant egg 8833-8906. UPDATE 17:10 (Aleš): both clips ALSO go to YouTube natively through Chrome (RUN.md 3c + 4b). Check the channel is 'peak moments gt6' before the upload and right before Objavi; switch if it is not. If YouTube Studio itself reports a daily limit on slot 4, stop, note the exact message here and skip YouTube for slot 5. POST slot 4 (17:23): Sydeon posted on TikTok + YouTube (no YouTube limit message), both submitted on CR. Instagram FAILED: Buffer API 401 Unauthorized - slot 5 should expect the same until BUFFER_API_KEY is fixed. CR budget at 17:25: $2,168 of $4,000 left.",
  "clips": [
   {
    "id": "s1_sydeon_tnt",
@@ -16,7 +16,7 @@
     "youtube": "#fortnitecreative #uefn\nSydeon is the last one of her squad left in Fortnite TNT tag and QuarterJade watches it all. Did she jinx it?\n#fortnite #sydeon #quarterjade #shorts",
     "youtube_title": "Sydeon Is the Last One Left in Fortnite TNT Tag | QuarterJade"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 18.5,
    "game": "Fortnite",
@@ -46,7 +46,19 @@
       6009.25
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725505942867021078",
+    "youtube": "https://youtube.com/shorts/YdmtsrKjxKQ"
+   },
+   "submitted": {
+    "tiktok": true,
+    "youtube": true,
+    "instagram": false
+   },
+   "instagram_error": "2026-12-31 17:35: Buffer post workflow returned HTTP 401 Unauthorized (BUFFER_API_KEY rejected); Instagram not posted.",
+   "tiktok_sound": "Cute & Cozy - Mofeny at -18 dB (~13 %), original audio 100 %",
+   "posted_at": "2026-12-31T16:33Z"
   },
   {
    "id": "b1_brett_streak",
