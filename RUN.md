@@ -84,13 +84,13 @@ Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
      BULLSEYE BASKETBALL (`stock` in campaigns.json): the clips are already finished. Leave it out of analyze.txt and render.json.
      In the EVENING batch take the FIRST clip with `status: free` from `results/stock/bullseye.json`, copy it unchanged into the
      plan as slot 1 (`status: ready`, `youtube_skip: false`) and set its status there to `planned <batch>` in the same push.
-     Bullseye pays best and from about 670 views, so it gets the day's single YouTube slot (all others `youtube_skip: true`).
+     Bullseye pays best and from about 670 views, so its clip goes to YouTube first.
      One per day. No free clip left or budget gone = say so in the report and make a normal clip instead.
      Current split (since 2026-12-30, Prospering and Bullseye are out of budget): 3 clips = 2 × Reach Fortnite + 1 × Brett;
      2 clips = 1 × Reach + 1 × Brett. Rotate the three Reach campaigns, fewest clippers first.
      Reach: analyze only the parts in `analyze_specs` (one VOD per run), measure the facecam box on a frame of each VOD, no banner
      and no logos at all, name the creator in the hook or caption, use the campaign's two hashtags on every platform, and choose
-     only funny or surprising moments that show the creators in a good light. The strongest Reach clip gets the YouTube slot.
+     only funny or surprising moments that show the creators in a good light. Every clip goes to YouTube too (see 4b): always write its YouTube text and title.
      If one creator has no strong unused moment, take the other - never ship a weak clip to fill a slot.
      POST: if the campaign page says "Out of budget" or Submit clip is disabled, check that BEFORE posting and skip the clip.
 9. Add the chosen moments to `results/state/used.json` (`{"<vod_id>": [[start, end], ...]}`) and push.
@@ -144,7 +144,7 @@ Batch: see the slot table above.
    CAREFUL: the panel preselects the newest post, whatever its campaign. Before submitting, look at the ticked posts and
    deselect any clip of another creator (seen 2026-12-27: a Prospering post was preselected in Brett's campaign).
 3c. YOUTUBE is posted NATIVELY through Claude in Chrome (Aleš decided 2026-12-30: Buffer free plan now rejects
-   "Automatic publishing to YouTube"). Leave YouTube out of post.json. Only for the clip without `youtube_skip`.
+   "Automatic publishing to YouTube"). Leave YouTube out of post.json. For EVERY clip whose campaign pays for YouTube (see 4b).
    - Download the clip's full `video_url`; the upload tool takes max 10 MB, so re-encode if bigger
      (`ffmpeg -c:v libx264 -preset veryfast -b:v 2800k -maxrate 3200k -bufsize 6000k -c:a aac -b:a 160k -movflags +faststart`,
      stays 1080x1920) and put it in /mnt/user-data/outputs/ (only files there can be uploaded).
@@ -156,9 +156,17 @@ Batch: see the slot table above.
      namenjena otrokom" with javascript and check aria-checked=true. Category is already Gaming ("Igre").
    - Next ×3 → Vidnost: **Javen** → Objavi. Take the https://youtube.com/shorts/<id> link from the share dialog. Close the tab.
    - Submit on Content Rewards by pasting the link (YouTube posts do not appear in the panel list).
-4b. YOUTUBE LIMIT: since 2026-12-27 the channel accepts only 1 post per day ("maximum number of posts YouTube allows in a
-   day (1)"). Send only the strongest clip of the day to YouTube; do not try to get around the limit.
-   Skip YouTube for a clip marked `youtube_skip: true` in the plan. PREP marks every clip of the day except the strongest one.
+4b. YOUTUBE: upload EVERY clip natively in Chrome (Aleš decided 2026-12-31), also when one has already gone out that day.
+   The old "1 post per day" was an answer Buffer passed on (2026-12-27); native uploads in YouTube Studio were never tested against it.
+   PREP: do not set `youtube_skip: true` any more. Ignore old notes about "the day's single YouTube post".
+   Order in a slot: Instagram + TikTok, submit both on Content Rewards, then YouTube, then submit its link (each within 30 minutes).
+   If YouTube STUDIO ITSELF says the daily upload limit is reached: stop YouTube, do not retry, do not use another channel,
+   account or tool to get past it. Write `youtube_limit: "<date time>: <exact message>"` in the plan notes, skip YouTube until
+   the next day (later slots check the notes of the last 24 h first) and tell Aleš the exact message.
+   CHANNEL CHECK (Aleš asked again 2026-12-31): before the upload AND right before Objavi read the channel name from the page.
+   It must be **peak moments gt6**. If it is another one (Chrome's default is Jon Zupančič): switch with ?authuser=1 or the account
+   switcher to the already signed-in right account, then read the name again. Never publish on a wrong channel. If the right
+   account is not signed in, skip YouTube and report it (never type a password).
 5. Update the plan entry (`status: posted`, links, submitted true/false) on the results branch.
 6. Short report (SendUserMessage + PushNotification), in Slovenian: what was posted, links, submitted or not.
    Slot 3 also summarises the whole night.
