@@ -1,6 +1,6 @@
 {
  "batch": "20261231-a",
- "notes": "PREP afternoon 20261231-a (automatic run 14:50). Slot 4 = Reach Sydeon/QuarterJade (QuarterJade VOD), slot 5 = Brett. No new Brett stream (newest still v2961861719), so the clip comes from v2961028700. youtube_skip on both: the day's single YouTube post was used by the evening batch. Brett: use the 20261231-ab render; the copy in results/render/20261231-a/ shows a lobby board with TikTok/YouTube/Instagram logos (banned). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. RESERVES (scouted only, 20261231-a-scout): QuarterJade 'John, why do you have a gun?' murder mystery v2965352724 6428-6466 (avoid 6390-6400, Instagram/Discord board); a random kid leaves her a giant egg 8833-8906.",
+ "notes": "PREP afternoon 20261231-a (automatic run 14:50). Slot 4 = Reach Sydeon/QuarterJade (QuarterJade VOD), slot 5 = Brett. No new Brett stream (newest still v2961861719), so the clip comes from v2961028700.  Brett: use the 20261231-ab render; the copy in results/render/20261231-a/ shows a lobby board with TikTok/YouTube/Instagram logos (banned). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. RESERVES (scouted only, 20261231-a-scout): QuarterJade 'John, why do you have a gun?' murder mystery v2965352724 6428-6466 (avoid 6390-6400, Instagram/Discord board); a random kid leaves her a giant egg 8833-8906. UPDATE 17:10 (Aleš): both clips ALSO go to YouTube natively through Chrome (RUN.md 3c + 4b). Check the channel is 'peak moments gt6' before the upload and right before Objavi; switch if it is not. If YouTube Studio itself reports a daily limit on slot 4, stop, note the exact message here and skip YouTube for slot 5.",
  "clips": [
   {
    "id": "s1_sydeon_tnt",
@@ -17,7 +17,7 @@
     "youtube_title": "Sydeon Is the Last One Left in Fortnite TNT Tag | QuarterJade"
    },
    "status": "ready",
-   "youtube_skip": true,
+   "youtube_skip": false,
    "length_s": 18.5,
    "game": "Fortnite",
    "hook": "ONLY SYDEON IS LEFT\nIN FORTNITE TNT TAG",
@@ -63,7 +63,7 @@
     "youtube_title": "BrettLiftsXP Is 1 Round From Winning, Then Does This | Fortnite"
    },
    "status": "ready",
-   "youtube_skip": true,
+   "youtube_skip": false,
    "length_s": 17.9,
    "game": "Fortnite",
    "hook": "1 ROUND FROM WINNING\nBUT BRETT DOES THIS",
