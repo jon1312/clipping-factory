@@ -1,0 +1,84 @@
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/brettliftsxp/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2961861719",
+  "title": "\ud83d\udd34NEW FORTNITE UPDATE! GRINIDNG TO UNREAL!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2961861719",
+  "duration": 6650.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2961028700",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2961028700",
+  "duration": 9990.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960912936",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960912936",
+  "duration": 3652.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960906782",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960906782",
+  "duration": 480.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2960906197",
+  "title": "\ud83d\udd34PLAYING W VIEWERS COME JOIN!!!!\ud83d\udd34 !discord !socials",
+  "url": "https://www.twitch.tv/videos/2960906197",
+  "duration": 10.0,
+  "timestamp": null
+ }
+]
+vod status [{'id': '2961861719', 'status': 'RECORDED'}, {'id': '2961028700', 'status': 'RECORDED'}, {'id': '2960912936', 'status': 'RECORDED'}, {'id': '2960906782', 'status': 'RECORDED'}, {'id': '2960906197', 'status': 'RECORDED'}]
+chosen {'id': 'v2961861719', 'title': '🔴NEW FORTNITE UPDATE! GRINIDNG TO UNREAL!🔴 !discord !socials', 'url': 'https://www.twitch.tv/videos/2961861719', 'duration': 6650.0, 'timestamp': None, 'window': [0, 5400]}
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *0-5400 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2961861719
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[0;93m2026-12-31 13:57:48.847878348 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+done 967 segments
++ yt-dlp --flat-playlist -J --playlist-end 5 https://www.twitch.tv/quarterjade/videos?filter=archives&sort=time
+[
+ {
+  "id": "v2973709022",
+  "title": "larping as an ASMR artist today | Live on !Youtube | @quarterjade247",
+  "url": "https://www.twitch.tv/videos/2973709022",
+  "duration": 25511.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2971723362",
+  "title": "the deadlock arc continues | Live on !Youtube | @quarterjade247",
+  "url": "https://www.twitch.tv/videos/2971723362",
+  "duration": 31821.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2970662800",
+  "title": "HOWDY, its deadlock time. apparently it only gets fun after 200+ hours, true or false? | Live on !Youtube | @quarterjade247",
+  "url": "https://www.twitch.tv/videos/2970662800",
+  "duration": 39031.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2969838095",
+  "title": "just chatting then continuing gta storyline | Live on !Youtube | @quarterjade247",
+  "url": "https://www.twitch.tv/videos/2969838095",
+  "duration": 25881.0,
+  "timestamp": null
+ },
+ {
+  "id": "v2968104543",
+  "title": "\ud83c\udf81\u2744\ufe0f\ud83c\udf84 MERRY XMAS EVE! \ud83c\udf84\u2744\ufe0f\ud83c\udf81 new otv xmas video + learning deadlock later | Live on !Youtube | @quarterjade247",
+  "url": "https://www.twitch.tv/videos/2968104543",
+  "duration": 23011.0,
+  "timestamp": null
+ }
+]
++ yt-dlp -f Audio_Only/audio_only/worst --download-sections *2750-9345 -x --audio-format wav --postprocessor-args ffmpeg:-ac 1 -ar 16000 -o out/audio.%(ext)s https://www.twitch.tv/videos/2965352724
+done 1355 segments
