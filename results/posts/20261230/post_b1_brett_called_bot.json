@@ -1,0 +1,22 @@
+{
+ "clip_id": "b1_brett_called_bot",
+ "results": [
+  {
+   "service": "instagram",
+   "create": {
+    "data": {
+     "createPost": {
+      "post": {
+       "id": "6b35bdc65871fb99d5a154ae",
+       "status": "sending",
+       "externalLink": null
+      }
+     }
+    }
+   },
+   "post_id": "6b35bdc65871fb99d5a154ae",
+   "status": "sent",
+   "externalLink": "https://www.instagram.com/reel/DhmJ6Kwhsc9/"
+  }
+ ]
+}
