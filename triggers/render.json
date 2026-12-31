@@ -1,302 +1,107 @@
 {
- "batch": "20261230-n",
+ "batch": "20261231-a-scout",
  "clips": [
   {
-   "id": "n1_nalopia_stolen_egg",
+   "id": "s1_john_gun",
+   "vod_url": "https://www.twitch.tv/videos/2965352724",
    "segments": [
     [
-     15915.75,
-     15920.3
-    ],
-    [
-     15921.45,
-     15922.75
-    ],
-    [
-     15923.2,
-     15924.35
-    ],
-    [
-     15924.7,
-     15927.3
-    ],
-    [
-     15931.65,
-     15941.95
-    ],
-    [
-     15942.55,
-     15945.8
+     6364,
+     6484
     ]
    ],
-   "hook": "FRIEND STOLE HER EGG\nTHEN TOLD HER THIS",
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "banner": null,
-   "layout": "split",
-   "facecam": {
-    "x": 0.037,
-    "y": 0.4,
-    "w": 0.163,
-    "h": 0.168
-   },
+   "hook": "",
+   "layout": "wide",
    "game": {
-    "x": 0.21,
-    "w": 0.42
+    "x": 0,
+    "w": 1
    },
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
-   "caption_words": [
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite"
+  },
+  {
+   "id": "s2_giant_egg",
+   "vod_url": "https://www.twitch.tv/videos/2965352724",
+   "segments": [
     [
-     0.35,
-     0.75,
-     "You"
-    ],
-    [
-     0.75,
-     0.95,
-     "see"
-    ],
-    [
-     0.95,
-     1.15,
-     "the"
-    ],
-    [
-     1.15,
-     1.45,
-     "egg"
-    ],
-    [
-     1.45,
-     1.85,
-     "that"
-    ],
-    [
-     1.85,
-     2.15,
-     "I"
-    ],
-    [
-     2.15,
-     2.35,
-     "got"
-    ],
-    [
-     2.35,
-     2.55,
-     "from"
-    ],
-    [
-     2.55,
-     3.2,
-     "you"
-    ],
-    [
-     3.2,
-     3.45,
-     "was"
-    ],
-    [
-     3.45,
-     4.15,
-     "mythic."
-    ],
-    [
-     4.7,
-     4.9,
-     "Are"
-    ],
-    [
-     4.9,
-     5.2,
-     "you"
-    ],
-    [
-     5.2,
-     5.5,
-     "kidding"
-    ],
-    [
-     5.5,
-     5.85,
-     "me?"
-    ],
-    [
-     6.15,
-     6.45,
-     "I"
-    ],
-    [
-     6.45,
-     7.0,
-     "knew"
-    ],
-    [
-     7.1,
-     7.4,
-     "what"
-    ],
-    [
-     7.4,
-     7.7,
-     "I"
-    ],
-    [
-     7.7,
-     8.2,
-     "saw"
-    ],
-    [
-     8.2,
-     8.6,
-     "was"
-    ],
-    [
-     8.6,
-     9.3,
-     "red."
-    ],
-    [
-     11.15,
-     11.55,
-     "No,"
-    ],
-    [
-     11.55,
-     11.85,
-     "you're"
-    ],
-    [
-     11.85,
-     12.55,
-     "actually"
-    ],
-    [
-     12.75,
-     12.95,
-     "so"
-    ],
-    [
-     12.95,
-     13.65,
-     "rude."
-    ],
-    [
-     14.05,
-     14.65,
-     "Because"
-    ],
-    [
-     14.65,
-     14.95,
-     "you"
-    ],
-    [
-     14.95,
-     15.45,
-     "robbed"
-    ],
-    [
-     15.45,
-     15.65,
-     "me"
-    ],
-    [
-     15.65,
-     15.85,
-     "of"
-    ],
-    [
-     15.85,
-     16.15,
-     "my"
-    ],
-    [
-     16.15,
-     16.55,
-     "only"
-    ],
-    [
-     16.55,
-     17.15,
-     "animals"
-    ],
-    [
-     17.15,
-     17.55,
-     "and"
-    ],
-    [
-     17.55,
-     18.25,
-     "brainrot."
-    ],
-    [
-     18.35,
-     18.65,
-     "Don't"
-    ],
-    [
-     18.65,
-     18.85,
-     "talk"
-    ],
-    [
-     18.85,
-     19.05,
-     "to"
-    ],
-    [
-     19.05,
-     19.75,
-     "me."
-    ],
-    [
-     19.95,
-     20.25,
-     "That"
-    ],
-    [
-     20.25,
-     20.45,
-     "was"
-    ],
-    [
-     20.45,
-     21.05,
-     "simply"
-    ],
-    [
-     21.05,
-     21.65,
-     "payback."
-    ],
-    [
-     21.65,
-     22.05,
-     "No,"
-    ],
-    [
-     22.05,
-     22.45,
-     "don't"
-    ],
-    [
-     22.45,
-     22.65,
-     "talk"
-    ],
-    [
-     22.65,
-     22.85,
-     "to"
-    ],
-    [
-     22.85,
-     23.15,
-     "me."
+     8808,
+     8912
     ]
-   ]
+   ],
+   "hook": "",
+   "layout": "wide",
+   "game": {
+    "x": 0,
+    "w": 1
+   },
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite"
+  },
+  {
+   "id": "s3_tnt",
+   "vod_url": "https://www.twitch.tv/videos/2965352724",
+   "segments": [
+    [
+     5940,
+     6010
+    ]
+   ],
+   "hook": "",
+   "layout": "wide",
+   "game": {
+    "x": 0,
+    "w": 1
+   },
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite"
+  },
+  {
+   "id": "s4_apology",
+   "vod_url": "https://www.twitch.tv/videos/2965352724",
+   "segments": [
+    [
+     8996,
+     9032
+    ]
+   ],
+   "hook": "",
+   "layout": "wide",
+   "game": {
+    "x": 0,
+    "w": 1
+   },
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite"
+  },
+  {
+   "id": "b1_streak",
+   "vod_url": "https://www.twitch.tv/videos/2961028700",
+   "segments": [
+    [
+     5486,
+     5536
+    ]
+   ],
+   "hook": "",
+   "layout": "wide",
+   "game": {
+    "x": 0,
+    "w": 1
+   },
+   "campaign": "BrettLiftsXP Fortnite"
+  },
+  {
+   "id": "b2_trolling",
+   "vod_url": "https://www.twitch.tv/videos/2961028700",
+   "segments": [
+    [
+     7422,
+     7482
+    ]
+   ],
+   "hook": "",
+   "layout": "wide",
+   "game": {
+    "x": 0,
+    "w": 1
+   },
+   "campaign": "BrettLiftsXP Fortnite"
   }
  ]
 }
