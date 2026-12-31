@@ -59,7 +59,7 @@
     "youtube": "#fortnite #uefn\nNalopia finds out her friend stole a mythic egg from her in Fortnite. Fair payback or too far?\n#nalopia #fortnitefunny #shorts",
     "youtube_title": "Nalopia's Friend Stole Her Mythic Egg | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": true,
    "length_s": 23.2,
    "game": "Fortnite",
@@ -93,7 +93,18 @@
       15945.8
      ]
     ]
-   }
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhmD-cdxwI0/",
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725276449455820054"
+   },
+   "posted_at": "2026-12-31 02:39 TikTok (native), ~02:40 Instagram (Buffer); YouTube skipped (youtube_skip)",
+   "tiktok_sound": "Happy Feels (NPC Life) (Trendify), -18 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "post_notes": "CR budget checked before posting: $3,490 of $4,000 left. Both posts submitted together from the panel at ~02:44. Instagram first_comment left out (Buffer free plan)."
   },
   {
    "id": "b1_brett_called_bot",
