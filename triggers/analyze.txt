@@ -1,3 +1,3 @@
-channels=nalopia@2960924612:8604-16547,brettliftsxp,BrettLiftsXP@2961028700:5400-9990
+channels=brettliftsxp,quarterjade@2965352724:2750-9345
 max_seconds=5400
-batch=20261230
+batch=20261231-a
