@@ -1,3 +1,3 @@
-channels=brettliftsxp,quarterjade@2965352724:2750-9345
+channels=BrettLiftsXP,joshseki@2965886603:16920-22320,jacque@2960995237:925-9425
 max_seconds=5400
-batch=20261231-a
+batch=20261231
