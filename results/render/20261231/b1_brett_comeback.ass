@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.05,0:00:00.28,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON,
+Dialogue: 0,0:00:00.28,0:00:00.50,Cap,HOLD {\c&H00E5FF&}ON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.50,0:00:00.58,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON.
+Dialogue: 0,0:00:00.58,0:00:00.66,Cap,HOLD {\c&H00E5FF&}ON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.66,0:00:00.84,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} 6-9.
+Dialogue: 0,0:00:00.84,0:00:01.18,Cap,IT'S {\c&H00E5FF&}6-9.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.20,0:00:01.28,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON,
+Dialogue: 0,0:00:01.28,0:00:01.43,Cap,HOLD {\c&H00E5FF&}ON,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.44,0:00:01.52,Cap,{\c&H00E5FF&}HOLD{\c&HFFFFFF&} ON.
+Dialogue: 0,0:00:01.52,0:00:01.72,Cap,HOLD {\c&H00E5FF&}ON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.72,0:00:01.86,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WAS TROLLING
+Dialogue: 0,0:00:01.86,0:00:02.00,Cap,I {\c&H00E5FF&}WAS{\c&HFFFFFF&} TROLLING
+Dialogue: 0,0:00:02.00,0:00:02.36,Cap,I WAS {\c&H00E5FF&}TROLLING{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.36,0:00:02.66,Cap,{\c&H00E5FF&}AND{\c&HFFFFFF&} HE ACTUALLY
+Dialogue: 0,0:00:02.66,0:00:02.88,Cap,AND {\c&H00E5FF&}HE{\c&HFFFFFF&} ACTUALLY
+Dialogue: 0,0:00:02.88,0:00:03.12,Cap,AND HE {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.12,0:00:03.36,Cap,{\c&H00E5FF&}STARTED{\c&HFFFFFF&} WINNING.
+Dialogue: 0,0:00:03.36,0:00:03.80,Cap,STARTED {\c&H00E5FF&}WINNING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.50,0:00:06.78,Cap,{\c&H00E5FF&}RELOAD{\c&HFFFFFF&} FOR WHAT?
+Dialogue: 0,0:00:06.78,0:00:07.00,Cap,RELOAD {\c&H00E5FF&}FOR{\c&HFFFFFF&} WHAT?
+Dialogue: 0,0:00:07.00,0:00:07.45,Cap,RELOAD FOR {\c&H00E5FF&}WHAT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.35,0:00:10.60,Cap,{\c&H00E5FF&}NIGHT{\c&HFFFFFF&} NIGHT.
+Dialogue: 0,0:00:10.60,0:00:10.90,Cap,NIGHT {\c&H00E5FF&}NIGHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.85,0:00:12.05,Cap,{\c&H00E5FF&}NIGHT{\c&HFFFFFF&} NIGHT.
+Dialogue: 0,0:00:12.05,0:00:12.40,Cap,NIGHT {\c&H00E5FF&}NIGHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.25,0:00:13.38,Cap,{\c&H00E5FF&}NIGHT{\c&HFFFFFF&} NIGHT.
+Dialogue: 0,0:00:13.38,0:00:13.53,Cap,NIGHT {\c&H00E5FF&}NIGHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.68,0:00:13.80,Cap,{\c&H00E5FF&}COME{\c&HFFFFFF&} REMATCH.
+Dialogue: 0,0:00:13.80,0:00:14.32,Cap,COME {\c&H00E5FF&}REMATCH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.33,0:00:14.40,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WANT YOU
+Dialogue: 0,0:00:14.40,0:00:14.47,Cap,I {\c&H00E5FF&}WANT{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:14.47,0:00:14.57,Cap,I WANT {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.57,0:00:14.67,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} KNOW IT
+Dialogue: 0,0:00:14.67,0:00:14.81,Cap,TO {\c&H00E5FF&}KNOW{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:14.81,0:00:14.91,Cap,TO KNOW {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.91,0:00:15.01,Cap,{\c&H00E5FF&}SHOULD{\c&HFFFFFF&} NEVER BE
+Dialogue: 0,0:00:15.01,0:00:15.13,Cap,SHOULD {\c&H00E5FF&}NEVER{\c&HFFFFFF&} BE
+Dialogue: 0,0:00:15.13,0:00:15.31,Cap,SHOULD NEVER {\c&H00E5FF&}BE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.31,0:00:15.75,Cap,{\c&H00E5FF&}10-9.{\c&HFFFFFF&}
