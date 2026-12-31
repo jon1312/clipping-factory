@@ -6,49 +6,7 @@
   "post_id": "6b0f5749667b9591ecef2042",
   "link": "https://tiktok.com/@bestclips.4you/video/7714480724543376673",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f5749667b9591ecef2042",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714480724543376673?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-01T23:26:41.775Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 50
-      },
-      {
-       "type": "views",
-       "value": 2
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -58,53 +16,7 @@
   "post_id": "6b0f57545cc14d2c86a74c5c",
   "link": "https://www.instagram.com/reel/DgbJ4wvhdj6/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f57545cc14d2c86a74c5c",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgbJ4wvhdj6/",
-     "sentAt": "2026-12-01T23:26:05.553Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.617Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 2
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.36
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.7
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -114,49 +26,7 @@
   "post_id": "6b0f816c4d8d8b8a7356dded",
   "link": "https://tiktok.com/@bestclips.4you/video/7714526936407493921",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f816c4d8d8b8a7356dded",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714526936407493921?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-02T02:26:28.843Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 50
-      },
-      {
-       "type": "views",
-       "value": 2
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -166,53 +36,7 @@
   "post_id": "6b0f8177c64318af525d82de",
   "link": "https://www.instagram.com/reel/Dgbedr0hHot/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f8177c64318af525d82de",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgbedr0hHot/",
-     "sentAt": "2026-12-02T02:25:49.364Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.617Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.6
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -222,49 +46,7 @@
   "post_id": "6b0f73874d8d8b8a735189bb",
   "link": "https://tiktok.com/@bestclips.4you/video/7714511723335634215",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f73874d8d8b8a735189bb",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714511723335634215?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-02T01:27:11.262Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -274,16 +56,7 @@
   "post_id": "6b0f73925cc14d2c86b3d7e1",
   "link": null,
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b0f73925cc14d2c86b3d7e1",
-     "channelService": "instagram",
-     "externalLink": null,
-     "sentAt": null,
-     "metricsUpdatedAt": "2026-12-02T01:25:38.043Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -293,49 +66,7 @@
   "post_id": "6b10a8bc37ad1221ca0f812a",
   "link": "https://tiktok.com/@bestclips.4you/video/7714851702645460257",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10a8bc37ad1221ca0f812a",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714851702645460257?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-02T23:26:28.493Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 3
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.33
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -345,53 +76,7 @@
   "post_id": "6b10a8c7b5555591edaa4a6f",
   "link": "https://www.instagram.com/reel/DgduqC_BeP7/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10a8c7b5555591edaa4a6f",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgduqC_BeP7/",
-     "sentAt": "2026-12-02T23:25:53.676Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.617Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.93
-      },
-      {
-       "type": "views",
-       "value": 127
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 27.74
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 15.41
-      },
-      {
-       "type": "reach",
-       "value": 108
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -401,49 +86,7 @@
   "post_id": "6b10d2f11be418ef027b6f6b",
   "link": "https://tiktok.com/@bestclips.4you/video/7714897935619591457",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10d2f11be418ef027b6f6b",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714897935619591457?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-03T02:26:32.551Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 100
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -453,53 +96,7 @@
   "post_id": "6b10d2fb29c7a3183cc023ec",
   "link": "https://www.instagram.com/reel/DgeDQxdstku/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10d2fb29c7a3183cc023ec",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgeDQxdstku/",
-     "sentAt": "2026-12-03T02:25:57.082Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.617Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.88
-      },
-      {
-       "type": "views",
-       "value": 137
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 15.89
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 8.44
-      },
-      {
-       "type": "reach",
-       "value": 113
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -509,49 +106,7 @@
   "post_id": "6b10c508d3dcc50e9502b1d1",
   "link": "https://tiktok.com/@bestclips.4you/video/7714882774737440033",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10c508d3dcc50e9502b1d1",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7714882774737440033?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-03T01:27:12.171Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 0
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -561,53 +116,7 @@
   "post_id": "6b10c5126393f7b525cb225a",
   "link": "https://www.instagram.com/reel/Dgd8eZdqPiy/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b10c5126393f7b525cb225a",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgd8eZdqPiy/",
-     "sentAt": "2026-12-03T01:26:34.008Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.617Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.01
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.34
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -617,49 +126,7 @@
   "post_id": "6b11fa2e85b86586cc2d49df",
   "link": "https://tiktok.com/@bestclips.4you/video/7715222749978971425",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b11fa2e85b86586cc2d49df",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715222749978971425?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-03T23:26:14.990Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 100
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -669,53 +136,7 @@
   "post_id": "6b11fa397afdbbee147b95ca",
   "link": "https://www.instagram.com/reel/DggTcOKBB6Q/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b11fa397afdbbee147b95ca",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DggTcOKBB6Q/",
-     "sentAt": "2026-12-03T23:25:38.401Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 130
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 22.45
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 12.59
-      },
-      {
-       "type": "reach",
-       "value": 107
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -725,49 +146,7 @@
   "post_id": "6b121656a1170022f5ab30ed",
   "link": "https://tiktok.com/@bestclips.4you/video/7715253626826018087",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b121656a1170022f5ab30ed",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715253626826018087?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-04T01:26:22.153Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 100
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -777,53 +156,7 @@
   "post_id": "6b1216615d26d3b54cf13ac4",
   "link": "https://www.instagram.com/reel/DgghLMqiz1X/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b1216615d26d3b54cf13ac4",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgghLMqiz1X/",
-     "sentAt": "2026-12-04T01:25:46.615Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.01
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.18
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -833,49 +166,7 @@
   "post_id": "6b12246e714919c4a85d0c02",
   "link": "https://tiktok.com/@bestclips.4you/video/7715269028171861287",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b12246e714919c4a85d0c02",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715269028171861287?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-04T02:26:29.929Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 33.33
-      },
-      {
-       "type": "views",
-       "value": 3
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 3
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.1
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 1.2
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -885,53 +176,7 @@
   "post_id": "6b122479bc85def9b19d0b93",
   "link": "https://www.instagram.com/reel/DggoDyTPxft/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b122479bc85def9b19d0b93",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DggoDyTPxft/",
-     "sentAt": "2026-12-04T02:25:53.191Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 125
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 21.71
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 12.17
-      },
-      {
-       "type": "reach",
-       "value": 108
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -941,49 +186,7 @@
   "post_id": "6b134bae7dfe7571aa0baed2",
   "link": "https://tiktok.com/@bestclips.4you/video/7715593859853552935",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b134bae7dfe7571aa0baed2",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715593859853552935?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-04T23:26:14.489Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 50
-      },
-      {
-       "type": "views",
-       "value": 2
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 2
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.03
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.67
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -993,53 +196,7 @@
   "post_id": "6b134bb9440ea314293fc92e",
   "link": "https://www.instagram.com/reel/Dgi4N-sB-R3/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b134bb9440ea314293fc92e",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgi4N-sB-R3/",
-     "sentAt": "2026-12-04T23:25:38.765Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.02
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.94
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1049,49 +206,7 @@
   "post_id": "6b1375e0791eaf0af24392ba",
   "link": "https://tiktok.com/@bestclips.4you/video/7715640153234033953",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b1375e0791eaf0af24392ba",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715640153234033953?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-05T02:26:15.729Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 50
-      },
-      {
-       "type": "views",
-       "value": 2
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 2
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.03
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1101,53 +216,7 @@
   "post_id": "6b1375eaa9e9f3efc0f3b2e9",
   "link": "https://www.instagram.com/reel/DgjM0vZRAN5/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b1375eaa9e9f3efc0f3b2e9",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgjM0vZRAN5/",
-     "sentAt": "2026-12-05T02:25:38.556Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.5
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 15.12
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1157,49 +226,7 @@
   "post_id": "6b1367c5791eaf0af23d77a7",
   "link": "https://tiktok.com/@bestclips.4you/video/7715624697391615271",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b1367c5791eaf0af23d77a7",
-     "channelService": "tiktok",
-     "externalLink": "https://www.tiktok.com/@bestclips.4you/video/7715624697391615271?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-     "sentAt": "2026-12-05T01:26:05.585Z",
-     "metricsUpdatedAt": "2026-12-31T09:57:07.424Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 100
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 1
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.03
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0.5
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1209,53 +236,7 @@
   "post_id": "6b1367d07dfe7571aa1895a2",
   "link": "https://www.instagram.com/reel/DgjF76cB_D2/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b1367d07dfe7571aa1895a2",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgjF76cB_D2/",
-     "sentAt": "2026-12-05T01:25:31.593Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.88
-      },
-      {
-       "type": "views",
-       "value": 136
-      },
-      {
-       "type": "shares",
-       "value": 1
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 20.61
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.75
-      },
-      {
-       "type": "reach",
-       "value": 114
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1265,33 +246,7 @@
   "post_id": "6b149d436f7991d6c5f19354",
   "link": "https://www.youtube.com/watch?v=SRTGEZIutXY",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b149d436f7991d6c5f19354",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/SRTGEZIutXY",
-     "sentAt": "2026-12-05T23:24:53.175Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 14
-      },
-      {
-       "type": "comments",
-       "value": 1
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.65
-      },
-      {
-       "type": "views",
-       "value": 2294
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1301,53 +256,7 @@
   "post_id": "6b149dbb1835e1e9e9f76b40",
   "link": "https://www.instagram.com/reel/DgldQvXTbcF/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b149dbb1835e1e9e9f76b40",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgldQvXTbcF/",
-     "sentAt": "2026-12-05T23:27:47.434Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 133
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 19.37
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.86
-      },
-      {
-       "type": "reach",
-       "value": 106
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1357,53 +266,7 @@
   "post_id": "6b159b75d2f760b7338b1a8e",
   "link": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b159b75d2f760b7338b1a8e",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DgnZMsOB1Yg/",
-     "sentAt": "2026-12-06T17:30:25.969Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 146
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 15.46
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 7.67
-      },
-      {
-       "type": "reach",
-       "value": 120
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1413,33 +276,7 @@
   "post_id": "6b159b7fd2f760b7338b2467",
   "link": "https://www.youtube.com/watch?v=81mRyK3o9X4",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b159b7fd2f760b7338b2467",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/81mRyK3o9X4",
-     "sentAt": "2026-12-06T17:29:37.172Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 5
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.88
-      },
-      {
-       "type": "views",
-       "value": 571
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1449,53 +286,7 @@
   "post_id": "6b15a85353f3e69d92dc560f",
   "link": "https://www.instagram.com/reel/Dgnfb1eMcae/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b15a85353f3e69d92dc560f",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgnfb1eMcae/",
-     "sentAt": "2026-12-06T18:25:18.994Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.616Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 137
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 14.61
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 7.37
-      },
-      {
-       "type": "reach",
-       "value": 117
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1505,33 +296,7 @@
   "post_id": "6b15a85e1c3199c0f2be3bd0",
   "link": "https://www.youtube.com/watch?v=4srjofGHlxU",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b15a85e1c3199c0f2be3bd0",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/4srjofGHlxU",
-     "sentAt": "2026-12-06T18:24:31.525Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 2
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.33
-      },
-      {
-       "type": "views",
-       "value": 605
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1541,16 +306,7 @@
   "post_id": "6b15eed3e64ea5ccb4f0f653",
   "link": null,
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b15eed3e64ea5ccb4f0f653",
-     "channelService": "instagram",
-     "externalLink": null,
-     "sentAt": null,
-     "metricsUpdatedAt": "2026-12-06T23:25:07.419Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1560,33 +316,7 @@
   "post_id": "6b15eed5e64ea5ccb4f0f8c9",
   "link": "https://www.youtube.com/watch?v=3akCXfMra8s",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b15eed5e64ea5ccb4f0f8c9",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/3akCXfMra8s",
-     "sentAt": "2026-12-06T23:25:10.538Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 8
-      },
-      {
-       "type": "comments",
-       "value": 1
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.74
-      },
-      {
-       "type": "views",
-       "value": 1214
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1596,16 +326,7 @@
   "post_id": "6b17dd562ad9763be7323f73",
   "link": null,
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17dd562ad9763be7323f73",
-     "channelService": "instagram",
-     "externalLink": null,
-     "sentAt": null,
-     "metricsUpdatedAt": "2026-12-08T10:35:02.570Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1615,33 +336,7 @@
   "post_id": "6b17dd58f8ddceb224c196c2",
   "link": "https://www.youtube.com/watch?v=95LXDqWEIaY",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17dd58f8ddceb224c196c2",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/95LXDqWEIaY",
-     "sentAt": "2026-12-08T10:35:05.741Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 11
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.79
-      },
-      {
-       "type": "views",
-       "value": 1385
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1651,16 +346,7 @@
   "post_id": "6b17de6ef8ddceb224c22c65",
   "link": null,
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17de6ef8ddceb224c22c65",
-     "channelService": "instagram",
-     "externalLink": null,
-     "sentAt": null,
-     "metricsUpdatedAt": "2026-12-08T10:39:42.149Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1670,33 +356,7 @@
   "post_id": "6b17de6f8962363c25ff21ec",
   "link": "https://www.youtube.com/watch?v=CO0Vo53oTjY",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17de6f8962363c25ff21ec",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/CO0Vo53oTjY",
-     "sentAt": "2026-12-08T10:39:45.479Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 11
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 1.17
-      },
-      {
-       "type": "views",
-       "value": 942
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1706,16 +366,7 @@
   "post_id": "6b17ddeb2ad9763be73290ee",
   "link": null,
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17ddeb2ad9763be73290ee",
-     "channelService": "instagram",
-     "externalLink": null,
-     "sentAt": null,
-     "metricsUpdatedAt": "2026-12-08T10:37:31.919Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1725,33 +376,7 @@
   "post_id": "6b17ddedf8ddceb224c1f6ef",
   "link": "https://www.youtube.com/watch?v=1L56oTfkmwM",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b17ddedf8ddceb224c1f6ef",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/1L56oTfkmwM",
-     "sentAt": "2026-12-08T10:37:35.066Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 8
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 1.43
-      },
-      {
-       "type": "views",
-       "value": 560
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1761,53 +386,7 @@
   "post_id": "6b197a42a8fc8e54a05880b9",
   "link": "https://www.instagram.com/reel/Dgu88O9z1R2/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b197a42a8fc8e54a05880b9",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgu88O9z1R2/",
-     "sentAt": "2026-12-09T15:57:45.473Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 1
-      },
-      {
-       "type": "engagementRate",
-       "value": 1.94
-      },
-      {
-       "type": "views",
-       "value": 115
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 12.46
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 7.19
-      },
-      {
-       "type": "reach",
-       "value": 103
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1817,53 +396,7 @@
   "post_id": "6b197b602d62a638297308d2",
   "link": "https://www.instagram.com/reel/Dgu9fxoPWRV/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b197b602d62a638297308d2",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dgu9fxoPWRV/",
-     "sentAt": "2026-12-09T16:02:25.344Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 125
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 16.9
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 9.84
-      },
-      {
-       "type": "reach",
-       "value": 104
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1873,53 +406,7 @@
   "post_id": "6b3140404276e63d639b1bfe",
   "link": "https://www.instagram.com/reel/DhdYpc_vl8H/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b3140404276e63d639b1bfe",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhdYpc_vl8H/",
-     "sentAt": "2026-12-27T16:44:41.997Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 146
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 21.81
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 12.11
-      },
-      {
-       "type": "reach",
-       "value": 109
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1929,53 +416,7 @@
   "post_id": "6b304eed6a8dfd2bf770d3f8",
   "link": "https://www.instagram.com/reel/Dhbi0atMgM0/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b304eed6a8dfd2bf770d3f8",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhbi0atMgM0/",
-     "sentAt": "2026-12-26T23:35:02.918Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 27
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 3.25
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 7.22
-      },
-      {
-       "type": "reach",
-       "value": 25
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -1985,33 +426,7 @@
   "post_id": "6b304ef8eecc05c0d3b88417",
   "link": "https://www.youtube.com/watch?v=45x9JUHtAbk",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b304ef8eecc05c0d3b88417",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/45x9JUHtAbk",
-     "sentAt": "2026-12-26T23:34:17.624Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 9
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.73
-      },
-      {
-       "type": "views",
-       "value": 1232
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2021,33 +436,7 @@
   "post_id": "6b31aa1531208f43e1c340e6",
   "link": "https://www.youtube.com/watch?v=a_KeMOtLBSE",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b31aa1531208f43e1c340e6",
-     "channelService": "youtube",
-     "externalLink": "https://www.youtube.com/shorts/a_KeMOtLBSE",
-     "sentAt": "2026-12-28T00:15:19.243Z",
-     "metricsUpdatedAt": "2026-12-30T14:33:05.662Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 6
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.47
-      },
-      {
-       "type": "views",
-       "value": 1287
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2057,53 +446,7 @@
   "post_id": "6b314186ff2c8162da743a6a",
   "link": "https://www.instagram.com/reel/DhdZPTUMFC0/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b314186ff2c8162da743a6a",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhdZPTUMFC0/",
-     "sentAt": "2026-12-27T16:50:06.561Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 131
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 22.95
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 12.87
-      },
-      {
-       "type": "reach",
-       "value": 107
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2113,53 +456,7 @@
   "post_id": "6b31c93865381f754b7c6c59",
   "link": "https://www.instagram.com/reel/DhebgFJqm7p/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b31c93865381f754b7c6c59",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhebgFJqm7p/",
-     "sentAt": "2026-12-28T02:29:05.036Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.85
-      },
-      {
-       "type": "views",
-       "value": 153
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 18.66
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 9.41
-      },
-      {
-       "type": "reach",
-       "value": 118
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2169,53 +466,7 @@
   "post_id": "6b31bc12463a1e3678a6df44",
   "link": "https://www.instagram.com/reel/DheVKGMhu74/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b31bc12463a1e3678a6df44",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DheVKGMhu74/",
-     "sentAt": "2026-12-28T01:33:19.789Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 142
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 21.39
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 12.34
-      },
-      {
-       "type": "reach",
-       "value": 104
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2225,53 +476,7 @@
   "post_id": "6b32a9d3bea3262700f6c305",
   "link": "https://www.instagram.com/reel/DhgJQPJx17B/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b32a9d3bea3262700f6c305",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhgJQPJx17B/",
-     "sentAt": "2026-12-28T18:29:25.909Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 150
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 21.44
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.9
-      },
-      {
-       "type": "reach",
-       "value": 119
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2281,53 +486,7 @@
   "post_id": "6b328f38b3ada339866d159d",
   "link": "https://www.instagram.com/reel/Dhf8X8zzQLq/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b328f38b3ada339866d159d",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhf8X8zzQLq/",
-     "sentAt": "2026-12-28T16:35:45.215Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 122
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 14.12
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 8.22
-      },
-      {
-       "type": "reach",
-       "value": 103
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2337,53 +496,7 @@
   "post_id": "6b331af513c76ae0621134e5",
   "link": "https://www.instagram.com/reel/DhhAfmExc00/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b331af513c76ae0621134e5",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhhAfmExc00/",
-     "sentAt": "2026-12-29T02:32:23.636Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 120
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 13.21
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 7.7
-      },
-      {
-       "type": "reach",
-       "value": 105
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2393,53 +506,7 @@
   "post_id": "6b32f14687798c4a5e62589e",
   "link": "https://www.instagram.com/reel/DhgsPZRONcX/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b32f14687798c4a5e62589e",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhgsPZRONcX/",
-     "sentAt": "2026-12-28T23:34:00.922Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 33
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 1.67
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 3.44
-      },
-      {
-       "type": "reach",
-       "value": 28
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2449,53 +516,7 @@
   "post_id": "6b330c677cf40506c866d05e",
   "link": "https://www.instagram.com/reel/Dhg5TTvAwpq/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b330c677cf40506c866d05e",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhg5TTvAwpq/",
-     "sentAt": "2026-12-29T01:27:59.725Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 129
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 17.98
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.27
-      },
-      {
-       "type": "reach",
-       "value": 105
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2505,53 +526,7 @@
   "post_id": "6b33fc22816c717eb73e53de",
   "link": "https://www.instagram.com/reel/DhiuW0CPbra/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b33fc22816c717eb73e53de",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhiuW0CPbra/",
-     "sentAt": "2026-12-29T18:31:02.751Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.93
-      },
-      {
-       "type": "views",
-       "value": 121
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 15.43
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 8.74
-      },
-      {
-       "type": "reach",
-       "value": 107
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2561,53 +536,7 @@
   "post_id": "6b33dfaa83506ddaddcfcc63",
   "link": "https://www.instagram.com/reel/DhigdUmhotW/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b33dfaa83506ddaddcfcc63",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhigdUmhotW/",
-     "sentAt": "2026-12-29T16:29:23.784Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.615Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 0
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 0
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2617,53 +546,7 @@
   "post_id": "6b345d79f825697b2287acde",
   "link": "https://www.instagram.com/reel/Dhjd4ytsNGK/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b345d79f825697b2287acde",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhjd4ytsNGK/",
-     "sentAt": "2026-12-30T01:26:08.829Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.614Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 1
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0.04
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 2.46
-      },
-      {
-       "type": "reach",
-       "value": 1
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2673,53 +556,7 @@
   "post_id": "6b3442c7131484acae39c8ea",
   "link": "https://www.instagram.com/reel/DhjQ-l_B1DT/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b3442c7131484acae39c8ea",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhjQ-l_B1DT/",
-     "sentAt": "2026-12-29T23:33:44.958Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.614Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 1
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0.85
-      },
-      {
-       "type": "views",
-       "value": 150
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 53.04
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 27.2
-      },
-      {
-       "type": "reach",
-       "value": 117
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2729,53 +566,7 @@
   "post_id": "6b3515d4897ea290668a969b",
   "link": "https://www.instagram.com/reel/Dhk4AHRPwyt/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b3515d4897ea290668a969b",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhk4AHRPwyt/",
-     "sentAt": "2026-12-30T14:34:16.254Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.614Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 133
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 17.5
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 10.29
-      },
-      {
-       "type": "reach",
-       "value": 102
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2785,16 +576,7 @@
   "post_id": "6b354c0b2d966fc1e3c1c031",
   "link": "https://www.instagram.com/reel/DhlSypohcT7/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b354c0b2d966fc1e3c1c031",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhlSypohcT7/",
-     "sentAt": "2026-12-30T18:27:57.925Z",
-     "metricsUpdatedAt": "2026-12-30T18:23:07.566Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2804,53 +586,7 @@
   "post_id": "6b3530d8bb0f54f22d62a797",
   "link": "https://www.instagram.com/reel/DhlFGVuCQl3/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b3530d8bb0f54f22d62a797",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhlFGVuCQl3/",
-     "sentAt": "2026-12-30T16:28:01.620Z",
-     "metricsUpdatedAt": "2026-12-30T17:58:12.614Z",
-     "metrics": [
-      {
-       "type": "reactions",
-       "value": 0
-      },
-      {
-       "type": "comments",
-       "value": 0
-      },
-      {
-       "type": "engagementRate",
-       "value": 0
-      },
-      {
-       "type": "views",
-       "value": 0
-      },
-      {
-       "type": "shares",
-       "value": 0
-      },
-      {
-       "type": "saves",
-       "value": 0
-      },
-      {
-       "type": "totalTimeWatched",
-       "value": 0
-      },
-      {
-       "type": "averageTimeWatched",
-       "value": 0
-      },
-      {
-       "type": "reach",
-       "value": 0
-      }
-     ]
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2860,16 +596,7 @@
   "post_id": "6b35bdc65871fb99d5a154ae",
   "link": "https://www.instagram.com/reel/DhmJ6Kwhsc9/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b35bdc65871fb99d5a154ae",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhmJ6Kwhsc9/",
-     "sentAt": "2026-12-31T02:29:20.314Z",
-     "metricsUpdatedAt": "2026-12-31T02:28:22.296Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2879,16 +606,7 @@
   "post_id": "6b35b1666fcef7f14c4841c5",
   "link": "https://www.instagram.com/reel/DhmD-cdxwI0/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b35b1666fcef7f14c4841c5",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/DhmD-cdxwI0/",
-     "sentAt": "2026-12-31T01:38:30.633Z",
-     "metricsUpdatedAt": "2026-12-31T01:35:34.129Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  },
  {
@@ -2898,16 +616,7 @@
   "post_id": "6b3598f02d966fc1e3e4c7f9",
   "link": "https://www.instagram.com/reel/Dhl36-ogxDt/",
   "resp": {
-   "data": {
-    "post": {
-     "id": "6b3598f02d966fc1e3e4c7f9",
-     "channelService": "instagram",
-     "externalLink": "https://www.instagram.com/reel/Dhl36-ogxDt/",
-     "sentAt": "2026-12-30T23:52:07.610Z",
-     "metricsUpdatedAt": "2026-12-30T23:51:12.048Z",
-     "metrics": null
-    }
-   }
+   "error": "HTTP Error 401: Unauthorized"
   }
  }
 ]
