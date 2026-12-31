@@ -1,0 +1,94 @@
+{
+ "batch": "20261231-a",
+ "notes": "PREP afternoon 20261231-a (automatic run 14:50). Slot 4 = Reach Sydeon/QuarterJade (QuarterJade VOD), slot 5 = Brett. No new Brett stream (newest still v2961861719), so the clip comes from v2961028700. youtube_skip on both: the day's single YouTube post was used by the evening batch. Brett: use the 20261231-ab render; the copy in results/render/20261231-a/ shows a lobby board with TikTok/YouTube/Instagram logos (banned). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. RESERVES (scouted only, 20261231-a-scout): QuarterJade 'John, why do you have a gun?' murder mystery v2965352724 6428-6466 (avoid 6390-6400, Instagram/Discord board); a random kid leaves her a giant egg 8833-8906.",
+ "clips": [
+  {
+   "id": "s1_sydeon_tnt",
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261231-a/s1_sydeon_tnt.mp4",
+   "tt_path": "results/render/20261231-a/s1_sydeon_tnt_tt.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "#fortnitecreative #uefn\nSydeon is the last one of her squad alive in Fortnite TNT tag... and then she says THIS. Did she jinx it?\n#fortnite #sydeon #quarterjade",
+    "instagram": "#fortnitecreative #uefn\nSydeon says she has survived every single round of Fortnite TNT tag while QuarterJade spectates her. The timer had other plans.\n#fortnite #sydeon #quarterjade\nDid she jinx herself or was it just bad luck?",
+    "first_comment": "Jinxed it or just bad luck? 👇",
+    "youtube": "#fortnitecreative #uefn\nSydeon is the last one of her squad left in Fortnite TNT tag and QuarterJade watches it all. Did she jinx it?\n#fortnite #sydeon #quarterjade #shorts",
+    "youtube_title": "Sydeon Is the Last One Left in Fortnite TNT Tag | QuarterJade"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 18.5,
+   "game": "Fortnite",
+   "hook": "ONLY SYDEON IS LEFT\nIN FORTNITE TNT TAG",
+   "source": {
+    "vod": "v2965352724",
+    "vod_url": "https://www.twitch.tv/videos/2965352724",
+    "segments": [
+     [
+      6003.7,
+      6005.2
+     ],
+     [
+      5988.3,
+      5990.15
+     ],
+     [
+      5991.1,
+      5994.45
+     ],
+     [
+      5996.4,
+      6001.8
+     ],
+     [
+      6002.9,
+      6009.25
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b1_brett_streak",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20261231-ab/b1_brett_streak.mp4",
+   "tt_path": "results/render/20261231-ab/b1_brett_streak_tt.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett needs ONE more round to win this Fortnite 1v1, but his opponent is on a streak... would you do the same?\n#fortnite #fortniteclips #brettliftsxp #fortnite1v1",
+    "instagram": "@BrettLiftsXP\nBrett is one round away from winning this Fortnite 1v1 when he finds out his opponent is on a win streak. What he does next is rare in Fortnite.\n#fortnite #fortniteclips #brettliftsxp #fortnite1v1\nWould you let him keep the streak or end it?",
+    "first_comment": "Keep his streak or end it? 👇",
+    "youtube": "@BrettLiftsXP\nBrett is one round from winning a Fortnite 1v1, but his opponent is on a win streak. Would you end it?\n#fortnite #brettliftsxp #fortnite1v1 #shorts",
+    "youtube_title": "BrettLiftsXP Is 1 Round From Winning, Then Does This | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": true,
+   "length_s": 17.9,
+   "game": "Fortnite",
+   "hook": "1 ROUND FROM WINNING\nBUT BRETT DOES THIS",
+   "source": {
+    "vod": "v2961028700",
+    "vod_url": "https://www.twitch.tv/videos/2961028700",
+    "segments": [
+     [
+      5503.05,
+      5505.75
+     ],
+     [
+      5506.35,
+      5514.9
+     ],
+     [
+      5519.4,
+      5524.4
+     ],
+     [
+      5532.45,
+      5534.0
+     ]
+    ]
+   }
+  }
+ ]
+}
