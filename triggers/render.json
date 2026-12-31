@@ -1,5 +1,6 @@
-{"batch":"20261231-scout","clips":[
-{"id":"b1_drizzy","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2961861719","segments":[[5756,5830]],"layout":"split","hook":"","facecam":{"x":0,"y":0.3755,"w":0.277,"h":0.2645},"game":{"x":0,"w":1}},
-{"id":"b2_troll_end","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2961028700","segments":[[7440,7500],[7578,7615]],"layout":"split","hook":"","facecam":{"x":0,"y":0.3755,"w":0.277,"h":0.2645},"game":{"x":0,"w":1}},
-{"id":"b3_spray","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2961028700","segments":[[8925,9065]],"layout":"split","hook":"","facecam":{"x":0,"y":0.3755,"w":0.277,"h":0.2645},"game":{"x":0,"w":1}}
+{"batch":"20261231-scout2","clips":[
+{"id":"j1_locked","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2965886603","segments":[[18722,18800]],"layout":"split","hook":"","game":{"x":0,"w":1}},
+{"id":"k1_nogun","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2960995237","segments":[[7070,7138]],"layout":"split","hook":"","game":{"x":0,"w":1}},
+{"id":"k2_redlight","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2960995237","segments":[[7362,7450]],"layout":"split","hook":"","game":{"x":0,"w":1}},
+{"id":"j2_left","cr_id":"scout","vod_url":"https://www.twitch.tv/videos/2965886603","segments":[[20986,21062]],"layout":"split","hook":"","game":{"x":0,"w":1}}
 ]}
