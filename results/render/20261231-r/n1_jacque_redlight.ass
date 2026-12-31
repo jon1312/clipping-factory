@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.40,0:00:01.75,Cap,{\c&H00E5FF&}WHAT?!{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.85,0:00:02.05,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} KIDDING.
+Dialogue: 0,0:00:02.05,0:00:02.45,Cap,YOU'RE {\c&H00E5FF&}KIDDING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.20,0:00:03.37,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} CAN PHYSICALLY
+Dialogue: 0,0:00:03.37,0:00:03.52,Cap,YOU {\c&H00E5FF&}CAN{\c&HFFFFFF&} PHYSICALLY
+Dialogue: 0,0:00:03.52,0:00:04.01,Cap,YOU CAN {\c&H00E5FF&}PHYSICALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.01,0:00:04.20,Cap,{\c&H00E5FF&}NOT{\c&HFFFFFF&} BE THIS
+Dialogue: 0,0:00:04.20,0:00:04.37,Cap,NOT {\c&H00E5FF&}BE{\c&HFFFFFF&} THIS
+Dialogue: 0,0:00:04.37,0:00:04.58,Cap,NOT BE {\c&H00E5FF&}THIS{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.58,0:00:04.92,Cap,{\c&H00E5FF&}BAD{\c&HFFFFFF&} AT RED
+Dialogue: 0,0:00:04.92,0:00:05.08,Cap,BAD {\c&H00E5FF&}AT{\c&HFFFFFF&} RED
+Dialogue: 0,0:00:05.08,0:00:05.30,Cap,BAD AT {\c&H00E5FF&}RED{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.30,0:00:05.80,Cap,{\c&H00E5FF&}LIGHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.30,0:00:06.60,Cap,{\c&H00E5FF&}16{\c&HFFFFFF&} SECONDS,
+Dialogue: 0,0:00:06.60,0:00:07.20,Cap,16 {\c&H00E5FF&}SECONDS,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.20,0:00:07.75,Cap,{\c&H00E5FF&}JACKIE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.75,0:00:10.90,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} KEEP CREEPING.
+Dialogue: 0,0:00:10.90,0:00:11.10,Cap,YOU {\c&H00E5FF&}KEEP{\c&HFFFFFF&} CREEPING.
+Dialogue: 0,0:00:11.10,0:00:11.80,Cap,YOU KEEP {\c&H00E5FF&}CREEPING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.52,0:00:14.70,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} KEEP DYING.
+Dialogue: 0,0:00:14.70,0:00:15.00,Cap,I {\c&H00E5FF&}KEEP{\c&HFFFFFF&} DYING.
+Dialogue: 0,0:00:15.00,0:00:15.75,Cap,I KEEP {\c&H00E5FF&}DYING.{\c&HFFFFFF&}
