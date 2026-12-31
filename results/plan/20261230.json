@@ -16,7 +16,7 @@
     "youtube": "#fortnitecreative #uefn\nxChocoBars calls out her friend for stealing the only one she had in Fortnite, and the excuse is even worse. Forgive or revenge?\n#fortnite #xchocobars #shorts",
     "youtube_title": "xChocoBars' Friend Stole Her ONLY One | Fortnite Funny Moment"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 19.9,
    "game": "Fortnite",
@@ -30,7 +30,20 @@
       6395.05
      ]
     ]
-   }
+   },
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhl36-ogxDt/",
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725249338565299478",
+    "youtube": "https://youtube.com/shorts/0AZBHOgDKko"
+   },
+   "posted_at": "2026-12-31 00:51 Instagram (Buffer), 00:52 TikTok (native), 01:00 YouTube (native)",
+   "tiktok_sound": "Comedy Corridor (Finley Reed), -18 dB",
+   "submitted": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true
+   },
+   "post_notes": "CR budget checked before posting: $3,161 of $4,000 left. Instagram first_comment left out (RUN.md: Buffer free plan rejects it)."
   },
   {
    "id": "n1_nalopia_stolen_egg",
