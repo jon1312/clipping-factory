@@ -1,0 +1,54 @@
+{
+ "id": "k1_nogun",
+ "cr_id": "scout",
+ "vod_url": "https://www.twitch.tv/videos/2960995237",
+ "segments": [
+  [
+   7070,
+   7138
+  ]
+ ],
+ "layout": "split",
+ "hook": "",
+ "game": {
+  "x": 0,
+  "w": 1
+ },
+ "captions": [
+  "you got saved.",
+  "I did?",
+  "Yeah.",
+  "I killed someone.",
+  "I killed",
+  "How do I",
+  "kill?",
+  "so you're gonna",
+  "wanna take out",
+  "the gun.",
+  "Oh my gosh,",
+  "I have a",
+  "gun!",
+  "I've got no",
+  "ammo.",
+  "I see you.",
+  "He's just reloading.",
+  "he's gonna reload",
+  "again.",
+  "him.",
+  "You're so good,",
+  "you're so good",
+  "I'm so proud",
+  "of you,",
+  "you're crazy.",
+  "whole time I",
+  "didn't know I",
+  "had a gun",
+  "and I ran",
+  "around,",
+  "that's all I",
+  "did.",
+  "around?",
+  "You're insane.",
+  "What's wildcards?"
+ ]
+}
