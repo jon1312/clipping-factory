@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.08,0:00:00.30,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} EXPLODING IN
+Dialogue: 0,0:00:00.30,0:00:00.56,Cap,IT'S {\c&H00E5FF&}EXPLODING{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:00.56,0:00:00.78,Cap,IT'S EXPLODING {\c&H00E5FF&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.78,0:00:01.38,Cap,{\c&H00E5FF&}FOUR,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.64,0:00:02.00,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} THE ONLY
+Dialogue: 0,0:00:02.00,0:00:02.10,Cap,YOU'RE {\c&H00E5FF&}THE{\c&HFFFFFF&} ONLY
+Dialogue: 0,0:00:02.10,0:00:02.26,Cap,YOU'RE THE {\c&H00E5FF&}ONLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.26,0:00:02.40,Cap,{\c&H00E5FF&}ONE{\c&HFFFFFF&} LEFT,
+Dialogue: 0,0:00:02.40,0:00:02.80,Cap,ONE {\c&H00E5FF&}LEFT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.80,0:00:03.35,Cap,{\c&H00E5FF&}SYDNEY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.45,0:00:03.59,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.59,0:00:03.75,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} KILLING IT.
+Dialogue: 0,0:00:03.75,0:00:03.95,Cap,I'M {\c&H00E5FF&}KILLING{\c&HFFFFFF&} IT.
+Dialogue: 0,0:00:03.95,0:00:04.19,Cap,I'M KILLING {\c&H00E5FF&}IT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.19,0:00:04.25,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} THINK I'VE
+Dialogue: 0,0:00:04.25,0:00:04.39,Cap,I {\c&H00E5FF&}THINK{\c&HFFFFFF&} I'VE
+Dialogue: 0,0:00:04.39,0:00:04.63,Cap,I THINK {\c&H00E5FF&}I'VE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.63,0:00:04.75,Cap,{\c&H00E5FF&}MADE{\c&HFFFFFF&} IT THROUGH
+Dialogue: 0,0:00:04.75,0:00:04.87,Cap,MADE {\c&H00E5FF&}IT{\c&HFFFFFF&} THROUGH
+Dialogue: 0,0:00:04.87,0:00:05.25,Cap,MADE IT {\c&H00E5FF&}THROUGH{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.25,0:00:05.65,Cap,{\c&H00E5FF&}EACH{\c&HFFFFFF&} ONE EVERY
+Dialogue: 0,0:00:05.65,0:00:05.85,Cap,EACH {\c&H00E5FF&}ONE{\c&HFFFFFF&} EVERY
+Dialogue: 0,0:00:05.85,0:00:06.09,Cap,EACH ONE {\c&H00E5FF&}EVERY{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.09,0:00:06.64,Cap,{\c&H00E5FF&}TIME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.80,0:00:07.00,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.00,0:00:07.12,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} GUYS ARE
+Dialogue: 0,0:00:07.12,0:00:07.24,Cap,YOU {\c&H00E5FF&}GUYS{\c&HFFFFFF&} ARE
+Dialogue: 0,0:00:07.24,0:00:07.38,Cap,YOU GUYS {\c&H00E5FF&}ARE{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.38,0:00:07.50,Cap,{\c&H00E5FF&}LIKE{\c&HFFFFFF&} DEAD DEAD?
+Dialogue: 0,0:00:07.50,0:00:07.76,Cap,LIKE {\c&H00E5FF&}DEAD{\c&HFFFFFF&} DEAD?
+Dialogue: 0,0:00:07.76,0:00:08.36,Cap,LIKE DEAD {\c&H00E5FF&}DEAD?{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.44,0:00:08.98,Cap,{\c&H00E5FF&}YEAH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.98,0:00:09.08,Cap,{\c&H00E5FF&}BUT{\c&HFFFFFF&} WE'RE WATCHING
+Dialogue: 0,0:00:09.08,0:00:09.24,Cap,BUT {\c&H00E5FF&}WE'RE{\c&HFFFFFF&} WATCHING
+Dialogue: 0,0:00:09.24,0:00:09.52,Cap,BUT WE'RE {\c&H00E5FF&}WATCHING{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.52,0:00:09.92,Cap,{\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.92,0:00:10.06,Cap,{\c&H00E5FF&}WE'RE{\c&HFFFFFF&} WATCHING YOU.
+Dialogue: 0,0:00:10.06,0:00:10.24,Cap,WE'RE {\c&H00E5FF&}WATCHING{\c&HFFFFFF&} YOU.
+Dialogue: 0,0:00:10.24,0:00:10.42,Cap,WE'RE WATCHING {\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.42,0:00:10.50,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} NO,
+Dialogue: 0,0:00:10.50,0:00:10.60,Cap,OH {\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.60,0:00:10.70,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} GOT ME.
+Dialogue: 0,0:00:10.70,0:00:10.80,Cap,HE {\c&H00E5FF&}GOT{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:10.80,0:00:11.02,Cap,HE GOT {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.02,0:00:11.14,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} GOT ME.
+Dialogue: 0,0:00:11.14,0:00:11.26,Cap,HE {\c&H00E5FF&}GOT{\c&HFFFFFF&} ME.
+Dialogue: 0,0:00:11.26,0:00:11.81,Cap,HE GOT {\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.98,0:00:13.20,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} EXPLODING IN
+Dialogue: 0,0:00:13.20,0:00:13.46,Cap,IT'S {\c&H00E5FF&}EXPLODING{\c&HFFFFFF&} IN
+Dialogue: 0,0:00:13.46,0:00:13.68,Cap,IT'S EXPLODING {\c&H00E5FF&}IN{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.68,0:00:14.28,Cap,{\c&H00E5FF&}FOUR,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.44,0:00:14.99,Cap,{\c&H00E5FF&}THREE,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.46,0:00:16.01,Cap,{\c&H00E5FF&}TWO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.58,0:00:17.13,Cap,{\c&H00E5FF&}ONE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.50,0:00:18.00,Cap,{\c&H00E5FF&}NO!{\c&HFFFFFF&}
