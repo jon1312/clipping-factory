@@ -1,6 +1,6 @@
 {
  "batch": "20261231",
- "notes": "PREP evening 20261231 (automatic run 21:50). Slots 1+2 = Reach (JoshSeki, Jacque), slot 3 = Brett (no new stream, newest still v2961861719; clip from v2961028700). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BUFFER: the metrics run at 21:53 also got HTTP 401 on every post, so BUFFER_API_KEY is still rejected and Instagram will fail until Aleš replaces the GitHub secret; TikTok + YouTube go through Chrome and are not affected. YouTube on for all three (RUN.md 4b). RESERVES (scouted only): Jacque 'the whole time I didn't know I had a gun' v2960995237 7095-7136; Brett 'nobody knows Drizzy is Drake' v2961861719 5773-5823 (slow gameplay).",
+ "notes": "PREP evening 20261231 (automatic run 21:50). Slots 1+2 = Reach (JoshSeki, Jacque), slot 3 = Brett (no new stream, newest still v2961861719; clip from v2961028700). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BUFFER: the metrics run at 21:53 also got HTTP 401 on every post, so BUFFER_API_KEY is still rejected and Instagram will fail until Aleš replaces the GitHub secret; TikTok + YouTube go through Chrome and are not affected. YouTube on for all three (RUN.md 4b). RESERVES (scouted only): Jacque 'the whole time I didn't know I had a gun' v2960995237 7095-7136; Brett 'nobody knows Drizzy is Drake' v2961861719 5773-5823 (slow gameplay). POST slot 1 (00:23 1.1.): JoshSeki posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $2,481 of $4,000 left at 00:25). Instagram FAILED again: Buffer 401 (BUFFER_API_KEY still rejected).",
  "clips": [
   {
    "id": "j1_joshseki_locked",
@@ -16,7 +16,7 @@
     "youtube": "#fortnitecreative #uefn\nJoshSeki gets locked in someone else's base in Fortnite Steal the Brainrot while his own is being robbed. Karma or bad luck?\n#fortnite #joshseki #stealthebrainrot #shorts",
     "youtube_title": "JoshSeki Gets Robbed While Locked Inside | Fortnite Brainrot"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 18.2,
    "game": "Fortnite",
@@ -46,7 +46,18 @@
       18773.55
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725615237994417430",
+    "youtube": "https://youtube.com/shorts/D8vdVZARfTc"
+   },
+   "submitted": {
+    "tiktok": true,
+    "youtube": true,
+    "instagram": false
+   },
+   "tiktok_sound": "Final Whistle Bass Drop (Theo Palko), -18 dB (~12 %), original audio 100 %",
+   "posted_at": "2027-01-01 00:39 CET (TikTok), 00:45 CET (YouTube)"
   },
   {
    "id": "n1_jacque_redlight",
