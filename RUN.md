@@ -111,8 +111,11 @@ Batch: see the slot table above.
    TikTok `6b0ef3238541f09ecb0b724f`, Instagram `6b0ef1ea8541f09ecb0b5fb8`, YouTube `6b142df48541f09ecb576ba4`.
    YouTube post = `{"service": "youtube", "channelId": "6b142df48541f09ecb576ba4", "text": <description: tag line + hook sentence + hashtags incl. #shorts>, "title": <youtube_title, max 90 chars, hook-style, includes the creator name and the game>}` (published as a public Short, category Gaming).
    Only post to platforms the campaign pays for (`campaigns.json` → platforms).
-   Since 2026-12-30 Buffer is used for Instagram only: YouTube goes through Chrome (3c), and leave `first_comment` out
+   Since 2026-12-30 Buffer was used for Instagram only (since 2027-01-01 not even that, see 2b): YouTube goes through Chrome (3c), and leave `first_comment` out
    (Buffer free plan rejects the whole Instagram post with it).
+2b. INSTAGRAM SINCE 2027-01-01: post it NATIVELY through Claude in Chrome (3d). Buffer answers HTTP 401 (the GitHub secret
+   BUFFER_API_KEY is rejected since 2026-12-31). Do NOT write `triggers/post.json` for Instagram, skip step 3 completely,
+   until Aleš says that he has renewed the key. Never type or handle the key yourself.
 3. Write `triggers/post.json` (`draft: false`, `batch`, `clip_id`, `video_url`, `posts` with service,
    channelId, text) and push. Wait for `results/posts/<batch>/post_<clip_id>.json` (poll 30 s, up to 15 min).
 3b. TIKTOK is posted NATIVELY through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you), not Buffer
@@ -156,6 +159,21 @@ Batch: see the slot table above.
      namenjena otrokom" with javascript and check aria-checked=true. Category is already Gaming ("Igre").
    - Next ×3 → Vidnost: **Javen** → Objavi. Take the https://youtube.com/shorts/<id> link from the share dialog. Close the tab.
    - Submit on Content Rewards by pasting the link (YouTube posts do not appear in the panel list).
+3d. INSTAGRAM natively through Claude in Chrome (Aleš's Chrome, signed in as bestclips.4you). Tested 2027-01-01 with 3 clips.
+   - File: the clip's `tt_path` / `<id>_tt.mp4` (≤ 3.8 MB per upload) in the session's start folder (/home/claude). Too big or
+     missing: `ffmpeg -vf scale=720:1280 -c:v libx264 -preset slow -b:v <fits 3.5 MB> -c:a aac -b:a 128k -movflags +faststart`.
+   - Open https://www.instagram.com/bestclips.4you/reels/ → the header must say **bestclips.4you** and the newest reels must
+     not already hold this clip (never post twice).
+   - New post (+) → Post → "Create new post" dialog → `find` the file inputs → `file_upload` to the LAST hidden file input
+     (origin https://www.instagram.com). Do not click "Select from computer".
+   - Close "Video posts are now shared as reels" with OK if it shows. Crop icon (bottom left of the preview) → **9:16** → Next.
+   - Edit step: "Sound on" must be on → Next (may be off-screen: click it by `find` ref).
+   - Caption: the plan's Instagram text on ONE line, hashtags at the end. For a mention type `@name`, pick the real (verified)
+     account from the list, then type the rest. Read account name + caption on a screenshot, then click **Share** ONCE.
+   - Wait for "Your reel has been shared." (30-60 s). If unsure, look at the profile; never click Share a second time blindly.
+   - Link: newest item on /bestclips.4you/reels/ → `https://www.instagram.com/reel/<code>/`. Submit on Content Rewards (step 4)
+     within 30 minutes; the panel lists the new reel, check that only the right post is ticked.
+   - Login, CAPTCHA, "try again later" or an action block: stop Instagram for this slot, report it, carry on with the rest.
 4b. YOUTUBE: upload EVERY clip natively in Chrome (Aleš decided 2026-12-31), also when one has already gone out that day.
    The old "1 post per day" was an answer Buffer passed on (2026-12-27); native uploads in YouTube Studio were never tested against it.
    PREP: do not set `youtube_skip: true` any more. Ignore old notes about "the day's single YouTube post".
