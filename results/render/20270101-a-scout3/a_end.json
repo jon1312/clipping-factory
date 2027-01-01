@@ -1,0 +1,51 @@
+{
+ "id": "a_end",
+ "segments": [
+  [
+   7794.85,
+   7796.87
+  ],
+  [
+   7828,
+   7850
+  ]
+ ],
+ "notes": [
+  {
+   "start": 1.5,
+   "end": 24,
+   "text": "GAME CLOSED",
+   "y": 1560,
+   "size": 60
+  }
+ ],
+ "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+ "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+ "vod_url": "https://www.twitch.tv/videos/2966088493",
+ "layout": "split",
+ "facecam": {
+  "x": 0.801,
+  "y": 0.381,
+  "w": 0.198,
+  "h": 0.42
+ },
+ "game": {
+  "x": 0.25,
+  "w": 0.5
+ },
+ "cam_width": 860,
+ "game_y": 1190,
+ "hook_y": 1000,
+ "caption_margin": 600,
+ "hook": "ASTABUSH PRESSED ONE\nWRONG KEY",
+ "captions": [
+  "I",
+  "Don't know I",
+  "was so into",
+  "it then I",
+  "accidentally",
+  "going back to",
+  "the game.",
+  "I mean"
+ ]
+}

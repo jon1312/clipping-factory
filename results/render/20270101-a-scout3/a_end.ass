@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,600
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:04.69,0:00:05.31,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.15,0:00:08.77,Cap,{\c&H00E5FF&}DON'T{\c&HFFFFFF&} KNOW I
+Dialogue: 0,0:00:08.77,0:00:08.77,Cap,DON'T {\c&H00E5FF&}KNOW{\c&HFFFFFF&} I
+Dialogue: 0,0:00:08.77,0:00:09.73,Cap,DON'T KNOW {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.73,0:00:09.85,Cap,{\c&H00E5FF&}WAS{\c&HFFFFFF&} SO INTO
+Dialogue: 0,0:00:09.85,0:00:10.09,Cap,WAS {\c&H00E5FF&}SO{\c&HFFFFFF&} INTO
+Dialogue: 0,0:00:10.09,0:00:10.49,Cap,WAS SO {\c&H00E5FF&}INTO{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.49,0:00:10.87,Cap,{\c&H00E5FF&}IT{\c&HFFFFFF&} THEN I
+Dialogue: 0,0:00:10.87,0:00:11.01,Cap,IT {\c&H00E5FF&}THEN{\c&HFFFFFF&} I
+Dialogue: 0,0:00:11.01,0:00:11.15,Cap,IT THEN {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.15,0:00:11.55,Cap,{\c&H00E5FF&}ACCIDENTALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.93,0:00:16.11,Cap,{\c&H00E5FF&}GOING{\c&HFFFFFF&} BACK TO
+Dialogue: 0,0:00:16.11,0:00:16.31,Cap,GOING {\c&H00E5FF&}BACK{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:16.31,0:00:16.49,Cap,GOING BACK {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.49,0:00:16.97,Cap,{\c&H00E5FF&}THE{\c&HFFFFFF&} GAME.
+Dialogue: 0,0:00:16.97,0:00:17.35,Cap,THE {\c&H00E5FF&}GAME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.15,0:00:18.77,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} MEAN
+Dialogue: 0,0:00:18.77,0:00:20.27,Cap,I {\c&H00E5FF&}MEAN{\c&HFFFFFF&}
