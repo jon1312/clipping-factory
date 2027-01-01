@@ -1,0 +1,53 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.50,0:00:02.00,Cap,{\c&H00E5FF&}THIS{\c&HFFFFFF&} WHY I'M
+Dialogue: 0,0:00:02.00,0:00:02.17,Cap,THIS {\c&H00E5FF&}WHY{\c&HFFFFFF&} I'M
+Dialogue: 0,0:00:02.17,0:00:02.35,Cap,THIS WHY {\c&H00E5FF&}I'M{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.35,0:00:02.70,Cap,{\c&H00E5FF&}LOSING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.88,0:00:03.06,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} AIN'T LOSING
+Dialogue: 0,0:00:03.06,0:00:03.20,Cap,I {\c&H00E5FF&}AIN'T{\c&HFFFFFF&} LOSING
+Dialogue: 0,0:00:03.20,0:00:03.38,Cap,I AIN'T {\c&H00E5FF&}LOSING{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.38,0:00:03.58,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} MORE.
+Dialogue: 0,0:00:03.58,0:00:04.00,Cap,NO {\c&H00E5FF&}MORE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.11,0:00:04.55,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} AIN'T LOSING
+Dialogue: 0,0:00:04.55,0:00:04.67,Cap,I {\c&H00E5FF&}AIN'T{\c&HFFFFFF&} LOSING
+Dialogue: 0,0:00:04.67,0:00:04.89,Cap,I AIN'T {\c&H00E5FF&}LOSING{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.89,0:00:05.09,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} MORE.
+Dialogue: 0,0:00:05.09,0:00:05.90,Cap,NO {\c&H00E5FF&}MORE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.11,0:00:06.55,Cap,{\c&H00E5FF&}LAST{\c&HFFFFFF&} ONE ALIVE.
+Dialogue: 0,0:00:06.55,0:00:06.65,Cap,LAST {\c&H00E5FF&}ONE{\c&HFFFFFF&} ALIVE.
+Dialogue: 0,0:00:06.65,0:00:06.97,Cap,LAST ONE {\c&H00E5FF&}ALIVE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.76,0:00:13.20,Cap,{\c&H00E5FF&}THAT{\c&HFFFFFF&} GAME DON'T
+Dialogue: 0,0:00:13.20,0:00:13.40,Cap,THAT {\c&H00E5FF&}GAME{\c&HFFFFFF&} DON'T
+Dialogue: 0,0:00:13.40,0:00:13.60,Cap,THAT GAME {\c&H00E5FF&}DON'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.60,0:00:14.02,Cap,{\c&H00E5FF&}COUNT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.02,0:00:14.60,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.30,0:00:15.70,Cap,{\c&H00E5FF&}SANTA,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.70,0:00:16.04,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.04,0:00:16.26,Cap,{\c&H00E5FF&}SANTA{\c&HFFFFFF&} JUST GOT
+Dialogue: 0,0:00:16.26,0:00:16.44,Cap,SANTA {\c&H00E5FF&}JUST{\c&HFFFFFF&} GOT
+Dialogue: 0,0:00:16.44,0:00:16.60,Cap,SANTA JUST {\c&H00E5FF&}GOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.60,0:00:16.82,Cap,{\c&H00E5FF&}PUT{\c&HFFFFFF&} IN A
+Dialogue: 0,0:00:16.82,0:00:16.92,Cap,PUT {\c&H00E5FF&}IN{\c&HFFFFFF&} A
+Dialogue: 0,0:00:16.92,0:00:17.08,Cap,PUT IN {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.08,0:00:17.38,Cap,{\c&H00E5FF&}BLENDER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.38,0:00:17.90,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.00,0:00:18.46,Cap,{\c&H00E5FF&}WHY{\c&HFFFFFF&} DID SANTA
+Dialogue: 0,0:00:18.46,0:00:18.66,Cap,WHY {\c&H00E5FF&}DID{\c&HFFFFFF&} SANTA
+Dialogue: 0,0:00:18.66,0:00:18.94,Cap,WHY DID {\c&H00E5FF&}SANTA{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.94,0:00:19.18,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&} GET PUT
+Dialogue: 0,0:00:19.18,0:00:19.34,Cap,JUST {\c&H00E5FF&}GET{\c&HFFFFFF&} PUT
+Dialogue: 0,0:00:19.34,0:00:19.52,Cap,JUST GET {\c&H00E5FF&}PUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.52,0:00:19.70,Cap,{\c&H00E5FF&}IN{\c&HFFFFFF&} THE BLENDER,
+Dialogue: 0,0:00:19.70,0:00:19.82,Cap,IN {\c&H00E5FF&}THE{\c&HFFFFFF&} BLENDER,
+Dialogue: 0,0:00:19.82,0:00:20.16,Cap,IN THE {\c&H00E5FF&}BLENDER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.16,0:00:20.50,Cap,{\c&H00E5FF&}BRO?{\c&HFFFFFF&}
