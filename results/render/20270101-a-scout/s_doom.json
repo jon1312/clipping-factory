@@ -1,0 +1,19 @@
+{
+ "id": "s_doom",
+ "segments": [
+  [
+   2806,
+   2880
+  ]
+ ],
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "vod_url": "https://www.twitch.tv/videos/2961861719",
+ "layout": "wide",
+ "game": {
+  "x": 0,
+  "w": 1
+ },
+ "hook": "",
+ "error": "open() got an unexpected keyword argument 'metadata_errors'"
+}
