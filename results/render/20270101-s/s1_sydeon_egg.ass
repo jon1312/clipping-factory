@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.05,0:00:00.17,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} LEFT THE
+Dialogue: 0,0:00:00.17,0:00:00.37,Cap,HE {\c&H00E5FF&}LEFT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:00.37,0:00:00.53,Cap,HE LEFT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.53,0:00:00.69,Cap,{\c&H00E5FF&}EGG{\c&HFFFFFF&} AT THE
+Dialogue: 0,0:00:00.69,0:00:00.81,Cap,EGG {\c&H00E5FF&}AT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:00.81,0:00:00.97,Cap,EGG AT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.97,0:00:01.25,Cap,{\c&H00E5FF&}FRONT!{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.40,0:00:01.79,Cap,{\c&H00E5FF&}DORITO{\c&HFFFFFF&} KID IS
+Dialogue: 0,0:00:01.79,0:00:02.01,Cap,DORITO {\c&H00E5FF&}KID{\c&HFFFFFF&} IS
+Dialogue: 0,0:00:02.01,0:00:02.17,Cap,DORITO KID {\c&H00E5FF&}IS{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.17,0:00:02.40,Cap,{\c&H00E5FF&}OUT{\c&HFFFFFF&} OF THERE.
+Dialogue: 0,0:00:02.40,0:00:02.56,Cap,OUT {\c&H00E5FF&}OF{\c&HFFFFFF&} THERE.
+Dialogue: 0,0:00:02.56,0:00:02.95,Cap,OUT OF {\c&H00E5FF&}THERE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.10,0:00:03.45,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.55,0:00:03.72,Cap,{\c&H00E5FF&}HE{\c&HFFFFFF&} LEFT THE
+Dialogue: 0,0:00:03.72,0:00:04.00,Cap,HE {\c&H00E5FF&}LEFT{\c&HFFFFFF&} THE
+Dialogue: 0,0:00:04.00,0:00:04.22,Cap,HE LEFT {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.22,0:00:04.50,Cap,{\c&H00E5FF&}EGG!{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.70,0:00:04.93,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} DONATING.
+Dialogue: 0,0:00:04.93,0:00:05.40,Cap,HE'S {\c&H00E5FF&}DONATING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.75,0:00:05.90,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} CRAP.
+Dialogue: 0,0:00:05.90,0:00:06.20,Cap,OH {\c&H00E5FF&}CRAP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.30,0:00:06.62,Cap,{\c&H00E5FF&}I'LL{\c&HFFFFFF&} TAKE IT!
+Dialogue: 0,0:00:06.62,0:00:06.94,Cap,I'LL {\c&H00E5FF&}TAKE{\c&HFFFFFF&} IT!
+Dialogue: 0,0:00:06.94,0:00:07.20,Cap,I'LL TAKE {\c&H00E5FF&}IT!{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.65,0:00:08.25,Cap,{\c&H00E5FF&}W!{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.30,0:00:08.55,Cap,{\c&H00E5FF&}TAKE{\c&HFFFFFF&} THE EGG!
+Dialogue: 0,0:00:08.55,0:00:08.75,Cap,TAKE {\c&H00E5FF&}THE{\c&HFFFFFF&} EGG!
+Dialogue: 0,0:00:08.75,0:00:09.00,Cap,TAKE THE {\c&H00E5FF&}EGG!{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.15,0:00:09.43,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} GONNA MAKE
+Dialogue: 0,0:00:09.43,0:00:09.76,Cap,IT'S {\c&H00E5FF&}GONNA{\c&HFFFFFF&} MAKE
+Dialogue: 0,0:00:09.76,0:00:10.04,Cap,IT'S GONNA {\c&H00E5FF&}MAKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.04,0:00:10.26,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} SO MUCH
+Dialogue: 0,0:00:10.26,0:00:10.43,Cap,YOU {\c&H00E5FF&}SO{\c&HFFFFFF&} MUCH
+Dialogue: 0,0:00:10.43,0:00:10.71,Cap,YOU SO {\c&H00E5FF&}MUCH{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.71,0:00:11.10,Cap,{\c&H00E5FF&}MONEY.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.30,0:00:11.53,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} GONNA HATCH
+Dialogue: 0,0:00:11.53,0:00:11.88,Cap,I'M {\c&H00E5FF&}GONNA{\c&HFFFFFF&} HATCH
+Dialogue: 0,0:00:11.88,0:00:12.22,Cap,I'M GONNA {\c&H00E5FF&}HATCH{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.22,0:00:12.45,Cap,{\c&H00E5FF&}IT!{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.70,0:00:12.91,Cap,{\c&H00E5FF&}IT'S{\c&HFFFFFF&} READY!
+Dialogue: 0,0:00:12.91,0:00:13.20,Cap,IT'S {\c&H00E5FF&}READY!{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.40,0:00:13.52,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD,
+Dialogue: 0,0:00:13.52,0:00:13.65,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:13.65,0:00:13.85,Cap,OH MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.90,0:00:14.14,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} IS IT?
+Dialogue: 0,0:00:14.14,0:00:14.29,Cap,WHAT {\c&H00E5FF&}IS{\c&HFFFFFF&} IT?
+Dialogue: 0,0:00:14.29,0:00:14.48,Cap,WHAT IS {\c&H00E5FF&}IT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.75,0:00:15.82,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE IT,
+Dialogue: 0,0:00:15.82,0:00:16.00,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} IT,
+Dialogue: 0,0:00:16.00,0:00:16.15,Cap,I HAVE {\c&H00E5FF&}IT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.30,0:00:16.38,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE IT!
+Dialogue: 0,0:00:16.38,0:00:16.59,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} IT!
+Dialogue: 0,0:00:16.59,0:00:16.75,Cap,I HAVE {\c&H00E5FF&}IT!{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.00,0:00:17.45,Cap,{\c&H00E5FF&}320K!{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.50,0:00:17.83,Cap,{\c&H00E5FF&}320K{\c&HFFFFFF&} A SECOND!
+Dialogue: 0,0:00:17.83,0:00:17.97,Cap,320K {\c&H00E5FF&}A{\c&HFFFFFF&} SECOND!
+Dialogue: 0,0:00:17.97,0:00:18.50,Cap,320K A {\c&H00E5FF&}SECOND!{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.60,0:00:18.82,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD!
+Dialogue: 0,0:00:18.82,0:00:19.04,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD!
+Dialogue: 0,0:00:19.04,0:00:19.40,Cap,OH MY {\c&H00E5FF&}GOD!{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.55,0:00:19.90,Cap,{\c&H00E5FF&}WAIT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.95,0:00:20.08,Cap,{\c&H00E5FF&}WE{\c&HFFFFFF&} LOVE DORITO
+Dialogue: 0,0:00:20.08,0:00:20.29,Cap,WE {\c&H00E5FF&}LOVE{\c&HFFFFFF&} DORITO
+Dialogue: 0,0:00:20.29,0:00:20.59,Cap,WE LOVE {\c&H00E5FF&}DORITO{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.59,0:00:20.80,Cap,{\c&H00E5FF&}KID!{\c&HFFFFFF&}
