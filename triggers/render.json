@@ -1,59 +1,269 @@
 {
- "batch": "20270101-a-scout2",
+ "batch": "20270101-a",
  "clips": [
   {
-   "id": "a_leave",
+   "id": "b1_brett_santa",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "vod_url": "https://www.twitch.tv/videos/2961861719",
    "segments": [
     [
-     6010,
-     6128
-    ]
-   ],
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "vod_url": "https://www.twitch.tv/videos/2966088493",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
-   },
-   "hook": ""
-  },
-  {
-   "id": "a_altf4",
-   "segments": [
+     4539.6,
+     4541.0
+    ],
     [
-     7788,
-     7836
-    ]
-   ],
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "vod_url": "https://www.twitch.tv/videos/2966088493",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
-   },
-   "hook": ""
-  },
-  {
-   "id": "a_slap",
-   "segments": [
+     4523.05,
+     4524.45
+    ],
     [
-     4048,
-     4110
+     4526.62,
+     4527.85
+    ],
+    [
+     4529.1,
+     4531.1
+    ],
+    [
+     4532.8,
+     4533.78
+    ],
+    [
+     4536.6,
+     4542.3
+    ],
+    [
+     4545.65,
+     4550.9
+    ],
+    [
+     4554.42,
+     4557.05
     ]
    ],
-   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
-   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
-   "vod_url": "https://www.twitch.tv/videos/2966088493",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
+   "layout": "split",
+   "hook": "BRETT'S SANTA HAT PLAN\nTO STOP LOSING",
+   "facecam": {
+    "x": 0.0,
+    "y": 0.3755,
+    "w": 0.277,
+    "h": 0.2645
    },
-   "hook": ""
+   "game": {
+    "x": 0.3,
+    "w": 0.6
+   },
+   "caption_words": [
+    [
+     1.5,
+     2.0,
+     "This"
+    ],
+    [
+     2.0,
+     2.17,
+     "why"
+    ],
+    [
+     2.17,
+     2.35,
+     "I'm"
+    ],
+    [
+     2.35,
+     2.7,
+     "losing."
+    ],
+    [
+     2.88,
+     3.06,
+     "I"
+    ],
+    [
+     3.06,
+     3.2,
+     "ain't"
+    ],
+    [
+     3.2,
+     3.38,
+     "losing"
+    ],
+    [
+     3.38,
+     3.58,
+     "no"
+    ],
+    [
+     3.58,
+     4.0,
+     "more."
+    ],
+    [
+     4.11,
+     4.55,
+     "I"
+    ],
+    [
+     4.55,
+     4.67,
+     "ain't"
+    ],
+    [
+     4.67,
+     4.89,
+     "losing"
+    ],
+    [
+     4.89,
+     5.09,
+     "no"
+    ],
+    [
+     5.09,
+     5.9,
+     "more."
+    ],
+    [
+     6.11,
+     6.55,
+     "Last"
+    ],
+    [
+     6.55,
+     6.65,
+     "one"
+    ],
+    [
+     6.65,
+     6.97,
+     "alive."
+    ],
+    [
+     12.76,
+     13.2,
+     "That"
+    ],
+    [
+     13.2,
+     13.4,
+     "game"
+    ],
+    [
+     13.4,
+     13.6,
+     "don't"
+    ],
+    [
+     13.6,
+     14.02,
+     "count,"
+    ],
+    [
+     14.02,
+     14.6,
+     "bro."
+    ],
+    [
+     15.3,
+     15.7,
+     "Santa,"
+    ],
+    [
+     15.7,
+     16.04,
+     "bro."
+    ],
+    [
+     16.04,
+     16.26,
+     "Santa"
+    ],
+    [
+     16.26,
+     16.44,
+     "just"
+    ],
+    [
+     16.44,
+     16.6,
+     "got"
+    ],
+    [
+     16.6,
+     16.82,
+     "put"
+    ],
+    [
+     16.82,
+     16.92,
+     "in"
+    ],
+    [
+     16.92,
+     17.08,
+     "a"
+    ],
+    [
+     17.08,
+     17.38,
+     "blender,"
+    ],
+    [
+     17.38,
+     17.9,
+     "bro."
+    ],
+    [
+     18.0,
+     18.46,
+     "Why"
+    ],
+    [
+     18.46,
+     18.66,
+     "did"
+    ],
+    [
+     18.66,
+     18.94,
+     "Santa"
+    ],
+    [
+     18.94,
+     19.18,
+     "just"
+    ],
+    [
+     19.18,
+     19.34,
+     "get"
+    ],
+    [
+     19.34,
+     19.52,
+     "put"
+    ],
+    [
+     19.52,
+     19.7,
+     "in"
+    ],
+    [
+     19.7,
+     19.82,
+     "the"
+    ],
+    [
+     19.82,
+     20.16,
+     "blender,"
+    ],
+    [
+     20.16,
+     20.5,
+     "bro?"
+    ]
+   ]
   }
  ]
 }
