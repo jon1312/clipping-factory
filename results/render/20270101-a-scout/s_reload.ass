@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,700
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.52,0:00:06.26,Cap,{\c&H00E5FF&}BUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.50,0:00:09.02,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} DEAD
+Dialogue: 0,0:00:09.02,0:00:09.22,Cap,I'M {\c&H00E5FF&}DEAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.78,0:00:12.00,Cap,{\c&H00E5FF&}ANY{\c&HFFFFFF&} HELP,
+Dialogue: 0,0:00:12.00,0:00:12.48,Cap,ANY {\c&H00E5FF&}HELP,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.11,0:00:14.87,Cap,{\c&H00E5FF&}RIGHT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.97,0:00:15.01,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} ONLY BELIEVE
+Dialogue: 0,0:00:15.01,0:00:15.53,Cap,YOU'RE {\c&H00E5FF&}ONLY{\c&HFFFFFF&} BELIEVE
+Dialogue: 0,0:00:15.53,0:00:15.79,Cap,YOU'RE ONLY {\c&H00E5FF&}BELIEVE{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.79,0:00:16.01,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} DEAD OH
+Dialogue: 0,0:00:16.01,0:00:16.67,Cap,YOU'RE {\c&H00E5FF&}DEAD{\c&HFFFFFF&} OH
+Dialogue: 0,0:00:16.67,0:00:17.19,Cap,YOU'RE DEAD {\c&H00E5FF&}OH{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.19,0:00:17.29,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD
+Dialogue: 0,0:00:17.29,0:00:17.55,Cap,MY {\c&H00E5FF&}GOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.33,0:00:19.81,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD TO
+Dialogue: 0,0:00:19.81,0:00:20.05,Cap,MY {\c&H00E5FF&}GOD{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:20.05,0:00:20.27,Cap,MY GOD {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.27,0:00:21.23,Cap,{\c&H00E5FF&}RELOAD{\c&HFFFFFF&} I'M STILL
+Dialogue: 0,0:00:21.23,0:00:21.47,Cap,RELOAD {\c&H00E5FF&}I'M{\c&HFFFFFF&} STILL
+Dialogue: 0,0:00:21.47,0:00:21.63,Cap,RELOAD I'M {\c&H00E5FF&}STILL{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.63,0:00:22.07,Cap,{\c&H00E5FF&}DEAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.07,0:00:23.59,Cap,{\c&H00E5FF&}WE'RE{\c&HFFFFFF&} DEAD.
+Dialogue: 0,0:00:23.59,0:00:23.79,Cap,WE'RE {\c&H00E5FF&}DEAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.83,0:00:24.09,Cap,{\c&H00E5FF&}WE'RE{\c&HFFFFFF&} ALL DEAD
+Dialogue: 0,0:00:24.09,0:00:24.27,Cap,WE'RE {\c&H00E5FF&}ALL{\c&HFFFFFF&} DEAD
+Dialogue: 0,0:00:24.27,0:00:24.83,Cap,WE'RE ALL {\c&H00E5FF&}DEAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.81,0:00:29.85,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} BRO,
+Dialogue: 0,0:00:29.85,0:00:30.11,Cap,YOU {\c&H00E5FF&}BRO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.13,0:00:30.33,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} RED OUT
+Dialogue: 0,0:00:30.33,0:00:30.77,Cap,I'M {\c&H00E5FF&}RED{\c&HFFFFFF&} OUT
+Dialogue: 0,0:00:30.77,0:00:30.97,Cap,I'M RED {\c&H00E5FF&}OUT{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.97,0:00:31.07,Cap,{\c&H00E5FF&}OF{\c&HFFFFFF&} MY MIND
+Dialogue: 0,0:00:31.07,0:00:31.19,Cap,OF {\c&H00E5FF&}MY{\c&HFFFFFF&} MIND
+Dialogue: 0,0:00:31.19,0:00:31.59,Cap,OF MY {\c&H00E5FF&}MIND{\c&HFFFFFF&}
