@@ -49,15 +49,17 @@
    },
    "links": {
     "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725615237994417430",
-    "youtube": "https://youtube.com/shorts/D8vdVZARfTc"
+    "youtube": "https://youtube.com/shorts/D8vdVZARfTc",
+    "instagram": "https://www.instagram.com/reel/DhqH0nbyfi1/"
    },
    "submitted": {
     "tiktok": true,
     "youtube": true,
-    "instagram": false
+    "instagram": true
    },
    "tiktok_sound": "Final Whistle Bass Drop (Theo Palko), -18 dB (~12 %), original audio 100 %",
-   "posted_at": "2027-01-01 00:39 CET (TikTok), 00:45 CET (YouTube)"
+   "posted_at": "2027-01-01 00:39 CET (TikTok), 00:45 CET (YouTube)",
+   "instagram_note": "Posted natively via Chrome 2027-01-01 afternoon (Buffer 401), submitted on CR."
   },
   {
    "id": "n1_jacque_redlight",
@@ -114,15 +116,17 @@
    },
    "links": {
     "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725646288783527190",
-    "youtube": "https://youtube.com/shorts/q1f1kvruD4M"
+    "youtube": "https://youtube.com/shorts/q1f1kvruD4M",
+    "instagram": "https://www.instagram.com/reel/DhqIGZQyZcq/"
    },
    "submitted": {
     "tiktok": true,
     "youtube": true,
-    "instagram": false
+    "instagram": true
    },
    "tiktok_sound": "Xena Funky Synth (Xena Collective), -18 dB (~12 %), original audio 100 %",
-   "posted_at": "2027-01-01 ~02:38 CET (TikTok), ~02:48 CET (YouTube)"
+   "posted_at": "2027-01-01 ~02:38 CET (TikTok), ~02:48 CET (YouTube)",
+   "instagram_note": "Posted natively via Chrome 2027-01-01 afternoon (Buffer 401), submitted on CR."
   },
   {
    "id": "b1_brett_comeback",
@@ -175,16 +179,18 @@
    },
    "links": {
     "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725660805127097603",
-    "youtube": "https://youtube.com/shorts/3dk9iRXJMws"
+    "youtube": "https://youtube.com/shorts/3dk9iRXJMws",
+    "instagram": "https://www.instagram.com/reel/DhqIaXwy65V/"
    },
    "submitted": {
     "tiktok": true,
     "youtube": true,
-    "instagram": false
+    "instagram": true
    },
    "instagram_error": "2027-01-01 03:36: Buffer post workflow returned HTTP 401 Unauthorized again (BUFFER_API_KEY rejected); Instagram not posted.",
    "tiktok_sound": "Copper Conga Alloy (Woman of the Dunes), -18 dB (~12 %), original audio 100 %",
-   "posted_at": "2027-01-01 ~03:30 CET (TikTok), ~03:41 CET (YouTube)"
+   "posted_at": "2027-01-01 ~03:30 CET (TikTok), ~03:41 CET (YouTube)",
+   "instagram_note": "Posted natively via Chrome 2027-01-01 afternoon (Buffer 401), submitted on CR."
   }
  ]
 }
