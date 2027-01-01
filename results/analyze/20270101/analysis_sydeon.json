@@ -1,0 +1,8515 @@
+{
+"channel": "sydeon",
+"vod": {
+"id": "v2965361933",
+"title": "chillin then fortnite mini games with john and jodi!!",
+"url": "https://www.twitch.tv/videos/2965361933",
+"duration": 9753.0,
+"timestamp": null,
+"window": [
+2040,
+9753
+]
+},
+"vods": [
+{
+"id": "v2972557956",
+"title": "ok guys we are in full blown addiction territory right now",
+"url": "https://www.twitch.tv/videos/2972557956",
+"duration": 15995.0,
+"timestamp": null
+},
+{
+"id": "v2970636526",
+"title": "watching otv white elephant and then deadlock!!",
+"url": "https://www.twitch.tv/videos/2970636526",
+"duration": 16047.0,
+"timestamp": null
+},
+{
+"id": "v2965361933",
+"title": "chillin then fortnite mini games with john and jodi!!",
+"url": "https://www.twitch.tv/videos/2965361933",
+"duration": 9753.0,
+"timestamp": null,
+"window": [
+2040,
+9753
+]
+},
+{
+"id": "v2964397837",
+"title": "home from travels!!! catching up + reacts :D",
+"url": "https://www.twitch.tv/videos/2964397837",
+"duration": 12217.0,
+"timestamp": null
+},
+{
+"id": "v2954070880",
+"title": "making a new comic box & dailies! last stream before Vegas :3",
+"url": "https://www.twitch.tv/videos/2954070880",
+"duration": 11328.0,
+"timestamp": null
+}
+],
+"peaks": [
+{
+"t": 9561,
+"db_over_median": 12.6
+},
+{
+"t": 5664,
+"db_over_median": 11.8
+},
+{
+"t": 9427,
+"db_over_median": 11.7
+},
+{
+"t": 6146,
+"db_over_median": 10.9
+},
+{
+"t": 8210,
+"db_over_median": 10.7
+},
+{
+"t": 6283,
+"db_over_median": 10.7
+},
+{
+"t": 4142,
+"db_over_median": 10.6
+},
+{
+"t": 3098,
+"db_over_median": 10.5
+},
+{
+"t": 3424,
+"db_over_median": 10.5
+},
+{
+"t": 5818,
+"db_over_median": 10.4
+},
+{
+"t": 2443,
+"db_over_median": 10.2
+},
+{
+"t": 5919,
+"db_over_median": 9.8
+},
+{
+"t": 6813,
+"db_over_median": 9.8
+},
+{
+"t": 2852,
+"db_over_median": 9.8
+},
+{
+"t": 5730,
+"db_over_median": 9.7
+},
+{
+"t": 5404,
+"db_over_median": 9.5
+},
+{
+"t": 2243,
+"db_over_median": 9.5
+},
+{
+"t": 2295,
+"db_over_median": 9.5
+},
+{
+"t": 4614,
+"db_over_median": 9.4
+},
+{
+"t": 3577,
+"db_over_median": 9.3
+},
+{
+"t": 5296,
+"db_over_median": 9.3
+},
+{
+"t": 7604,
+"db_over_median": 9.3
+},
+{
+"t": 5494,
+"db_over_median": 9.2
+},
+{
+"t": 5557,
+"db_over_median": 9.2
+},
+{
+"t": 6749,
+"db_over_median": 9.1
+}
+],
+"top_clips_7d": [
+{
+"title": "Insane Flick",
+"views": 274,
+"duration": 13,
+"vod_id": "2970636526",
+"vod_offset": 12022,
+"url": "https://www.twitch.tv/sydeon/clip/EnticingInspiringWitchDuDudu-azKv7MZyh1EWUdKC",
+"created": "2026-12-28T01:24:13Z"
+},
+{
+"title": "Sniper Main",
+"views": 96,
+"duration": 15,
+"vod_id": "2970636526",
+"vod_offset": 15582,
+"url": "https://www.twitch.tv/sydeon/clip/CreativeEntertainingRatTTours-VtjJJXrMWY2kK84k",
+"created": "2026-12-28T02:22:29Z"
+},
+{
+"title": "4",
+"views": 71,
+"duration": 8,
+"vod_id": "2972557956",
+"vod_offset": 4777,
+"url": "https://www.twitch.tv/sydeon/clip/HilariousPlayfulWaterRiPepperonis-ytc3-b_gq4pDqd3-",
+"created": "2026-12-30T04:13:54Z"
+},
+{
+"title": "Sydeon stole a train",
+"views": 50,
+"duration": 38,
+"vod_id": "2965361933",
+"vod_offset": 2253,
+"url": "https://www.twitch.tv/sydeon/clip/RespectfulBlightedHareTF2John-GslzBSTq4IJEAjiM",
+"created": "2026-12-29T02:05:01Z"
+},
+{
+"title": "we lvied",
+"views": 41,
+"duration": 41,
+"vod_id": "2965361933",
+"vod_offset": 5735,
+"url": "https://www.twitch.tv/sydeon/clip/SpunkyTrappedDragonfruitDansGame-ZcILjslVCJg2FMnu",
+"created": "2026-12-26T18:28:33Z"
+},
+{
+"title": "booommm",
+"views": 33,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 5426,
+"url": "https://www.twitch.tv/sydeon/clip/OilyBlightedDootTheThing-6hbFchwsCjQCuu9B",
+"created": "2026-12-26T00:34:11Z"
+},
+{
+"title": "Sydeon tries to rob a bank",
+"views": 28,
+"duration": 59,
+"vod_id": "2965361933",
+"vod_offset": 9053,
+"url": "https://www.twitch.tv/sydeon/clip/SwissSpineyDragonflyChocolateRain-ZQRGuWh_gr25Sdgn",
+"created": "2026-12-25T21:17:46Z"
+},
+{
+"title": ".",
+"views": 26,
+"duration": 59,
+"vod_id": "2965361933",
+"vod_offset": 2383,
+"url": "https://www.twitch.tv/sydeon/clip/WealthySpunkyKangarooMVGame-R4thAWQ6z1h_13Tj",
+"created": "2026-12-27T11:10:34Z"
+},
+{
+"title": "Sydeon gets a wild Snipers vs Runners win",
+"views": 24,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 6216,
+"url": "https://www.twitch.tv/sydeon/clip/ChillyIronicClintDxAbomb-eZGtHwOl5XuHDVII",
+"created": "2026-12-27T07:05:36Z"
+},
+{
+"title": "HE RUN AND FOLLOW MEEEE HELLPPP",
+"views": 24,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 8560,
+"url": "https://www.twitch.tv/sydeon/clip/HelplessWanderingChipmunkRiPepperonis-BQw2tOJViwdAnads",
+"created": "2026-12-26T00:40:25Z"
+},
+{
+"title": "Sydeon took the wooden guy",
+"views": 23,
+"duration": 40,
+"vod_id": "2965361933",
+"vod_offset": 2222,
+"url": "https://www.twitch.tv/sydeon/clip/AmazingPricklyChickenUnSane--_Z0gDAJIYQNgGIX",
+"created": "2026-12-29T02:03:23Z"
+},
+{
+"title": "stealing brainrot",
+"views": 23,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 2202,
+"url": "https://www.twitch.tv/sydeon/clip/SwissPowerfulWitchDatBoi-g3VoTYwLPk_i1Lae",
+"created": "2027-01-01T10:23:05Z"
+},
+{
+"title": "Sydeon luck level",
+"views": 21,
+"duration": 52,
+"vod_id": "2965361933",
+"vod_offset": 3595,
+"url": "https://www.twitch.tv/sydeon/clip/RockyRichFish4Head-jku3yvxkfECOc_-I",
+"created": "2026-12-30T12:00:23Z"
+},
+{
+"title": "1",
+"views": 18,
+"duration": 9,
+"vod_id": "2970636526",
+"vod_offset": 4619,
+"url": "https://www.twitch.tv/sydeon/clip/ThirstySassyEaglePipeHype-YURso0EuCh_K98NY",
+"created": "2026-12-28T08:02:25Z"
+},
+{
+"title": "Jumpscared \u2013 Instant Revive?!",
+"views": 17,
+"duration": 12,
+"vod_id": "2965361933",
+"vod_offset": 9572,
+"url": "https://www.twitch.tv/sydeon/clip/InquisitiveProudCocoaChefFrank-v29KLkCgCoawE3Qd",
+"created": "2026-12-27T18:47:17Z"
+},
+{
+"title": "Sydeon and Masayoshi play Steal the Brainrot",
+"views": 14,
+"duration": 46,
+"vod_id": "2965361933",
+"vod_offset": 3125,
+"url": "https://www.twitch.tv/sydeon/clip/ObservantCleverHamburgerAMPEnergy-xuqv5TKfQ9uf7d4-",
+"created": "2026-12-26T05:51:35Z"
+},
+{
+"title": "Sydeon TNT tag",
+"views": 13,
+"duration": 57,
+"vod_id": "2965361933",
+"vod_offset": 5286,
+"url": "https://www.twitch.tv/sydeon/clip/StormyRepleteDeerTF2John-8doFJE8-Z7fLNcjc",
+"created": "2026-12-27T08:22:26Z"
+},
+{
+"title": "Sydeon steals the most expensive brainrot",
+"views": 13,
+"duration": 60,
+"vod_id": "2965361933",
+"vod_offset": 2625,
+"url": "https://www.twitch.tv/sydeon/clip/HedonisticCoweringKumquatJKanStyle-Bqik3-RnRa5hO4X6",
+"created": "2026-12-28T19:33:07Z"
+},
+{
+"title": ".",
+"views": 12,
+"duration": 28,
+"vod_id": "2965361933",
+"vod_offset": 5387,
+"url": "https://www.twitch.tv/sydeon/clip/LongAntediluvianBubbleteaCharlieBitMe-x1ziy4diSrmvWxJA",
+"created": "2026-12-27T17:49:37Z"
+},
+{
+"title": "Sydeon discovers Steal the Brainrot in Fortnite",
+"views": 11,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 3011,
+"url": "https://www.twitch.tv/sydeon/clip/DirtyMiniatureMacaroniDatBoi-HcAiYmymsJ9aMM6z",
+"created": "2026-12-26T05:16:55Z"
+},
+{
+"title": "Sydeon explains rebirth",
+"views": 11,
+"duration": 60,
+"vod_id": "2965361933",
+"vod_offset": 3253,
+"url": "https://www.twitch.tv/sydeon/clip/VibrantOpenTireArgieB8-wCfMkMu45SLVHRPM",
+"created": "2026-12-30T11:46:34Z"
+},
+{
+"title": "Sydeon brainrot museum",
+"views": 10,
+"duration": 60,
+"vod_id": "2965361933",
+"vod_offset": 2878,
+"url": "https://www.twitch.tv/sydeon/clip/BetterMagnificentAsparagusUncleNox-Iifb0VVRtvhF8QLn",
+"created": "2026-12-25T21:18:30Z"
+},
+{
+"title": ".",
+"views": 9,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 5716,
+"url": "https://www.twitch.tv/sydeon/clip/EagerLitigiousGalagoYee-MG6XiSTFYWXpgTzx",
+"created": "2026-12-28T17:38:24Z"
+},
+{
+"title": "Sydeon stole the whole house",
+"views": 9,
+"duration": 59,
+"vod_id": "2965361933",
+"vod_offset": 2585,
+"url": "https://www.twitch.tv/sydeon/clip/MiniaturePricklyChimpanzeeAllenHuhu--nMwpg3aMjv3WM1d",
+"created": "2026-12-29T02:02:36Z"
+},
+{
+"title": "Sydeon deleted doomsday clip",
+"views": 9,
+"duration": 42,
+"vod_id": "2965361933",
+"vod_offset": 3445,
+"url": "https://www.twitch.tv/sydeon/clip/GrotesqueFitLampUWot-6Q5q4klCMsIevuo8",
+"created": "2026-12-29T11:42:06Z"
+},
+{
+"title": "sydeon",
+"views": 8,
+"duration": 30,
+"vod_id": "2965361933",
+"vod_offset": 4498,
+"url": "https://www.twitch.tv/sydeon/clip/LuckyPhilanthropicShrewHeyGirl-yHwSvX-ZIdRXOuCb",
+"created": "2027-01-01T05:51:24Z"
+}
+],
+"transcript": [
+{
+"s": 2040.0,
+"e": 2040.8,
+"t": "ignoring me?"
+},
+{
+"s": 2040.8,
+"e": 2041.7,
+"t": "I wasn't ignoring."
+},
+{
+"s": 2041.7,
+"e": 2044.9,
+"t": "I was thinking someone who gifted me subs, okay?"
+},
+{
+"s": 2044.9,
+"e": 2045.8,
+"t": "That's fair."
+},
+{
+"s": 2045.8,
+"e": 2046.6,
+"t": "That's fair."
+},
+{
+"s": 2046.6,
+"e": 2047.4,
+"t": "That's fair."
+},
+{
+"s": 2047.4,
+"e": 2048.3,
+"t": "And we'll be okay."
+},
+{
+"s": 2048.3,
+"e": 2049.4,
+"t": "That is fair."
+},
+{
+"s": 2049.4,
+"e": 2053.1,
+"t": "But you were saying that you would like to surprise us"
+},
+{
+"s": 2053.1,
+"e": 2054.7,
+"t": "by knowing some brain rot."
+},
+{
+"s": 2054.7,
+"e": 2057.0,
+"t": "So we should give you a chance to,"
+},
+{
+"s": 2057.0,
+"e": 2058.7,
+"t": "oh, let me ready up, I'm so sorry."
+},
+{
+"s": 2058.7,
+"e": 2060.8,
+"t": "So we should give you a chance"
+},
+{
+"s": 2060.8,
+"e": 2067.7,
+"t": "to identify the brain rot before telling you."
+},
+{
+"s": 2067.9,
+"e": 2068.8,
+"t": "You see, I was listening."
+},
+{
+"s": 2068.8,
+"e": 2070.4,
+"t": "I'm gonna give me five subs."
+},
+{
+"s": 2070.5,
+"e": 2072.2,
+"t": "What is that attitude?"
+},
+{
+"s": 2073.2,
+"e": 2074.7,
+"t": "Actually, yeah, gift her five."
+},
+{
+"s": 2074.7,
+"e": 2076.9,
+"t": "So everybody gets five."
+},
+{
+"s": 2076.9,
+"e": 2078.6,
+"t": "Yo, city-led for fun thing with the two ones."
+},
+{
+"s": 2078.6,
+"e": 2079.5,
+"t": "She went cut."
+},
+{
+"s": 2079.5,
+"e": 2080.6,
+"t": "Oh."
+},
+{
+"s": 2080.6,
+"e": 2085.5,
+"t": "Oh."
+},
+{
+"s": 2085.5,
+"e": 2087.6,
+"t": "Okay, buy all the brain rot,"
+},
+{
+"s": 2087.6,
+"e": 2090.1,
+"t": "steal ultra rare brain rots."
+},
+{
+"s": 2090.1,
+"e": 2091.2,
+"t": "Okay, okay."
+},
+{
+"s": 2092.7,
+"e": 2096.7,
+"t": "Okay, so this one is steal the brain rots by Farron's."
+},
+{
+"s": 2096.7,
+"e": 2100.4,
+"t": "We buy the brain rots and we put them in our base"
+},
+{
+"s": 2100.4,
+"e": 2101.9,
+"t": "to generate cash."
+},
+{
+"s": 2101.9,
+"e": 2102.7,
+"t": "What?"
+},
+{
+"s": 2102.7,
+"e": 2103.5,
+"t": "What?"
+},
+{
+"s": 2103.5,
+"e": 2105.7,
+"t": "We use that cash to buy rare brain rots."
+},
+{
+"s": 2105.7,
+"e": 2107.6,
+"t": "Y'all plan to get into the pocket one."
+},
+{
+"s": 2107.6,
+"e": 2108.9,
+"t": "Yeah, we're gonna cut thinking for the five."
+},
+{
+"s": 2108.9,
+"e": 2112.3,
+"t": "And then we go in a basis to steal theirs?"
+},
+{
+"s": 2112.3,
+"e": 2113.6,
+"t": "Okay, all right."
+},
+{
+"s": 2115.3,
+"e": 2116.2,
+"t": "Okay."
+},
+{
+"s": 2116.2,
+"e": 2117.4,
+"t": "Oh, oh, where am I?"
+},
+{
+"s": 2117.4,
+"e": 2118.9,
+"t": "Hello?"
+},
+{
+"s": 2118.9,
+"e": 2120.3,
+"t": "Steal the brain rot."
+},
+{
+"s": 2120.3,
+"e": 2121.9,
+"t": "What?"
+},
+{
+"s": 2121.9,
+"e": 2123.5,
+"t": "Okay."
+},
+{
+"s": 2123.5,
+"e": 2124.7,
+"t": "Where are you?"
+},
+{
+"s": 2124.7,
+"e": 2125.8,
+"t": "And what is it?"
+},
+{
+"s": 2125.8,
+"e": 2128.1,
+"t": "I don't know where I am."
+},
+{
+"s": 2128.1,
+"e": 2129.9,
+"t": "Wait, how are you guys in?"
+},
+{
+"s": 2129.9,
+"e": 2130.7,
+"t": "You're not in."
+},
+{
+"s": 2130.7,
+"e": 2131.5,
+"t": "I'm in."
+},
+{
+"s": 2131.5,
+"e": 2132.4,
+"t": "How much oil?"
+},
+{
+"s": 2132.4,
+"e": 2133.4,
+"t": "I only have $100."
+},
+{
+"s": 2133.4,
+"e": 2135.4,
+"t": "Okay, so wait."
+},
+{
+"s": 2135.4,
+"e": 2139.3,
+"t": "How do I buy you?"
+},
+{
+"s": 2139.3,
+"e": 2140.2,
+"t": "Not enough cash."
+},
+{
+"s": 2140.2,
+"e": 2141.0,
+"t": "Wait, how do I make money?"
+},
+{
+"s": 2141.0,
+"e": 2148.4,
+"t": "I make a much brain rot bond."
+},
+{
+"s": 2148.4,
+"e": 2150.9,
+"t": "So your sister plays this?"
+},
+{
+"s": 2150.9,
+"e": 2151.8,
+"t": "Yeah, yeah."
+},
+{
+"s": 2151.8,
+"e": 2152.9,
+"t": "We gotta get her in here."
+},
+{
+"s": 2152.9,
+"e": 2154.9,
+"t": "Yeah."
+},
+{
+"s": 2154.9,
+"e": 2156.7,
+"t": "Wait, I can't afford any brain rot."
+},
+{
+"s": 2156.7,
+"e": 2157.8,
+"t": "I only have $100."
+},
+{
+"s": 2157.8,
+"e": 2159.3,
+"t": "Am I waiting for a wall?"
+},
+{
+"s": 2159.3,
+"e": 2160.2,
+"t": "What?"
+},
+{
+"s": 2160.2,
+"e": 2161.0,
+"t": "What?"
+},
+{
+"s": 2167.0,
+"e": 2170.2,
+"t": "What?"
+},
+{
+"s": 2170.2,
+"e": 2171.2,
+"t": "Wait, I'm stuck."
+},
+{
+"s": 2172.6,
+"e": 2173.4,
+"t": "Is everyone stuck?"
+},
+{
+"s": 2173.4,
+"e": 2174.6,
+"t": "Oh, okay, okay."
+},
+{
+"s": 2174.6,
+"e": 2175.6,
+"t": "So..."
+},
+{
+"s": 2175.6,
+"e": 2176.6,
+"t": "You get like, what?"
+},
+{
+"s": 2176.6,
+"e": 2177.6,
+"t": "Everything's like a million years."
+},
+{
+"s": 2177.6,
+"e": 2178.6,
+"t": "How do we pass the brain?"
+},
+{
+"s": 2178.6,
+"e": 2179.6,
+"t": "A million years of dollars."
+},
+{
+"s": 2179.6,
+"e": 2180.6,
+"t": "You make..."
+},
+{
+"s": 2180.6,
+"e": 2186.2,
+"t": "So you have to get brain rot and then you put the brain rot in your base and then..."
+},
+{
+"s": 2186.2,
+"e": 2187.2,
+"t": "Open the book."
+},
+{
+"s": 2187.2,
+"e": 2188.2,
+"t": "I believe."
+},
+{
+"s": 2188.2,
+"e": 2191.1,
+"t": "Oh, I need to go steal someone else's brain rot."
+},
+{
+"s": 2191.1,
+"e": 2192.1,
+"t": "But I can't."
+},
+{
+"s": 2192.1,
+"e": 2193.1,
+"t": "It won't let me inside."
+},
+{
+"s": 2193.1,
+"e": 2196.2,
+"t": "Cappuccino."
+},
+{
+"s": 2196.2,
+"e": 2197.2,
+"t": "Cappuccino."
+},
+{
+"s": 2197.2,
+"e": 2198.2,
+"t": "Cappuccino."
+},
+{
+"s": 2198.2,
+"e": 2199.2,
+"t": "This is crazy."
+},
+{
+"s": 2199.2,
+"e": 2206.0,
+"t": "Oh my god, I'm stealing tongue, tongue, tongue, tongue, tongue, tongue, tongue, tongue,"
+},
+{
+"s": 2206.0,
+"e": 2207.0,
+"t": "sore."
+},
+{
+"s": 2207.0,
+"e": 2208.0,
+"t": "Wait."
+},
+{
+"s": 2208.1,
+"e": 2209.1,
+"t": "Oh my god."
+},
+{
+"s": 2209.1,
+"e": 2210.1,
+"t": "I got it."
+},
+{
+"s": 2210.1,
+"e": 2214.3,
+"t": "I just ran into someone else's base and I took tongue, tongue, tongue, tongue."
+},
+{
+"s": 2214.3,
+"e": 2216.1,
+"t": "And now I'm collapsed."
+},
+{
+"s": 2216.1,
+"e": 2217.1,
+"t": "Now I'm making money."
+},
+{
+"s": 2217.1,
+"e": 2218.1,
+"t": "Okay."
+},
+{
+"s": 2218.1,
+"e": 2219.1,
+"t": "How do I lock my base?"
+},
+{
+"s": 2219.1,
+"e": 2220.1,
+"t": "Well, how do you steal?"
+},
+{
+"s": 2220.1,
+"e": 2221.2,
+"t": "I locked my base for 60 seconds."
+},
+{
+"s": 2221.2,
+"e": 2223.1,
+"t": "You just pull up in somebody's house."
+},
+{
+"s": 2223.1,
+"e": 2224.1,
+"t": "You just pull up."
+},
+{
+"s": 2224.1,
+"e": 2225.1,
+"t": "Are you serious?"
+},
+{
+"s": 2225.1,
+"e": 2226.1,
+"t": "Yeah, yeah."
+},
+{
+"s": 2226.1,
+"e": 2227.1,
+"t": "Because they can..."
+},
+{
+"s": 2227.1,
+"e": 2228.1,
+"t": "They can only..."
+},
+{
+"s": 2228.1,
+"e": 2230.4,
+"t": "I see their home."
+},
+{
+"s": 2230.4,
+"e": 2231.4,
+"t": "I'll go for it."
+},
+{
+"s": 2231.4,
+"e": 2232.4,
+"t": "You can only..."
+},
+{
+"s": 2232.4,
+"e": 2233.4,
+"t": "Wait, no."
+},
+{
+"s": 2233.4,
+"e": 2234.4,
+"t": "Stay out of my house."
+},
+{
+"s": 2235.4,
+"e": 2237.4,
+"t": "They're getting on me."
+},
+{
+"s": 2237.4,
+"e": 2238.4,
+"t": "3 million."
+},
+{
+"s": 2238.4,
+"e": 2239.4,
+"t": "How do I collect it?"
+},
+{
+"s": 2239.4,
+"e": 2242.1,
+"t": "Wait."
+},
+{
+"s": 2242.1,
+"e": 2243.1,
+"t": "Do I just stand on this?"
+},
+{
+"s": 2243.1,
+"e": 2244.1,
+"t": "The world is kind of beautiful."
+},
+{
+"s": 2244.1,
+"e": 2245.1,
+"t": "Oh my god, guys."
+},
+{
+"s": 2245.1,
+"e": 2248.0,
+"t": "I'm rich."
+},
+{
+"s": 2248.0,
+"e": 2249.0,
+"t": "Yo, share the wealth."
+},
+{
+"s": 2249.0,
+"e": 2254.3,
+"t": "Yo, I have 10.2 million dollars."
+},
+{
+"s": 2254.3,
+"e": 2258.3,
+"t": "Who are you stealing from?"
+},
+{
+"s": 2258.3,
+"e": 2259.3,
+"t": "I don't know."
+},
+{
+"s": 2259.3,
+"e": 2260.3,
+"t": "Everybody else."
+},
+{
+"s": 2260.3,
+"e": 2261.3,
+"t": "Basically..."
+},
+{
+"s": 2261.3,
+"e": 2262.3,
+"t": "This is our own log."
+},
+{
+"s": 2262.3,
+"e": 2263.3,
+"t": "Yeah."
+},
+{
+"s": 2263.3,
+"e": 2264.3,
+"t": "Yeah."
+},
+{
+"s": 2264.3,
+"e": 2267.3,
+"t": "So they can only lock their base for 60 seconds."
+},
+{
+"s": 2267.3,
+"e": 2272.3,
+"t": "So I think what happens is eventually their base becomes unlocked."
+},
+{
+"s": 2272.3,
+"e": 2277.3,
+"t": "And then you can run in and you just steal their brain rods."
+},
+{
+"s": 2277.3,
+"e": 2278.3,
+"t": "Wait, no."
+},
+{
+"s": 2278.3,
+"e": 2279.3,
+"t": "He brought me out."
+},
+{
+"s": 2279.3,
+"e": 2280.3,
+"t": "This is my brain rod."
+},
+{
+"s": 2280.3,
+"e": 2283.3,
+"t": "Also, everybody else has way more brain rod than me."
+},
+{
+"s": 2283.3,
+"e": 2284.3,
+"t": "Don't steal from me."
+},
+{
+"s": 2284.3,
+"e": 2288.2,
+"t": "I'm the only one that's unlocked."
+},
+{
+"s": 2288.2,
+"e": 2289.2,
+"t": "Oh my god."
+},
+{
+"s": 2289.2,
+"e": 2290.2,
+"t": "Oh my god."
+},
+{
+"s": 2290.2,
+"e": 2291.2,
+"t": "Oh my god."
+},
+{
+"s": 2291.2,
+"e": 2292.2,
+"t": "Oh my god."
+},
+{
+"s": 2292.2,
+"e": 2293.2,
+"t": "Oh my god."
+},
+{
+"s": 2293.2,
+"e": 2294.2,
+"t": "Oh my god."
+},
+{
+"s": 2294.2,
+"e": 2295.2,
+"t": "Oh my god."
+},
+{
+"s": 2295.2,
+"e": 2296.2,
+"t": "Oh my god."
+},
+{
+"s": 2296.2,
+"e": 2300.5,
+"t": "Oh my god."
+},
+{
+"s": 2300.5,
+"e": 2301.5,
+"t": "Oh my god."
+},
+{
+"s": 2302.5,
+"e": 2303.5,
+"t": "Put something down."
+},
+{
+"s": 2303.5,
+"e": 2304.5,
+"t": "Okay."
+},
+{
+"s": 2304.5,
+"e": 2309.8,
+"t": "How do I do it?"
+},
+{
+"s": 2309.8,
+"e": 2313.3,
+"t": "I do something to you, other than slap you."
+},
+{
+"s": 2313.3,
+"e": 2314.3,
+"t": "Wait."
+},
+{
+"s": 2314.3,
+"e": 2315.3,
+"t": "I think i need a slap you outside."
+},
+{
+"s": 2315.3,
+"e": 2316.3,
+"t": "I can't."
+},
+{
+"s": 2316.3,
+"e": 2320.3,
+"t": "Is we can you go from somebody else?"
+},
+{
+"s": 2320.3,
+"e": 2321.3,
+"t": "Please be here."
+},
+{
+"s": 2321.3,
+"e": 2324.3,
+"t": "Go and see."
+},
+{
+"s": 2324.3,
+"e": 2329.3,
+"t": "I have one and it's tom tom."
+},
+{
+"s": 2329.3,
+"e": 2338.0,
+"t": "Bro, how are you stealing anything? They're just at their base Perma you silly little fish princess"
+},
+{
+"s": 2338.9,
+"e": 2341.4,
+"t": "Okay, well, I'm gonna go get some more"
+},
+{
+"s": 2342.2,
+"e": 2348.0,
+"t": "All right, let's see who should we get what is this golden light? Oh, I want this guy wait"
+},
+{
+"s": 2348.0,
+"e": 2353.3,
+"t": "Oh my god. I can't afford it. Oh my god. Oh, I just I need a little bit. This is so expensive"
+},
+{
+"s": 2355.4,
+"e": 2365.0,
+"t": "Quarter-jacks"
+},
+{
+"s": 2365.0,
+"e": 2371.4,
+"t": "Oh"
+},
+{
+"s": 2373.0,
+"e": 2375.7,
+"t": "I'm sorry, I thought you were outside to be honest"
+},
+{
+"s": 2377.0,
+"e": 2380.5,
+"t": "I'm gonna just collect this brain rot now in front of you and"
+},
+{
+"s": 2381.5,
+"e": 2384.9,
+"t": "I'm gonna go do some thievery. Oh my god"
+},
+{
+"s": 2384.9,
+"e": 2388.5,
+"t": "I"
+},
+{
+"s": 2399.1,
+"e": 2404.8,
+"t": "Yeah, okay, so these are Italian brain rot. It was a trend"
+},
+{
+"s": 2406.0,
+"e": 2410.1,
+"t": "And they were like just poorly generated"
+},
+{
+"s": 2413.1,
+"e": 2416.8,
+"t": "Honestly, I don't even really know like just poorly generated"
+},
+{
+"s": 2417.8,
+"e": 2419.8,
+"t": "uh"
+},
+{
+"s": 2420.8,
+"e": 2425.8,
+"t": "Things and they all have names and people"
+},
+{
+"s": 2426.6,
+"e": 2429.6,
+"t": "Quirigine is stealing your love like"
+},
+{
+"s": 2434.4,
+"e": 2441.5,
+"t": "You literally said don't what'd you expect? I don't know. Maybe you to steal from somebody else"
+},
+{
+"s": 2441.5,
+"e": 2449.7,
+"t": "Look at all these freaking I can't freakin don't do I go to their base and they're instantly there"
+},
+{
+"s": 2449.7,
+"e": 2455.6,
+"t": "They're instantly door camping and I get you get smacked frame one other door luck shop. What is this?"
+},
+{
+"s": 2456.1,
+"e": 2458.2,
+"t": "Stop smacking me, please. Thank you for"
+},
+{
+"s": 2459.0,
+"e": 2463.3,
+"t": "72 I go back to my bed touch anything"
+},
+{
+"s": 2464.1,
+"e": 2466.5,
+"t": "No, I mean, I'm getting excited when we get these time"
+},
+{
+"s": 2467.7,
+"e": 2471.1,
+"t": "Yeah, you getting staked in the steel the brain route for night meeting you"
+},
+{
+"s": 2471.4,
+"e": 2473.4,
+"t": "Yeah, yeah, oh"
+},
+{
+"s": 2475.3,
+"e": 2480.9,
+"t": "Wait, that's not where I wanted to put that. Oh, I can put traps in here. Oh, you guys are down for a gg"
+},
+{
+"s": 2481.4,
+"e": 2483.4,
+"t": "second a gg"
+},
+{
+"s": 2483.5,
+"e": 2485.1,
+"t": "Florifola I"
+},
+{
+"s": 2485.1,
+"e": 2489.1,
+"t": "Put that right there and put there right there. I collect my money"
+},
+{
+"s": 2490.2,
+"e": 2495.0,
+"t": "Hi, Micah. I want your sister to play with us as you can go with the ropes"
+},
+{
+"s": 2495.9,
+"e": 2501.8,
+"t": "I don't know. I feel like I really got the hang of this you you lock your base for 60 seconds"
+},
+{
+"s": 2502.3,
+"e": 2507.2,
+"t": "You buy stuff at the shop to like me. Oh my gosh. Yes, so what happens when I have no money"
+},
+{
+"s": 2508.2,
+"e": 2514.2,
+"t": "You have to get to diva ring, bro. I tried bro"
+},
+{
+"s": 2517.0,
+"e": 2519.0,
+"t": "Who I want"
+},
+{
+"s": 2519.1,
+"e": 2521.1,
+"t": "Common common. I don't want any of you"
+},
+{
+"s": 2521.7,
+"e": 2523.7,
+"t": "common"
+},
+{
+"s": 2524.4,
+"e": 2531.4,
+"t": "Yeah, like this guy bad moon rising has a lot of stuff, but base is perma Jody Jody Jody come with me"
+},
+{
+"s": 2533.2,
+"e": 2535.2,
+"t": "Okay, okay, okay"
+},
+{
+"s": 2539.4,
+"e": 2544.1,
+"t": "I'm so slow. I'm so slow. I'm so slow. I'm so slow. I'm so slow. I'm so slow. I'm so slow"
+},
+{
+"s": 2544.1,
+"e": 2549.0,
+"t": "I'm so slow. I hear someone behind me. I'm scared. Yeah. Oh, yeah"
+},
+{
+"s": 2549.0,
+"e": 2553.6,
+"t": "I'm locking my base. I have six million dollars. Oh my goodness. She's"
+},
+{
+"s": 2555.9,
+"e": 2557.9,
+"t": "Bagging John's begging"
+},
+{
+"s": 2558.3,
+"e": 2564.2,
+"t": "John I thought he was based. That's what we've come to. Oh my god, and then he's nice way away from his door"
+},
+{
+"s": 2565.1,
+"e": 2568.5,
+"t": "This one gets so much money. I'm very paint. Yo, give me an hour"
+},
+{
+"s": 2569.6,
+"e": 2573.3,
+"t": "Wait, I wonder when you log off if it"
+},
+{
+"s": 2573.3,
+"e": 2575.3,
+"t": "uh"
+},
+{
+"s": 2576.4,
+"e": 2578.6,
+"t": "Just keeps your base locked"
+},
+{
+"s": 2579.3,
+"e": 2581.9,
+"t": "Cuz it said you can earn money offline"
+},
+{
+"s": 2582.6,
+"e": 2585.2,
+"t": "Dude, I am farming cash right now"
+},
+{
+"s": 2585.8,
+"e": 2592.1,
+"t": "I'm gonna be a gajillionaire. Wait city. Give me one. Give me one. Give me one. Okay. You can have one. You're getting six hundred milliseconds"
+},
+{
+"s": 2593.3,
+"e": 2596.1,
+"t": "Yeah, yeah, wait, can you just buy me a common? I"
+},
+{
+"s": 2596.9,
+"e": 2599.5,
+"t": "Don't know I can buy you something"
+},
+{
+"s": 2600.0,
+"e": 2604.2,
+"t": "Yes, but you'll have to come steal it from my base or you can just take one of the ones you do you want?"
+},
+{
+"s": 2604.9,
+"e": 2608.6,
+"t": "You can have two or lompu lompu sahoor"
+},
+{
+"s": 2611.3,
+"e": 2613.3,
+"t": "Interested"
+},
+{
+"s": 2617.6,
+"e": 2619.6,
+"t": "Liri Lila Lila"
+},
+{
+"s": 2621.1,
+"e": 2624.8,
+"t": "Man, I gotta tell my sister. She's gonna be pumped"
+},
+{
+"s": 2629.8,
+"e": 2634.5,
+"t": "Everybody out didn't you out? Hey, what are you doing?"
+},
+{
+"s": 2644.1,
+"e": 2646.1,
+"t": "They took it inside here"
+},
+{
+"s": 2647.7,
+"e": 2651.4,
+"t": "What inside where if they're in I they're stuck inside my house"
+},
+{
+"s": 2652.4,
+"e": 2654.4,
+"t": "Bishini Boseini"
+},
+{
+"s": 2658.6,
+"e": 2660.6,
+"t": "They just became a drone and"
+},
+{
+"s": 2666.6,
+"e": 2670.3,
+"t": "Okay, how do I buy upgrades I need upgrades because the book"
+},
+{
+"s": 2671.3,
+"e": 2673.2,
+"t": "base menu"
+},
+{
+"s": 2673.2,
+"e": 2675.4,
+"t": "Maybe not maybe it's where you unlock them"
+},
+{
+"s": 2676.2,
+"e": 2680.8,
+"t": "Or maybe you can buy it to buy premium bases. No, that's okay"
+},
+{
+"s": 2680.8,
+"e": 2686.0,
+"t": "There's like a shop in the middle and I bought traps to lay around which was kind of nice, but"
+},
+{
+"s": 2690.1,
+"e": 2694.5,
+"t": "10k now I see it I see it someone stealing strawberry elephant"
+},
+{
+"s": 2695.4,
+"e": 2699.6,
+"t": "This guy is trying to come back and get his thing, but he can't have it. You can't have it"
+},
+{
+"s": 2699.6,
+"e": 2707.5,
+"t": "You can't have it. It's mine. I think I stole his big money low-key. Oh my god. I'm rich"
+},
+{
+"s": 2708.2,
+"e": 2713.1,
+"t": "Wait, I have everything I ever need with this guy"
+},
+{
+"s": 2715.5,
+"e": 2717.5,
+"t": "Okay"
+},
+{
+"s": 2717.5,
+"e": 2719.5,
+"t": "Couple of seconds I go buy some stuff"
+},
+{
+"s": 2720.8,
+"e": 2725.2,
+"t": "John you want your guy back? He's only making 19 dog like he's made me want him back. What's that?"
+},
+{
+"s": 2725.2,
+"e": 2727.2,
+"t": "You love them up lock to you. Oh"
+},
+{
+"s": 2727.9,
+"e": 2731.4,
+"t": "The heck does that mean how I get more luck? Oh?"
+},
+{
+"s": 2732.4,
+"e": 2734.4,
+"t": "Oh, oh, oh capy bara what"
+},
+{
+"s": 2735.3,
+"e": 2737.3,
+"t": "Bor baloney water melon"
+},
+{
+"s": 2738.0,
+"e": 2740.0,
+"t": "Go home go home"
+},
+{
+"s": 2740.7,
+"e": 2744.3,
+"t": "Or baloney water melon"
+},
+{
+"s": 2744.6,
+"e": 2748.6,
+"t": "That a boo"
+},
+{
+"s": 2748.6,
+"e": 2750.5,
+"t": "Put so many traps around this guy"
+},
+{
+"s": 2751.5,
+"e": 2758.8,
+"t": "This guy's guys didn't know you speak Italian. Yeah, I'm kind of fluent. Jody. I might need him back. Hey, take him back"
+},
+{
+"s": 2759.8,
+"e": 2762.0,
+"t": "No, you gotta bring him back. Okay, money money money money"
+},
+{
+"s": 2762.7,
+"e": 2765.6,
+"t": "It's okay stuff that like flies through the"
+},
+{
+"s": 2766.3,
+"e": 2771.3,
+"t": "You need four. What is our rebirth? It's telling me I need rebirth. I don't know what rebirth is"
+},
+{
+"s": 2771.9,
+"e": 2773.9,
+"t": "Do I?"
+},
+{
+"s": 2774.9,
+"e": 2778.5,
+"t": "Whoa, this looks guy fichini bossini"
+},
+{
+"s": 2780.9,
+"e": 2782.4,
+"t": "Where do you spend your money?"
+},
+{
+"s": 2782.4,
+"e": 2787.4,
+"t": "Well, you can come by the brain rots that are flying back. Yeah, yeah, and then"
+},
+{
+"s": 2788.9,
+"e": 2794.7,
+"t": "You can also like I bought traps that I can put inside my house from the middle. Oh"
+},
+{
+"s": 2796.1,
+"e": 2797.6,
+"t": "Yeah"
+},
+{
+"s": 2797.6,
+"e": 2798.8,
+"t": "understood"
+},
+{
+"s": 2798.8,
+"e": 2802.7,
+"t": "Wow, this is kind of fun. It's like a banana eat up on the door"
+},
+{
+"s": 2803.9,
+"e": 2805.9,
+"t": "It's like a museum"
+},
+{
+"s": 2806.4,
+"e": 2808.4,
+"t": "I'm having a good time"
+},
+{
+"s": 2812.4,
+"e": 2817.4,
+"t": "I feel like as soon as we kind of understood what was going on. We're like wait a minute"
+},
+{
+"s": 2823.4,
+"e": 2825.4,
+"t": "Brain rot"
+},
+{
+"s": 2825.4,
+"e": 2827.0,
+"t": "Wait, I'm rich"
+},
+{
+"s": 2827.0,
+"e": 2831.7,
+"t": "No, I'm giga rich. I'm also giga rich, but I don't really know where to put my money"
+},
+{
+"s": 2831.9,
+"e": 2835.2,
+"t": "Wait, never mind making 12k a second and you're at six hundred mil"
+},
+{
+"s": 2836.2,
+"e": 2842.0,
+"t": "Yo, Jody. We gotta steal some from said I can't lie. I can't lie. I got a hundred and seventy nine bill"
+},
+{
+"s": 2842.0,
+"e": 2846.4,
+"t": "What you talking about? I know you're having six hundred mil a second. Oh, yeah, yeah"
+},
+{
+"s": 2848.1,
+"e": 2850.1,
+"t": "Wait, don't eat something beam"
+},
+{
+"s": 2850.2,
+"e": 2852.2,
+"t": "Like by me"
+},
+{
+"s": 2853.4,
+"e": 2856.4,
+"t": "Wait, I'm killing it right now number four wait city by me like a gold"
+},
+{
+"s": 2857.4,
+"e": 2859.4,
+"t": "What does that mean? I don't know"
+},
+{
+"s": 2860.1,
+"e": 2866.2,
+"t": "There was like something in the middle ticket. It's like a on this guy. Wait, hold this guy's a game one sec"
+},
+{
+"s": 2867.6,
+"e": 2869.6,
+"t": "Robbery time"
+},
+{
+"s": 2872.2,
+"e": 2874.2,
+"t": "Dude, I'm buying so much stuff"
+},
+{
+"s": 2875.0,
+"e": 2877.0,
+"t": "cactus"
+},
+{
+"s": 2877.5,
+"e": 2888.8,
+"t": "Stay out of my house. I know you guys are looking at my house. You can't come in cannot have them locked. Oh, yeah"
+},
+{
+"s": 2889.5,
+"e": 2891.5,
+"t": "Blar"
+},
+{
+"s": 2891.9,
+"e": 2893.9,
+"t": "Blar bro fruitodilo"
+},
+{
+"s": 2894.7,
+"e": 2902.5,
+"t": "Money money money money money. Oh my god. This is kind of awesome. I'm just not even gonna lie. I don't understand how I'm entertained, but I"
+},
+{
+"s": 2903.8,
+"e": 2905.8,
+"t": "Jody Jody Jody. I got money. I got money"
+},
+{
+"s": 2906.9,
+"e": 2911.9,
+"t": "I stole someone's I stole someone's only brain rot now. He's zero dollars a second"
+},
+{
+"s": 2912.8,
+"e": 2914.8,
+"t": "bad"
+},
+{
+"s": 2915.5,
+"e": 2918.0,
+"t": "But he gives you 84 mil a second he would have"
+},
+{
+"s": 2919.0,
+"e": 2922.8,
+"t": "84 millis. I bet four bill now a four bill. Oh my god. He's gonna outdo me"
+},
+{
+"s": 2924.2,
+"e": 2926.2,
+"t": "six seven"
+},
+{
+"s": 2929.2,
+"e": 2932.7,
+"t": "Brain rock god my luck tier is too low. What does that mean?"
+},
+{
+"s": 2937.3,
+"e": 2941.8,
+"t": "Oh, you pay real money to upgrade your luck spend it"
+},
+{
+"s": 2942.4,
+"e": 2944.4,
+"t": "Uh, no"
+},
+{
+"s": 2946.8,
+"e": 2948.8,
+"t": "No, I won't be doing that"
+},
+{
+"s": 2950.5,
+"e": 2955.8,
+"t": "I want any of these I'm so lost. Okay. You literally just get these brain rots generate money"
+},
+{
+"s": 2956.0,
+"e": 2962.0,
+"t": "Steel brain rots from other people generate money spend more money to get more brain rots"
+},
+{
+"s": 2962.9,
+"e": 2966.6,
+"t": "Get money steel brain rot more money buys brain rot"
+},
+{
+"s": 2968.2,
+"e": 2971.3,
+"t": "Brain rot luck tier seven bro"
+},
+{
+"s": 2972.2,
+"e": 2974.2,
+"t": "Wait, this one doesn't have a luck tier"
+},
+{
+"s": 2975.9,
+"e": 2980.2,
+"t": "What is that? What's what's my error message? There's no I need more room in my face to prep brain rot"
+},
+{
+"s": 2981.2,
+"e": 2985.3,
+"t": "No, I need a who's not go away. You little mouse man must leave sell"
+},
+{
+"s": 2995.5,
+"e": 3002.8,
+"t": "No, who's running on me? Oh my god. That was so sad"
+},
+{
+"s": 3003.9,
+"e": 3007.3,
+"t": "Okay, it's time to get rid of the low tier guys"
+},
+{
+"s": 3008.6,
+"e": 3012.6,
+"t": "Okay, it's time to get rid of everybody who is low tier"
+},
+{
+"s": 3013.0,
+"e": 3017.7,
+"t": "So you're cute, but you're not farming me enough money. Sorry sold"
+},
+{
+"s": 3019.2,
+"e": 3025.6,
+"t": "I'm I'm auctioning off my low tier brain rots. Is anybody interested in a tongue tongue tongue. So whore"
+},
+{
+"s": 3029.4,
+"e": 3031.4,
+"t": "Gonna take that as a no"
+},
+{
+"s": 3033.1,
+"e": 3036.3,
+"t": "I'm I'm I'm I'm auctioning off my low tier brain rots"
+},
+{
+"s": 3037.2,
+"e": 3040.9,
+"t": "That city check out my average right now. Does anyone want to oh my gosh and it has"
+},
+{
+"s": 3041.6,
+"e": 3047.0,
+"t": "Crazy crazy. Wait, how do I see how much money you're making? That's not bad"
+},
+{
+"s": 3048.3,
+"e": 3050.3,
+"t": "How do I see how much money you're making?"
+},
+{
+"s": 3051.1,
+"e": 3053.1,
+"t": "Come to mind come to my crib"
+},
+{
+"s": 3053.4,
+"e": 3056.0,
+"t": "Okay, hold on. I had to lock mine before somebody takes"
+},
+{
+"s": 3056.1,
+"e": 3062.3,
+"t": "I think I actually took this guy's big book kahuna and I feel kind of bad because every time he tried to come back and get it"
+},
+{
+"s": 3062.3,
+"e": 3064.5,
+"t": "I I slammed the door on his face and punched him"
+},
+{
+"s": 3067.5,
+"e": 3078.1,
+"t": "I'm starting to feel a little bad about it. All right. I'm coming to john's to look at his place"
+},
+{
+"s": 3079.8,
+"e": 3083.2,
+"t": "6.41 billion per second"
+},
+{
+"s": 3083.8,
+"e": 3088.6,
+"t": "Wait, wait, I stole from this dude. How is oh he left the server? No"
+},
+{
+"s": 3094.3,
+"e": 3096.6,
+"t": "No, he only had one why would he only done one?"
+},
+{
+"s": 3096.6,
+"e": 3106.1,
+"t": "I'm sorry. Oh, I don't have enough luck. Oh, no, no"
+},
+{
+"s": 3109.5,
+"e": 3111.5,
+"t": "Everyone is christmas break"
+},
+{
+"s": 3113.1,
+"e": 3119.0,
+"t": "What was that guy lavaca sator no saturnine this guy's camping my house get out"
+},
+{
+"s": 3121.0,
+"e": 3123.0,
+"t": "No, you thought you could come inside, huh?"
+},
+{
+"s": 3123.8,
+"e": 3125.8,
+"t": "You thought you could come inside"
+},
+{
+"s": 3126.9,
+"e": 3128.9,
+"t": "They can't"
+},
+{
+"s": 3129.7,
+"e": 3131.7,
+"t": "In we need zucchini"
+},
+{
+"s": 3141.7,
+"e": 3143.8,
+"t": "Open shop. Okay, is there anything else I can buy"
+},
+{
+"s": 3144.6,
+"e": 3151.0,
+"t": "What are rebirths does anyone's chat know what rebirths are santa rot? I don't know. It's only kept telling me to do it"
+},
+{
+"s": 3151.0,
+"e": 3154.3,
+"t": "I'm afraid"
+},
+{
+"s": 3154.3,
+"e": 3156.3,
+"t": "Well, what does it do?"
+},
+{
+"s": 3157.2,
+"e": 3161.9,
+"t": "Oh my god, did you guys spin the wheel? We get a free we get a free spin every four hours"
+},
+{
+"s": 3168.8,
+"e": 3170.8,
+"t": "Is that"
+},
+{
+"s": 3171.8,
+"e": 3174.6,
+"t": "What I have slots now, we're up good. We're up good"
+},
+{
+"s": 3175.2,
+"e": 3179.0,
+"t": "I think yeah, so should I like what am I doing other than going to people?"
+},
+{
+"s": 3179.7,
+"e": 3181.7,
+"t": "bases and"
+},
+{
+"s": 3182.6,
+"e": 3187.8,
+"t": "Crap, okay, apparently the only way to level up is to respawn"
+},
+{
+"s": 3190.2,
+"e": 3196.4,
+"t": "So you have to rebirth and I think rebirthing it's rid of everything in your base"
+},
+{
+"s": 3197.3,
+"e": 3199.3,
+"t": "Oh, but it makes you"
+},
+{
+"s": 3199.7,
+"e": 3205.9,
+"t": "Stronger. It means you can better buy like when you go to the shop. You can buy better upgrades"
+},
+{
+"s": 3206.9,
+"e": 3213.4,
+"t": "And it lets you earn money faster. All right. I'm reburfing. Goodbye kapana destroy the secret"
+},
+{
+"s": 3214.1,
+"e": 3216.1,
+"t": "And"
+},
+{
+"s": 3216.1,
+"e": 3218.4,
+"t": "Redhouse wait, so I got to get rid of all myself"
+},
+{
+"s": 3219.1,
+"e": 3225.7,
+"t": "And when you rebirth it gets rid of everything in your base, but you can level up"
+},
+{
+"s": 3226.2,
+"e": 3228.0,
+"t": "um"
+},
+{
+"s": 3228.0,
+"e": 3230.6,
+"t": "and earn more money and you can also"
+},
+{
+"s": 3232.2,
+"e": 3234.2,
+"t": "Uh"
+},
+{
+"s": 3234.4,
+"e": 3239.1,
+"t": "What's the other things you can also like when you go to the shop you can buy better stuff"
+},
+{
+"s": 3239.7,
+"e": 3240.7,
+"t": "Oh"
+},
+{
+"s": 3240.7,
+"e": 3248.1,
+"t": "That makes sense a good wow. I think people in my chat legit play this they said a good a good way to"
+},
+{
+"s": 3249.2,
+"e": 3251.2,
+"t": "A good way. No, I'm just like I'm like wow"
+},
+{
+"s": 3251.2,
+"e": 3256.0,
+"t": "They they they know the rules a good way to keep your stuff is to give it to your friend"
+},
+{
+"s": 3256.8,
+"e": 3258.1,
+"t": "and then"
+},
+{
+"s": 3258.1,
+"e": 3261.0,
+"t": "You you respawn and then you know give it back"
+},
+{
+"s": 3261.6,
+"e": 3263.6,
+"t": "Makes sense. Jody"
+},
+{
+"s": 3263.6,
+"e": 3266.4,
+"t": "I have no room. What do I do about that cell one cell one"
+},
+{
+"s": 3267.3,
+"e": 3270.9,
+"t": "Okay, you're gonna be taking galatones a primo"
+},
+{
+"s": 3274.6,
+"e": 3277.8,
+"t": "Okay, I'm selling one"
+},
+{
+"s": 3277.8,
+"e": 3279.8,
+"t": "Galatones a primo"
+},
+{
+"s": 3280.4,
+"e": 3282.4,
+"t": "Vikino pengino is fire"
+},
+{
+"s": 3283.7,
+"e": 3285.7,
+"t": "I'm coming to john now"
+},
+{
+"s": 3286.2,
+"e": 3287.7,
+"t": "Oh frick"
+},
+{
+"s": 3287.7,
+"e": 3292.2,
+"t": "Okay, I'm gonna sell everything. No, I don't think it's worth it. There's blue one here"
+},
+{
+"s": 3293.1,
+"e": 3295.1,
+"t": "I really don't need a primo"
+},
+{
+"s": 3295.1,
+"e": 3296.3,
+"t": "but"
+},
+{
+"s": 3296.3,
+"e": 3297.7,
+"t": "The primo"
+},
+{
+"s": 3297.7,
+"e": 3301.7,
+"t": "And get rid of him. Goodbye. What happens if someone slaps me this guy?"
+},
+{
+"s": 3302.9,
+"e": 3304.9,
+"t": "Uh, I don't know"
+},
+{
+"s": 3304.9,
+"e": 3312.4,
+"t": "Who else can we sell you can go"
+},
+{
+"s": 3313.3,
+"e": 3316.4,
+"t": "Can I can I store some brain rots and in somebody's base?"
+},
+{
+"s": 3317.7,
+"e": 3322.6,
+"t": "I got no room unless you got something that will help me out. You know what I mean?"
+},
+{
+"s": 3330.3,
+"e": 3336.3,
+"t": "He's still in my my guy. Oh my god, dude. You're making 20 bullets a second right now. Yeah, smack. Yeah. Are you good now?"
+},
+{
+"s": 3336.8,
+"e": 3338.8,
+"t": "Wait, I got more. I got more. You need it"
+},
+{
+"s": 3339.9,
+"e": 3341.0,
+"t": "Nice try"
+},
+{
+"s": 3341.0,
+"e": 3346.7,
+"t": "Technically a lot of them. Hey, good. You want some of this? Bring it on. Bring it on bro. Want to be on me"
+},
+{
+"s": 3348.9,
+"e": 3352.6,
+"t": "Guy tried to take advantage of me selling my stuff"
+},
+{
+"s": 3353.9,
+"e": 3355.9,
+"t": "That was messed up"
+},
+{
+"s": 3356.0,
+"e": 3365.6,
+"t": "Okay, I think these two can go"
+},
+{
+"s": 3365.6,
+"e": 3371.7,
+"t": "And I think really the only two I want to keep well actually maybe he I think kapana"
+},
+{
+"s": 3372.6,
+"e": 3373.9,
+"t": "Whoa"
+},
+{
+"s": 3373.9,
+"e": 3378.6,
+"t": "Yeah, what just happened now. What does that mean? I don't know do I have to leave my home?"
+},
+{
+"s": 3379.6,
+"e": 3381.6,
+"t": "I can't leave kapana"
+},
+{
+"s": 3381.6,
+"e": 3383.5,
+"t": "Distroti"
+},
+{
+"s": 3383.5,
+"e": 3385.5,
+"t": "I don't know. Oh, it's beautiful"
+},
+{
+"s": 3386.7,
+"e": 3391.5,
+"t": "Go the shop is insane. The shop is insane. What shop? How do you buy the middle the middle river?"
+},
+{
+"s": 3392.0,
+"e": 3394.6,
+"t": "Middle river. It's like a little it's a little penguin"
+},
+{
+"s": 3395.3,
+"e": 3400.6,
+"t": "Okay. Well, this guy's like oh you mean stuff. Stop this man. Slap who who what does he look like?"
+},
+{
+"s": 3402.2,
+"e": 3404.2,
+"t": "This guy right here. Hi guy"
+},
+{
+"s": 3405.2,
+"e": 3407.2,
+"t": "That's cyclops"
+},
+{
+"s": 3407.2,
+"e": 3409.2,
+"t": "Oh, he's smacked me so far"
+},
+{
+"s": 3411.3,
+"e": 3419.4,
+"t": "No, you're a bad man"
+},
+{
+"s": 3419.4,
+"e": 3423.4,
+"t": "Oh my god guys help me. Help me. Help me. I need backup"
+},
+{
+"s": 3428.6,
+"e": 3433.4,
+"t": "Everybody get out of here. Hold on rebirth right now. You're bad. You're you're bad people"
+},
+{
+"s": 3433.8,
+"e": 3435.8,
+"t": "I feel like I got a rebirth soon"
+},
+{
+"s": 3437.8,
+"e": 3440.9,
+"t": "I also need to rebirth, but now I have dr. Doom stuck in my base"
+},
+{
+"s": 3446.0,
+"e": 3450.8,
+"t": "Erm bad"
+},
+{
+"s": 3451.4,
+"e": 3458.4,
+"t": "You're a bad man"
+},
+{
+"s": 3458.4,
+"e": 3462.2,
+"t": "I'm gonna make a wall of I'm gonna make a wall of traps. You're a bad man"
+},
+{
+"s": 3468.3,
+"e": 3473.3,
+"t": "Wait, I feel like I I stole the best brain rot ever everybody wants my brain rot"
+},
+{
+"s": 3475.3,
+"e": 3479.7,
+"t": "Am we need rebirth. You don't lose them. I'm spamming rebirth right now. Oh my god. Oh"
+},
+{
+"s": 3480.6,
+"e": 3486.3,
+"t": "Wait, this guy turned and knocked me wait. Where'd he go? Oh my god. He broke my ankles. Get out of my house"
+},
+{
+"s": 3488.3,
+"e": 3490.3,
+"t": "Get out of my house. No"
+},
+{
+"s": 3491.7,
+"e": 3493.3,
+"t": "No"
+},
+{
+"s": 3493.3,
+"e": 3495.3,
+"t": "No, why is she saying that italian"
+},
+{
+"s": 3510.4,
+"e": 3520.5,
+"t": "Care about this"
+},
+{
+"s": 3520.5,
+"e": 3543.3,
+"t": "I we just we just like 2v3 right there. That was crazy. Okay, so I can read I can refer"
+},
+{
+"s": 3544.1,
+"e": 3546.5,
+"t": "I can rebirth and it's fine. I keep my thing"
+},
+{
+"s": 3547.4,
+"e": 3554.3,
+"t": "We need to meet all the requirements. What are my requirements?"
+},
+{
+"s": 3555.0,
+"e": 3557.0,
+"t": "Wait, how did you get luck level?"
+},
+{
+"s": 3558.1,
+"e": 3562.6,
+"t": "No, there's a luck shop in the middle. I thought it cost real money"
+},
+{
+"s": 3564.0,
+"e": 3566.0,
+"t": "Uh it was like 10k though"
+},
+{
+"s": 3566.8,
+"e": 3571.4,
+"t": "Oh, not real money brain rot money. Yeah brain rot money. Oh"
+},
+{
+"s": 3572.5,
+"e": 3574.8,
+"t": "Okay, V bucks is the the real money"
+},
+{
+"s": 3580.4,
+"e": 3582.9,
+"t": "John I upgraded your guy. So he's mine now. Okay"
+},
+{
+"s": 3584.9,
+"e": 3587.6,
+"t": "You robbed me"
+},
+{
+"s": 3587.6,
+"e": 3589.6,
+"t": "Wait, I was trolling this whole time"
+},
+{
+"s": 3592.9,
+"e": 3594.8,
+"t": "So you robbed me"
+},
+{
+"s": 3594.8,
+"e": 3595.7,
+"t": "Uh"
+},
+{
+"s": 3595.7,
+"e": 3597.7,
+"t": "You gave it to me actually"
+},
+{
+"s": 3597.8,
+"e": 3601.0,
+"t": "Wait, I could have been increasing my luck this whole time"
+},
+{
+"s": 3601.8,
+"e": 3605.7,
+"t": "Okay, so I can do that. I'm such a noob wait. Okay rebirth"
+},
+{
+"s": 3606.5,
+"e": 3612.9,
+"t": "I am safe to do or not safe to do. I'm about to do it right now. So I'll let you know. I'm a rebirth thing"
+},
+{
+"s": 3614.9,
+"e": 3616.5,
+"t": "Um"
+},
+{
+"s": 3616.5,
+"e": 3618.4,
+"t": "Oh, yeah, no, you're safe"
+},
+{
+"s": 3618.4,
+"e": 3622.8,
+"t": "Uh, key it keeps your guys. Yep. My guy's still here bird thing. What's the point of this thing?"
+},
+{
+"s": 3625.1,
+"e": 3626.8,
+"t": "Uh"
+},
+{
+"s": 3626.8,
+"e": 3628.8,
+"t": "Rebirthing"
+},
+{
+"s": 3628.9,
+"e": 3631.1,
+"t": "allows you to collect more money"
+},
+{
+"s": 3632.0,
+"e": 3634.0,
+"t": "and uh"
+},
+{
+"s": 3635.7,
+"e": 3639.3,
+"t": "Like to meet all the requirements. Yes, so you need luck. So you got to come"
+},
+{
+"s": 3640.7,
+"e": 3642.7,
+"t": "Okay, I go to the luck shop"
+},
+{
+"s": 3643.1,
+"e": 3649.8,
+"t": "Oh, I see it. Yeah, and then you can buy better stuff at the shop"
+},
+{
+"s": 3650.5,
+"e": 3652.5,
+"t": "Once you've read once you've reburbed"
+},
+{
+"s": 3653.1,
+"e": 3657.1,
+"t": "Who's sorry house"
+},
+{
+"s": 3657.1,
+"e": 3659.1,
+"t": "Oh, see that's what I want"
+},
+{
+"s": 3659.8,
+"e": 3661.8,
+"t": "I'm gonna rebirth again"
+},
+{
+"s": 3663.9,
+"e": 3669.3,
+"t": "Oh, I'm a silly goose it gets rid of all of it. Not just 10. That's sad"
+},
+{
+"s": 3670.2,
+"e": 3671.6,
+"t": "I spent so much money"
+},
+{
+"s": 3671.6,
+"e": 3678.4,
+"t": "Okay, so just buy enough luck to be able to rebirth because it will get rid of all of your luck when you rebirth"
+},
+{
+"s": 3679.0,
+"e": 3683.8,
+"t": "No, like even if you have extra that's really sad. I just spent a lot of money on that"
+},
+{
+"s": 3687.8,
+"e": 3691.4,
+"t": "I can't buy this because I don't have any rebirths. I'm I'm stuck"
+},
+{
+"s": 3692.2,
+"e": 3697.6,
+"t": "Okay, saying open the shop, but I need two rebirths, but then I can't rebirth because apparently I need the requirements"
+},
+{
+"s": 3698.7,
+"e": 3700.7,
+"t": "Oh"
+},
+{
+"s": 3700.7,
+"e": 3704.2,
+"t": "Are you okay? Okay. Okay coming back up is on the way"
+},
+{
+"s": 3704.9,
+"e": 3706.9,
+"t": "I just helped this guy out"
+},
+{
+"s": 3706.9,
+"e": 3710.9,
+"t": "Because I'm gonna oh shoot wait, where are you a child? Are you oh my god?"
+},
+{
+"s": 3710.9,
+"e": 3712.9,
+"t": "I just died. I was trying to help him"
+},
+{
+"s": 3713.9,
+"e": 3719.3,
+"t": "Oh, okay. I'm here. I need to buy a better weapon. Oh, I can't come inside though until your thing unlocks 12 seconds"
+},
+{
+"s": 3719.4,
+"e": 3721.4,
+"t": "Okay, 10 seconds. Where's mine?"
+},
+{
+"s": 3722.6,
+"e": 3726.0,
+"t": "You've been seen him by the knee knee. Okay. Okay. I can help I can help. I can help"
+},
+{
+"s": 3728.4,
+"e": 3730.4,
+"t": "I'm here. I'm here. All right"
+},
+{
+"s": 3730.4,
+"e": 3733.0,
+"t": "Every birth get out of here get out of here"
+},
+{
+"s": 3735.5,
+"e": 3739.2,
+"t": "You're a bad man"
+},
+{
+"s": 3739.2,
+"e": 3741.9,
+"t": "Okay, can you wait until I'm outside the lock it though. Yeah, yeah, yeah"
+},
+{
+"s": 3742.5,
+"e": 3744.0,
+"t": "Get out of here. All right. We're out"
+},
+{
+"s": 3745.2,
+"e": 3748.7,
+"t": "Shoot"
+},
+{
+"s": 3748.7,
+"e": 3753.5,
+"t": "Okay, you want that? No, I got him. Okay. I'm logging here. Hey bang"
+},
+{
+"s": 3754.7,
+"e": 3756.7,
+"t": "Oh my god. Oh my god. No. No. No. No. No. No"
+},
+{
+"s": 3760.0,
+"e": 3762.0,
+"t": "W"
+},
+{
+"s": 3762.6,
+"e": 3764.6,
+"t": "How about the homies and we're good"
+},
+{
+"s": 3765.0,
+"e": 3770.2,
+"t": "Her plan thing for the five gifted Wow. Thank you so much. I really appreciate it. Thank you. Thank you. Thank you"
+},
+{
+"s": 3770.2,
+"e": 3772.2,
+"t": "I'm having a great"
+},
+{
+"s": 3772.2,
+"e": 3774.2,
+"t": "Fun too"
+},
+{
+"s": 3775.1,
+"e": 3777.1,
+"t": "I was asking if there's like"
+},
+{
+"s": 3778.0,
+"e": 3780.8,
+"t": "How do I transition because you guys are just having too much fun"
+},
+{
+"s": 3782.1,
+"e": 3787.5,
+"t": "I know we have like other game modes to play, but jody and I will be here on brain rot. No, it's okay. It's okay"
+},
+{
+"s": 3788.0,
+"e": 3795.9,
+"t": "Really good time. We can go. I know. I know we have other game modes to play but like I get it. I'm getting your two story though"
+},
+{
+"s": 3797.5,
+"e": 3800.0,
+"t": "Okay, let me I'm a rebirth one more time"
+},
+{
+"s": 3800.4,
+"e": 3803.8,
+"t": "Rebirthing also next magical event. It's like in 12 minutes"
+},
+{
+"s": 3804.8,
+"e": 3806.8,
+"t": "Guys"
+},
+{
+"s": 3807.5,
+"e": 3809.6,
+"t": "And guys"
+},
+{
+"s": 3809.6,
+"e": 3815.6,
+"t": "Okay, let me I'm gonna fill I'm gonna check out the new shop. Oh, let's get jody one rebirth, right? Because she doesn't"
+},
+{
+"s": 3816.2,
+"e": 3818.2,
+"t": "Oh, okay, okay"
+},
+{
+"s": 3819.4,
+"e": 3831.9,
+"t": "That's one slot so"
+},
+{
+"s": 3834.2,
+"e": 3836.3,
+"t": "Gosh guys, I got a second floor. How?"
+},
+{
+"s": 3837.5,
+"e": 3840.1,
+"t": "I don't know. I think I just rebirth"
+},
+{
+"s": 3844.6,
+"e": 3846.6,
+"t": "How to get second floor"
+},
+{
+"s": 3846.9,
+"e": 3858.4,
+"t": "Not here"
+},
+{
+"s": 3858.4,
+"e": 3865.7,
+"t": "Do I just get it from reburthing?"
+},
+{
+"s": 3865.7,
+"e": 3867.7,
+"t": "Oh my gosh. I lock for 80 seconds now"
+},
+{
+"s": 3869.0,
+"e": 3874.4,
+"t": "The um progression of this is is really nice the fact that like every time you rebirth"
+},
+{
+"s": 3875.6,
+"e": 3877.6,
+"t": "It it locks. Oh"
+},
+{
+"s": 3878.3,
+"e": 3881.5,
+"t": "It locks your base for longer. It's kind of lit"
+},
+{
+"s": 3885.6,
+"e": 3889.9,
+"t": "Yo, I'm getting spawned came from my base. I can come help. Let me rebirth"
+},
+{
+"s": 3890.4,
+"e": 3895.6,
+"t": "This guy's open in 15 seconds. Oh my god. I gotta go"
+},
+{
+"s": 3897.2,
+"e": 3900.6,
+"t": "This guy. Well, I'm gonna protect him though. I don't like this guy. I don't like this guy"
+},
+{
+"s": 3901.3,
+"e": 3906.1,
+"t": "Hey, buddy. This place camping you. I don't know. I've made it. I made an Emmy enemy out of this man"
+},
+{
+"s": 3908.5,
+"e": 3914.4,
+"t": "Protect you. I'll protect you bro. I'm a hero"
+},
+{
+"s": 3916.2,
+"e": 3918.2,
+"t": "How do I upgrade from base?"
+},
+{
+"s": 3918.5,
+"e": 3934.9,
+"t": "Oh my god dr. Dooms back bro like oh my house man. How much?"
+},
+{
+"s": 3937.3,
+"e": 3938.8,
+"t": "Oh"
+},
+{
+"s": 3938.8,
+"e": 3940.8,
+"t": "Assasino"
+},
+{
+"s": 3940.8,
+"e": 3943.8,
+"t": "Okay, we probably should play a different game"
+},
+{
+"s": 3944.8,
+"e": 3949.7,
+"t": "Something really good for me. All right. No, who is he what's his name? Oh, no. No, I don't know. I don't know"
+},
+{
+"s": 3949.7,
+"e": 3951.7,
+"t": "I think oh is this guy this umbrella?"
+},
+{
+"s": 3952.2,
+"e": 3956.2,
+"t": "Oh wait that guy's right there for me too. Okay. Okay. Okay. Okay"
+},
+{
+"s": 3957.2,
+"e": 3961.5,
+"t": "It's my really good one. It's the 2.76 bill one"
+},
+{
+"s": 3962.8,
+"e": 3964.1,
+"t": "Is he gone?"
+},
+{
+"s": 3964.2,
+"e": 3966.0,
+"t": "Well, his thing is"
+},
+{
+"s": 3966.0,
+"e": 3968.0,
+"t": "He's singing. He's in his base"
+},
+{
+"s": 3969.8,
+"e": 3972.8,
+"t": "Luck tier to love. Oh, I need to start luck. Okay"
+},
+{
+"s": 3973.9,
+"e": 3977.6,
+"t": "Oh my gosh. I have a second floor now. I'm gonna buy a bunch of brain rot. Mm. Yes"
+},
+{
+"s": 3979.5,
+"e": 3981.5,
+"t": "Yes"
+},
+{
+"s": 3982.0,
+"e": 3988.1,
+"t": "Um, okay. Should we say it's 440 at 445? I feel like we have to go to the next game"
+},
+{
+"s": 3990.2,
+"e": 3992.2,
+"t": "Look"
+},
+{
+"s": 3992.2,
+"e": 3998.0,
+"t": "I'm down. I'm down. Yeah, that's what I was saying too. I was saying that's so good that the others are also probably so good"
+},
+{
+"s": 3998.5,
+"e": 4003.5,
+"t": "I just I was saying that we should probably we should probably we should probably"
+},
+{
+"s": 4004.0,
+"e": 4008.1,
+"t": "Still from this guy back because now I'm like mad at him and then yes. Yes"
+},
+{
+"s": 4009.8,
+"e": 4014.4,
+"t": "He told me he's gonna close it. I just closed it. You just you just saw him. Yeah. Yeah, um"
+},
+{
+"s": 4014.4,
+"e": 4016.2,
+"t": "Do you have another one for you?"
+},
+{
+"s": 4016.2,
+"e": 4022.5,
+"t": "I think I have to wait a lot for 18 seconds. You're already bro. Oh, let's kind of just slap the crap out of me"
+},
+{
+"s": 4025.2,
+"e": 4031.5,
+"t": "Is there I feel like oh man. I wish there was like a timer on my screen so I could know how long I had to before I had to get home"
+},
+{
+"s": 4032.4,
+"e": 4037.8,
+"t": "Oh, I still got 70 seconds. I'm close. Oh, no, no"
+},
+{
+"s": 4042.3,
+"e": 4044.3,
+"t": "Bumbumbin"
+},
+{
+"s": 4045.8,
+"e": 4047.8,
+"t": "New favorite. That's a new favorite"
+},
+{
+"s": 4048.7,
+"e": 4054.5,
+"t": "Okay, this guy is just sitting in his base. It's all he's it's all he has whatever"
+},
+{
+"s": 4055.1,
+"e": 4060.7,
+"t": "I'm rich and I have a gingerbread house. Uh-huh. All right. I done. You're going in. Oh my gosh"
+},
+{
+"s": 4060.8,
+"e": 4063.2,
+"t": "I just hit the trillions told told me told"
+},
+{
+"s": 4064.3,
+"e": 4066.3,
+"t": "For you my goodness"
+},
+{
+"s": 4074.6,
+"e": 4079.5,
+"t": "My first trillion dollars. Yes. I was so pretty here. Wow, it's happening"
+},
+{
+"s": 4081.4,
+"e": 4090.7,
+"t": "Holy upgrades"
+},
+{
+"s": 4093.7,
+"e": 4095.7,
+"t": "Oh my gosh. I run faster now w"
+},
+{
+"s": 4097.6,
+"e": 4102.8,
+"t": "Having a really fun time just collecting my money. Yeah me too. I don't know why doesn't this one make me any money"
+},
+{
+"s": 4102.9,
+"e": 4104.9,
+"t": "Oh, it's every three minutes"
+},
+{
+"s": 4107.5,
+"e": 4113.2,
+"t": "Guys 26 seconds till gate opens 26 seconds everybody. Holy crap. We have a vendetta"
+},
+{
+"s": 4113.4,
+"e": 4121.4,
+"t": "I would already say I'm petty. We have a vendetta. Oh wait. Um, where's he live? He's a cross for me parallel for me"
+},
+{
+"s": 4121.4,
+"e": 4127.5,
+"t": "His name is a copy that heard heard it opens in probably 10 seconds from now heard. I'm ready"
+},
+{
+"s": 4129.0,
+"e": 4130.6,
+"t": "I'm running"
+},
+{
+"s": 4130.6,
+"e": 4137.0,
+"t": "I'm hiding in the I'm hiding in that. Oh, he's in there. He's it. Mm. Oh, you got the stream open"
+},
+{
+"s": 4139.1,
+"e": 4141.1,
+"t": "I told you he streams like"
+},
+{
+"s": 4141.6,
+"e": 4143.6,
+"t": "I told you"
+},
+{
+"s": 4143.6,
+"e": 4148.1,
+"t": "That guy. Yeah"
+},
+{
+"s": 4149.0,
+"e": 4153.5,
+"t": "I actually know as a signal. Oh, no"
+},
+{
+"s": 4161.5,
+"e": 4165.9,
+"t": "Oh, I think it's like nobody has gotten this brain rot in their house"
+},
+{
+"s": 4167.3,
+"e": 4173.3,
+"t": "I can't purchase. Oh, I also can't purchase. Oh, I need more room. Wait. No, I have a second floor. What do you mean?"
+},
+{
+"s": 4173.8,
+"e": 4175.8,
+"t": "Oh my gosh, it's all full"
+},
+{
+"s": 4176.4,
+"e": 4178.4,
+"t": "Wow, I'll be out here buying"
+},
+{
+"s": 4181.8,
+"e": 4183.8,
+"t": "Drag it through teeny"
+},
+{
+"s": 4184.7,
+"e": 4186.7,
+"t": "All right, yo"
+},
+{
+"s": 4186.7,
+"e": 4191.6,
+"t": "Don't be that's a very one. Don't be tough. Don't be tough. Don't be tough. Don't be tough. Don't be tough"
+},
+{
+"s": 4191.7,
+"e": 4193.7,
+"t": "Don't be tough. Don't be tough"
+},
+{
+"s": 4194.3,
+"e": 4196.3,
+"t": "Is it time to move on?"
+},
+{
+"s": 4196.3,
+"e": 4198.3,
+"t": "Can I like buy to my house?"
+},
+{
+"s": 4198.9,
+"e": 4200.9,
+"t": "And then we can go"
+},
+{
+"s": 4201.1,
+"e": 4202.1,
+"t": "Yes"
+},
+{
+"s": 4202.1,
+"e": 4204.1,
+"t": "What if I see him from the umbrella guy"
+},
+{
+"s": 4204.9,
+"e": 4209.8,
+"t": "That guy is stream sniping. He won't let you. You won't you will not be able to snipe from him"
+},
+{
+"s": 4210.7,
+"e": 4214.7,
+"t": "If you leave the house, he's in your house. If you go to his house, he's in his house"
+},
+{
+"s": 4217.9,
+"e": 4219.9,
+"t": "Rose glued to the minimap"
+},
+{
+"s": 4223.9,
+"e": 4229.7,
+"t": "Uncollected brain rot"
+},
+{
+"s": 4229.8,
+"e": 4231.8,
+"t": "I should write it about my"
+},
+{
+"s": 4231.8,
+"e": 4233.1,
+"t": "these things"
+},
+{
+"s": 4233.1,
+"e": 4235.1,
+"t": "Should probably put these down"
+},
+{
+"s": 4235.1,
+"e": 4243.0,
+"t": "I need my room and my base money, but I don't have it. I feel like this is my best brain rot"
+},
+{
+"s": 4243.0,
+"e": 4245.0,
+"t": "I"
+},
+{
+"s": 4246.7,
+"e": 4248.7,
+"t": "Me"
+},
+{
+"s": 4265.5,
+"e": 4270.3,
+"t": "This umbrella just walked out of his house. He's outside of his house. I'm gonna keep him stood locked outside of his house"
+},
+{
+"s": 4271.4,
+"e": 4272.8,
+"t": "Ooh"
+},
+{
+"s": 4272.8,
+"e": 4275.1,
+"t": "I don't know when his thing is opening"
+},
+{
+"s": 4277.9,
+"e": 4280.2,
+"t": "Hey, dude. Hey, do you think it's messed up if we you know"
+},
+{
+"s": 4281.4,
+"e": 4283.4,
+"t": "He's running back"
+},
+{
+"s": 4288.4,
+"e": 4289.6,
+"t": "Hello"
+},
+{
+"s": 4291.3,
+"e": 4295.9,
+"t": "Wait, this is kind of crazy that I I only have no more room. I can freeze"
+},
+{
+"s": 4296.7,
+"e": 4298.7,
+"t": "Okay, that means it's time to move on"
+},
+{
+"s": 4299.9,
+"e": 4302.7,
+"t": "It is it is time to move on screw you umbrella piece"
+},
+{
+"s": 4304.1,
+"e": 4305.8,
+"t": "This a banger though"
+},
+{
+"s": 4306.6,
+"e": 4309.6,
+"t": "Uh, should we leave john or does it leave"
+},
+{
+"s": 4310.5,
+"e": 4313.7,
+"t": "Or if you leave will it will we leave you know what I mean?"
+},
+{
+"s": 4316.4,
+"e": 4318.4,
+"t": "Trying to figure that out. They changed the ui"
+},
+{
+"s": 4319.8,
+"e": 4320.9,
+"t": "Uh"
+},
+{
+"s": 4321.0,
+"e": 4322.5,
+"t": "Return to lobby"
+},
+{
+"s": 4322.5,
+"e": 4324.3,
+"t": "Return to lobby"
+},
+{
+"s": 4324.3,
+"e": 4325.1,
+"t": "Yep"
+},
+{
+"s": 4325.1,
+"e": 4327.1,
+"t": "All right, bye bay. So I'll miss you"
+},
+{
+"s": 4329.2,
+"e": 4332.8,
+"t": "Return to lobby, which is a button where I know"
+},
+{
+"s": 4333.8,
+"e": 4334.9,
+"t": "Oh, there we go"
+},
+{
+"s": 4334.9,
+"e": 4337.4,
+"t": "Wow, what what an experience guys"
+},
+{
+"s": 4338.1,
+"e": 4340.1,
+"t": "That was your sister"
+},
+{
+"s": 4341.8,
+"e": 4343.8,
+"t": "Dude, that is dangerous"
+},
+{
+"s": 4343.8,
+"e": 4345.8,
+"t": "I get it too. That was crazy"
+},
+{
+"s": 4346.1,
+"e": 4347.2,
+"t": "That was uh"
+},
+{
+"s": 4347.2,
+"e": 4350.9,
+"t": "steel the brain rot by farons, which is a"
+},
+{
+"s": 4351.9,
+"e": 4353.6,
+"t": "User-made"
+},
+{
+"s": 4353.6,
+"e": 4357.4,
+"t": "Midi game that you guys can play in fortnite if you guys are interested. I that was a blast"
+},
+{
+"s": 4357.9,
+"e": 4361.4,
+"t": "Should we just go down the list slayer legends? Yeah, y'all right"
+},
+{
+"s": 4363.2,
+"e": 4367.9,
+"t": "No, I literally uh the text my sister right now and just and like"
+},
+{
+"s": 4371.1,
+"e": 4376.8,
+"t": "We just played fortnite brain rot and I totally get it now"
+},
+{
+"s": 4377.9,
+"e": 4379.9,
+"t": "That was so fun"
+},
+{
+"s": 4381.7,
+"e": 4383.1,
+"t": "Oh"
+},
+{
+"s": 4383.1,
+"e": 4388.8,
+"t": "Man, yeah, that was a banger. That was a banger visit lodge. Oh, is this this is like uh"
+},
+{
+"s": 4391.9,
+"e": 4393.9,
+"t": "Oh my god big gooby guy"
+},
+{
+"s": 4395.3,
+"e": 4398.1,
+"t": "On gun daily to unwrap christmas presents"
+},
+{
+"s": 4398.1,
+"e": 4400.1,
+"t": "Kardashians in the shop"
+},
+{
+"s": 4402.4,
+"e": 4404.4,
+"t": "Amazing"
+},
+{
+"s": 4405.2,
+"e": 4413.5,
+"t": "Did I get a"
+},
+{
+"s": 4413.5,
+"e": 4415.5,
+"t": "Snowbird very cute"
+},
+{
+"s": 4418.9,
+"e": 4420.1,
+"t": "Okay"
+},
+{
+"s": 4420.1,
+"e": 4421.6,
+"t": "now"
+},
+{
+"s": 4421.6,
+"e": 4425.8,
+"t": "Now we are going to play slayer legends by shock maps"
+},
+{
+"s": 4426.5,
+"e": 4431.4,
+"t": "Uh pick your breathing style then grind levels and stats as you fight your way through bosses"
+},
+{
+"s": 4432.1,
+"e": 4436.7,
+"t": "Collect 150 items along the way to power up your build play solo or with friends"
+},
+{
+"s": 4438.0,
+"e": 4440.0,
+"t": "Okay, the next one"
+},
+{
+"s": 4440.0,
+"e": 4446.6,
+"t": "We grind levels and stats you fight your way through bosses collect 150 plus items along the way and power up your build"
+},
+{
+"s": 4448.6,
+"e": 4450.6,
+"t": "and uh"
+},
+{
+"s": 4451.5,
+"e": 4452.8,
+"t": "Yeah"
+},
+{
+"s": 4452.8,
+"e": 4458.0,
+"t": "I feel like I won't know until I we actually get in the game same with the fortnite brain. Oh, oh, jeez"
+},
+{
+"s": 4458.5,
+"e": 4462.4,
+"t": "I keep forgetting to ready up ready to give me a little I like that"
+},
+{
+"s": 4463.6,
+"e": 4467.6,
+"t": "I texted my sister and told her we played it and we loved it and she was like, oh my gosh"
+},
+{
+"s": 4467.7,
+"e": 4470.7,
+"t": "If you guys get into it, I can give you some of my brain rot"
+},
+{
+"s": 4471.8,
+"e": 4475.9,
+"t": "Um for the viewers at home. My sister is 39 years old"
+},
+{
+"s": 4476.6,
+"e": 4482.9,
+"t": "Like I'm not this is not a younger sister. I'm talking about um, it's it's wonderful gaming runs in the family"
+},
+{
+"s": 4483.3,
+"e": 4485.3,
+"t": "It's truly awesome"
+},
+{
+"s": 4485.3,
+"e": 4488.3,
+"t": "To give her v bucks for christmas. I know I did"
+},
+{
+"s": 4489.0,
+"e": 4491.2,
+"t": "I did like for every occasion"
+},
+{
+"s": 4491.2,
+"e": 4495.3,
+"t": "I'm not even kidding. I get her v bucks and it's probably one of the favorite parts of"
+},
+{
+"s": 4496.0,
+"e": 4498.0,
+"t": "the gift that I give her"
+},
+{
+"s": 4504.1,
+"e": 4508.3,
+"t": "No, no joke if I if I did a hundred if I swept a hundred dollars on the v bucks"
+},
+{
+"s": 4508.3,
+"e": 4510.3,
+"t": "I could have done like a hundred for a second"
+},
+{
+"s": 4513.1,
+"e": 4519.9,
+"t": "Whoa"
+},
+{
+"s": 4519.9,
+"e": 4523.9,
+"t": "Okay, what how do they make an intro for"
+},
+{
+"s": 4526.2,
+"e": 4528.2,
+"t": "Open sword chest"
+},
+{
+"s": 4530.8,
+"e": 4534.8,
+"t": "Whoa"
+},
+{
+"s": 4534.8,
+"e": 4539.0,
+"t": "Got it"
+},
+{
+"s": 4539.0,
+"e": 4541.0,
+"t": "Come up here. Cut the training post"
+},
+{
+"s": 4554.2,
+"e": 4558.1,
+"t": "Okay, we have someone in here called I hust hust hust. Wait. Jody. Do you know that one?"
+},
+{
+"s": 4559.0,
+"e": 4561.0,
+"t": "No, what? Oh, man"
+},
+{
+"s": 4561.9,
+"e": 4568.0,
+"t": "What? No, it's just it just oh goes to show how not chronically online you are"
+},
+{
+"s": 4568.2,
+"e": 4574.1,
+"t": "It's okay. You don't need it. It's just we know I don't even know I don't get this one to be honest"
+},
+{
+"s": 4574.1,
+"e": 4580.1,
+"t": "I don't strike the training rod"
+},
+{
+"s": 4581.2,
+"e": 4588.1,
+"t": "Smack smack smack smack"
+},
+{
+"s": 4588.3,
+"e": 4592.4,
+"t": "next"
+},
+{
+"s": 4592.4,
+"e": 4594.4,
+"t": "Oh, we still need to smack the rock. Yeah"
+},
+{
+"s": 4597.4,
+"e": 4599.4,
+"t": "smack smack smack"
+},
+{
+"s": 4600.4,
+"e": 4614.8,
+"t": "Okay, and a third rock talk to this guy. I'm stuck in the rocket spot on me"
+},
+{
+"s": 4615.9,
+"e": 4620.3,
+"t": "I won't go through the portal. Oh choose my breathing style style. You'll be okay"
+},
+{
+"s": 4620.4,
+"e": 4624.3,
+"t": "A little bit right. Oh, nice. Okay. All right choose my breathing style"
+},
+{
+"s": 4625.3,
+"e": 4626.9,
+"t": "water"
+},
+{
+"s": 4626.9,
+"e": 4630.2,
+"t": "Increase your damage per hit on the same target"
+},
+{
+"s": 4631.3,
+"e": 4632.4,
+"t": "flame"
+},
+{
+"s": 4632.4,
+"e": 4638.8,
+"t": "Increase crit chance and critical hit steel 2.5 times damage thunder clap"
+},
+{
+"s": 4639.5,
+"e": 4644.3,
+"t": "Your first hit on each demon deals. I don't like specific, you know wind"
+},
+{
+"s": 4645.1,
+"e": 4649.3,
+"t": "Damage to demons below half health. Mm. Let's take the quiz"
+},
+{
+"s": 4651.0,
+"e": 4655.0,
+"t": "A demon blocks the road. What do you do first? Strike it before it even sees me"
+},
+{
+"s": 4655.3,
+"e": 4660.2,
+"t": "I'm doing the quiz to determine my breathing style. So I'll be a second by it's only three questions. I'll be right there"
+},
+{
+"s": 4661.4,
+"e": 4665.2,
+"t": "Uh, read its movements and wait for an opening charge and I read its movements"
+},
+{
+"s": 4665.2,
+"e": 4668.4,
+"t": "Of course your training partner falls behind you push them hard"
+},
+{
+"s": 4668.5,
+"e": 4673.7,
+"t": "They can take it cheer them on until they catch up slow down and train at their pace show them one fast trick that works"
+},
+{
+"s": 4673.7,
+"e": 4679.1,
+"t": "Oh, cheer them on they could do it. Okay. How do you carry a loss quietly? I keep it close and stay steady"
+},
+{
+"s": 4679.1,
+"e": 4683.7,
+"t": "I pour it all into one thing until I master it. I grieve then keep walking forward for them"
+},
+{
+"s": 4684.1,
+"e": 4688.9,
+"t": "Yes, I turn the pain into anger and the anger into strength flame. All right"
+},
+{
+"s": 4691.5,
+"e": 4695.9,
+"t": "What the breathing stance did you guys choose water fire?"
+},
+{
+"s": 4696.9,
+"e": 4698.9,
+"t": "I to him fire"
+},
+{
+"s": 4699.7,
+"e": 4700.9,
+"t": "Let's go"
+},
+{
+"s": 4700.9,
+"e": 4713.1,
+"t": "I'm gonna die"
+},
+{
+"s": 4713.1,
+"e": 4719.9,
+"t": "Oh, you guys are on the other side of this thing. Oh, talk to this guy"
+},
+{
+"s": 4721.5,
+"e": 4724.9,
+"t": "Open the way, please"
+},
+{
+"s": 4726.2,
+"e": 4728.2,
+"t": "I'm ready to fight"
+},
+{
+"s": 4732.5,
+"e": 4734.5,
+"t": "Yeah, frickin got that guy"
+},
+{
+"s": 4735.1,
+"e": 4736.5,
+"t": "Is already dead"
+},
+{
+"s": 4736.5,
+"e": 4738.5,
+"t": "Yes, I died"
+},
+{
+"s": 4739.1,
+"e": 4741.5,
+"t": "Oh, you're dead? I'm alive. No"
+},
+{
+"s": 4743.2,
+"e": 4745.2,
+"t": "Okay, out"
+},
+{
+"s": 4745.6,
+"e": 4747.6,
+"t": "Do we just keep slaying these demons?"
+},
+{
+"s": 4749.0,
+"e": 4753.1,
+"t": "Yeah, I think he's level for training"
+},
+{
+"s": 4753.1,
+"e": 4756.4,
+"t": "To level up training. It's one"
+},
+{
+"s": 4756.5,
+"e": 4764.1,
+"t": "Yeah, I'm like one topping now"
+},
+{
+"s": 4764.1,
+"e": 4766.1,
+"t": "Training level"
+},
+{
+"s": 4769.7,
+"e": 4778.8,
+"t": "Whoa"
+},
+{
+"s": 4778.8,
+"e": 4781.3,
+"t": "Took a right click. I can't tell"
+},
+{
+"s": 4781.3,
+"e": 4782.7,
+"t": "Oh, yeah, I do"
+},
+{
+"s": 4782.7,
+"e": 4784.5,
+"t": "Level up"
+},
+{
+"s": 4784.5,
+"e": 4793.6,
+"t": "Hey, hey, hey, hi. Hi. Hi. Yeah. I low-key keep with him. My bad"
+},
+{
+"s": 4800.5,
+"e": 4802.9,
+"t": "There's a man pushing. Yeah, I'm doing hecka damage"
+},
+{
+"s": 4804.4,
+"e": 4806.4,
+"t": "I found"
+},
+{
+"s": 4806.4,
+"e": 4808.4,
+"t": "You created this"
+},
+{
+"s": 4808.4,
+"e": 4810.4,
+"t": "Wait, what are you pushing me though training"
+},
+{
+"s": 4811.4,
+"e": 4816.3,
+"t": "Wait, the founders here. I only as a founder. Oh, oh founders probably like they played on lunch"
+},
+{
+"s": 4818.3,
+"e": 4820.3,
+"t": "Okay, well, he's fighting me. So"
+},
+{
+"s": 4825.0,
+"e": 4827.0,
+"t": "Oh"
+},
+{
+"s": 4830.5,
+"e": 4832.9,
+"t": "Okay, this is telling me to go where"
+},
+{
+"s": 4833.5,
+"e": 4838.4,
+"t": "Why we have big why we have big what about me board bounties"
+},
+{
+"s": 4839.7,
+"e": 4843.0,
+"t": "I'm gonna accept. Oh, I can't accept everything. Never mind. I need one more demon"
+},
+{
+"s": 4845.5,
+"e": 4848.5,
+"t": "Defeat three brute demons. Those are the big ones, right?"
+},
+{
+"s": 4850.6,
+"e": 4856.5,
+"t": "Up the little ones. Yeah, okay"
+},
+{
+"s": 4859.7,
+"e": 4863.6,
+"t": "Two"
+},
+{
+"s": 4863.6,
+"e": 4867.0,
+"t": "Hey, I do so much damage now"
+},
+{
+"s": 4867.2,
+"e": 4869.2,
+"t": "That was that was a banger to start on"
+},
+{
+"s": 4869.9,
+"e": 4872.3,
+"t": "It's okay. We're just like we're just going through you know"
+},
+{
+"s": 4873.9,
+"e": 4876.6,
+"t": "Bounty complete or we'll just go to the next one"
+},
+{
+"s": 4877.7,
+"e": 4879.2,
+"t": "Gonna be the next"
+},
+{
+"s": 4879.2,
+"e": 4881.1,
+"t": "Task someone loves this"
+},
+{
+"s": 4883.1,
+"e": 4885.3,
+"t": "If you go to the conveyor belt, these are the upgrades"
+},
+{
+"s": 4885.8,
+"e": 4888.8,
+"t": "This is really fortnight. Yeah, this is this is uh"
+},
+{
+"s": 4889.8,
+"e": 4894.7,
+"t": "Um go to your one bot use your gold to level up those things. I did level up. Yes"
+},
+{
+"s": 4895.9,
+"e": 4900.5,
+"t": "All right, now we kill and so developers can like make their own game within"
+},
+{
+"s": 4901.9,
+"e": 4906.3,
+"t": "Fortnite and this is one of the games that you can play"
+},
+{
+"s": 4908.0,
+"e": 4910.0,
+"t": "Claim your gift at the forge"
+},
+{
+"s": 4910.4,
+"e": 4915.4,
+"t": "This is one of the many games you can play this one is called slayer legends before this we were playing"
+},
+{
+"s": 4916.0,
+"e": 4918.0,
+"t": "steel the brain rot"
+},
+{
+"s": 4918.2,
+"e": 4922.8,
+"t": "So there's a couple there's a couple of different options. We're gonna be checking out a few different ones"
+},
+{
+"s": 4923.3,
+"e": 4928.3,
+"t": "Forget"
+},
+{
+"s": 4928.3,
+"e": 4931.6,
+"t": "My item is on the anvil and it's ready when the timer runs out"
+},
+{
+"s": 4932.2,
+"e": 4936.0,
+"t": "this anvil"
+},
+{
+"s": 4936.0,
+"e": 4938.0,
+"t": "collect at the smith hq"
+},
+{
+"s": 4939.4,
+"e": 4942.9,
+"t": "Oh"
+},
+{
+"s": 4942.9,
+"e": 4948.4,
+"t": "festival fox mask"
+},
+{
+"s": 4948.4,
+"e": 4950.6,
+"t": "inventory"
+},
+{
+"s": 4950.6,
+"e": 4956.7,
+"t": "flame sword"
+},
+{
+"s": 4956.7,
+"e": 4958.9,
+"t": "I can star it up, but I don't know how"
+},
+{
+"s": 4960.1,
+"e": 4962.5,
+"t": "inventory"
+},
+{
+"s": 4962.5,
+"e": 4964.5,
+"t": "flame sword star up"
+},
+{
+"s": 4965.0,
+"e": 4971.1,
+"t": "confirm"
+},
+{
+"s": 4971.1,
+"e": 4973.4,
+"t": "You four more fragments to star that up. Okay"
+},
+{
+"s": 4975.1,
+"e": 4977.1,
+"t": "unlock storm mountain too"
+},
+{
+"s": 4978.9,
+"e": 4981.5,
+"t": "Are you on unlock storm mountain too?"
+},
+{
+"s": 4985.8,
+"e": 4987.8,
+"t": "Uh"
+},
+{
+"s": 4988.0,
+"e": 4990.2,
+"t": "Storm mountain is that like your quest"
+},
+{
+"s": 4992.0,
+"e": 4995.7,
+"t": "Or is that your bounty or your your main quest? I guess my main quest"
+},
+{
+"s": 4996.5,
+"e": 5001.6,
+"t": "Unlock storm mountain too. I just like forged my sword and then upgraded it and"
+},
+{
+"s": 5005.8,
+"e": 5007.8,
+"t": "I have no idea what my question now"
+},
+{
+"s": 5007.8,
+"e": 5014.7,
+"t": "Monks unlock storm mountain too. Okay. Perfect. All right. Talk to the gatekeeper"
+},
+{
+"s": 5017.5,
+"e": 5019.5,
+"t": "Uh the gatekeeper this guy"
+},
+{
+"s": 5020.6,
+"e": 5026.6,
+"t": "I don't know it'd be like over here. Um storm mountain one. Okay. Maybe storm mountain two is over here"
+},
+{
+"s": 5027.4,
+"e": 5030.1,
+"t": "You need 5k gold training grounds. Okay"
+},
+{
+"s": 5030.8,
+"e": 5032.8,
+"t": "No"
+},
+{
+"s": 5032.8,
+"e": 5035.1,
+"t": "Uh the other idea 5k gold to unlock it"
+},
+{
+"s": 5035.9,
+"e": 5037.5,
+"t": "Yes"
+},
+{
+"s": 5037.5,
+"e": 5039.6,
+"t": "Okay, he's he's over here to the left of me"
+},
+{
+"s": 5040.8,
+"e": 5042.8,
+"t": "Like where everyone was fighting"
+},
+{
+"s": 5043.4,
+"e": 5047.5,
+"t": "I'm over here. I'm a fish. I'm gonna dress. I'm jumping. Yeah. Yeah. Yeah right here"
+},
+{
+"s": 5048.7,
+"e": 5051.4,
+"t": "I see okay unlock"
+},
+{
+"s": 5052.4,
+"e": 5054.4,
+"t": "new area"
+},
+{
+"s": 5054.4,
+"e": 5058.0,
+"t": "Okay, you know what this one is combat or you will not like this one as much"
+},
+{
+"s": 5058.9,
+"e": 5062.4,
+"t": "You are purely upgrading to have more better combat. Mm-hmm"
+},
+{
+"s": 5063.6,
+"e": 5066.4,
+"t": "I'm down to swap. We need people out the other ones"
+},
+{
+"s": 5068.3,
+"e": 5075.2,
+"t": "People now although I will say my I'm happy. No, we I mean we have three more to check out"
+},
+{
+"s": 5075.4,
+"e": 5079.9,
+"t": "Anyways, yeah, we have a lot to do a lot to do a little time. Yep"
+},
+{
+"s": 5080.8,
+"e": 5082.8,
+"t": "All right return to lobby"
+},
+{
+"s": 5082.9,
+"e": 5084.4,
+"t": "returning"
+},
+{
+"s": 5084.4,
+"e": 5089.9,
+"t": "That one was slayer legends by shock maps"
+},
+{
+"s": 5090.6,
+"e": 5092.6,
+"t": "And now we're gonna check out mini game"
+},
+{
+"s": 5093.3,
+"e": 5095.3,
+"t": "PvP"
+},
+{
+"s": 5096.6,
+"e": 5101.6,
+"t": "PvP okay jump in a rotating lineup of a hundred plus quick mini games. Oh, yeah, this sounds awesome"
+},
+{
+"s": 5101.9,
+"e": 5107.4,
+"t": "Like rising lava pillars color switch trick shot arena and knockback each round has different rules"
+},
+{
+"s": 5108.1,
+"e": 5110.1,
+"t": "bd ble"
+},
+{
+"s": 5110.1,
+"e": 5112.1,
+"t": "Okay, so we're gonna we're gonna this is gonna be like mini games"
+},
+{
+"s": 5112.3,
+"e": 5117.6,
+"t": "Which is gonna be awesome freaking love mini games. All right boxing dale. Let's go"
+},
+{
+"s": 5118.9,
+"e": 5120.4,
+"t": "box and a"
+},
+{
+"s": 5120.4,
+"e": 5121.9,
+"t": "Max and a"
+},
+{
+"s": 5121.9,
+"e": 5126.7,
+"t": "So I can make my own game. I don't know if like anybody. I actually don't know how it works"
+},
+{
+"s": 5126.7,
+"e": 5127.6,
+"t": "I"
+},
+{
+"s": 5127.6,
+"e": 5130.6,
+"t": "You know me myself personally don't make games so I don't know"
+},
+{
+"s": 5130.7,
+"e": 5134.5,
+"t": "But I'm pretty sure that you can use like the fortnite engine to make games. Yes"
+},
+{
+"s": 5135.4,
+"e": 5141.5,
+"t": "Hi jaylin castie for the prime. I appreciate it. Thank you. I think it's like pretty accessible to people"
+},
+{
+"s": 5143.1,
+"e": 5152.4,
+"t": "Sit till epic to make me a skin. What the heck? I don't I don't even have a skin. Oh, I'm so excited"
+},
+{
+"s": 5154.3,
+"e": 5166.0,
+"t": "I love mini games. Wait, how much is your sister make in brain rock?"
+},
+{
+"s": 5167.6,
+"e": 5171.9,
+"t": "Uh, I don't know I can ask her"
+},
+{
+"s": 5176.9,
+"e": 5178.9,
+"t": "Like I'm so curious what the end game"
+},
+{
+"s": 5179.9,
+"e": 5186.2,
+"t": "So what the end game like looks like when my sister and my niece were like really really in to this"
+},
+{
+"s": 5186.8,
+"e": 5190.5,
+"t": "Uh, they would wake up at 6 a.m. To do something"
+},
+{
+"s": 5190.6,
+"e": 5197.3,
+"t": "I don't know what it was but they would wake up at 6 a.m. To immediately hop on like you had to be on brain rot at 6 a.m"
+},
+{
+"s": 5197.3,
+"e": 5199.9,
+"t": "for some sort of like admin thing"
+},
+{
+"s": 5201.7,
+"e": 5204.2,
+"t": "And they did that event every day"
+},
+{
+"s": 5205.2,
+"e": 5211.4,
+"t": "Oh, yeah, they'll give you like they'll give you like the trillies. Yeah, I think she probably had a lot of money"
+},
+{
+"s": 5213.6,
+"e": 5216.8,
+"t": "Oh, what is this? Wait, what is this? Avoid the TNT"
+},
+{
+"s": 5217.4,
+"e": 5219.7,
+"t": "Tigers to someone as TNT"
+},
+{
+"s": 5220.7,
+"e": 5227.9,
+"t": "And we're trying to avoid them. Oh, I see them. I see them. Oh my god. Do I have infinite stem? Oh, no"
+},
+{
+"s": 5228.7,
+"e": 5236.0,
+"t": "I think he's behind me. I'm dead. Why am I stunned? Why are I stunned?"
+},
+{
+"s": 5236.8,
+"e": 5240.3,
+"t": "Wait"
+},
+{
+"s": 5240.3,
+"e": 5246.9,
+"t": "I'm in abuse. What is that? I'm the tagger. Oh, you shoot them to get it off bro. I thought it was a melee"
+},
+{
+"s": 5248.9,
+"e": 5251.3,
+"t": "You don't I thought I was just perma the tagger"
+},
+{
+"s": 5252.3,
+"e": 5258.3,
+"t": "Oh, oh no. Oh no. I see I see one left Sydney"
+},
+{
+"s": 5259.1,
+"e": 5265.9,
+"t": "Wait, I'm killing it. I think I've made it through each one every time. Wait, you guys are like dead dead"
+},
+{
+"s": 5266.8,
+"e": 5269.2,
+"t": "Yeah, oh no, he got me. He got me"
+},
+{
+"s": 5272.4,
+"e": 5275.2,
+"t": "He's floating at four three two"
+},
+{
+"s": 5276.2,
+"e": 5279.7,
+"t": "No"
+},
+{
+"s": 5279.7,
+"e": 5286.3,
+"t": "No"
+},
+{
+"s": 5286.3,
+"e": 5288.0,
+"t": "It's crazy. I can tell who this is from the back"
+},
+{
+"s": 5291.6,
+"e": 5293.1,
+"t": "Insane suit"
+},
+{
+"s": 5293.1,
+"e": 5299.9,
+"t": "Hi, Jess. Thank you so much for 83 months. I appreciate it. Thank you. We're gonna go back for the tier one"
+},
+{
+"s": 5300.7,
+"e": 5302.7,
+"t": "Good to see you"
+},
+{
+"s": 5303.7,
+"e": 5306.9,
+"t": "Yeah, we're playing fortnight we're playing fortnight minigames"
+},
+{
+"s": 5307.8,
+"e": 5309.8,
+"t": "whoa"
+},
+{
+"s": 5310.2,
+"e": 5321.3,
+"t": "Boom. Oh"
+},
+{
+"s": 5321.4,
+"e": 5323.2,
+"t": "defeat"
+},
+{
+"s": 5323.2,
+"e": 5329.6,
+"t": "That's pretty awesome. That's the person that won last time. No, I just remember their red banner"
+},
+{
+"s": 5343.1,
+"e": 5345.1,
+"t": "uh the pillars lomo"
+},
+{
+"s": 5346.5,
+"e": 5348.5,
+"t": "Knockback. I don't have money to"
+},
+{
+"s": 5349.6,
+"e": 5353.2,
+"t": "You can't vote unless you have 500 roll. That's for five extra votes"
+},
+{
+"s": 5353.9,
+"e": 5355.3,
+"t": "Oh"
+},
+{
+"s": 5355.3,
+"e": 5357.3,
+"t": "The pillars"
+},
+{
+"s": 5357.3,
+"e": 5359.2,
+"t": "Super pickaxe"
+},
+{
+"s": 5359.2,
+"e": 5360.4,
+"t": "Hellers"
+},
+{
+"s": 5360.4,
+"e": 5369.7,
+"t": "I'm in"
+},
+{
+"s": 5369.7,
+"e": 5371.3,
+"t": "What?"
+},
+{
+"s": 5371.3,
+"e": 5373.3,
+"t": "I think we're trying to"
+},
+{
+"s": 5373.3,
+"e": 5376.1,
+"t": "Random item. Oh, I see you need to stay on your pillar"
+},
+{
+"s": 5376.9,
+"e": 5381.8,
+"t": "But there's people who fight against you. Oh my gosh everybody's building. I have never played build"
+},
+{
+"s": 5382.2,
+"e": 5384.2,
+"t": "I don't know how to build. I don't know how to change it"
+},
+{
+"s": 5384.4,
+"e": 5388.1,
+"t": "I thought right change my math. Uh, which is my keybinds, bro? Uh"
+},
+{
+"s": 5394.9,
+"e": 5398.3,
+"t": "Guys, I'm scared"
+},
+{
+"s": 5398.3,
+"e": 5402.5,
+"t": "I don't know what I'm doing"
+},
+{
+"s": 5402.5,
+"e": 5404.5,
+"t": "Guys, I'm sorry. I'm sorry. I'm sorry"
+},
+{
+"s": 5407.4,
+"e": 5409.4,
+"t": "Wait, that's you have a good"
+},
+{
+"s": 5409.9,
+"e": 5411.9,
+"t": "I have a gun. Oh my gosh. I have a gun too"
+},
+{
+"s": 5414.5,
+"e": 5415.4,
+"t": "um"
+},
+{
+"s": 5415.4,
+"e": 5416.3,
+"t": "Okay"
+},
+{
+"s": 5416.3,
+"e": 5418.3,
+"t": "Building fortnight building"
+},
+{
+"s": 5418.6,
+"e": 5422.6,
+"t": "I don't want to build. Oh, I accidentally just I'm stuck underneath my own stairs"
+},
+{
+"s": 5423.6,
+"e": 5426.0,
+"t": "Um, how do you build? How do I get out?"
+},
+{
+"s": 5427.1,
+"e": 5431.5,
+"t": "How do I get out of my building? I had so much fun until I died. Okay. Okay. Okay"
+},
+{
+"s": 5432.8,
+"e": 5437.6,
+"t": "Oh, I shot my own building. Okay. Okay. No problem. Oh, oh, oh"
+},
+{
+"s": 5438.7,
+"e": 5443.1,
+"t": "I'm in the storm. How do I get out of the storm? Oh in the so in the what?"
+},
+{
+"s": 5444.6,
+"e": 5448.7,
+"t": "Wait, this is fun. Wait, this is sick. Wait, I don't understand it"
+},
+{
+"s": 5452.5,
+"e": 5455.7,
+"t": "My sister just logged in to tell me how much money she has"
+},
+{
+"s": 5456.5,
+"e": 5459.3,
+"t": "I have 126.7"
+},
+{
+"s": 5460.1,
+"e": 5462.0,
+"t": "She"
+},
+{
+"s": 5462.0,
+"e": 5465.7,
+"t": "Key. I don't know. I don't even know what that means. I think that was past"
+},
+{
+"s": 5466.4,
+"e": 5467.9,
+"t": "Billion"
+},
+{
+"s": 5467.9,
+"e": 5471.9,
+"t": "Like one pet. I don't know"
+},
+{
+"s": 5474.4,
+"e": 5476.4,
+"t": "Oh, it's hush hush hush"
+},
+{
+"s": 5477.0,
+"e": 5479.0,
+"t": "126.7 g"
+},
+{
+"s": 5481.8,
+"e": 5483.8,
+"t": "Let's guess"
+},
+{
+"s": 5484.6,
+"e": 5488.0,
+"t": "I don't know. I've oh it might be quintillions"
+},
+{
+"s": 5488.8,
+"e": 5490.8,
+"t": "It might be quintillions"
+},
+{
+"s": 5490.8,
+"e": 5492.8,
+"t": "Way more sense. Yeah"
+},
+{
+"s": 5493.1,
+"e": 5495.1,
+"t": "Can we play full piece?"
+},
+{
+"s": 5496.4,
+"e": 5499.6,
+"t": "It's what I need. I need to know what this is"
+},
+{
+"s": 5504.0,
+"e": 5507.0,
+"t": "Wait color drop and fortnight's awesome. Everyone voted for this"
+},
+{
+"s": 5507.9,
+"e": 5509.9,
+"t": "Oh, it must be a good one"
+},
+{
+"s": 5509.9,
+"e": 5512.4,
+"t": "I can reach the shown color before the arena drops"
+},
+{
+"s": 5515.9,
+"e": 5516.8,
+"t": "What am I doing?"
+},
+{
+"s": 5516.8,
+"e": 5519.9,
+"t": "Safe color is pink. So you just have to get on pink"
+},
+{
+"s": 5521.5,
+"e": 5527.7,
+"t": "Yeah, you have a gun. Oh, man. I died. It's very fun. Oh god. Sorry, dirty"
+},
+{
+"s": 5527.9,
+"e": 5532.5,
+"t": "Oh, okay. Well, there's a man behind me. So oh it lands you on the safe color. That's kind of nice"
+},
+{
+"s": 5533.6,
+"e": 5535.6,
+"t": "Oh, man"
+},
+{
+"s": 5536.5,
+"e": 5537.8,
+"t": "Wow"
+},
+{
+"s": 5537.8,
+"e": 5539.8,
+"t": "I told I told I told I told I told I told"
+},
+{
+"s": 5543.7,
+"e": 5545.7,
+"t": "Yeah, these people are so good"
+},
+{
+"s": 5552.6,
+"e": 5558.4,
+"t": "Safe color red. I'm on red. Oh my god. Everybody's fighting. I'm scared ready fast bear. Wait. I'll get him for you"
+},
+{
+"s": 5558.4,
+"e": 5560.6,
+"t": "Oh my that has to got that has to be mad. Got him. Got him. Got him"
+},
+{
+"s": 5562.1,
+"e": 5564.1,
+"t": "Oh my gosh. Oh, oh my gosh"
+},
+{
+"s": 5564.7,
+"e": 5566.5,
+"t": "They color red"
+},
+{
+"s": 5566.5,
+"e": 5568.6,
+"t": "Oh, I'm just on camping people. I feel bad now"
+},
+{
+"s": 5574.4,
+"e": 5577.2,
+"t": "Seven"
+},
+{
+"s": 5577.2,
+"e": 5581.4,
+"t": "I'm gonna make it. I'm gonna make it by being a rat by the way. I'm being a rat"
+},
+{
+"s": 5582.3,
+"e": 5585.3,
+"t": "200"
+},
+{
+"s": 5585.3,
+"e": 5587.0,
+"t": "Safe color green"
+},
+{
+"s": 5587.0,
+"e": 5595.8,
+"t": "200"
+},
+{
+"s": 5595.8,
+"e": 5598.7,
+"t": "defeat. I don't get the I I don't get the the"
+},
+{
+"s": 5599.8,
+"e": 5601.8,
+"t": "reload time of"
+},
+{
+"s": 5603.3,
+"e": 5605.3,
+"t": "It's weird. I don't get the reload time"
+},
+{
+"s": 5608.1,
+"e": 5611.1,
+"t": "I'm getting really into these games. I don't know if you guys can tell"
+},
+{
+"s": 5611.7,
+"e": 5613.7,
+"t": "It's in your blood"
+},
+{
+"s": 5613.7,
+"e": 5616.6,
+"t": "Although we can claim our daily reward. I got two diamonds"
+},
+{
+"s": 5617.5,
+"e": 5619.5,
+"t": "I"
+},
+{
+"s": 5627.9,
+"e": 5637.1,
+"t": "Like what he did though find the murderer and survive. I'm innocent"
+},
+{
+"s": 5638.6,
+"e": 5645.2,
+"t": "I'm innocent. I'm innocent. I'm I'm innocent too. No, he's not. I'm innocent"
+},
+{
+"s": 5645.6,
+"e": 5649.0,
+"t": "I'm innocent. How am I supposed to know? I think maybe you can"
+},
+{
+"s": 5649.0,
+"e": 5651.0,
+"t": "Oh"
+},
+{
+"s": 5666.9,
+"e": 5672.9,
+"t": "Wait, what am I supposed to do? What am I? How do I defend myself? Do I hide? Oh, I have to survive. Oh, oh, oh"
+},
+{
+"s": 5672.9,
+"e": 5676.1,
+"t": "I have a I have a boogie bomb boogie down. Oh"
+},
+{
+"s": 5676.1,
+"e": 5679.2,
+"t": "Are we going to hear it?"
+},
+{
+"s": 5680.4,
+"e": 5684.1,
+"t": "Did he have a gun? Did he have a gun? He had a gun. Yeah. Yeah. Yeah. Yeah. Oh"
+},
+{
+"s": 5686.3,
+"e": 5696.9,
+"t": "I can't tell if you think everyone's killing everybody. Okay, we're good. We're good. We're good. Wait, John"
+},
+{
+"s": 5696.9,
+"e": 5698.9,
+"t": "You have a gun. Why do you have a gun John?"
+},
+{
+"s": 5699.6,
+"e": 5704.3,
+"t": "Cuz I grabbed one of the ground. I don't know who's bad though. You are you are the murderer"
+},
+{
+"s": 5707.1,
+"e": 5710.2,
+"t": "I can't tell like what what makes a murderer. I"
+},
+{
+"s": 5711.1,
+"e": 5714.2,
+"t": "I see John and he has a gun. Wait that guy"
+},
+{
+"s": 5715.8,
+"e": 5720.7,
+"t": "Where's my gun wait, you can just pick them off the map. Well, yeah, I have something but"
+},
+{
+"s": 5722.1,
+"e": 5728.7,
+"t": "Then how do I know who the murderer is? Oh, no, is it the sword? So you not just kill people"
+},
+{
+"s": 5731.0,
+"e": 5736.3,
+"t": "It's me. It's me. Let's dance it out. We live really really nice. Let's go nice"
+},
+{
+"s": 5736.3,
+"e": 5741.4,
+"t": "I don't understand that. Okay, so the murderer has a sword and then you can pick up other stuff"
+},
+{
+"s": 5741.9,
+"e": 5746.9,
+"t": "Like in the map to help you. Gluting. Yeah, yeah, but uh, it's not in chess"
+},
+{
+"s": 5748.5,
+"e": 5750.8,
+"t": "Well, it doesn't matter. We're moved on to the next one anyways"
+},
+{
+"s": 5760.2,
+"e": 5763.1,
+"t": "Oh heck yeah, wait, how do you emo again?"
+},
+{
+"s": 5763.8,
+"e": 5765.8,
+"t": "Be"
+},
+{
+"s": 5765.8,
+"e": 5767.8,
+"t": "be"
+},
+{
+"s": 5768.1,
+"e": 5770.1,
+"t": "Be as in boy"
+},
+{
+"s": 5772.8,
+"e": 5778.0,
+"t": "Keep the high ground. Oh, no, it's build. I don't know how"
+},
+{
+"s": 5779.3,
+"e": 5784.4,
+"t": "Oh, I see. Oh, no, you just want to settle down. No, it's just you just want to do the shooting of you careful"
+},
+{
+"s": 5787.1,
+"e": 5789.1,
+"t": "Wait, this is"
+},
+{
+"s": 5790.1,
+"e": 5791.7,
+"t": "Wait, this is fun"
+},
+{
+"s": 5791.7,
+"e": 5794.4,
+"t": "Should I shoot them or just shoot the high? Shoot the floor shoot the floor"
+},
+{
+"s": 5795.1,
+"e": 5797.4,
+"t": "Because you want the the glass underneath them to break"
+},
+{
+"s": 5798.1,
+"e": 5800.2,
+"t": "But don't shoot me because we're friends. Okay"
+},
+{
+"s": 5801.2,
+"e": 5803.2,
+"t": "You shot"
+},
+{
+"s": 5806.5,
+"e": 5807.5,
+"t": "See"
+},
+{
+"s": 5807.5,
+"e": 5809.5,
+"t": "No, I should have the guy above you"
+},
+{
+"s": 5809.6,
+"e": 5811.6,
+"t": "Are you read it with barriers?"
+},
+{
+"s": 5812.1,
+"e": 5813.4,
+"t": "No"
+},
+{
+"s": 5813.4,
+"e": 5818.1,
+"t": "And I did not shoot you. We're gonna hunt. I'm reloading for eight billion years"
+},
+{
+"s": 5820.9,
+"e": 5824.0,
+"t": "You're going down sonic the hedgehog. I'm in the storm"
+},
+{
+"s": 5824.7,
+"e": 5826.7,
+"t": "I can't no scope your floor"
+},
+{
+"s": 5827.2,
+"e": 5829.3,
+"t": "Dude, the reload is actually insane"
+},
+{
+"s": 5830.9,
+"e": 5835.8,
+"t": "Wait, I don't understand. Is this guy not in the storm? He is. Is he not? I missed"
+},
+{
+"s": 5836.4,
+"e": 5840.6,
+"t": "Oh my god. Oh, no, you have your own individual storm. I see"
+},
+{
+"s": 5842.1,
+"e": 5850.0,
+"t": "Wait, do you know"
+},
+{
+"s": 5850.0,
+"e": 5853.0,
+"t": "I'm not understanding the storm mechanic here. I gotta keep it a buckaroo"
+},
+{
+"s": 5853.8,
+"e": 5858.8,
+"t": "Hey, wait, there's people still above me. Oh"
+},
+{
+"s": 5859.6,
+"e": 5861.6,
+"t": "Is the host"
+},
+{
+"s": 5861.9,
+"e": 5863.9,
+"t": "Wait, can you just 80s the gun? Yes"
+},
+{
+"s": 5864.8,
+"e": 5866.8,
+"t": "Yeah, I think so"
+},
+{
+"s": 5866.9,
+"e": 5870.7,
+"t": "That was awesome. I'm obsessed with this minigame one"
+},
+{
+"s": 5873.3,
+"e": 5875.3,
+"t": "I'm having an awesome time"
+},
+{
+"s": 5876.3,
+"e": 5880.6,
+"t": "Yeah, how do I claim my daily reward? Where do I do that? Hold it hold the click button. Oh"
+},
+{
+"s": 5882.2,
+"e": 5886.7,
+"t": "It's musical chairs edit course zone wars musical chairs sounds awesome"
+},
+{
+"s": 5887.2,
+"e": 5899.9,
+"t": "Guys look you put a lamp on to find a chair before the music stops"
+},
+{
+"s": 5900.7,
+"e": 5904.9,
+"t": "easy enough"
+},
+{
+"s": 5904.9,
+"e": 5908.2,
+"t": "Do I sit down?"
+},
+{
+"s": 5908.2,
+"e": 5913.3,
+"t": "Oh, no, you have grenade you have launched grenades. How do you sit down? I can't hear the music"
+},
+{
+"s": 5914.1,
+"e": 5916.9,
+"t": "I don't either"
+},
+{
+"s": 5916.9,
+"e": 5918.9,
+"t": "I think you can't sit down me"
+},
+{
+"s": 5920.7,
+"e": 5922.7,
+"t": "Is it"
+},
+{
+"s": 5932.2,
+"e": 5936.3,
+"t": "Wait, but does anyone hear music because I don't I don't hear any music"
+},
+{
+"s": 5936.9,
+"e": 5940.5,
+"t": "Get to a chair. It's okay. Five four three"
+},
+{
+"s": 5965.3,
+"e": 5967.3,
+"t": "Oh my god"
+},
+{
+"s": 5971.2,
+"e": 5973.2,
+"t": "Oh, oh no wait, what?"
+},
+{
+"s": 5974.0,
+"e": 5976.0,
+"t": "Where's this gun do?"
+},
+{
+"s": 5976.0,
+"e": 5977.2,
+"t": "I think it"
+},
+{
+"s": 5977.2,
+"e": 5981.5,
+"t": "Oh, Johnny. There's only two we have the team up last you and the other person away. We have to team up"
+},
+{
+"s": 5982.4,
+"e": 5984.4,
+"t": "Get a chair get a chair. I can't"
+},
+{
+"s": 5986.4,
+"e": 5988.4,
+"t": "Together"
+},
+{
+"s": 5988.4,
+"e": 5991.5,
+"t": "I don't realize my gun took forever. Wait, watch his one one though. Watch what?"
+},
+{
+"s": 5998.0,
+"e": 6000.0,
+"t": "He's gonna cancel his grab"
+},
+{
+"s": 6003.5,
+"e": 6005.5,
+"t": "He just got played so hard"
+},
+{
+"s": 6010.1,
+"e": 6014.4,
+"t": "Guys, these are awesome. Gritty don't him. These are so awesome"
+},
+{
+"s": 6014.9,
+"e": 6017.9,
+"t": "I think the defeat screen bro. I want to do the pillars"
+},
+{
+"s": 6030.4,
+"e": 6031.9,
+"t": "Whoa"
+},
+{
+"s": 6032.1,
+"e": 6033.7,
+"t": "When I get on my train"
+},
+{
+"s": 6033.7,
+"e": 6039.4,
+"t": "Yes"
+},
+{
+"s": 6039.4,
+"e": 6042.9,
+"t": "This is one of my favorite emotes in the whole game. It's brilliant"
+},
+{
+"s": 6043.2,
+"e": 6045.6,
+"t": "Real money on it because it was my favorite"
+},
+{
+"s": 6046.9,
+"e": 6048.4,
+"t": "Stack his left click"
+},
+{
+"s": 6049.8,
+"e": 6065.9,
+"t": "And up the squares. Hi, Alex. Welcome in. Oh, I see I messed up. I see I understand. I know"
+},
+{
+"s": 6084.6,
+"e": 6086.6,
+"t": "I didn't realize it was gonna restart you"
+},
+{
+"s": 6102.4,
+"e": 6104.4,
+"t": "Man"
+},
+{
+"s": 6104.4,
+"e": 6106.0,
+"t": "Wait, we got top three"
+},
+{
+"s": 6106.0,
+"e": 6108.7,
+"t": "Oh, w I think we're the only three in here"
+},
+{
+"s": 6109.2,
+"e": 6111.2,
+"t": "Oh"
+},
+{
+"s": 6111.2,
+"e": 6113.2,
+"t": "Wait, yeah, whatever leave"
+},
+{
+"s": 6114.9,
+"e": 6116.9,
+"t": "Wait, no, it was just like your party"
+},
+{
+"s": 6119.5,
+"e": 6122.0,
+"t": "Thanks for trying to make me feel better though. That was great"
+},
+{
+"s": 6123.4,
+"e": 6125.4,
+"t": "Ooh snipers versus runners. That sounds fun"
+},
+{
+"s": 6126.8,
+"e": 6129.7,
+"t": "Also, okay dark meat you were the one who got banned in jodi's chat, right?"
+},
+{
+"s": 6129.7,
+"e": 6132.5,
+"t": "He said quarter made jaw quarter jade mods are so strict"
+},
+{
+"s": 6132.9,
+"e": 6135.9,
+"t": "Throw john off the airlock acceptable. Does he even have a hot dog?"
+},
+{
+"s": 6136.1,
+"e": 6138.7,
+"t": "Don't know what you're talking about but acceptable. I think i'm in love"
+},
+{
+"s": 6138.7,
+"e": 6144.3,
+"t": "She makes me want to have kids. That's why you got banned because you were weird"
+},
+{
+"s": 6145.0,
+"e": 6145.9,
+"t": "Oh, so"
+},
+{
+"s": 6145.9,
+"e": 6148.8,
+"t": "Oh, I would not say quarter jade mod"
+},
+{
+"s": 6148.8,
+"e": 6154.0,
+"t": "I'm not a sniper. Okay. Good luck. Good luck. Everybody. Are we all runners. Are we all runners?"
+},
+{
+"s": 6154.7,
+"e": 6157.5,
+"t": "Oh my god. Oh my god. You just want to be middle of the pack"
+},
+{
+"s": 6157.8,
+"e": 6160.3,
+"t": "Yeah, don't be middle of the pack. You're good. I'm trying really hard to be in the front"
+},
+{
+"s": 6161.1,
+"e": 6169.9,
+"t": "Oh, you could slide. Oh, this feels like this feels like when you're a freaking"
+},
+{
+"s": 6170.4,
+"e": 6171.9,
+"t": "Um"
+},
+{
+"s": 6171.9,
+"e": 6176.7,
+"t": "It feels like when you're a baby. Wait, don't wait. Don't eat the sniper. I am but I can't hit anybody"
+},
+{
+"s": 6178.1,
+"e": 6179.9,
+"t": "I can't get up to the next level. I messed up"
+},
+{
+"s": 6181.7,
+"e": 6183.7,
+"t": "Okay, you go you go first"
+},
+{
+"s": 6184.1,
+"e": 6192.0,
+"t": "Beach. No, this there's a girl in front of me. They're watching me. They're watching me"
+},
+{
+"s": 6194.0,
+"e": 6196.0,
+"t": "Who am I?"
+},
+{
+"s": 6201.1,
+"e": 6206.9,
+"t": "Actually hit anyone even though it looks like I'm hitting someone. I sacrifice that girl"
+},
+{
+"s": 6209.2,
+"e": 6210.8,
+"t": "No, I think that's pretty bad. They really"
+},
+{
+"s": 6210.8,
+"e": 6214.0,
+"t": "I literally let that girl die. So not a single one of us"
+},
+{
+"s": 6214.8,
+"e": 6219.0,
+"t": "No, no, they're dying in front of me. Yeah, there are so many people dying"
+},
+{
+"s": 6221.4,
+"e": 6223.4,
+"t": "Pyra"
+},
+{
+"s": 6223.6,
+"e": 6225.6,
+"t": "Yeah, LG, but I'm having a blast"
+},
+{
+"s": 6228.2,
+"e": 6235.4,
+"t": "Um also while we're in queue for the next one. I really really have to be oh which side which side you guys want to be blue blue heard"
+},
+{
+"s": 6235.8,
+"e": 6236.9,
+"t": "Hello"
+},
+{
+"s": 6236.9,
+"e": 6239.2,
+"t": "Oh, man. We got huss huss huss nice"
+},
+{
+"s": 6240.9,
+"e": 6247.4,
+"t": "Poirot was our matees. I like them. We're on a team for the last one. Yeah"
+},
+{
+"s": 6255.2,
+"e": 6258.7,
+"t": "Guys in the loading screen or what? Yeah, it just says pirate wars right now"
+},
+{
+"s": 6260.3,
+"e": 6262.3,
+"t": "All right, we're on the ship"
+},
+{
+"s": 6262.9,
+"e": 6264.9,
+"t": "Think their ship's water is deadly"
+},
+{
+"s": 6266.3,
+"e": 6268.9,
+"t": "Okay, what do we have pumpkin launcher? Oh"
+},
+{
+"s": 6269.8,
+"e": 6275.1,
+"t": "I already saw I already saw oh my gosh guys"
+},
+{
+"s": 6276.0,
+"e": 6280.1,
+"t": "Well, I'm dead. Do I respawn?"
+},
+{
+"s": 6281.5,
+"e": 6283.5,
+"t": "I'm out of ammo"
+},
+{
+"s": 6285.0,
+"e": 6303.8,
+"t": "Oh, I don't respawn. Okay, I have to pee over here back. Got one. We're gonna think their ship. No, how was their ship alive?"
+},
+{
+"s": 6304.6,
+"e": 6306.6,
+"t": "We're trying I think we're just trying to sink all them"
+},
+{
+"s": 6307.5,
+"e": 6311.9,
+"t": "If you shoot at the corner of build by the way, you get two for one. Okay, I'm pretty sure"
+},
+{
+"s": 6312.6,
+"e": 6314.6,
+"t": "Yeah, that guy's yeah"
+},
+{
+"s": 6314.9,
+"e": 6316.9,
+"t": "Okay, where's the hidden one"
+},
+{
+"s": 6316.9,
+"e": 6318.9,
+"t": "Oh"
+},
+{
+"s": 6331.0,
+"e": 6334.1,
+"t": "Alright back out of the lobby"
+},
+{
+"s": 6334.1,
+"e": 6336.4,
+"t": "I'm leaving leaving lobby return to lobby"
+},
+{
+"s": 6337.1,
+"e": 6339.8,
+"t": "And then I will ready up and start the next one and I'll see you real quick"
+},
+{
+"s": 6341.7,
+"e": 6351.0,
+"t": "Okay, this one's called steel and egg"
+},
+{
+"s": 6353.1,
+"e": 6358.4,
+"t": "I was really looking forward to this one. I'm readying up and downloading"
+},
+{
+"s": 6359.7,
+"e": 6363.4,
+"t": "Denise just now walking back. Oh, you could hear me"
+},
+{
+"s": 6364.3,
+"e": 6366.3,
+"t": "Yeah, I heard you go"
+},
+{
+"s": 6368.4,
+"e": 6370.4,
+"t": "I said, hi, I need you"
+},
+{
+"s": 6372.2,
+"e": 6374.2,
+"t": "Hello, new day"
+},
+{
+"s": 6374.3,
+"e": 6376.3,
+"t": "Okay, uh now you can ready up John"
+},
+{
+"s": 6377.2,
+"e": 6379.5,
+"t": "Don't want to go bathroom. Oh"
+},
+{
+"s": 6379.5,
+"e": 6380.5,
+"t": "Man"
+},
+{
+"s": 6380.5,
+"e": 6383.4,
+"t": "Uh crash his toy that I'm gonna turn on and hope he plays with"
+},
+{
+"s": 6384.1,
+"e": 6393.5,
+"t": "Man"
+},
+{
+"s": 6393.5,
+"e": 6396.6,
+"t": "Why did you man that what what were you hoping I was turning on?"
+},
+{
+"s": 6399.3,
+"e": 6400.5,
+"t": "Wait, what?"
+},
+{
+"s": 6400.6,
+"e": 6402.6,
+"t": "Because I said man like that's sad for you"
+},
+{
+"s": 6404.8,
+"e": 6407.9,
+"t": "That i'm turning on crash's toy that you dropped in"
+},
+{
+"s": 6408.6,
+"e": 6410.6,
+"t": "Hello"
+},
+{
+"s": 6413.8,
+"e": 6415.6,
+"t": "Oh"
+},
+{
+"s": 6415.6,
+"e": 6420.0,
+"t": "Yeah"
+},
+{
+"s": 6421.2,
+"e": 6423.2,
+"t": "Oh, oh my god chakira"
+},
+{
+"s": 6423.2,
+"e": 6430.2,
+"t": "For me that's such a good. There's all big. They've always got it. I just opened up the past. They have frickin chakira"
+},
+{
+"s": 6431.2,
+"e": 6433.2,
+"t": "I know"
+},
+{
+"s": 6433.7,
+"e": 6435.7,
+"t": "Oh my god chakira"
+},
+{
+"s": 6435.9,
+"e": 6438.9,
+"t": "Okay, I need you to go to iconic emos and you go to the down. Do you see it?"
+},
+{
+"s": 6438.9,
+"e": 6442.1,
+"t": "It's called summer and it's like a giant hello. I"
+},
+{
+"s": 6442.8,
+"e": 6445.6,
+"t": "Don't know how to get to what you're talking. Go down"
+},
+{
+"s": 6446.5,
+"e": 6448.1,
+"t": "shop"
+},
+{
+"s": 6448.1,
+"e": 6450.0,
+"t": "Shop"
+},
+{
+"s": 6450.0,
+"e": 6452.0,
+"t": "All right. I'm ready to fire"
+},
+{
+"s": 6454.3,
+"e": 6456.9,
+"t": "And you want me to go. Oh wow come Kardashian"
+},
+{
+"s": 6458.0,
+"e": 6460.0,
+"t": "Uh, i'm going to what now?"
+},
+{
+"s": 6460.9,
+"e": 6463.9,
+"t": "I'll go all the way down to emotes and look for summer"
+},
+{
+"s": 6465.6,
+"e": 6467.6,
+"t": "We're all the way down"
+},
+{
+"s": 6469.1,
+"e": 6471.2,
+"t": "Wow, there's a lot in here iconic emotes"
+},
+{
+"s": 6472.8,
+"e": 6474.3,
+"t": "Um"
+},
+{
+"s": 6474.3,
+"e": 6478.7,
+"t": "Summer"
+},
+{
+"s": 6481.4,
+"e": 6484.5,
+"t": "This game is great. This game is really great, man"
+},
+{
+"s": 6485.5,
+"e": 6487.8,
+"t": "All right, are we all ready that jody? Yes"
+},
+{
+"s": 6488.9,
+"e": 6491.7,
+"t": "Jody I would like to be but how do I um"
+},
+{
+"s": 6492.2,
+"e": 6494.2,
+"t": "Play on the top left"
+},
+{
+"s": 6498.8,
+"e": 6500.8,
+"t": "Shakira Shakira"
+},
+{
+"s": 6502.2,
+"e": 6504.2,
+"t": "Okay, so now we're playing the egg one"
+},
+{
+"s": 6504.3,
+"e": 6506.3,
+"t": "Right. Yeah, yes"
+},
+{
+"s": 6507.0,
+"e": 6509.5,
+"t": "Can you guys hear my song when I emote like that? Yes"
+},
+{
+"s": 6510.7,
+"e": 6515.9,
+"t": "Have them to collect pets and earn money upgrade and train on the treadmill to gain speed"
+},
+{
+"s": 6516.7,
+"e": 6518.7,
+"t": "That sounds awesome"
+},
+{
+"s": 6519.1,
+"e": 6522.1,
+"t": "This is giving brain rot vibes. I think we're gonna like this one"
+},
+{
+"s": 6522.4,
+"e": 6524.4,
+"t": "Right"
+},
+{
+"s": 6524.4,
+"e": 6526.8,
+"t": "All right steel and egg. Oh, oh my"
+},
+{
+"s": 6527.8,
+"e": 6531.8,
+"t": "Okay, so I need to okay. I need to steal an egg from somebody else"
+},
+{
+"s": 6534.3,
+"e": 6536.3,
+"t": "Can I have one of your eggs piece"
+},
+{
+"s": 6538.0,
+"e": 6540.0,
+"t": "Um, how do I pick up said egg?"
+},
+{
+"s": 6541.2,
+"e": 6543.4,
+"t": "Oh"
+},
+{
+"s": 6543.4,
+"e": 6545.9,
+"t": "I can't see because these creatures are so large"
+},
+{
+"s": 6546.7,
+"e": 6548.2,
+"t": "I'm stealing an egg"
+},
+{
+"s": 6548.2,
+"e": 6550.2,
+"t": "Wait, how'd you pick the egg up"
+},
+{
+"s": 6551.0,
+"e": 6553.0,
+"t": "The chicken's chasing me"
+},
+{
+"s": 6553.7,
+"e": 6555.7,
+"t": "Which one's my house? This is my house"
+},
+{
+"s": 6557.2,
+"e": 6559.2,
+"t": "Uh, you have like a house emoji"
+},
+{
+"s": 6560.7,
+"e": 6562.7,
+"t": "Oh, I steal an egg from over here"
+},
+{
+"s": 6564.5,
+"e": 6569.9,
+"t": "Bido Bido. I'm gonna take this one"
+},
+{
+"s": 6571.7,
+"e": 6575.7,
+"t": "Oh, oh, oh, I have a chicken. Well, this chicken is mad at me"
+},
+{
+"s": 6577.5,
+"e": 6581.8,
+"t": "And got it. I literally feel like I'm on an iPad playing. I don't know"
+},
+{
+"s": 6582.7,
+"e": 6584.7,
+"t": "But like I get it. Yeah"
+},
+{
+"s": 6585.8,
+"e": 6587.8,
+"t": "Okay, let's get a hatch"
+},
+{
+"s": 6593.1,
+"e": 6595.1,
+"t": "It's a steal my chicken"
+},
+{
+"s": 6596.4,
+"e": 6598.4,
+"t": "Oh, I got a raccoon"
+},
+{
+"s": 6600.2,
+"e": 6605.8,
+"t": "So I don't people people is someone dying. I don't steal from other people. I steal from this chicken"
+},
+{
+"s": 6613.2,
+"e": 6617.5,
+"t": "Okay, if you go in the treadmill guys, it increases your running speed. Oh, thank goodness"
+},
+{
+"s": 6619.8,
+"e": 6621.8,
+"t": "Don't look back. Don't look back"
+},
+{
+"s": 6622.6,
+"e": 6624.6,
+"t": "Whoa"
+},
+{
+"s": 6624.8,
+"e": 6626.8,
+"t": "Oh my gosh"
+},
+{
+"s": 6627.0,
+"e": 6629.0,
+"t": "Okay, okay"
+},
+{
+"s": 6629.6,
+"e": 6631.6,
+"t": "Look at the guy running his treadmill over here"
+},
+{
+"s": 6633.7,
+"e": 6639.3,
+"t": "I'm also running on my treadmill because I cannot have myself going that slow"
+},
+{
+"s": 6640.7,
+"e": 6642.7,
+"t": "Does it like replenish eggs or?"
+},
+{
+"s": 6645.2,
+"e": 6650.5,
+"t": "Okay, I'm a little faster. That's nice. Oh my gosh. Oh my gosh. This guy is so fast"
+},
+{
+"s": 6652.2,
+"e": 6656.2,
+"t": "I'm gonna take this one"
+},
+{
+"s": 6659.9,
+"e": 6661.9,
+"t": "Double you"
+},
+{
+"s": 6663.5,
+"e": 6665.5,
+"t": "Okay, and I bring this in here"
+},
+{
+"s": 6666.7,
+"e": 6668.7,
+"t": "Other people steal from me"
+},
+{
+"s": 6669.9,
+"e": 6671.7,
+"t": "Are you trying to or you can't wait? I don't know"
+},
+{
+"s": 6673.1,
+"e": 6678.7,
+"t": "I tried to steal from somebody else and I couldn't so I'm starting to think that you can't I think we just said I can place"
+},
+{
+"s": 6679.5,
+"e": 6690.4,
+"t": "Um, oh, oh, I have an unbox. Oh my god. That guy is going"
+},
+{
+"s": 6692.0,
+"e": 6697.6,
+"t": "I got a gecko bird"
+},
+{
+"s": 6698.5,
+"e": 6702.2,
+"t": "Let me hop back on the treadmill real quick. Yeah, I gotta get my workout in"
+},
+{
+"s": 6708.0,
+"e": 6710.0,
+"t": "Does anyone in chat play this one? I need to know"
+},
+{
+"s": 6711.8,
+"e": 6716.1,
+"t": "I need to know if people can steal my pets and if I can steal other people's pets"
+},
+{
+"s": 6716.1,
+"e": 6719.0,
+"t": "Or if I'm just going to steal eggs from this chicken"
+},
+{
+"s": 6719.0,
+"e": 6722.0,
+"t": "I'm going in the wilderness. Chili eggs run so fast"
+},
+{
+"s": 6722.8,
+"e": 6726.3,
+"t": "Yeah, oh that guy's going crazy. Let me look at his treadmill"
+},
+{
+"s": 6727.6,
+"e": 6730.9,
+"t": "like"
+},
+{
+"s": 6730.9,
+"e": 6732.5,
+"t": "I'm knocked"
+},
+{
+"s": 6732.5,
+"e": 6734.5,
+"t": "I'm knocked by who?"
+},
+{
+"s": 6735.4,
+"e": 6737.4,
+"t": "I'm getting spawn camp"
+},
+{
+"s": 6737.8,
+"e": 6739.8,
+"t": "By players?"
+},
+{
+"s": 6739.8,
+"e": 6741.8,
+"t": "Yeah, I'm getting sniped"
+},
+{
+"s": 6742.0,
+"e": 6744.0,
+"t": "Oh, man"
+},
+{
+"s": 6744.0,
+"e": 6746.0,
+"t": "These guys are too fast, bro"
+},
+{
+"s": 6746.8,
+"e": 6750.4,
+"t": "I'm gonna come save you do do we go inside?"
+},
+{
+"s": 6751.4,
+"e": 6754.6,
+"t": "I can't go out there. He's too fast. He's too powerful"
+},
+{
+"s": 6762.6,
+"e": 6766.6,
+"t": "I need more speed"
+},
+{
+"s": 6766.6,
+"e": 6767.5,
+"t": "Oh"
+},
+{
+"s": 6767.5,
+"e": 6768.6,
+"t": "Whoa"
+},
+{
+"s": 6768.6,
+"e": 6770.6,
+"t": "I'm trapped. Why?"
+},
+{
+"s": 6775.7,
+"e": 6779.1,
+"t": "Oh, we're okay. We're we're really not letting people get the eggs"
+},
+{
+"s": 6781.0,
+"e": 6784.6,
+"t": "Don't worry. I'm gonna I'm scaling my speed right now. I'm going to my home"
+},
+{
+"s": 6785.9,
+"e": 6787.9,
+"t": "Oh my gosh. That's a big egg"
+},
+{
+"s": 6788.8,
+"e": 6793.9,
+"t": "Oh, so there's better eggs further out you go. Is that what's happening?"
+},
+{
+"s": 6794.5,
+"e": 6796.5,
+"t": "Yeah"
+},
+{
+"s": 6800.7,
+"e": 6803.9,
+"t": "Yeah, don't worry though. If you spend five bucks it like insta hatches"
+},
+{
+"s": 6804.7,
+"e": 6807.8,
+"t": "I'm not sending the guys out the guys out. I'm gonna steal an egg"
+},
+{
+"s": 6808.3,
+"e": 6813.4,
+"t": "Go go go. No, he's back. No"
+},
+{
+"s": 6814.2,
+"e": 6819.9,
+"t": "We should make one of these games. I would love to I would love that would be so much fun"
+},
+{
+"s": 6821.1,
+"e": 6823.8,
+"t": "I like how peaceful this music is when I'm running on my truck"
+},
+{
+"s": 6824.5,
+"e": 6830.3,
+"t": "This is the song from twilight. No, okay. No, I'm safe. I'm safe. I'm safe. We're good"
+},
+{
+"s": 6835.7,
+"e": 6839.3,
+"t": "I can't be in a jerk. I got a bat"
+},
+{
+"s": 6842.0,
+"e": 6847.2,
+"t": "I'm ready to come help us fight the people. Let's wait guys. Come on. We're 3v1. Let's do this"
+},
+{
+"s": 6847.4,
+"e": 6849.4,
+"t": "Why is this guy in my house?"
+},
+{
+"s": 6850.8,
+"e": 6852.8,
+"t": "I think your egg is safe. So"
+},
+{
+"s": 6854.1,
+"e": 6856.2,
+"t": "Once yeah, oh once you bring it back"
+},
+{
+"s": 6856.9,
+"e": 6863.6,
+"t": "Oh, and they're generating me money. Okay. Oh wow. This is great. I like this one a lot big fan big fan of this one"
+},
+{
+"s": 6864.4,
+"e": 6866.4,
+"t": "Okay needs to do five mil"
+},
+{
+"s": 6866.8,
+"e": 6868.8,
+"t": "I'm hopping on the wilderness"
+},
+{
+"s": 6869.4,
+"e": 6873.1,
+"t": "Okay, I'm a hop on the treadmill and then I can join you"
+},
+{
+"s": 6878.1,
+"e": 6880.5,
+"t": "Gotta get my gotta get my run-on. You know I'm saying"
+},
+{
+"s": 6881.9,
+"e": 6899.4,
+"t": "I'm saying"
+},
+{
+"s": 6899.4,
+"e": 6903.1,
+"t": "Oop-op-do-do-do-do-do. Gotta go fast. Yeah, I don't feel safe going out there"
+},
+{
+"s": 6903.7,
+"e": 6906.2,
+"t": "Into the wilderness until I can run a lot faster"
+},
+{
+"s": 6912.4,
+"e": 6916.1,
+"t": "And then I can upgrade my okay. I can upgrade my treadmill"
+},
+{
+"s": 6916.8,
+"e": 6921.1,
+"t": "When I make more gold and I make more gold by hatching more eggs and having animals on my farm"
+},
+{
+"s": 6922.0,
+"e": 6925.8,
+"t": "So I have to get out there, but there's a lot of people out there right? Oh, no, they got jody"
+},
+{
+"s": 6926.9,
+"e": 6929.2,
+"t": "I'm putting traps down. I hope they get got"
+},
+{
+"s": 6931.5,
+"e": 6933.7,
+"t": "Okay, it's nighttime new eggs to eight seconds"
+},
+{
+"s": 6934.3,
+"e": 6936.3,
+"t": "Concommen. No"
+},
+{
+"s": 6939.1,
+"e": 6941.1,
+"t": "I am not producing enough gold right now"
+},
+{
+"s": 6943.3,
+"e": 6945.3,
+"t": "Okay, I got the seven milli I think"
+},
+{
+"s": 6945.6,
+"e": 6948.3,
+"t": "Seven million what five I need to study five mil"
+},
+{
+"s": 6948.9,
+"e": 6950.9,
+"t": "75 mil what"
+},
+{
+"s": 6950.9,
+"e": 6952.9,
+"t": "For the upgrade your pet pen"
+},
+{
+"s": 6953.8,
+"e": 6955.8,
+"t": "How do you have that much money at all?"
+},
+{
+"s": 6956.1,
+"e": 6960.3,
+"t": "No, I don't I don't I need to save up for that. Oh, I was gonna say I have four thousand dollars"
+},
+{
+"s": 6964.7,
+"e": 6966.5,
+"t": "I always bring this to my eggs in a hatch"
+},
+{
+"s": 6970.0,
+"e": 6972.0,
+"t": "I really like this one"
+},
+{
+"s": 6973.4,
+"e": 6977.2,
+"t": "I flicked all of them"
+},
+{
+"s": 6978.4,
+"e": 6981.5,
+"t": "Um if you go to the shop you can buy trails to run faster"
+},
+{
+"s": 6982.9,
+"e": 6988.7,
+"t": "I know I'm getting the pleb eggs, but I figured I might as well get all the pleb eggs and then go out and get the better eggs"
+},
+{
+"s": 6989.6,
+"e": 6992.8,
+"t": "I just haven't had a chance to go out and get the better eggs because I was so slow"
+},
+{
+"s": 7001.0,
+"e": 7004.5,
+"t": "What did I get?"
+},
+{
+"s": 7004.5,
+"e": 7009.0,
+"t": "Oh, where do I put this guy?"
+},
+{
+"s": 7010.6,
+"e": 7014.1,
+"t": "Where do I put him?"
+},
+{
+"s": 7014.1,
+"e": 7016.1,
+"t": "What do I do if I have too many pets?"
+},
+{
+"s": 7016.6,
+"e": 7021.6,
+"t": "How do I you got to take him out back? How do I take him out back farm? You could sell him"
+},
+{
+"s": 7022.9,
+"e": 7027.1,
+"t": "Oh, I see sell"
+},
+{
+"s": 7027.1,
+"e": 7029.1,
+"t": "Well, you can pick him up"
+},
+{
+"s": 7029.6,
+"e": 7031.3,
+"t": "Yes"
+},
+{
+"s": 7031.3,
+"e": 7033.3,
+"t": "How do you do that?"
+},
+{
+"s": 7033.8,
+"e": 7035.8,
+"t": "Uh"
+},
+{
+"s": 7043.5,
+"e": 7045.5,
+"t": "I just clicked on him. I think"
+},
+{
+"s": 7046.0,
+"e": 7050.8,
+"t": "Honestly, I don't know"
+},
+{
+"s": 7050.8,
+"e": 7055.2,
+"t": "Or I insta gave it to me because I had too many I had too many pets in my pen"
+},
+{
+"s": 7056.6,
+"e": 7059.1,
+"t": "We need pets in our job are you getting gone right now?"
+},
+{
+"s": 7060.1,
+"e": 7064.8,
+"t": "I tried I tried stealing something from a scorpion, but it's too fast really fair. It's really fair"
+},
+{
+"s": 7065.6,
+"e": 7068.4,
+"t": "Yo, there's a goose chasing you. Is there a girl chasing me?"
+},
+{
+"s": 7071.3,
+"e": 7073.3,
+"t": "Okay, I'm sorry friend. Wait, you have an idea"
+},
+{
+"s": 7074.7,
+"e": 7076.5,
+"t": "Okay, we're gonna go"
+},
+{
+"s": 7076.5,
+"e": 7077.8,
+"t": "How do I pick it up?"
+},
+{
+"s": 7077.8,
+"e": 7079.9,
+"t": "Let me know when you put the egg away. Just put it down"
+},
+{
+"s": 7080.6,
+"e": 7085.8,
+"t": "All right, you ready for what can I hash in 15 seconds first? Oh, yeah, go for it. Okay, but then what tell me"
+},
+{
+"s": 7086.7,
+"e": 7090.9,
+"t": "All right, so we're gonna go to the desert area. I'm gonna grab one of the eggs"
+},
+{
+"s": 7090.9,
+"e": 7096.1,
+"t": "The scorpion is gonna aggro to me. I'm gonna run the opposite direction. You run home. Okay with it. Okay"
+},
+{
+"s": 7097.2,
+"e": 7099.1,
+"t": "How am I gonna okay? We can I'm down"
+},
+{
+"s": 7099.7,
+"e": 7105.2,
+"t": "I think it's gonna insta scale us to the next like the next level. All right. Let's do it. You ready? Okay"
+},
+{
+"s": 7106.0,
+"e": 7109.9,
+"t": "I'm running"
+},
+{
+"s": 7109.9,
+"e": 7115.4,
+"t": "Don't put the bat away. You're so fast. You're already so fast. I got I bought the purple trail. All right, you're ready"
+},
+{
+"s": 7116.1,
+"e": 7121.4,
+"t": "Okay, so you're gonna grab an egg and then put it down or what no, I'm just gonna run. I want to try and get out there"
+},
+{
+"s": 7121.4,
+"e": 7124.1,
+"t": "Ready set go what what what like grab another egg"
+},
+{
+"s": 7125.0,
+"e": 7129.7,
+"t": "Yeah, you're gonna grab an egg while the scorpion chases me. Okay, but you grabbed the nice egg like you grabbed the people"
+},
+{
+"s": 7131.5,
+"e": 7136.1,
+"t": "Pick up my pet. I gotta try again because I'm not fast enough. I don't have the speed. He's gonna chase me"
+},
+{
+"s": 7136.3,
+"e": 7140.9,
+"t": "I know that's why I'm gonna run away with it and then he's gonna chase me. I don't understand. Use your words"
+},
+{
+"s": 7141.9,
+"e": 7144.5,
+"t": "Well, I gotta crack. I'm gonna grab the egg"
+},
+{
+"s": 7145.0,
+"e": 7148.0,
+"t": "Scorpions get chased me while you run with it, but"
+},
+{
+"s": 7151.4,
+"e": 7155.6,
+"t": "Okay, but isn't that what I just did? Yeah, but the timing is a little off"
+},
+{
+"s": 7160.6,
+"e": 7161.8,
+"t": "Okay"
+},
+{
+"s": 7161.8,
+"e": 7163.8,
+"t": "I'm gonna make her. I'm gonna make an attempt"
+},
+{
+"s": 7165.1,
+"e": 7167.1,
+"t": "Is that the egg?"
+},
+{
+"s": 7167.1,
+"e": 7169.1,
+"t": "Oh"
+},
+{
+"s": 7171.7,
+"e": 7173.7,
+"t": "I can grab I can get this egg"
+},
+{
+"s": 7174.9,
+"e": 7180.5,
+"t": "He's so fast. Okay, he's really fast. I'm gonna make it so I want to make it through time slowly surely"
+},
+{
+"s": 7181.6,
+"e": 7183.6,
+"t": "I do that"
+},
+{
+"s": 7183.6,
+"e": 7190.5,
+"t": "Wait, why do they do that like just to be annoying? I think so. Yeah. Yeah. Oh, that's cringe"
+},
+{
+"s": 7191.6,
+"e": 7193.6,
+"t": "I got a legendary. I got an epic"
+},
+{
+"s": 7198.4,
+"e": 7201.6,
+"t": "Anywhere speed I'm literally getting spawn spawn camp"
+},
+{
+"s": 7207.1,
+"e": 7209.1,
+"t": "What'd you get?"
+},
+{
+"s": 7209.9,
+"e": 7211.7,
+"t": "Okay, you got a mythic"
+},
+{
+"s": 7211.7,
+"e": 7213.7,
+"t": "Jody's rich Jody's rich"
+},
+{
+"s": 7214.4,
+"e": 7217.8,
+"t": "10k recommended. Oh, I do not have 10k. Oh my god"
+},
+{
+"s": 7219.4,
+"e": 7223.5,
+"t": "I don't have the speed for this, but there's no one out here to beat you right now if you"
+},
+{
+"s": 7223.7,
+"e": 7227.1,
+"t": "I'm gonna get fast for you Sydney and then I'm gonna beat them"
+},
+{
+"s": 7230.9,
+"e": 7232.9,
+"t": "Man"
+},
+{
+"s": 7242.2,
+"e": 7246.3,
+"t": "Okay, I'm getting speed right now. I'm getting speed neon egg received. What's that?"
+},
+{
+"s": 7260.4,
+"e": 7263.4,
+"t": "I need to figure out how to pick up and sell my creatures"
+},
+{
+"s": 7276.5,
+"e": 7280.8,
+"t": "Okay, guys. I'm fast. I'm fast. Who do I need to help and protect?"
+},
+{
+"s": 7283.4,
+"e": 7288.1,
+"t": "All right, once you get enough a certain amount of money you can upgrade your treadmill. I did I did"
+},
+{
+"s": 7288.6,
+"e": 7291.9,
+"t": "I'm at 50k stuff now. I'm at 15"
+},
+{
+"s": 7293.6,
+"e": 7295.6,
+"t": "Which means I can outrun"
+},
+{
+"s": 7296.6,
+"e": 7298.6,
+"t": "It's corpion"
+},
+{
+"s": 7304.0,
+"e": 7307.7,
+"t": "Music when you start running"
+},
+{
+"s": 7307.8,
+"e": 7313.4,
+"t": "Oh, he thinks I'm just gonna let him get away with it. Yeah, this OG Savaj guy is not cool"
+},
+{
+"s": 7315.4,
+"e": 7318.2,
+"t": "Well, take solace in the fact that he's probably 12"
+},
+{
+"s": 7321.9,
+"e": 7324.8,
+"t": "Oh my gosh, Savaj, I hope your winter break is terrible by the way"
+},
+{
+"s": 7325.6,
+"e": 7330.0,
+"t": "Yeah, I hope you get cold for Christmas. I hope you get a bunch of chores not gonna lie"
+},
+{
+"s": 7333.4,
+"e": 7335.4,
+"t": "I'm so close to upgrading my treadmill"
+},
+{
+"s": 7336.3,
+"e": 7345.3,
+"t": "Yes"
+},
+{
+"s": 7345.3,
+"e": 7348.1,
+"t": "Oh, it costs all my gold. That's really sad. Okay. No problem"
+},
+{
+"s": 7348.7,
+"e": 7352.5,
+"t": "And I need what like 15k to get an egg from the scorpion"
+},
+{
+"s": 7353.4,
+"e": 7355.4,
+"t": "You need. Yeah. Yes"
+},
+{
+"s": 7355.8,
+"e": 7358.4,
+"t": "Burr 15k. Oh, it tells you. Yeah"
+},
+{
+"s": 7361.1,
+"e": 7363.1,
+"t": "10k 10k recommended"
+},
+{
+"s": 7364.0,
+"e": 7366.0,
+"t": "I have the degree"
+},
+{
+"s": 7366.5,
+"e": 7370.9,
+"t": "Okay, oh, it's g. Savaj is in base. So I'm gonna attempt to go out into the wild"
+},
+{
+"s": 7375.0,
+"e": 7377.0,
+"t": "I'm gonna try and steal from this goose"
+},
+{
+"s": 7377.2,
+"e": 7378.7,
+"t": "behind you"
+},
+{
+"s": 7378.7,
+"e": 7382.4,
+"t": "There's a shot. You can buy it from the trails shop. It increases your speed"
+},
+{
+"s": 7383.6,
+"e": 7388.3,
+"t": "Got it"
+},
+{
+"s": 7388.3,
+"e": 7394.6,
+"t": "Okay, I really need to figure out how to pick up my pets so that I may"
+},
+{
+"s": 7397.2,
+"e": 7410.2,
+"t": "Oh select a pet. How do I pick up my pets? I don't know. Maybe you have to click the um f4"
+},
+{
+"s": 7411.6,
+"e": 7412.9,
+"t": "f4"
+},
+{
+"s": 7412.9,
+"e": 7414.9,
+"t": "Yeah, all that for you's getting hit"
+},
+{
+"s": 7415.3,
+"e": 7417.3,
+"t": "No, but literally f4"
+},
+{
+"s": 7417.9,
+"e": 7419.9,
+"t": "I don't trust you"
+},
+{
+"s": 7420.5,
+"e": 7422.5,
+"t": "Right"
+},
+{
+"s": 7422.5,
+"e": 7424.5,
+"t": "Oh, I'm gonna add all in the front of it"
+},
+{
+"s": 7427.9,
+"e": 7430.0,
+"t": "An eclipse of this is selling all of my dudes"
+},
+{
+"s": 7432.0,
+"e": 7439.6,
+"t": "It was an equip mean"
+},
+{
+"s": 7439.6,
+"e": 7442.7,
+"t": "Vlog"
+},
+{
+"s": 7442.7,
+"e": 7444.7,
+"t": "And then what I can go here and"
+},
+{
+"s": 7445.6,
+"e": 7450.3,
+"t": "Okay, okay. Oh my god. I'm so fast"
+},
+{
+"s": 7451.6,
+"e": 7452.8,
+"t": "Okay"
+},
+{
+"s": 7452.8,
+"e": 7454.8,
+"t": "I have to settle for this"
+},
+{
+"s": 7455.5,
+"e": 7458.0,
+"t": "Swan. I just got I just got robbed. I just got robbed"
+},
+{
+"s": 7462.2,
+"e": 7472.2,
+"t": "Oh g. Savaj. Don't do it, man. I'm gonna swap. You are such a I hope yo"
+},
+{
+"s": 7472.2,
+"e": 7476.9,
+"t": "I wanted to say epic games. Yo, thank you for sponsoring the stream bro. I hope that"
+},
+{
+"s": 7480.6,
+"e": 7481.8,
+"t": "Everything's fine"
+},
+{
+"s": 7481.9,
+"e": 7485.5,
+"t": "Yeah, I'm just I not like that. I'm not somebody who ends others"
+},
+{
+"s": 7486.6,
+"e": 7489.7,
+"t": "I really am not"
+},
+{
+"s": 7489.7,
+"e": 7491.7,
+"t": "That's that you don't think that well never mind"
+},
+{
+"s": 7494.2,
+"e": 7501.5,
+"t": "Just"
+},
+{
+"s": 7501.5,
+"e": 7507.7,
+"t": "Okay, how much do I need to buy a trail?"
+},
+{
+"s": 7509.3,
+"e": 7511.6,
+"t": "Um not there's a different level"
+},
+{
+"s": 7512.0,
+"e": 7515.0,
+"t": "Okay, I can afford that can afford"
+},
+{
+"s": 7518.1,
+"e": 7520.1,
+"t": "Can I draw these off in your place?"
+},
+{
+"s": 7520.4,
+"e": 7523.5,
+"t": "Oh"
+},
+{
+"s": 7523.5,
+"e": 7527.8,
+"t": "Give him a stepson. Oh my gosh 250,000 gold. I'm close"
+},
+{
+"s": 7535.0,
+"e": 7538.7,
+"t": "Fish"
+},
+{
+"s": 7538.7,
+"e": 7541.4,
+"t": "Okay, I'm like pretty fast, but these people are"
+},
+{
+"s": 7543.5,
+"e": 7545.5,
+"t": "Really wanting to end others"
+},
+{
+"s": 7549.6,
+"e": 7551.6,
+"t": "What's that next trail upgrade?"
+},
+{
+"s": 7552.9,
+"e": 7555.4,
+"t": "75 k. Oh, it's nighttime"
+},
+{
+"s": 7555.9,
+"e": 7560.4,
+"t": "Also, if you got if you haven't yet grab your um grab the bat in the middle. It says we did it"
+},
+{
+"s": 7560.7,
+"e": 7562.9,
+"t": "Okay. Oh, you can just grab that"
+},
+{
+"s": 7562.9,
+"e": 7564.9,
+"t": "Yeah, and you're able to fight back"
+},
+{
+"s": 7565.0,
+"e": 7565.7,
+"t": "Oh"
+},
+{
+"s": 7565.7,
+"e": 7567.7,
+"t": "And then you can smack them away"
+},
+{
+"s": 7567.7,
+"e": 7568.5,
+"t": "Oh"
+},
+{
+"s": 7568.6,
+"e": 7571.7,
+"t": "If they're causing trouble if they're causing trouble"
+},
+{
+"s": 7573.6,
+"e": 7574.1,
+"t": "Oh"
+},
+{
+"s": 7574.1,
+"e": 7577.9,
+"t": "They're causing trouble"
+},
+{
+"s": 7577.9,
+"e": 7581.2,
+"t": "Okay, I'm going for the close eggs because this is the only thing I can outrun"
+},
+{
+"s": 7582.0,
+"e": 7584.0,
+"t": "Oh god. I have an egg. Is he gonna"
+},
+{
+"s": 7584.3,
+"e": 7586.2,
+"t": "Let me have it"
+},
+{
+"s": 7586.2,
+"e": 7588.4,
+"t": "He's in the shop right now. He's in the shop right now. He's busy"
+},
+{
+"s": 7589.7,
+"e": 7595.1,
+"t": "All right"
+},
+{
+"s": 7595.1,
+"e": 7597.5,
+"t": "I like need to be able to look behind me, but I can't I'm so scared"
+},
+{
+"s": 7601.8,
+"e": 7602.9,
+"t": "Go Trudico"
+},
+{
+"s": 7602.9,
+"e": 7605.7,
+"t": "I got it 10k recommended"
+},
+{
+"s": 7606.2,
+"e": 7608.2,
+"t": "So I can't do this"
+},
+{
+"s": 7612.8,
+"e": 7614.8,
+"t": "Oh, it respawns at their day"
+},
+{
+"s": 7616.6,
+"e": 7618.6,
+"t": "Man, I'm not fast enough"
+},
+{
+"s": 7620.8,
+"e": 7622.8,
+"t": "That kid is terrorizing y'all. I know"
+},
+{
+"s": 7624.4,
+"e": 7628.6,
+"t": "What the heck man"
+},
+{
+"s": 7628.6,
+"e": 7633.9,
+"t": "I think at this point. I just have to like run as much as I can collect as much money as I can because I can"
+},
+{
+"s": 7635.9,
+"e": 7637.1,
+"t": "like"
+},
+{
+"s": 7637.1,
+"e": 7641.0,
+"t": "We run together one picks up the egg until the other one drops bubble ball. You know what I mean? Okay"
+},
+{
+"s": 7641.8,
+"e": 7644.4,
+"t": "You can tag team this to help to be out. I'm broke as heck"
+},
+{
+"s": 7644.8,
+"e": 7647.0,
+"t": "Yes, she is. She is. Okay. I'm like giga broke"
+},
+{
+"s": 7647.8,
+"e": 7652.2,
+"t": "All right, Sydney. Wait, John John John John John John. Let's go and get an egg for Sydney. Come on"
+},
+{
+"s": 7653.1,
+"e": 7654.9,
+"t": "Yeah, yeah"
+},
+{
+"s": 7654.9,
+"e": 7656.9,
+"t": "Okay, I'll sell it. What's your run speed"
+},
+{
+"s": 7657.8,
+"e": 7661.8,
+"t": "Mine what did you sell mine? No, no, no you're so me and john are running for you"
+},
+{
+"s": 7662.7,
+"e": 7666.3,
+"t": "I'm about to be able to go to the scorpion guy in just a second"
+},
+{
+"s": 7668.6,
+"e": 7671.2,
+"t": "Any second now, okay, john. I can go to yeti"
+},
+{
+"s": 7672.0,
+"e": 7673.8,
+"t": "Are you ready?"
+},
+{
+"s": 7673.8,
+"e": 7675.6,
+"t": "Uh, no, yeah"
+},
+{
+"s": 7675.6,
+"e": 7677.0,
+"t": "I'm away"
+},
+{
+"s": 7677.0,
+"e": 7679.0,
+"t": "Running egg now"
+},
+{
+"s": 7679.6,
+"e": 7685.4,
+"t": "Okay running egg now. I think maybe we have people or anything, but I am running. Are you behind me? Oh, I see"
+},
+{
+"s": 7686.3,
+"e": 7691.1,
+"t": "All right, Sydney. We're gonna put it near the gate. Okay. Okay. Wow. Thanks guys"
+},
+{
+"s": 7691.6,
+"e": 7694.8,
+"t": "Oh, this guy really wants you though. No, no, no, there's people fighting"
+},
+{
+"s": 7696.0,
+"e": 7698.0,
+"t": "What? I don't understand this. Okay, I mean"
+},
+{
+"s": 7699.5,
+"e": 7703.7,
+"t": "I don't understand where john is. Oh wait, I can't listen. I have an egg as well. I'm gonna leave it at the gate for you"
+},
+{
+"s": 7704.2,
+"e": 7705.7,
+"t": "Okay, wait, hold on. I had to"
+},
+{
+"s": 7705.7,
+"e": 7707.1,
+"t": "I had to"
+},
+{
+"s": 7707.1,
+"e": 7708.9,
+"t": "I don't equip some dudes"
+},
+{
+"s": 7708.9,
+"e": 7712.8,
+"t": "Leave it at the gate right there the eggs right there at the gate, but I got hit right here. You see it? Yeah, I'm under the gate too"
+},
+{
+"s": 7714.8,
+"e": 7719.0,
+"t": "Grabbing it and then the other one is thank you right here. Okay, running"
+},
+{
+"s": 7720.2,
+"e": 7722.2,
+"t": "Pick it up"
+},
+{
+"s": 7722.2,
+"e": 7725.4,
+"t": "Thank you. Wow. That's so good guys. Thank you. I'm back in the game, baby"
+},
+{
+"s": 7725.6,
+"e": 7727.6,
+"t": "I'm back in the oh my god one minute"
+},
+{
+"s": 7729.8,
+"e": 7732.8,
+"t": "You're going to the last night. That's a lot in the game. Wow. Thank you"
+},
+{
+"s": 7735.0,
+"e": 7737.3,
+"t": "I hear pets supposed to be that small. Hey"
+},
+{
+"s": 7738.7,
+"e": 7740.7,
+"t": "Um, just getting into it, man"
+},
+{
+"s": 7742.1,
+"e": 7744.4,
+"t": "So john's just been running on the treadmill like oh forever"
+},
+{
+"s": 7746.4,
+"e": 7748.4,
+"t": "Yeah, I got I got to keep off"
+},
+{
+"s": 7748.4,
+"e": 7750.4,
+"t": "These guys are crazy"
+},
+{
+"s": 7750.9,
+"e": 7752.9,
+"t": "I'm at 300k now"
+},
+{
+"s": 7753.7,
+"e": 7756.5,
+"t": "My idea is I can get like if I go really far out"
+},
+{
+"s": 7757.1,
+"e": 7760.4,
+"t": "I can just buy like a I can get one of the good eggs and just hyperscale"
+},
+{
+"s": 7761.3,
+"e": 7763.3,
+"t": "This guy's tea bagging me on the treadmill"
+},
+{
+"s": 7764.8,
+"e": 7766.8,
+"t": "I'm doing my best I can"
+},
+{
+"s": 7769.0,
+"e": 7771.0,
+"t": "Okay, volcano"
+},
+{
+"s": 7771.0,
+"e": 7773.3,
+"t": "By the way, once you're ready, Sydney. Yeah, I did"
+},
+{
+"s": 7778.2,
+"e": 7781.3,
+"t": "I just I'm like not farming enough money to be able to do it again"
+},
+{
+"s": 7782.0,
+"e": 7784.9,
+"t": "But hopefully now after these giga eggs, I will be"
+},
+{
+"s": 7793.7,
+"e": 7797.6,
+"t": "All right. I need someone help"
+},
+{
+"s": 7797.6,
+"e": 7800.6,
+"t": "Okay, how can I help her? I'm too slow"
+},
+{
+"s": 7802.4,
+"e": 7803.9,
+"t": "um"
+},
+{
+"s": 7804.0,
+"e": 7806.1,
+"t": "This person has a key hits it. Oh, he's way too fast"
+},
+{
+"s": 7807.2,
+"e": 7809.6,
+"t": "I just want to grab an egg, but I'm going to be really slow"
+},
+{
+"s": 7809.7,
+"e": 7812.7,
+"t": "But I want to grab the egg as it goes fast. I possibly can"
+},
+{
+"s": 7816.4,
+"e": 7818.4,
+"t": "Where'd the egg go?"
+},
+{
+"s": 7819.2,
+"e": 7821.2,
+"t": "I'm even faster"
+},
+{
+"s": 7823.4,
+"e": 7829.3,
+"t": "Hmm, I wonder if the treadmill upgrade was worth saving for or you know what? Yeah, I actually think I kind of grieved"
+},
+{
+"s": 7829.3,
+"e": 7831.3,
+"t": "I should probably shouldn't have bought that. That's okay though"
+},
+{
+"s": 7836.9,
+"e": 7844.6,
+"t": "We make it back. We make it back on in a panda bear"
+},
+{
+"s": 7847.6,
+"e": 7850.8,
+"t": "Wait, I'm making real money now. You guys actually got me back in the game"
+},
+{
+"s": 7852.4,
+"e": 7854.4,
+"t": "Teamwork"
+},
+{
+"s": 7854.7,
+"e": 7859.5,
+"t": "Thank you kindly"
+},
+{
+"s": 7859.5,
+"e": 7872.6,
+"t": "Oh my god. I'm gonna be able to upgrade my treadmill. This is awesome. My gosh. I'm so far away"
+},
+{
+"s": 7874.6,
+"e": 7876.6,
+"t": "Wow everybody just goes immediately, yeah"
+},
+{
+"s": 7878.2,
+"e": 7880.6,
+"t": "Oh because it responds all the good eggs. Yeah"
+},
+{
+"s": 7883.7,
+"e": 7893.5,
+"t": "Oh"
+},
+{
+"s": 7893.5,
+"e": 7897.1,
+"t": "5 million gold"
+},
+{
+"s": 7897.1,
+"e": 7900.1,
+"t": "What's the equivalent of v bucks to money? I'm just curious"
+},
+{
+"s": 7901.8,
+"e": 7902.8,
+"t": "Jody"
+},
+{
+"s": 7902.8,
+"e": 7905.6,
+"t": "I'm just curious. Is it like is it like"
+},
+{
+"s": 7906.5,
+"e": 7909.5,
+"t": "909 dollars or like"
+},
+{
+"s": 7913.4,
+"e": 7915.7,
+"t": "Um, you know, I'm really unsure"
+},
+{
+"s": 7916.6,
+"e": 7918.6,
+"t": "Okay, how far can I go now?"
+},
+{
+"s": 7919.0,
+"e": 7922.9,
+"t": "10 I'm 20. Okay, so I can scorpion and then what's this guy"
+},
+{
+"s": 7924.7,
+"e": 7926.3,
+"t": "40k"
+},
+{
+"s": 7926.4,
+"e": 7928.0,
+"t": "Bro"
+},
+{
+"s": 7928.0,
+"e": 7931.2,
+"t": "Oh my god. I have so much. I have so much to do"
+},
+{
+"s": 7932.2,
+"e": 7934.2,
+"t": "I guess I'll settle for this"
+},
+{
+"s": 7934.6,
+"e": 7936.6,
+"t": "Ha screw you scorpion"
+},
+{
+"s": 7937.6,
+"e": 7938.9,
+"t": "Hi save"
+},
+{
+"s": 7938.9,
+"e": 7941.4,
+"t": "Dude, we've been playing fortnite brainer all"
+},
+{
+"s": 7946.5,
+"e": 7948.5,
+"t": "Who could have seen this coming?"
+},
+{
+"s": 7948.9,
+"e": 7952.7,
+"t": "Who could have seen this coming"
+},
+{
+"s": 7956.6,
+"e": 7959.7,
+"t": "Hey, wait, how do I equip my axe? Oh, thank you"
+},
+{
+"s": 7960.6,
+"e": 7966.7,
+"t": "And put that there catch my egg get back on the treadmill"
+},
+{
+"s": 7968.4,
+"e": 7970.7,
+"t": "Go go go. All right. I think our favorite"
+},
+{
+"s": 7971.3,
+"e": 7975.1,
+"t": "Well, okay, my my favorite was for it was a brain rot"
+},
+{
+"s": 7975.1,
+"e": 7977.5,
+"t": "I actually get it, but this one is also really lit"
+},
+{
+"s": 7977.5,
+"e": 7982.8,
+"t": "I think I think that I would I would play this a lot. This is this is pretty good pretty good"
+},
+{
+"s": 7984.6,
+"e": 7986.9,
+"t": "We also played the minigames one that was fun"
+},
+{
+"s": 7987.5,
+"e": 7990.8,
+"t": "And uh, we played like slayer legends or something like that"
+},
+{
+"s": 7991.4,
+"e": 7995.3,
+"t": "That one that was interesting. I don't know the interesting this one though banger"
+},
+{
+"s": 7996.9,
+"e": 7998.9,
+"t": "What I get what I get what I get?"
+},
+{
+"s": 7999.2,
+"e": 8001.1,
+"t": "Wolf okay can't fit my wolf"
+},
+{
+"s": 8001.8,
+"e": 8003.8,
+"t": "so got to go here and"
+},
+{
+"s": 8004.5,
+"e": 8010.5,
+"t": "Unequipped the bad guys, okay. I'm sorry mr. Raccoon. You were my first egg, but you no longer fit"
+},
+{
+"s": 8011.2,
+"e": 8014.7,
+"t": "Okay, oh and I don't have to sell them so I can just unequip them"
+},
+{
+"s": 8020.2,
+"e": 8029.6,
+"t": "I need more big kahunas five million. That's"
+},
+{
+"s": 8030.3,
+"e": 8034.3,
+"t": "Oh, yeah, take me forever"
+},
+{
+"s": 8034.3,
+"e": 8037.1,
+"t": "Wait, those guys are all beefing you guys you guys are free"
+},
+{
+"s": 8037.8,
+"e": 8040.2,
+"t": "To grab stuff. Yeah, those guys are they're like"
+},
+{
+"s": 8040.9,
+"e": 8043.1,
+"t": "Teaming up on each other. Yeah, they're full beef full beef"
+},
+{
+"s": 8043.8,
+"e": 8045.8,
+"t": "Okay going going"
+},
+{
+"s": 8049.1,
+"e": 8051.1,
+"t": "Yeah, excuse him. Hey"
+},
+{
+"s": 8052.7,
+"e": 8054.3,
+"t": "Crushy"
+},
+{
+"s": 8054.3,
+"e": 8060.9,
+"t": "It's okay. Oh my god. It's a really big egg, but I can't see"
+},
+{
+"s": 8063.2,
+"e": 8071.4,
+"t": "My soul. Someone's coming. I'm don't worry. I'm here to back you up. I'm really slow, but I'm on my way"
+},
+{
+"s": 8072.0,
+"e": 8074.0,
+"t": "I don't know how to get this a"
+},
+{
+"s": 8074.3,
+"e": 8076.3,
+"t": "I'm coming"
+},
+{
+"s": 8076.4,
+"e": 8078.4,
+"t": "I'm support"
+},
+{
+"s": 8078.4,
+"e": 8080.9,
+"t": "Wait, I'm just gonna hit that. Dorito kid. Kill Dorito kid"
+},
+{
+"s": 8081.5,
+"e": 8083.3,
+"t": "Do you like me?"
+},
+{
+"s": 8083.3,
+"e": 8084.2,
+"t": "Me? No"
+},
+{
+"s": 8084.2,
+"e": 8088.2,
+"t": "Dorito kid's gone. Oh, man. Yeah, no he's out of there"
+},
+{
+"s": 8089.0,
+"e": 8091.0,
+"t": "Dorito kid is out of there"
+},
+{
+"s": 8091.8,
+"e": 8092.6,
+"t": "Oh"
+},
+{
+"s": 8092.6,
+"e": 8094.2,
+"t": "Ow"
+},
+{
+"s": 8094.2,
+"e": 8096.2,
+"t": "And he broke my ankles on the way"
+},
+{
+"s": 8101.1,
+"e": 8102.5,
+"t": "Wait"
+},
+{
+"s": 8102.5,
+"e": 8104.5,
+"t": "Wait, he left the egg"
+},
+{
+"s": 8104.6,
+"e": 8106.6,
+"t": "He left the egg at the front"
+},
+{
+"s": 8106.9,
+"e": 8109.7,
+"t": "Maybe he doesn't need it anymore. Oh, he's donating"
+},
+{
+"s": 8110.9,
+"e": 8115.1,
+"t": "And smacking you on the way. I suppose uh, was this was this one of your guys's eggs"
+},
+{
+"s": 8116.2,
+"e": 8122.1,
+"t": "Well, no, oh crap. I'll take it w take the egg 18 minutes"
+},
+{
+"s": 8123.1,
+"e": 8125.1,
+"t": "Oh"
+},
+{
+"s": 8125.5,
+"e": 8127.5,
+"t": "It's gonna make you so much money"
+},
+{
+"s": 8128.4,
+"e": 8130.4,
+"t": "Wait, why?"
+},
+{
+"s": 8131.6,
+"e": 8133.6,
+"t": "Okay. How?"
+},
+{
+"s": 8134.6,
+"e": 8136.6,
+"t": "Skip growth"
+},
+{
+"s": 8136.9,
+"e": 8138.9,
+"t": "Okay fine"
+},
+{
+"s": 8138.9,
+"e": 8141.4,
+"t": "Wait, I have V bucks. I have V bucks W"
+},
+{
+"s": 8142.8,
+"e": 8148.1,
+"t": "Okay, I'm gonna hatch it. Are you guys ready? Dude, we need to make one of these games. I'm gonna hatch it"
+},
+{
+"s": 8149.9,
+"e": 8155.9,
+"t": "Wait, it's ready. Oh my god. What is it? You have it. I have it. Oh my gosh"
+},
+{
+"s": 8156.8,
+"e": 8163.4,
+"t": "How much is it making you permitted? I don't know. I need to un-equip something. I'm about to place it. Oh my god"
+},
+{
+"s": 8164.9,
+"e": 8167.6,
+"t": "320 K. Oh my god"
+},
+{
+"s": 8169.3,
+"e": 8172.7,
+"t": "Silver iguana yo shout out Dorito kid"
+},
+{
+"s": 8173.8,
+"e": 8177.9,
+"t": "Wait, we love Dorito kid. The other kid that was worth get good stuff for Christmas"
+},
+{
+"s": 8178.4,
+"e": 8180.4,
+"t": "No"
+},
+{
+"s": 8182.4,
+"e": 8187.9,
+"t": "I'm at the line l'm going out. I'm still not even close to as fast as they are crazy"
+},
+{
+"s": 8190.0,
+"e": 8194.0,
+"t": "Hi Max's that you were 17 months no it wasn't Dorito kid"
+},
+{
+"s": 8194.0,
+"e": 8198.9,
+"t": "It was the other guy that I was cursing his family limit wait was it Dorito kid or was it someone else?"
+},
+{
+"s": 8199.9,
+"e": 8205.2,
+"t": "No, it wasn't him what the what the one was another kid it here help me. I pull for it"
+},
+{
+"s": 8205.2,
+"e": 8209.8,
+"t": "I got first Agro. Wait, I think I'm passing off. I should be fast enough for this"
+},
+{
+"s": 8212.0,
+"e": 8214.0,
+"t": "I'm going"
+},
+{
+"s": 8214.7,
+"e": 8220.4,
+"t": "I'm gonna make you there. I think camping the lot. Oh, no, they're okay. I mean I was gonna smack. Oh my god"
+},
+{
+"s": 8220.4,
+"e": 8223.1,
+"t": "Okay, that was like my first day that I feel like I really you know"
+},
+{
+"s": 8223.1,
+"e": 8244.8,
+"t": "I really did that you earned that one. I call it treadmill. I can't believe I'm entertained by this"
+},
+{
+"s": 8245.2,
+"e": 8251.6,
+"t": "I'm just so entertained. It's so awesome. We do have one more game. Do we want to try the last game?"
+},
+{
+"s": 8252.6,
+"e": 8257.2,
+"t": "I know I like I like guys. I'll play this we can play this line. I'm in"
+},
+{
+"s": 8257.8,
+"e": 8265.6,
+"t": "Let me get one more egg. Okay. Okay. Well one more egg. Oh, man. I'm so sad"
+},
+{
+"s": 8266.7,
+"e": 8268.7,
+"t": "Maybe the last game will be really awesome, too"
+},
+{
+"s": 8270.6,
+"e": 8275.1,
+"t": "Wait, oh, I think you're saving this for someone, but I actually oh no Dorito kid. I'm sorry. Oh"
+},
+{
+"s": 8275.1,
+"e": 8278.2,
+"t": "I think you said near"
+},
+{
+"s": 8284.8,
+"e": 8286.8,
+"t": "Wait, I said really mean things about"
+},
+{
+"s": 8289.4,
+"e": 8291.8,
+"t": "Why no, but not in the not in the beginning"
+},
+{
+"s": 8292.6,
+"e": 8294.9,
+"t": "But then he gave me the gig egg, which was nice"
+},
+{
+"s": 8296.0,
+"e": 8298.8,
+"t": "Yeah, maybe he felt bad or something. Oh, I can upgrade this"
+},
+{
+"s": 8299.5,
+"e": 8306.3,
+"t": "This is such a simple concept and yet it is amazing is fine amazing"
+},
+{
+"s": 8307.3,
+"e": 8308.3,
+"t": "I just"
+},
+{
+"s": 8308.3,
+"e": 8311.9,
+"t": "Wipe up on it. I can't lie. No, no, no, no"
+},
+{
+"s": 8315.5,
+"e": 8321.1,
+"t": "I will say this is good up as a gamer and then you like as an adult it is hard to resist"
+},
+{
+"s": 8321.1,
+"e": 8323.5,
+"t": "Yeah, you have adult money and yeah, wow"
+},
+{
+"s": 8323.5,
+"e": 8330.1,
+"t": "I was a kid once and I couldn't there like but I could but I could yeah, I I feel I"
+},
+{
+"s": 8330.3,
+"e": 8331.8,
+"t": "Mean it's awesome"
+},
+{
+"s": 8331.8,
+"e": 8336.5,
+"t": "And I try not to make myself feel bad about it because I'm I remember like babe"
+},
+{
+"s": 8336.5,
+"e": 8339.6,
+"t": "And my mom was my mom was nice, but I can only spend money on one game"
+},
+{
+"s": 8339.6,
+"e": 8341.4,
+"t": "I know some people that couldn't spend money on any games"
+},
+{
+"s": 8341.4,
+"e": 8345.9,
+"t": "I got to pick one game and that she would buy me something in it and"
+},
+{
+"s": 8347.9,
+"e": 8350.7,
+"t": "General for life like how long does that last? Uh?"
+},
+{
+"s": 8351.1,
+"e": 8354.2,
+"t": "well, I I opted for a subscription game and"
+},
+{
+"s": 8355.7,
+"e": 8360.4,
+"t": "So she would buy me the subscription for that game and I think I just had it until it"
+},
+{
+"s": 8360.9,
+"e": 8362.3,
+"t": "Tilly ran out"
+},
+{
+"s": 8362.3,
+"e": 8366.1,
+"t": "My mom would give me"
+},
+{
+"s": 8366.4,
+"e": 8370.4,
+"t": "Like for example, like I would get gift cards for Christmas to the game of my choice"
+},
+{
+"s": 8371.8,
+"e": 8376.1,
+"t": "Awesome, that was one of my favorite sections in the store because you can see all the different games"
+},
+{
+"s": 8376.1,
+"e": 8379.0,
+"t": "Like I would be I would be like really interested in the art"
+},
+{
+"s": 8379.5,
+"e": 8384.1,
+"t": "For something that I'd never heard of before and then that's how I found out like new games to play"
+},
+{
+"s": 8385.5,
+"e": 8387.5,
+"t": "Yep, it's from the little gift cards"
+},
+{
+"s": 8390.9,
+"e": 8392.9,
+"t": "120 million gold oh"
+},
+{
+"s": 8395.1,
+"e": 8399.6,
+"t": "No red pool"
+},
+{
+"s": 8399.6,
+"e": 8403.4,
+"t": "Okay guys should we should we hit the last game, but I've just gotten so fast"
+},
+{
+"s": 8404.0,
+"e": 8408.7,
+"t": "Like like I just really earned my spot now, you know, mm-hmm"
+},
+{
+"s": 8410.4,
+"e": 8413.0,
+"t": "Row I need 75 milli to upgrade my pen"
+},
+{
+"s": 8416.5,
+"e": 8422.8,
+"t": "Wait, how you up this guy's getting feet 5.5 bill a second on this one the upgrade your pen is on the pen"
+},
+{
+"s": 8422.8,
+"e": 8425.4,
+"t": "It's like the billboard on the pen on the left"
+},
+{
+"s": 8426.4,
+"e": 8441.4,
+"t": "And left yeah, kind of like how you update grade your treadmill, but it's on the yeah, but it's crazy"
+},
+{
+"s": 8441.4,
+"e": 8443.9,
+"t": "They could level my four-day battle pass through playing this"
+},
+{
+"s": 8448.0,
+"e": 8450.0,
+"t": "That's a good ad"
+},
+{
+"s": 8450.0,
+"e": 8456.2,
+"t": "That is very cool. How long so I upgrade my treadmill. Let's become four-night graders. Okay"
+},
+{
+"s": 8456.9,
+"e": 8460.5,
+"t": "This was so fun. I'm in yeah, let's do that"
+},
+{
+"s": 8461.5,
+"e": 8466.2,
+"t": "You go back to lobby no, no, I'm ready to though. I think we should check out the last"
+},
+{
+"s": 8466.7,
+"e": 8472.3,
+"t": "Game, okay, I think we should in a minute in like 22 seconds probably. Yeah, why it's the heck"
+},
+{
+"s": 8474.5,
+"e": 8475.9,
+"t": "Okay"
+},
+{
+"s": 8475.9,
+"e": 8477.9,
+"t": "I'm in it in 22 seconds"
+},
+{
+"s": 8478.7,
+"e": 8481.6,
+"t": "I've just been running on the treadmill cuz I'm not fast enough to do anything"
+},
+{
+"s": 8483.2,
+"e": 8485.6,
+"t": "Wait new night new night line up line up line up"
+},
+{
+"s": 8489.1,
+"e": 8494.9,
+"t": "I'm not even fast where we going everyone's gonna smoke me I'm going I'm going to whale. Oh"
+},
+{
+"s": 8495.4,
+"e": 8498.8,
+"t": "Man, I look like a child. I don't know. I'm in this key"
+},
+{
+"s": 8499.4,
+"e": 8502.5,
+"t": "I don't think I'm gonna get away with it, but you weren't straight to whale"
+},
+{
+"s": 8504.0,
+"e": 8508.0,
+"t": "170 okay, I can be yeti I can be yeti"
+},
+{
+"s": 8525.1,
+"e": 8527.1,
+"t": "No, there's a free snowing it"
+},
+{
+"s": 8527.1,
+"e": 8529.1,
+"t": "Oh"
+},
+{
+"s": 8532.5,
+"e": 8535.3,
+"t": "Yeah"
+},
+{
+"s": 8535.3,
+"e": 8538.7,
+"t": "I'm gonna be spending the remainder of my V bucks to speed this up"
+},
+{
+"s": 8541.3,
+"e": 8543.0,
+"t": "Insta-hatch"
+},
+{
+"s": 8543.0,
+"e": 8547.2,
+"t": "Wait, I can't oh, okay. No problem speed"
+},
+{
+"s": 8552.8,
+"e": 8560.4,
+"t": "Why can't I insta-hatch that one? Okay, I am gonna need to"
+},
+{
+"s": 8561.1,
+"e": 8566.2,
+"t": "Wow, that's crazy. You weren't kidding when you when you said F4. I thought that was a"
+},
+{
+"s": 8566.7,
+"e": 8569.9,
+"t": "I know but I'm gonna press all that for and you get it up on it. Oh"
+},
+{
+"s": 8572.1,
+"e": 8583.4,
+"t": "We get a bonus. I'm ready. Okay, I'm ready too. I have a lot of fun"
+},
+{
+"s": 8585.1,
+"e": 8588.0,
+"t": "Not even that dog look at my pets to like see my progress"
+},
+{
+"s": 8592.7,
+"e": 8599.7,
+"t": "All right, one last game one last game, but I will be back. I will be back"
+},
+{
+"s": 8600.2,
+"e": 8602.5,
+"t": "So saccalaise like progress won't be"
+},
+{
+"s": 8603.5,
+"e": 8609.4,
+"t": "Wait, no, it says you earn one it tells you how much you earn per day offline you earn money offline. Oh"
+},
+{
+"s": 8619.3,
+"e": 8621.3,
+"t": "Yeah"
+},
+{
+"s": 8626.3,
+"e": 8629.3,
+"t": "Okay, okay, okay the way to go to these games is"
+},
+{
+"s": 8629.7,
+"e": 8633.0,
+"t": "Click on the search bar on the top left and then copy you party leader"
+},
+{
+"s": 8634.5,
+"e": 8636.5,
+"t": "Yeah, you do too. I"
+},
+{
+"s": 8637.9,
+"e": 8643.6,
+"t": "Don't know"
+},
+{
+"s": 8643.6,
+"e": 8649.8,
+"t": "You just copy and paste the code in the search bar and discover done. I was gonna say I believe in her. She can do this"
+},
+{
+"s": 8651.3,
+"e": 8657.6,
+"t": "She can do it"
+},
+{
+"s": 8657.6,
+"e": 8660.5,
+"t": "Mm-hmm. Oh, I'm not even party labor labor leader"
+},
+{
+"s": 8661.5,
+"e": 8662.7,
+"t": "Oh"
+},
+{
+"s": 8662.7,
+"e": 8665.7,
+"t": "There's a me. I don't know. I don't see it. Oh"
+},
+{
+"s": 8666.1,
+"e": 8667.6,
+"t": "Oh"
+},
+{
+"s": 8667.6,
+"e": 8678.4,
+"t": "Yeah, it's a name. Oh, you know he heist escaped too. Okay, this one"
+},
+{
+"s": 8680.0,
+"e": 8684.9,
+"t": "We do a bank heist and railways heist and mountain heist"
+},
+{
+"s": 8686.3,
+"e": 8693.2,
+"t": "Ready up it said oh wait, how can you tell how do you know?"
+},
+{
+"s": 8696.8,
+"e": 8703.3,
+"t": "Mm-hmm. Oh, man, I didn't get to show them my cool emotes"
+},
+{
+"s": 8704.1,
+"e": 8724.0,
+"t": "Okay, I love bank ice. Oh, it like told me it promoted me"
+},
+{
+"s": 8724.9,
+"e": 8727.7,
+"t": "What is this skin? I don't know. I'm like a little gooby guy"
+},
+{
+"s": 8728.8,
+"e": 8730.8,
+"t": "He's really cute though, and I love him"
+},
+{
+"s": 8732.1,
+"e": 8734.1,
+"t": "Little gooby-man"
+},
+{
+"s": 8734.6,
+"e": 8736.6,
+"t": "The guy on the right is really scary"
+},
+{
+"s": 8737.6,
+"e": 8745.5,
+"t": "Yeah, honestly all their masks are spooky spooky spooky. Sorry crumble"
+},
+{
+"s": 8745.7,
+"e": 8749.1,
+"t": "Mm-hmm. Mm-hmm. Oh my god"
+},
+{
+"s": 8750.6,
+"e": 8758.2,
+"t": "Okay, bank ice bank ice"
+},
+{
+"s": 8759.0,
+"e": 8760.0,
+"t": "Whoa"
+},
+{
+"s": 8760.0,
+"e": 8776.1,
+"t": "Aim the item. All right, so we have to take out the guards left"
+},
+{
+"s": 8777.6,
+"e": 8779.6,
+"t": "One left"
+},
+{
+"s": 8779.9,
+"e": 8786.6,
+"t": "Okay, okay, it's the room one cleared"
+},
+{
+"s": 8790.5,
+"e": 8792.8,
+"t": "Okay, oh snap"
+},
+{
+"s": 8793.3,
+"e": 8803.8,
+"t": "Do they shoot the brake? Oh and we could oh steel stuff. Yes. Yes. Oh my god"
+},
+{
+"s": 8804.2,
+"e": 8806.6,
+"t": "Wait, wait, I like this"
+},
+{
+"s": 8808.9,
+"e": 8816.6,
+"t": "Stealing be very you guys do the shooting. I'll do this stealing. Oh"
+},
+{
+"s": 8818.1,
+"e": 8822.1,
+"t": "Is there friendly fire? I can't tell. Oh"
+},
+{
+"s": 8822.8,
+"e": 8824.3,
+"t": "My bench"
+},
+{
+"s": 8824.3,
+"e": 8832.9,
+"t": "Wait, what is this? I don't know. I can't open it. I'm gonna get a flopper. Oh, it's just you"
+},
+{
+"s": 8832.9,
+"e": 8834.4,
+"t": "Oh, oh"
+},
+{
+"s": 8834.4,
+"e": 8839.5,
+"t": "Oh, there's a ball. Okay. There's a boss in the next room. So we get we want to heal oh, I spent all my money though GG"
+},
+{
+"s": 8840.0,
+"e": 8844.0,
+"t": "All right, here we go. You already not been yeah, I'm grabbing a big shield"
+},
+{
+"s": 8844.7,
+"e": 8846.0,
+"t": "ready"
+},
+{
+"s": 8846.0,
+"e": 8848.0,
+"t": "Right in three to height"
+},
+{
+"s": 8851.9,
+"e": 8858.9,
+"t": "Reloading scared. He's looking at me. I'm scared. He's almost down big"
+},
+{
+"s": 8859.7,
+"e": 8861.7,
+"t": "steel the pay dings oh"
+},
+{
+"s": 8863.0,
+"e": 8877.7,
+"t": "More people to kill I see and then there's cash stacks around that you steal. Oh, I was muted this whole time"
+},
+{
+"s": 8877.7,
+"e": 8881.3,
+"t": "Oh, and if you break the glass you can steal the jewelry in the case"
+},
+{
+"s": 8882.3,
+"e": 8887.8,
+"t": "Is the ultimate loot goblin game? Oh my God, it's just kind of awesome. Oh, whoa"
+},
+{
+"s": 8888.7,
+"e": 8902.4,
+"t": "This is awesome"
+},
+{
+"s": 8905.5,
+"e": 8911.4,
+"t": "Loving this one. Hello little guy. Hello. Heistard. Okay. Sure. Yeah"
+},
+{
+"s": 8912.4,
+"e": 8918.4,
+"t": "I'm resing. I'm resing. Thank you for the rise money money money money money money. I'm dropping heels on the ground"
+},
+{
+"s": 8920.1,
+"e": 8922.1,
+"t": "Anything else"
+},
+{
+"s": 8922.9,
+"e": 8926.9,
+"t": "Guns"
+},
+{
+"s": 8926.9,
+"e": 8936.0,
+"t": "On the on the ground if you need floppa floppa on the ground"
+},
+{
+"s": 8937.0,
+"e": 8944.0,
+"t": "Money the flopper. Dang it Robin. Can't get the flopper. Don't eat that. No"
+},
+{
+"s": 8947.4,
+"e": 8949.4,
+"t": "They grow up in"
+},
+{
+"s": 8949.8,
+"e": 8955.3,
+"t": "Reloading"
+},
+{
+"s": 8955.3,
+"e": 8966.6,
+"t": "I really need to like upgrade my gun or something. Oh, this is bad. This might be the end five soldier. Oh"
+},
+{
+"s": 8967.2,
+"e": 8977.5,
+"t": "I'm low. I'm one height. I'm one height. I'm doing the t-poo jiggle. Oh"
+},
+{
+"s": 8979.1,
+"e": 8986.2,
+"t": "Press F. What's it to? Oh, press F. Oh, press F. Oh"
+},
+{
+"s": 8995.5,
+"e": 9010.9,
+"t": "Snap money money money money money money money money money money money money money money money money money money money money"
+},
+{
+"s": 9011.1,
+"e": 9027.1,
+"t": "Do I sell the gun day the extra guns I have great question. Wow, that's kind of satisfying. Oh"
+},
+{
+"s": 9027.7,
+"e": 9030.0,
+"t": "I need a shield. I got a pot. I got a pot"
+},
+{
+"s": 9031.3,
+"e": 9035.9,
+"t": "I mean, I was a vending machine here. So, yeah, what do I do with my guns that I"
+},
+{
+"s": 9036.7,
+"e": 9046.0,
+"t": "Wait, this is do I do. Oh, I think this is roguelike. So I think we are bound to die at some point"
+},
+{
+"s": 9046.0,
+"e": 9059.9,
+"t": "But we're just trying to get as far as we can. I'm dying. Oh my gosh. I got you got you. Thank you"
+},
+{
+"s": 9059.9,
+"e": 9061.9,
+"t": "I don't know. I'm a vending machine. I"
+},
+{
+"s": 9062.9,
+"e": 9064.9,
+"t": "Wait, I have home money. Oh"
+},
+{
+"s": 9065.6,
+"e": 9068.1,
+"t": "But you can only get one thing dang. Oh"
+},
+{
+"s": 9069.2,
+"e": 9071.2,
+"t": "That's tough"
+},
+{
+"s": 9071.8,
+"e": 9088.0,
+"t": "Hey, what button to drop? I don't know. I found it. I feel like I don't need these. Okay, I guess"
+},
+{
+"s": 9097.2,
+"e": 9099.2,
+"t": "The flopper"
+},
+{
+"s": 9099.7,
+"e": 9108.1,
+"t": "Someone picked up the flopper, but now I'm gonna die because someone pick that up got it. I don't got a flapper"
+},
+{
+"s": 9109.0,
+"e": 9114.4,
+"t": "And got no flapper. I'm going in though. Oh, this gun is bad"
+},
+{
+"s": 9117.8,
+"e": 9119.7,
+"t": "Mm-hmm"
+},
+{
+"s": 9119.7,
+"e": 9121.5,
+"t": "The Dodge"
+},
+{
+"s": 9121.5,
+"e": 9127.9,
+"t": "All right, I'm potting and I'm coming in"
+},
+{
+"s": 9128.6,
+"e": 9132.1,
+"t": "All right, oh"
+},
+{
+"s": 9132.1,
+"e": 9138.1,
+"t": "Like actual HP though everyone. I'm bad"
+},
+{
+"s": 9138.7,
+"e": 9140.7,
+"t": "I'm playing super bad cuz I got no HP"
+},
+{
+"s": 9141.2,
+"e": 9151.0,
+"t": "Boss defeated nice. Hey, okay"
+},
+{
+"s": 9152.0,
+"e": 9160.1,
+"t": "Oh snap"
+},
+{
+"s": 9160.1,
+"e": 9162.1,
+"t": "Reviving I'm coming"
+},
+{
+"s": 9162.1,
+"e": 9163.2,
+"t": "Thank you"
+},
+{
+"s": 9163.2,
+"e": 9178.3,
+"t": "The whole revive see a lot of diamonds out there money. Wait, did we do it?"
+},
+{
+"s": 9178.6,
+"e": 9179.9,
+"t": "money"
+},
+{
+"s": 9179.9,
+"e": 9188.7,
+"t": "Oh, it's a real life here. It never ends. Oh, there's a room over here, right? Oh, crud. Oh"
+},
+{
+"s": 9189.6,
+"e": 9204.1,
+"t": "There's a lot of dudes in here. Oh"
+},
+{
+"s": 9212.2,
+"e": 9214.4,
+"t": "Oops, oops"
+},
+{
+"s": 9214.4,
+"e": 9219.8,
+"t": "Claire Claire. Okay, we're"
+},
+{
+"s": 9231.2,
+"e": 9235.1,
+"t": "People in here. Yeah, I'm not making it through this one. I gotta keep it a buck. Okay. I'm real coming"
+},
+{
+"s": 9236.5,
+"e": 9238.5,
+"t": "Double sticky"
+},
+{
+"s": 9238.8,
+"e": 9242.4,
+"t": "Well, Blicky big name big name big name. Where'd you get grenades?"
+},
+{
+"s": 9243.4,
+"e": 9252.5,
+"t": "It's one of the options the the clings. Oh, yeah, let's just pre-fire me. Yeah, why not? I legitimately got a lot to it. I"
+},
+{
+"s": 9254.4,
+"e": 9262.6,
+"t": "The counter strafe is going crazy though. These guys can't hit me. I have"
+},
+{
+"s": 9263.2,
+"e": 9268.5,
+"t": "Juan by the way third person moment one HP. I'm on a piece. We're gonna have to revive me"
+},
+{
+"s": 9269.3,
+"e": 9273.2,
+"t": "Okay"
+},
+{
+"s": 9273.2,
+"e": 9282.1,
+"t": "All right, all right, wait, are we clear?"
+},
+{
+"s": 9282.8,
+"e": 9286.1,
+"t": "Go where'd our last where'd our dude go didn't we have a friend idea?"
+},
+{
+"s": 9287.3,
+"e": 9289.3,
+"t": "All right, Pete that guy"
+},
+{
+"s": 9289.3,
+"e": 9297.1,
+"t": "Stop the meat of all damage. Oh, no. Oh my gosh. Okay. Yeah, it's guzzle juice health or what gives me health. That's got to be"
+},
+{
+"s": 9299.6,
+"e": 9301.6,
+"t": "Trying guzzle juice. I'm also trying"
+},
+{
+"s": 9303.1,
+"e": 9311.6,
+"t": "All the way be coming in guzzle juice is healthy. Yeah, okay, I'm gonna"
+},
+{
+"s": 9315.2,
+"e": 9317.2,
+"t": "Oh my god, I forgot I have um"
+},
+{
+"s": 9318.2,
+"e": 9320.2,
+"t": "Upgrades"
+},
+{
+"s": 9321.2,
+"e": 9336.6,
+"t": "Reloading holy"
+},
+{
+"s": 9337.2,
+"e": 9370.8,
+"t": "I'm not digging the scope to revolver. Don't forget to steal the stuff. Mm-hmm. Oh, no. Oh my goodness"
+},
+{
+"s": 9371.9,
+"e": 9386.3,
+"t": "I'm whipping I had like an AR or something. Yeah, that would be really nice"
+},
+{
+"s": 9387.0,
+"e": 9391.0,
+"t": "I'm gonna just like on a stem on two single shots. I'm at 4 HP now"
+},
+{
+"s": 9392.2,
+"e": 9394.2,
+"t": "This is the end"
+},
+{
+"s": 9394.8,
+"e": 9396.8,
+"t": "There's a new down"
+},
+{
+"s": 9397.8,
+"e": 9399.8,
+"t": "Like get out my face"
+},
+{
+"s": 9401.4,
+"e": 9423.6,
+"t": "Nice huge hammer revolver my favorite did oh my gosh another freakin revolver"
+},
+{
+"s": 9429.9,
+"e": 9433.3,
+"t": "I'm gonna"
+},
+{
+"s": 9436.7,
+"e": 9444.4,
+"t": "Jody you're our last line of defense. I'm coming. They just ran at us. That was crazy"
+},
+{
+"s": 9445.4,
+"e": 9450.0,
+"t": "Double you pick up. Oh, I'm so reloading. That's not good. That's not good"
+},
+{
+"s": 9451.6,
+"e": 9454.8,
+"t": "They're running out of this again. Okay, they're backing up"
+},
+{
+"s": 9455.8,
+"e": 9457.8,
+"t": "They realize we two happy ammunitions"
+},
+{
+"s": 9458.9,
+"e": 9462.4,
+"t": "Okay. Yeah, come around the corner cover us. Oh"
+},
+{
+"s": 9463.4,
+"e": 9472.1,
+"t": "Nice cover. I have I have to reload everything one HP by the way. Oh shoot"
+},
+{
+"s": 9497.1,
+"e": 9499.1,
+"t": "Yeah, they do oh"
+},
+{
+"s": 9500.0,
+"e": 9502.0,
+"t": "Down"
+},
+{
+"s": 9505.6,
+"e": 9509.9,
+"t": "Resing Dolores w to the moon. He has moment of reload everything"
+},
+{
+"s": 9514.0,
+"e": 9519.0,
+"t": "You're not reloading. Oh"
+},
+{
+"s": 9519.8,
+"e": 9530.9,
+"t": "Yeah, chill out, bro. Everything's out of ammo reloading. See there's a guy running out of"
+},
+{
+"s": 9532.3,
+"e": 9542.0,
+"t": "Okay, I'm reloading dad. There's a lot of gold in here guys"
+},
+{
+"s": 9543.4,
+"e": 9545.4,
+"t": "Okay, we're making our way up"
+},
+{
+"s": 9545.4,
+"e": 9550.7,
+"t": "Money money money took forever. Yeah, I"
+},
+{
+"s": 9552.2,
+"e": 9554.2,
+"t": "Just don't think we're supposed to be at this point"
+},
+{
+"s": 9555.1,
+"e": 9557.7,
+"t": "With his tools. Yeah, like this early. I"
+},
+{
+"s": 9563.6,
+"e": 9567.5,
+"t": "Got blown up. Oh my gosh"
+},
+{
+"s": 9569.2,
+"e": 9577.8,
+"t": "I'm gonna now out out. Oh, I'm dead dead like oh real girl"
+},
+{
+"s": 9578.7,
+"e": 9582.0,
+"t": "This is the end. Yeah, I'm for real for all dead dead dead"
+},
+{
+"s": 9582.8,
+"e": 9584.8,
+"t": "Can you come to me?"
+},
+{
+"s": 9585.9,
+"e": 9592.3,
+"t": "I'm dead. Oh, no, like we're like it out of the game. Oh, what? Yeah. Yeah dead dead"
+},
+{
+"s": 9593.3,
+"e": 9594.4,
+"t": "Okay"
+},
+{
+"s": 9594.4,
+"e": 9598.7,
+"t": "All right, GG. See you guys. These were bangers"
+},
+{
+"s": 9600.9,
+"e": 9607.8,
+"t": "The brain running and then now you can upgrade your damage everything. Yeah four hundred thousand all that yeah"
+},
+{
+"s": 9607.8,
+"e": 9610.7,
+"t": "I'm pretty far. No. Oh, maybe I don't know"
+},
+{
+"s": 9612.0,
+"e": 9615.2,
+"t": "It also guarantees like a really good gun for your next run. It's kind of like"
+},
+{
+"s": 9616.4,
+"e": 9622.1,
+"t": "Thank you so much to Epic Games for sponsoring our stream and getting us to play these. That's just so much fun"
+},
+{
+"s": 9622.1,
+"e": 9627.7,
+"t": "I think the egg was my favorite too, but I like the mini games a lot. Oh, the mini is as fun to minigames are good"
+},
+{
+"s": 9627.8,
+"e": 9631.9,
+"t": "Well, honestly, it was kind of banger after banger. Yeah, all all around banger games"
+},
+{
+"s": 9631.9,
+"e": 9636.4,
+"t": "So thank you so much Epic Games for sponsoring us and thanks guys for playing it was fun"
+},
+{
+"s": 9637.2,
+"e": 9639.5,
+"t": "Thank you at the games. That was really fun. Oh my"
+},
+{
+"s": 9640.3,
+"e": 9644.4,
+"t": "No complaint 10 out of 10. I get it. I get it now. Yeah, no, this was awesome"
+},
+{
+"s": 9645.1,
+"e": 9650.7,
+"t": "I also I also spent V bucks. That's crazy. Look at us go. Oh my god"
+},
+{
+"s": 9651.3,
+"e": 9655.2,
+"t": "Kind of awesome"
+},
+{
+"s": 9655.2,
+"e": 9657.2,
+"t": "Hey GG is y'all"
+},
+{
+"s": 9657.2,
+"e": 9662.4,
+"t": "Geez, just any you're getting off. Yeah. Yeah, I'm gonna eat my my dinden and hang out with my dog"
+},
+{
+"s": 9662.4,
+"e": 9665.8,
+"t": "Who's been very patient and very good today. Yeah, Kressy"
+},
+{
+"s": 9666.6,
+"e": 9670.2,
+"t": "Yeah, but thank you guys for playing was fun. If you guys want to play something later, I'm dumb"
+},
+{
+"s": 9670.2,
+"e": 9677.1,
+"t": "She's the one I run the egg. Oh, we're gonna. I shall get back on the egg game. You you just let me know"
+},
+{
+"s": 9678.0,
+"e": 9680.0,
+"t": "You just let me know"
+},
+{
+"s": 9680.7,
+"e": 9682.7,
+"t": "Okay, bye"
+},
+{
+"s": 9683.9,
+"e": 9689.0,
+"t": "Okay, yeah, I am gonna hop off stream because as you can see my puppy is like, please stay with me"
+},
+{
+"s": 9689.0,
+"e": 9693.5,
+"t": "And also my food got delivered mid-sponsor and it's so cold outside and I got soup"
+},
+{
+"s": 9693.5,
+"e": 9695.9,
+"t": "But I'm really sad because I think it's gonna be cold and I have to go heat it up"
+},
+{
+"s": 9695.9,
+"e": 9701.1,
+"t": "Um, ba ba ba ba ba ba ba ba. I think I'll be back tomorrow though. Um, maybe"
+},
+{
+"s": 9702.0,
+"e": 9706.2,
+"t": "Tomorrow morning or tomorrow night. I'm not quite sure one of the I have an appointment like middle of the day"
+},
+{
+"s": 9706.2,
+"e": 9708.5,
+"t": "Which is always really awkward. So we'll see what kind of soup"
+},
+{
+"s": 9708.5,
+"e": 9712.4,
+"t": "It's just chicken noodle just a little chicken noodle soup for the cold winter's night"
+},
+{
+"s": 9712.9,
+"e": 9715.8,
+"t": "But they were hanging out with me. I'll be at a nice time. I had fun"
+},
+{
+"s": 9716.7,
+"e": 9722.5,
+"t": "Really pleasantly surprised by Fortnite brain rot. That was that was kind of awesome"
+},
+{
+"s": 9723.5,
+"e": 9730.2,
+"t": "Fortnite brain rot was kind of awesome. Uh, I'm going to send you over to"
+},
+{
+"s": 9732.1,
+"e": 9736.2,
+"t": "Also, I need a grims who just started his stream and he is playing"
+},
+{
+"s": 9736.9,
+"e": 9741.4,
+"t": "What is he playing? Oh, he's playing PoE too. So you want to hang out with Brian?"
+},
+{
+"s": 9742.6,
+"e": 9747.2,
+"t": "Watch him play PoE. Maybe maybe we'll end up playing deadlock later tonight. I don't know"
+},
+{
+"s": 9747.5,
+"e": 9750.4,
+"t": "But yeah, thanks for hanging out and I'll see you guys next time. Okay, good night"
+}
+]
+}
