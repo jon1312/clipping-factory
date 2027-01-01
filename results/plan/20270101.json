@@ -1,0 +1,114 @@
+{
+ "batch": "20270101",
+ "notes": "PREP evening 20270101 (automatic run 21:50). 2 x Reach + 1 x Brett. CR pages read at about 21:55: Nalopia/Jacque $3,240 of $4,000 left and Sydeon group only about $985 of $4,000 left, both accepting clips. Brett's page came back as an old stored copy, so his budget is NOT checked (last known $525 at 17:25 today). POST must check the CR page before every post. No new Brett stream: v2961861719 (18 Dec) is his only VOD left on Twitch and can disappear any moment. buffer-check workflow failed in this run, no Buffer metrics. Masayoshi 'could have jumped the whole time' v2965367354 4860-4905 was dropped (mostly settings menus). RESERVES (scouted only): Sydeon steals a player's only brainrot and he leaves the server v2965361933 3053-3111; Nalopia locks herself in with the thief v2960924612 9051-9087; Brett vs Dr. Doom v2961861719 2825-2863 (a lot of swearing). Slot 2 (Sydeon giant egg) is still being rendered, added in a later commit.",
+ "clips": [
+  {
+   "id": "n1_nalopia_gun",
+   "campaign": "Reach - Nalopia / Jacque Fortnite",
+   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20270101/n1_nalopia_gun.mp4",
+   "tt_path": "results/render/20270101/n1_nalopia_gun_tt.mp4",
+   "slot": 1,
+   "texts": {
+    "tiktok": "#fortnite #uefn\nNalopia spends a whole Fortnite round running for her life... then finds out she had a gun. Who else has done this?\n#nalopia #jacque #fortnitefunny",
+    "instagram": "#fortnite #uefn\nNalopia hides and runs through an entire Fortnite One in the Chamber round, asks Jacque how to shoot, and the ending makes no sense at all.\n#nalopia #jacque #fortnitefunny\nPure luck or secret pro?",
+    "first_comment": "Pure luck or secret pro? 👇",
+    "youtube": "#fortnite #uefn\nNalopia runs around a whole Fortnite round without knowing she has a gun, and Jacque can't believe how it ends. Luck or skill?\n#nalopia #jacque #fortnitefunny #shorts",
+    "youtube_title": "Nalopia Didn't Know She Had a Gun the Whole Time | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 21.9,
+   "game": "Fortnite",
+   "hook": "NALOPIA HAD NO IDEA\nSHE COULD SHOOT",
+   "source": {
+    "vod": "v2960924612",
+    "vod_url": "https://www.twitch.tv/videos/2960924612",
+    "segments": [
+     [
+      13788.45,
+      13789.95
+     ],
+     [
+      13725.75,
+      13727.35
+     ],
+     [
+      13733.0,
+      13736.05
+     ],
+     [
+      13764.95,
+      13765.8
+     ],
+     [
+      13767.0,
+      13767.85
+     ],
+     [
+      13769.9,
+      13772.5
+     ],
+     [
+      13774.6,
+      13775.5
+     ],
+     [
+      13781.4,
+      13782.25
+     ],
+     [
+      13783.0,
+      13784.25
+     ],
+     [
+      13785.0,
+      13788.25
+     ],
+     [
+      13802.8,
+      13808.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b1_brett_hill",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20270101/b1_brett_hill.mp4",
+   "tt_path": "results/render/20270101/b1_brett_hill_tt.mp4",
+   "slot": 3,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett says the other guy is 1 HP and trash... so why is Brett the one in the lobby? Best Fortnite excuse you've heard?\n#fortnite #fortniteclips #brettliftsxp #fortnitefail",
+    "instagram": "@BrettLiftsXP\nBrett swears his opponent is one HP and terrible at Fortnite. The only reason he lost the fight, according to him, is a hill.\n#fortnite #fortniteclips #brettliftsxp #fortnitefail\nWhat is your go-to excuse when you lose a fight?",
+    "first_comment": "What's your go-to excuse when you lose a fight? 👇",
+    "youtube": "@BrettLiftsXP\nBrett loses a Fortnite fight to a player he calls one HP and trash, and blames a hill. What is your best excuse?\n#fortnite #brettliftsxp #fortnitefail #shorts",
+    "youtube_title": "BrettLiftsXP Blames a HILL for Losing | Fortnite Fail"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 15.3,
+   "game": "Fortnite",
+   "hook": "BRETT BLAMES A HILL\nFOR THIS FORTNITE FAIL",
+   "source": {
+    "vod": "v2961861719",
+    "vod_url": "https://www.twitch.tv/videos/2961861719",
+    "segments": [
+     [
+      1277.8,
+      1279.85
+     ],
+     [
+      1268.6,
+      1280.0
+     ],
+     [
+      1281.95,
+      1283.75
+     ]
+    ]
+   }
+  }
+ ]
+}
