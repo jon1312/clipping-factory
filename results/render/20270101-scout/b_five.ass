@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,700
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.08,0:00:01.24,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} WHEN THEY
+Dialogue: 0,0:00:01.24,0:00:01.82,Cap,MY {\c&H00E5FF&}WHEN{\c&HFFFFFF&} THEY
+Dialogue: 0,0:00:01.82,0:00:01.98,Cap,MY WHEN {\c&H00E5FF&}THEY{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.98,0:00:02.10,Cap,{\c&H00E5FF&}GET{\c&HFFFFFF&} YOU'RE GOOD
+Dialogue: 0,0:00:02.10,0:00:02.32,Cap,GET {\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} GOOD
+Dialogue: 0,0:00:02.32,0:00:02.50,Cap,GET YOU'RE {\c&H00E5FF&}GOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.50,0:00:03.10,Cap,{\c&H00E5FF&}BRO{\c&HFFFFFF&} -TOCK JUST
+Dialogue: 0,0:00:03.10,0:00:03.26,Cap,BRO {\c&H00E5FF&}-TOCK{\c&HFFFFFF&} JUST
+Dialogue: 0,0:00:03.26,0:00:03.50,Cap,BRO -TOCK {\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.50,0:00:03.88,Cap,{\c&H00E5FF&}PUSHES{\c&HFFFFFF&} YOU
+Dialogue: 0,0:00:03.88,0:00:04.16,Cap,PUSHES {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.70,0:00:11.26,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD,
+Dialogue: 0,0:00:11.26,0:00:11.80,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:11.80,0:00:11.98,Cap,OH MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.38,0:00:12.56,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:12.56,0:00:13.08,Cap,MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.38,0:00:13.62,Cap,{\c&H00E5FF&}BRO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.62,0:00:13.90,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ONE HP.
+Dialogue: 0,0:00:13.90,0:00:14.04,Cap,HE'S {\c&H00E5FF&}ONE{\c&HFFFFFF&} HP.
+Dialogue: 0,0:00:14.04,0:00:14.28,Cap,HE'S ONE {\c&H00E5FF&}HP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.28,0:00:14.42,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT STUCK
+Dialogue: 0,0:00:14.42,0:00:14.56,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} STUCK
+Dialogue: 0,0:00:14.56,0:00:14.80,Cap,I GOT {\c&H00E5FF&}STUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.80,0:00:14.94,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} A HILL.
+Dialogue: 0,0:00:14.94,0:00:15.10,Cap,ON {\c&H00E5FF&}A{\c&HFFFFFF&} HILL.
+Dialogue: 0,0:00:15.10,0:00:15.44,Cap,ON A {\c&H00E5FF&}HILL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.66,0:00:16.22,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} TRASH.
+Dialogue: 0,0:00:16.22,0:00:16.48,Cap,HE'S {\c&H00E5FF&}TRASH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.48,0:00:16.74,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ACTUALLY SO
+Dialogue: 0,0:00:16.74,0:00:17.04,Cap,HE'S {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:17.04,0:00:17.38,Cap,HE'S ACTUALLY {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.38,0:00:17.96,Cap,{\c&H00E5FF&}BAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.98,0:00:19.54,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT STUCK
+Dialogue: 0,0:00:19.54,0:00:19.64,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} STUCK
+Dialogue: 0,0:00:19.64,0:00:20.10,Cap,I GOT {\c&H00E5FF&}STUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.10,0:00:20.30,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} A HILL,
+Dialogue: 0,0:00:20.30,0:00:20.62,Cap,ON {\c&H00E5FF&}A{\c&HFFFFFF&} HILL,
+Dialogue: 0,0:00:20.62,0:00:20.98,Cap,ON A {\c&H00E5FF&}HILL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.98,0:00:21.32,Cap,{\c&H00E5FF&}BRO{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.90,0:00:23.10,Cap,{\c&H00E5FF&}MY{\c&HFFFFFF&} LOOT
+Dialogue: 0,0:00:23.10,0:00:23.90,Cap,MY {\c&H00E5FF&}LOOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.18,0:00:37.58,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT NO
+Dialogue: 0,0:00:37.58,0:00:37.70,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} NO
+Dialogue: 0,0:00:37.70,0:00:37.84,Cap,I GOT {\c&H00E5FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.84,0:00:38.34,Cap,{\c&H00E5FF&}TEAM{\c&HFFFFFF&} GOT NO
+Dialogue: 0,0:00:38.34,0:00:38.46,Cap,TEAM {\c&H00E5FF&}GOT{\c&HFFFFFF&} NO
+Dialogue: 0,0:00:38.46,0:00:38.60,Cap,TEAM GOT {\c&H00E5FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.60,0:00:38.84,Cap,{\c&H00E5FF&}TEAM{\c&HFFFFFF&} MY WHOLE
+Dialogue: 0,0:00:38.84,0:00:39.06,Cap,TEAM {\c&H00E5FF&}MY{\c&HFFFFFF&} WHOLE
+Dialogue: 0,0:00:39.06,0:00:39.30,Cap,TEAM MY {\c&H00E5FF&}WHOLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.30,0:00:39.48,Cap,{\c&H00E5FF&}TEAM{\c&HFFFFFF&} IS DEAD
+Dialogue: 0,0:00:39.48,0:00:39.60,Cap,TEAM {\c&H00E5FF&}IS{\c&HFFFFFF&} DEAD
+Dialogue: 0,0:00:39.60,0:00:39.74,Cap,TEAM IS {\c&H00E5FF&}DEAD{\c&HFFFFFF&}

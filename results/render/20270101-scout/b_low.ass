@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,700
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:01.78,0:00:02.44,Cap,{\c&H00E5FF&}JUST{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.84,0:00:05.46,Cap,{\c&H00E5FF&}BRODY{\c&HFFFFFF&} COME TO
+Dialogue: 0,0:00:05.46,0:00:05.62,Cap,BRODY {\c&H00E5FF&}COME{\c&HFFFFFF&} TO
+Dialogue: 0,0:00:05.62,0:00:05.72,Cap,BRODY COME {\c&H00E5FF&}TO{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.72,0:00:06.32,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.32,0:00:06.96,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} FIGHTING
+Dialogue: 0,0:00:06.96,0:00:06.96,Cap,HE'S {\c&H00E5FF&}FIGHTING{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.38,0:00:08.50,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} THE WAY
+Dialogue: 0,0:00:08.50,0:00:08.60,Cap,ON {\c&H00E5FF&}THE{\c&HFFFFFF&} WAY
+Dialogue: 0,0:00:08.60,0:00:10.10,Cap,ON THE {\c&H00E5FF&}WAY{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.18,0:00:11.68,Cap,{\c&H00E5FF&}HOLY{\c&HFFFFFF&} SLAM,
+Dialogue: 0,0:00:12.16,0:00:13.66,Cap,HOLY {\c&H00E5FF&}SLAM,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.24,0:00:15.44,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} MANY?
+Dialogue: 0,0:00:15.44,0:00:15.70,Cap,HOW {\c&H00E5FF&}MANY?{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.22,0:00:20.84,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} HERE
+Dialogue: 0,0:00:20.84,0:00:22.08,Cap,I'M {\c&H00E5FF&}HERE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.54,0:00:27.16,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ONE HP
+Dialogue: 0,0:00:27.16,0:00:27.24,Cap,HE'S {\c&H00E5FF&}ONE{\c&HFFFFFF&} HP
+Dialogue: 0,0:00:27.24,0:00:27.52,Cap,HE'S ONE {\c&H00E5FF&}HP{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.74,0:00:32.54,Cap,{\c&H00E5FF&}SO{\c&HFFFFFF&} THEY'RE ALL
+Dialogue: 0,0:00:32.54,0:00:32.72,Cap,SO {\c&H00E5FF&}THEY'RE{\c&HFFFFFF&} ALL
+Dialogue: 0,0:00:32.72,0:00:32.90,Cap,SO THEY'RE {\c&H00E5FF&}ALL{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.42,0:00:34.04,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.40,0:00:40.76,Cap,{\c&H00E5FF&}HELLO{\c&HFFFFFF&} I DR.
+Dialogue: 0,0:00:40.76,0:00:41.28,Cap,HELLO {\c&H00E5FF&}I{\c&HFFFFFF&} DR.
+Dialogue: 0,0:00:41.28,0:00:41.52,Cap,HELLO I {\c&H00E5FF&}DR.{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.68,0:00:41.86,Cap,{\c&H00E5FF&}DOOM{\c&HFFFFFF&} S***,
+Dialogue: 0,0:00:41.86,0:00:42.24,Cap,DOOM {\c&H00E5FF&}S***,{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.34,0:00:42.46,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} DOES IT
+Dialogue: 0,0:00:42.46,0:00:42.56,Cap,WHAT {\c&H00E5FF&}DOES{\c&HFFFFFF&} IT
+Dialogue: 0,0:00:42.56,0:00:42.68,Cap,WHAT DOES {\c&H00E5FF&}IT{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.68,0:00:43.00,Cap,{\c&H00E5FF&}DO{\c&HFFFFFF&} CHECKMATE?
+Dialogue: 0,0:00:43.00,0:00:44.50,Cap,DO {\c&H00E5FF&}CHECKMATE?{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.90,0:00:53.26,Cap,{\c&H00E5FF&}S***{\c&HFFFFFF&} IS BUNS
+Dialogue: 0,0:00:53.26,0:00:53.46,Cap,S*** {\c&H00E5FF&}IS{\c&HFFFFFF&} BUNS
+Dialogue: 0,0:00:53.46,0:00:54.06,Cap,S*** IS {\c&H00E5FF&}BUNS{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.18,0:01:02.60,Cap,{\c&H00E5FF&}ME.{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.54,0:01:04.22,Cap,{\c&H00E5FF&}NO{\c&HFFFFFF&} I YOU
+Dialogue: 0,0:01:04.22,0:01:04.38,Cap,NO {\c&H00E5FF&}I{\c&HFFFFFF&} YOU
+Dialogue: 0,0:01:04.38,0:01:04.48,Cap,NO I {\c&H00E5FF&}YOU{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.48,0:01:04.64,Cap,{\c&H00E5FF&}LOCK{\c&HFFFFFF&} IN YOU'RE
+Dialogue: 0,0:01:04.64,0:01:04.82,Cap,LOCK {\c&H00E5FF&}IN{\c&HFFFFFF&} YOU'RE
+Dialogue: 0,0:01:04.82,0:01:04.96,Cap,LOCK IN {\c&H00E5FF&}YOU'RE{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.96,0:01:05.04,Cap,{\c&H00E5FF&}NOT{\c&HFFFFFF&} IN THE
+Dialogue: 0,0:01:05.04,0:01:05.12,Cap,NOT {\c&H00E5FF&}IN{\c&HFFFFFF&} THE
+Dialogue: 0,0:01:05.12,0:01:05.22,Cap,NOT IN {\c&H00E5FF&}THE{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.22,0:01:05.40,Cap,{\c&H00E5FF&}GAME{\c&HFFFFFF&}
