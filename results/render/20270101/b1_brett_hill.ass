@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.10,0:00:00.31,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} TRASH.
+Dialogue: 0,0:00:00.31,0:00:00.60,Cap,HE'S {\c&H00E5FF&}TRASH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.68,0:00:00.98,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ACTUALLY SO
+Dialogue: 0,0:00:00.98,0:00:01.52,Cap,HE'S {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:01.52,0:00:01.70,Cap,HE'S ACTUALLY {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.70,0:00:02.00,Cap,{\c&H00E5FF&}BAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.40,0:00:06.68,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD,
+Dialogue: 0,0:00:06.68,0:00:06.96,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD,
+Dialogue: 0,0:00:06.96,0:00:07.43,Cap,OH MY {\c&H00E5FF&}GOD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.50,0:00:07.76,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD.
+Dialogue: 0,0:00:07.76,0:00:08.02,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD.
+Dialogue: 0,0:00:08.02,0:00:08.45,Cap,OH MY {\c&H00E5FF&}GOD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.83,0:00:09.08,Cap,{\c&H00E5FF&}BRO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.08,0:00:09.33,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ONE HP.
+Dialogue: 0,0:00:09.33,0:00:09.53,Cap,HE'S {\c&H00E5FF&}ONE{\c&HFFFFFF&} HP.
+Dialogue: 0,0:00:09.53,0:00:09.73,Cap,HE'S ONE {\c&H00E5FF&}HP.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.75,0:00:09.85,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT STUCK
+Dialogue: 0,0:00:09.85,0:00:10.05,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} STUCK
+Dialogue: 0,0:00:10.05,0:00:10.34,Cap,I GOT {\c&H00E5FF&}STUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.34,0:00:10.49,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} A HILL.
+Dialogue: 0,0:00:10.49,0:00:10.59,Cap,ON {\c&H00E5FF&}A{\c&HFFFFFF&} HILL.
+Dialogue: 0,0:00:10.59,0:00:10.89,Cap,ON A {\c&H00E5FF&}HILL.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.15,0:00:11.46,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} TRASH.
+Dialogue: 0,0:00:11.46,0:00:11.90,Cap,HE'S {\c&H00E5FF&}TRASH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.93,0:00:12.23,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} ACTUALLY SO
+Dialogue: 0,0:00:12.23,0:00:12.77,Cap,HE'S {\c&H00E5FF&}ACTUALLY{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:12.77,0:00:12.95,Cap,HE'S ACTUALLY {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.95,0:00:13.25,Cap,{\c&H00E5FF&}BAD.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.50,0:00:13.62,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} GOT STUCK
+Dialogue: 0,0:00:13.62,0:00:13.85,Cap,I {\c&H00E5FF&}GOT{\c&HFFFFFF&} STUCK
+Dialogue: 0,0:00:13.85,0:00:14.21,Cap,I GOT {\c&H00E5FF&}STUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.21,0:00:14.38,Cap,{\c&H00E5FF&}ON{\c&HFFFFFF&} A HILL,
+Dialogue: 0,0:00:14.38,0:00:14.50,Cap,ON {\c&H00E5FF&}A{\c&HFFFFFF&} HILL,
+Dialogue: 0,0:00:14.50,0:00:14.86,Cap,ON A {\c&H00E5FF&}HILL,{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.86,0:00:15.15,Cap,{\c&H00E5FF&}BRO.{\c&HFFFFFF&}

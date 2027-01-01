@@ -1,0 +1,84 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,770
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.55,0:00:00.94,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} SO GOOD!
+Dialogue: 0,0:00:00.94,0:00:01.11,Cap,YOU'RE {\c&H00E5FF&}SO{\c&HFFFFFF&} GOOD!
+Dialogue: 0,0:00:01.11,0:00:01.45,Cap,YOU'RE SO {\c&H00E5FF&}GOOD!{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.55,0:00:02.00,Cap,{\c&H00E5FF&}SOMEONE{\c&HFFFFFF&} HAS A
+Dialogue: 0,0:00:02.00,0:00:02.22,Cap,SOMEONE {\c&H00E5FF&}HAS{\c&HFFFFFF&} A
+Dialogue: 0,0:00:02.22,0:00:02.33,Cap,SOMEONE HAS {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.33,0:00:02.56,Cap,{\c&H00E5FF&}GUN{\c&HFFFFFF&} THERE.
+Dialogue: 0,0:00:02.56,0:00:02.95,Cap,GUN {\c&H00E5FF&}THERE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.15,0:00:03.48,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOD!
+Dialogue: 0,0:00:03.48,0:00:03.80,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOD!
+Dialogue: 0,0:00:03.80,0:00:04.35,Cap,OH MY {\c&H00E5FF&}GOD!{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.40,0:00:04.65,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOSH!
+Dialogue: 0,0:00:04.65,0:00:04.90,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOSH!
+Dialogue: 0,0:00:04.90,0:00:05.40,Cap,OH MY {\c&H00E5FF&}GOSH!{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.45,0:00:05.67,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.67,0:00:05.88,Cap,{\c&H00E5FF&}NO,{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.88,0:00:06.10,Cap,{\c&H00E5FF&}NO!{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.25,0:00:06.55,Cap,{\c&H00E5FF&}AVENGE{\c&HFFFFFF&} ME NOW!
+Dialogue: 0,0:00:06.55,0:00:06.68,Cap,AVENGE {\c&H00E5FF&}ME{\c&HFFFFFF&} NOW!
+Dialogue: 0,0:00:06.68,0:00:06.90,Cap,AVENGE ME {\c&H00E5FF&}NOW!{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.10,0:00:07.27,Cap,{\c&H00E5FF&}HOW{\c&HFFFFFF&} DO I
+Dialogue: 0,0:00:07.27,0:00:07.40,Cap,HOW {\c&H00E5FF&}DO{\c&HFFFFFF&} I
+Dialogue: 0,0:00:07.40,0:00:07.49,Cap,HOW DO {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.49,0:00:07.75,Cap,{\c&H00E5FF&}KILL?{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.90,0:00:07.98,Cap,{\c&H00E5FF&}SO{\c&HFFFFFF&} YOU'RE GONNA
+Dialogue: 0,0:00:07.98,0:00:08.18,Cap,SO {\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} GONNA
+Dialogue: 0,0:00:08.18,0:00:08.34,Cap,SO YOU'RE {\c&H00E5FF&}GONNA{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.34,0:00:08.48,Cap,{\c&H00E5FF&}WANT{\c&HFFFFFF&} TO TAKE
+Dialogue: 0,0:00:08.48,0:00:08.56,Cap,WANT {\c&H00E5FF&}TO{\c&HFFFFFF&} TAKE
+Dialogue: 0,0:00:08.56,0:00:08.70,Cap,WANT TO {\c&H00E5FF&}TAKE{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.75,0:00:08.93,Cap,{\c&H00E5FF&}OH{\c&HFFFFFF&} MY GOSH,
+Dialogue: 0,0:00:08.93,0:00:09.11,Cap,OH {\c&H00E5FF&}MY{\c&HFFFFFF&} GOSH,
+Dialogue: 0,0:00:09.11,0:00:09.47,Cap,OH MY {\c&H00E5FF&}GOSH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.47,0:00:09.58,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} HAVE A
+Dialogue: 0,0:00:09.58,0:00:09.88,Cap,I {\c&H00E5FF&}HAVE{\c&HFFFFFF&} A
+Dialogue: 0,0:00:09.88,0:00:10.00,Cap,I HAVE {\c&H00E5FF&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.00,0:00:10.30,Cap,{\c&H00E5FF&}GUN!{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.55,0:00:10.74,Cap,{\c&H00E5FF&}I'VE{\c&HFFFFFF&} GOT NO
+Dialogue: 0,0:00:10.74,0:00:10.90,Cap,I'VE {\c&H00E5FF&}GOT{\c&HFFFFFF&} NO
+Dialogue: 0,0:00:10.90,0:00:11.02,Cap,I'VE GOT {\c&H00E5FF&}NO{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.02,0:00:11.25,Cap,{\c&H00E5FF&}AMMO.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.45,0:00:11.64,Cap,{\c&H00E5FF&}OH,{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.64,0:00:11.73,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} SEE YOU.
+Dialogue: 0,0:00:11.73,0:00:11.92,Cap,I {\c&H00E5FF&}SEE{\c&HFFFFFF&} YOU.
+Dialogue: 0,0:00:11.92,0:00:12.15,Cap,I SEE {\c&H00E5FF&}YOU.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.30,0:00:12.54,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} JUST RELOADING.
+Dialogue: 0,0:00:12.54,0:00:12.78,Cap,HE'S {\c&H00E5FF&}JUST{\c&HFFFFFF&} RELOADING.
+Dialogue: 0,0:00:12.78,0:00:13.30,Cap,HE'S JUST {\c&H00E5FF&}RELOADING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.55,0:00:13.76,Cap,{\c&H00E5FF&}HE'S{\c&HFFFFFF&} GONNA RELOAD
+Dialogue: 0,0:00:13.76,0:00:14.01,Cap,HE'S {\c&H00E5FF&}GONNA{\c&HFFFFFF&} RELOAD
+Dialogue: 0,0:00:14.01,0:00:14.31,Cap,HE'S GONNA {\c&H00E5FF&}RELOAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.31,0:00:14.60,Cap,{\c&H00E5FF&}AGAIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.75,0:00:17.12,Cap,{\c&H00E5FF&}YOU'RE{\c&HFFFFFF&} CRAZY!
+Dialogue: 0,0:00:17.12,0:00:17.50,Cap,YOU'RE {\c&H00E5FF&}CRAZY!{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.60,0:00:17.77,Cap,{\c&H00E5FF&}SO{\c&HFFFFFF&} THE WHOLE
+Dialogue: 0,0:00:17.77,0:00:18.00,Cap,SO {\c&H00E5FF&}THE{\c&HFFFFFF&} WHOLE
+Dialogue: 0,0:00:18.00,0:00:18.34,Cap,SO THE {\c&H00E5FF&}WHOLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.34,0:00:18.65,Cap,{\c&H00E5FF&}TIME{\c&HFFFFFF&} I DIDN'T
+Dialogue: 0,0:00:18.65,0:00:18.73,Cap,TIME {\c&H00E5FF&}I{\c&HFFFFFF&} DIDN'T
+Dialogue: 0,0:00:18.73,0:00:19.01,Cap,TIME I {\c&H00E5FF&}DIDN'T{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.01,0:00:19.22,Cap,{\c&H00E5FF&}KNOW{\c&HFFFFFF&} I HAD
+Dialogue: 0,0:00:19.22,0:00:19.30,Cap,KNOW {\c&H00E5FF&}I{\c&HFFFFFF&} HAD
+Dialogue: 0,0:00:19.30,0:00:19.46,Cap,KNOW I {\c&H00E5FF&}HAD{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.46,0:00:19.54,Cap,{\c&H00E5FF&}A{\c&HFFFFFF&} GUN AND
+Dialogue: 0,0:00:19.54,0:00:19.80,Cap,A {\c&H00E5FF&}GUN{\c&HFFFFFF&} AND
+Dialogue: 0,0:00:19.80,0:00:20.02,Cap,A GUN {\c&H00E5FF&}AND{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.02,0:00:20.13,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} RAN AROUND.
+Dialogue: 0,0:00:20.13,0:00:20.36,Cap,I {\c&H00E5FF&}RAN{\c&HFFFFFF&} AROUND.
+Dialogue: 0,0:00:20.36,0:00:20.80,Cap,I RAN {\c&H00E5FF&}AROUND.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.85,0:00:21.22,Cap,{\c&H00E5FF&}THAT'S{\c&HFFFFFF&} ALL I
+Dialogue: 0,0:00:21.22,0:00:21.43,Cap,THAT'S {\c&H00E5FF&}ALL{\c&HFFFFFF&} I
+Dialogue: 0,0:00:21.43,0:00:21.54,Cap,THAT'S ALL {\c&H00E5FF&}I{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.54,0:00:21.80,Cap,{\c&H00E5FF&}DID.{\c&HFFFFFF&}
