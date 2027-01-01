@@ -1,6 +1,6 @@
 {
  "batch": "20270101-a",
- "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19.",
+ "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19. Slot 5 = Reach AstaBush (first clip from her VOD). RESERVE AstaBush: nobody really leaves the game 6010-6115 (mostly menus), she locks a thief in and the player quits 4055-4106.",
  "clips": [
   {
    "id": "b1_brett_santa",
@@ -56,6 +56,60 @@
      [
       4554.42,
       4557.05
+     ]
+    ]
+   }
+  },
+  {
+   "id": "a1_asta_wrongkey",
+   "campaign": "Reach - xChocoBars / JoshSeki / Astabush Fortnite",
+   "cr_id": "18894f79-eb6f-4d22-a7a5-79ca709ab206",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20270101-a-r/a1_asta_wrongkey.mp4",
+   "tt_path": "results/render/20270101-a-r/a1_asta_wrongkey_tt.mp4",
+   "slot": 5,
+   "texts": {
+    "tiktok": "#fortnitecreative #uefn\nAstaBush presses one wrong key in Fortnite Steal an Egg... and her whole game is gone. Ever done this?\n#fortnite #astabush #fortnitefail",
+    "instagram": "#fortnitecreative #uefn\nAstaBush was fully locked in on Fortnite Steal an Egg with JoshSeki, then one wrong key closed everything and she could not stop laughing.\n#fortnite #astabush #fortnitefail\nAccident or secret rage quit?",
+    "first_comment": "Accident or secret rage quit? 👇",
+    "youtube": "#fortnitecreative #uefn\nAstaBush presses one wrong key in Fortnite Steal an Egg and her whole game is gone. Accident or rage quit?\n#fortnite #astabush #fortnitefail #shorts",
+    "youtube_title": "AstaBush Closes Her Whole Game With One Wrong Key | Fortnite"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 20.6,
+   "game": "Fortnite",
+   "hook": "ASTABUSH PRESSED ONE\nWRONG KEY",
+   "source": {
+    "vod": "v2966088493",
+    "vod_url": "https://www.twitch.tv/videos/2966088493",
+    "segments": [
+     [
+      7794.85,
+      7796.87
+     ],
+     [
+      7797.7,
+      7801.95
+     ],
+     [
+      7806.3,
+      7807.75
+     ],
+     [
+      7810.25,
+      7812.5
+     ],
+     [
+      7819.24,
+      7823.2
+     ],
+     [
+      7835.58,
+      7839.93
+     ],
+     [
+      7841.38,
+      7843.58
      ]
     ]
    }
