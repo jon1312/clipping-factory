@@ -1,6 +1,6 @@
 {
  "batch": "20270101-a",
- "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19. Slot 5 = Reach AstaBush (first clip from her VOD). RESERVE AstaBush: nobody really leaves the game 6010-6115 (mostly menus), she locks a thief in and the player quits 4055-4106. POST slot 4 (17:23): Brett Santa posted natively on TikTok (sound Tape Christmas Disco Funk Intro at -18 dB), Instagram (Chrome, first native IG in a slot) and YouTube (no limit message); all 3 submitted on CR. CR budget at 17:25: $525 of $1,000 left.",
+ "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19. Slot 5 = Reach AstaBush (first clip from her VOD). RESERVE AstaBush: nobody really leaves the game 6010-6115 (mostly menus), she locks a thief in and the player quits 4055-4106. POST slot 4 (17:23): Brett Santa posted natively on TikTok (sound Tape Christmas Disco Funk Intro at -18 dB), Instagram (Chrome, first native IG in a slot) and YouTube (no limit message); all 3 submitted on CR. CR budget at 17:25: $525 of $1,000 left. POST slot 5 (19:23): AstaBush wrong key posted natively on TikTok (sound Funny Sound by Mikz Moments at -18 dB), Instagram and YouTube (no limit message); all 3 submitted on CR. Reach xChocoBars/JoshSeki/Astabush budget at 19:25: $2,060 of $4,000 used ($1,940 left).",
  "clips": [
   {
    "id": "b1_brett_santa",
@@ -86,7 +86,7 @@
     "youtube": "#fortnitecreative #uefn\nAstaBush presses one wrong key in Fortnite Steal an Egg and her whole game is gone. Accident or rage quit?\n#fortnite #astabush #fortnitefail #shorts",
     "youtube_title": "AstaBush Closes Her Whole Game With One Wrong Key | Fortnite"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 20.6,
    "game": "Fortnite",
@@ -124,7 +124,19 @@
       7843.58
      ]
     ]
-   }
+   },
+   "posted_at": "2027-01-01 19:35-19:50 CET",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725908682529099030",
+    "instagram": "https://www.instagram.com/reel/DhqdJHxS9IV/",
+    "youtube": "https://youtube.com/shorts/BFCbxDVoRbY"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true
+   },
+   "tiktok_sound": "Funny Sound (Mikz Moments), -18 dB"
   }
  ]
 }
