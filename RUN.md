@@ -8,6 +8,18 @@ Actions API, so always poll `git ls-remote origin results` and fetch with
 
 Batch id = the date the PREP run starts, `YYYYMMDD` in Europe/Ljubljana.
 
+## Chrome fallback (Aleš asked 2027-01-01; applies to PREP, POST and every other step)
+- Whatever a plugin/connector, the post workflow, GitHub Actions or the built-in browser cannot do (error, missing tool,
+  rejected key, platform not supported), do it through **Claude in Chrome** instead of skipping it: posting, submitting on
+  Content Rewards, reading campaign pages and view counts, downloading footage a campaign offers.
+- This goes before older wording in this file and in the task prompt (e.g. "publish Instagram through the post workflow").
+- Retry the plugin once at most, then switch. Before publishing in Chrome, check on the profile that the failed attempt
+  did not go out after all (never post a clip twice), and check the account (Hard rules).
+- Chrome is no way around a limit or a block: a login, CAPTCHA, verification code, a daily limit or an action block shown by
+  the platform itself still means stop that platform, report it and carry on with the rest. All Hard rules stay in force.
+- Chrome not reachable (computer off, Chrome closed): finish everything else, keep the clip in the plan with a note of what
+  is missing, and tell Aleš in the report exactly what is left.
+
 ## Growth rules (read every run; goal = maximum views)
 - Read `insights.md` (weekly learnings from real metrics) and follow it; it overrides the defaults below.
 - Length 15–25 s (max 30). Open on the action (cold open of the payoff 1–2 s), cut every dead second
@@ -203,7 +215,7 @@ Batch: see the slot table above.
 ## Hard rules
 - ALWAYS check you are on the right account/channel before every upload AND again right before clicking publish
   (Aleš asked 2026-12-30): YouTube = channel **peak moments gt6** (UCMlXUUlgGZVLT7kPLbRA2BA), TikTok = **@bestclips.4you**,
-  Instagram (Buffer channel 6b0ef1ea8541f09ecb0b5fb8) = **bestclips.4you**. Read the name from the page (javascript/find),
+  Instagram = **bestclips.4you**. Read the name from the page (javascript/find),
   not from memory. If it is any other account or channel (e.g. Jon Zupančič), do NOT post: switch with ?authuser=1 /
   the account switcher if that account is already signed in (never type a password), otherwise skip that platform and report it.
 - Never delete or edit a published post (campaigns claw back payouts). Never repost the same clip.
