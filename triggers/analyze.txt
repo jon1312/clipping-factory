@@ -1,4 +1,3 @@
-channels=BrettLiftsXP,astabush@2966088493:1372-8660
+channels=BrettLiftsXP,sydeon@2965361933:2040-9753,masayoshi@2965367354:1610-9270
 max_seconds=5400
-batch=20270101-a
-# retry 1 (av pinned)
+batch=20270101
