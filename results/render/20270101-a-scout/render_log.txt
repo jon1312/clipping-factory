@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
++ yt-dlp -f best[height<=1080]/best --download-sections *8929-9065 --force-keyframes-at-cuts -o out/sb1_raw.mp4 https://www.twitch.tv/videos/2961028700
+[twitch:vod] Extracting URL: https://www.twitch.tv/videos/2961028700
+[twitch:vod] 2961028700: Downloading stream metadata GraphQL
+ERROR: [twitch:vod] 2961028700: Video 2961028700 does not exist
+FAILED sb1 Command '['yt-dlp', '-f', 'best[height<=1080]/best', '--download-sections', '*8929-9065', '--force-keyframes-at-cuts', '-o', 'out/sb1_raw.mp4', 'https://www.twitch.tv/videos/2961028700']' returned non-zero exit status 1.
+done ['sb1']

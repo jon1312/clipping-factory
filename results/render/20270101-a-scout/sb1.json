@@ -1,0 +1,19 @@
+{
+ "id": "sb1",
+ "segments": [
+  [
+   8930,
+   9064
+  ]
+ ],
+ "campaign": "BrettLiftsXP Fortnite",
+ "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+ "vod_url": "https://www.twitch.tv/videos/2961028700",
+ "layout": "wide",
+ "game": {
+  "x": 0,
+  "w": 1
+ },
+ "hook": "",
+ "error": "Command '['yt-dlp', '-f', 'best[height<=1080]/best', '--download-sections', '*8929-9065', '--force-keyframes-at-cuts', '-o', 'out/sb1_raw.mp4', 'https://www.twitch.tv/videos/2961028700']' returned non-zero exit status 1."
+}
