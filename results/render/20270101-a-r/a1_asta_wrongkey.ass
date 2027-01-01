@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: Cap,DejaVu Sans,84,&H00FFFFFF,&H00000000,&H64000000,1,1,7,2,2,60,60,600
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:02.88,0:00:03.08,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} JUST KEEP
+Dialogue: 0,0:00:03.08,0:00:03.42,Cap,I {\c&H00E5FF&}JUST{\c&HFFFFFF&} KEEP
+Dialogue: 0,0:00:03.42,0:00:03.66,Cap,I JUST {\c&H00E5FF&}KEEP{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.66,0:00:03.80,Cap,{\c&H00E5FF&}GETTING{\c&HFFFFFF&} THESE UGLY
+Dialogue: 0,0:00:03.80,0:00:04.06,Cap,GETTING {\c&H00E5FF&}THESE{\c&HFFFFFF&} UGLY
+Dialogue: 0,0:00:04.06,0:00:04.40,Cap,GETTING THESE {\c&H00E5FF&}UGLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.40,0:00:04.94,Cap,{\c&H00E5FF&}MONKEYS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.40,0:00:05.54,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} JUST ALT-F4'D.
+Dialogue: 0,0:00:05.54,0:00:05.72,Cap,I {\c&H00E5FF&}JUST{\c&HFFFFFF&} ALT-F4'D.
+Dialogue: 0,0:00:05.72,0:00:06.25,Cap,I JUST {\c&H00E5FF&}ALT-F4'D.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.37,0:00:07.50,Cap,{\c&H00E5FF&}ALT-F4'D.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.77,0:00:08.41,Cap,{\c&H00E5FF&}WHAT{\c&HFFFFFF&} HAPPENED?
+Dialogue: 0,0:00:08.41,0:00:08.95,Cap,WHAT {\c&H00E5FF&}HAPPENED?{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.99,0:00:09.25,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} ALT-F4'D.
+Dialogue: 0,0:00:09.25,0:00:09.90,Cap,I {\c&H00E5FF&}ALT-F4'D.{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.07,0:00:10.27,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} RAGE QUIT?
+Dialogue: 0,0:00:10.27,0:00:10.67,Cap,YOU {\c&H00E5FF&}RAGE{\c&HFFFFFF&} QUIT?
+Dialogue: 0,0:00:10.67,0:00:11.30,Cap,YOU RAGE {\c&H00E5FF&}QUIT?{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.99,0:00:12.53,Cap,{\c&H00E5FF&}YOU{\c&HFFFFFF&} ALT-F4'D?
+Dialogue: 0,0:00:12.53,0:00:13.38,Cap,YOU {\c&H00E5FF&}ALT-F4'D?{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.41,0:00:13.83,Cap,{\c&H00E5FF&}HUH?{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.99,0:00:14.06,Cap,{\c&H00E5FF&}I{\c&HFFFFFF&} WAS SO
+Dialogue: 0,0:00:14.06,0:00:14.18,Cap,I {\c&H00E5FF&}WAS{\c&HFFFFFF&} SO
+Dialogue: 0,0:00:14.18,0:00:14.42,Cap,I WAS {\c&H00E5FF&}SO{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.42,0:00:14.82,Cap,{\c&H00E5FF&}INTO{\c&HFFFFFF&} IT,
+Dialogue: 0,0:00:14.82,0:00:15.18,Cap,INTO {\c&H00E5FF&}IT,{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.20,0:00:15.34,Cap,{\c&H00E5FF&}THEN{\c&HFFFFFF&} I ACCIDENTALLY
+Dialogue: 0,0:00:15.34,0:00:15.48,Cap,THEN {\c&H00E5FF&}I{\c&HFFFFFF&} ACCIDENTALLY
+Dialogue: 0,0:00:15.48,0:00:16.00,Cap,THEN I {\c&H00E5FF&}ACCIDENTALLY{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.43,0:00:17.10,Cap,{\c&H00E5FF&}ALT-F4'D{\c&HFFFFFF&} INSTEAD OF
+Dialogue: 0,0:00:17.10,0:00:17.45,Cap,ALT-F4'D {\c&H00E5FF&}INSTEAD{\c&HFFFFFF&} OF
+Dialogue: 0,0:00:17.45,0:00:17.60,Cap,ALT-F4'D INSTEAD {\c&H00E5FF&}OF{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.60,0:00:18.20,Cap,{\c&H00E5FF&}F4.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.60,0:00:18.81,Cap,{\c&H00E5FF&}I'M{\c&HFFFFFF&} GOING BACK
+Dialogue: 0,0:00:18.81,0:00:18.99,Cap,I'M {\c&H00E5FF&}GOING{\c&HFFFFFF&} BACK
+Dialogue: 0,0:00:18.99,0:00:19.19,Cap,I'M GOING {\c&H00E5FF&}BACK{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.19,0:00:19.37,Cap,{\c&H00E5FF&}TO{\c&HFFFFFF&} THE BRAINROT
+Dialogue: 0,0:00:19.37,0:00:19.55,Cap,TO {\c&H00E5FF&}THE{\c&HFFFFFF&} BRAINROT
+Dialogue: 0,0:00:19.55,0:00:19.90,Cap,TO THE {\c&H00E5FF&}BRAINROT{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.90,0:00:20.25,Cap,{\c&H00E5FF&}GAME.{\c&HFFFFFF&}
