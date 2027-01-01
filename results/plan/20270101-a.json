@@ -1,0 +1,64 @@
+{
+ "batch": "20270101-a",
+ "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19.",
+ "clips": [
+  {
+   "id": "b1_brett_santa",
+   "campaign": "BrettLiftsXP Fortnite",
+   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20270101-a/b1_brett_santa.mp4",
+   "tt_path": "results/render/20270101-a/b1_brett_santa_tt.mp4",
+   "slot": 4,
+   "texts": {
+    "tiktok": "@BrettLiftsXP\nBrett puts on a Santa hat so he stops losing in Fortnite... and then he lands. Do lucky hats work for you?\n#fortnite #fortniteclips #brettliftsxp #fortnitefail",
+    "instagram": "@BrettLiftsXP\nBrett is the last one alive in Fortnite, puts on his lucky Santa hat and says he is done losing. Santa had a very short game.\n#fortnite #fortniteclips #brettliftsxp #fortnitefail\nWhat is your lucky item when you keep losing?",
+    "first_comment": "What's your lucky item when you keep losing? 👇",
+    "youtube": "@BrettLiftsXP\nBrett puts on a Santa hat to stop losing in Fortnite, then he lands. Do lucky hats work for you?\n#fortnite #brettliftsxp #fortnitefail #shorts",
+    "youtube_title": "BrettLiftsXP's Lucky Santa Hat Fails Instantly | Fortnite Fail"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 20.7,
+   "game": "Fortnite",
+   "hook": "BRETT'S SANTA HAT PLAN\nTO STOP LOSING",
+   "source": {
+    "vod": "v2961861719",
+    "vod_url": "https://www.twitch.tv/videos/2961861719",
+    "segments": [
+     [
+      4539.6,
+      4541.0
+     ],
+     [
+      4523.05,
+      4524.45
+     ],
+     [
+      4526.62,
+      4527.85
+     ],
+     [
+      4529.1,
+      4531.1
+     ],
+     [
+      4532.8,
+      4533.78
+     ],
+     [
+      4536.6,
+      4542.3
+     ],
+     [
+      4545.65,
+      4550.9
+     ],
+     [
+      4554.42,
+      4557.05
+     ]
+    ]
+   }
+  }
+ ]
+}
