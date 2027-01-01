@@ -1,6 +1,6 @@
 {
  "batch": "20270101",
- "notes": "PREP evening 20270101 (automatic run 21:50). 2 x Reach + 1 x Brett. CR pages read at about 21:55: Nalopia/Jacque $3,240 of $4,000 left and Sydeon group only about $985 of $4,000 left, both accepting clips. Brett's page came back as an old stored copy, so his budget is NOT checked (last known $525 at 17:25 today). POST must check the CR page before every post. No new Brett stream: v2961861719 (18 Dec) is his only VOD left on Twitch and can disappear any moment. buffer-check workflow failed in this run, no Buffer metrics. Masayoshi 'could have jumped the whole time' v2965367354 4860-4905 was dropped (mostly settings menus). RESERVES (scouted only): Sydeon steals a player's only brainrot and he leaves the server v2965361933 3053-3111; Nalopia locks herself in with the thief v2960924612 9051-9087; Brett vs Dr. Doom v2961861719 2825-2863 (a lot of swearing). Slot 2 (Sydeon giant egg) is still being rendered, added in a later commit.",
+ "notes": "PREP evening 20270101 (automatic run 21:50). 2 x Reach + 1 x Brett. CR pages read at about 21:55: Nalopia/Jacque $3,240 of $4,000 left and Sydeon group only about $985 of $4,000 left, both accepting clips. Brett's page came back as an old stored copy, so his budget is NOT checked (last known $525 at 17:25 today). POST must check the CR page before every post. No new Brett stream: v2961861719 (18 Dec) is his only VOD left on Twitch and can disappear any moment. buffer-check workflow failed in this run, no Buffer metrics. Masayoshi 'could have jumped the whole time' v2965367354 4860-4905 was dropped (mostly settings menus). RESERVES (scouted only): Sydeon steals a player's only brainrot and he leaves the server v2965361933 3053-3111; Nalopia locks herself in with the thief v2960924612 9051-9087; Brett vs Dr. Doom v2961861719 2825-2863 (a lot of swearing).",
  "clips": [
   {
    "id": "n1_nalopia_gun",
@@ -73,6 +73,76 @@
    }
   },
   {
+   "id": "s1_sydeon_egg",
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "video_url": "https://raw.githubusercontent.com/jon1312/clipping-factory/results/results/render/20270101-s/s1_sydeon_egg.mp4",
+   "tt_path": "results/render/20270101-s/s1_sydeon_egg_tt.mp4",
+   "slot": 2,
+   "texts": {
+    "tiktok": "#fortnitecreative #uefn\nA random kid leaves a GIANT egg right in front of Sydeon in Fortnite Steal an Egg... what would you do with it?\n#fortnite #sydeon #stealanegg",
+    "instagram": "#fortnitecreative #uefn\nSydeon thinks Dorito kid is gone for good in Fortnite Steal an Egg, then she sees the giant egg he left at the front. Wait for what hatches.\n#fortnite #sydeon #stealanegg\nWould you keep the egg or give it back?",
+    "first_comment": "Keep the egg or give it back? 👇",
+    "youtube": "#fortnitecreative #uefn\nA random player leaves a giant egg behind for Sydeon in Fortnite Steal an Egg, and then she hatches it. Keep it or give it back?\n#fortnite #sydeon #stealanegg #shorts",
+    "youtube_title": "Random Kid Leaves Sydeon a GIANT Egg | Fortnite Steal an Egg"
+   },
+   "status": "ready",
+   "youtube_skip": false,
+   "length_s": 20.95,
+   "game": "Fortnite",
+   "hook": "RANDOM KID LEFT SYDEON\nA GIANT FORTNITE EGG",
+   "source": {
+    "vod": "v2965361933",
+    "vod_url": "https://www.twitch.tv/videos/2965361933",
+    "segments": [
+     [
+      8104.75,
+      8106.1
+     ],
+     [
+      8089.05,
+      8090.75
+     ],
+     [
+      8102.5,
+      8104.05
+     ],
+     [
+      8108.9,
+      8110.0
+     ],
+     [
+      8117.3,
+      8120.7
+     ],
+     [
+      8125.15,
+      8127.3
+     ],
+     [
+      8147.0,
+      8148.4
+     ],
+     [
+      8149.95,
+      8151.85
+     ],
+     [
+      8152.6,
+      8154.85
+     ],
+     [
+      8165.2,
+      8167.9
+     ],
+     [
+      8174.05,
+      8175.5
+     ]
+    ]
+   }
+  },
+  {
    "id": "b1_brett_hill",
    "campaign": "BrettLiftsXP Fortnite",
    "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
@@ -80,7 +150,7 @@
    "tt_path": "results/render/20270101/b1_brett_hill_tt.mp4",
    "slot": 3,
    "texts": {
-    "tiktok": "@BrettLiftsXP\nBrett says the other guy is 1 HP and trash... so why is Brett the one in the lobby? Best Fortnite excuse you've heard?\n#fortnite #fortniteclips #brettliftsxp #fortnitefail",
+    "tiktok": "@BrettLiftsXP\nBrett says the other guy is 1 HP and trash... so why is Brett the one who got eliminated? Best Fortnite excuse you've heard?\n#fortnite #fortniteclips #brettliftsxp #fortnitefail",
     "instagram": "@BrettLiftsXP\nBrett swears his opponent is one HP and terrible at Fortnite. The only reason he lost the fight, according to him, is a hill.\n#fortnite #fortniteclips #brettliftsxp #fortnitefail\nWhat is your go-to excuse when you lose a fight?",
     "first_comment": "What's your go-to excuse when you lose a fight? 👇",
     "youtube": "@BrettLiftsXP\nBrett loses a Fortnite fight to a player he calls one HP and trash, and blames a hill. What is your best excuse?\n#fortnite #brettliftsxp #fortnitefail #shorts",
