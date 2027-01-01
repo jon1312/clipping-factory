@@ -1,17 +1,17 @@
 {
- "batch": "20270101-scout",
+ "batch": "20270101-scout2",
  "clips": [
   {
-   "id": "n_revenge",
+   "id": "m_jump",
    "segments": [
     [
-     9215,
-     9325
+     4836,
+     4912
     ]
    ],
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "vod_url": "https://www.twitch.tv/videos/2965367354",
    "layout": "wide",
    "game": {
     "x": 0,
@@ -20,16 +20,16 @@
    "hook": ""
   },
   {
-   "id": "n_locked",
+   "id": "s_dorito",
    "segments": [
     [
-     9035,
-     9112
+     8055,
+     8178
     ]
    ],
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "vod_url": "https://www.twitch.tv/videos/2965361933",
    "layout": "wide",
    "game": {
     "x": 0,
@@ -38,70 +38,16 @@
    "hook": ""
   },
   {
-   "id": "n_gun",
+   "id": "s_xmas",
    "segments": [
     [
-     13715,
-     13812
+     3050,
+     3112
     ]
    ],
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960924612",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
-   },
-   "hook": ""
-  },
-  {
-   "id": "k_gun",
-   "segments": [
-    [
-     7048,
-     7142
-    ]
-   ],
-   "campaign": "Reach - Nalopia / Jacque Fortnite",
-   "cr_id": "97924902-e644-4a71-9215-2b6ac8505e3d",
-   "vod_url": "https://www.twitch.tv/videos/2960995237",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
-   },
-   "hook": ""
-  },
-  {
-   "id": "b_low",
-   "segments": [
-    [
-     2225,
-     2300
-    ]
-   ],
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "vod_url": "https://www.twitch.tv/videos/2961861719",
-   "layout": "wide",
-   "game": {
-    "x": 0,
-    "w": 1
-   },
-   "hook": ""
-  },
-  {
-   "id": "b_five",
-   "segments": [
-    [
-     1262,
-     1302
-    ]
-   ],
-   "campaign": "BrettLiftsXP Fortnite",
-   "cr_id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "vod_url": "https://www.twitch.tv/videos/2961861719",
+   "campaign": "Reach - Sydeon / QuarterJade / Masayoshi Fortnite",
+   "cr_id": "5758a2a6-0fb5-49d4-92a3-cdbc14a3cdfe",
+   "vod_url": "https://www.twitch.tv/videos/2965361933",
    "layout": "wide",
    "game": {
     "x": 0,
