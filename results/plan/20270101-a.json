@@ -1,6 +1,6 @@
 {
  "batch": "20270101-a",
- "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19. Slot 5 = Reach AstaBush (first clip from her VOD). RESERVE AstaBush: nobody really leaves the game 6010-6115 (mostly menus), she locks a thief in and the player quits 4055-4106.",
+ "notes": "PREP afternoon 20270101-a (automatic run 14:50). Slot 4 = Brett (no new stream, newest still v2961861719). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BRETT SOURCE PROBLEM: his older VODs (v2961028700 and before) are already deleted from Twitch and v2961861719 (18 Dec) can disappear any moment; without a new stream there may be no footage for the next Brett clip. Reserve from v2961861719 (scouted): Dr. Doom fight 2825-2863. TECH: PyAV 19 broke faster-whisper, both workflows now pin av<19. Slot 5 = Reach AstaBush (first clip from her VOD). RESERVE AstaBush: nobody really leaves the game 6010-6115 (mostly menus), she locks a thief in and the player quits 4055-4106. POST slot 4 (17:23): Brett Santa posted natively on TikTok (sound Tape Christmas Disco Funk Intro at -18 dB), Instagram (Chrome, first native IG in a slot) and YouTube (no limit message); all 3 submitted on CR. CR budget at 17:25: $525 of $1,000 left.",
  "clips": [
   {
    "id": "b1_brett_santa",
@@ -16,7 +16,7 @@
     "youtube": "@BrettLiftsXP\nBrett puts on a Santa hat to stop losing in Fortnite, then he lands. Do lucky hats work for you?\n#fortnite #brettliftsxp #fortnitefail #shorts",
     "youtube_title": "BrettLiftsXP's Lucky Santa Hat Fails Instantly | Fortnite Fail"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 20.7,
    "game": "Fortnite",
@@ -58,7 +58,19 @@
       4557.05
      ]
     ]
-   }
+   },
+   "posted_at": "2027-01-01 17:30-17:45 CET",
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725877368266444054",
+    "instagram": "https://www.instagram.com/reel/DhqPOlfSde7/",
+    "youtube": "https://youtube.com/shorts/-kqGIvJfI6A"
+   },
+   "submitted": {
+    "tiktok": true,
+    "instagram": true,
+    "youtube": true
+   },
+   "tiktok_sound": "Tape Christmas Disco Funk Intro (Tape Vale), -18 dB"
   },
   {
    "id": "a1_asta_wrongkey",
