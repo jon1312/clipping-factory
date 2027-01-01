@@ -16,6 +16,9 @@ Footage a campaign supplies: use "source_url" (direct video file) or "drive_id" 
 "caption_fix": {"yards": "ARs"} replaces misheard caption words ("" hides the word).
 "caption_words": [[0.4, 0.7, "word"], ...] = own checked captions (seconds in the finished clip) instead of automatic ones.
 "captions": false skips the speech captions (footage without talking).
+Optional for "split" with a tall (portrait) facecam: "cam_width" (px, default 1080, centred), "game_y" (default 960),
+"hook_y" (default 778), "caption_margin" (px from the bottom, default 770).
+"notes": [{"start": 2.0, "end": 9.0, "text": "GAME CLOSED", "y": 1500, "size": 60}] = extra on-screen text for part of the clip.
 A campaign's "top_graphic" in campaigns.json (e.g. a required map code) is placed below the iPhone camera zone.
 Writes out/<id>.mp4 and out/<id>.json.
 """
@@ -134,7 +137,7 @@ for c in cfg["clips"]:
             return fixes.get(word.strip(".,!?").lower(), word)
 
         layout = c.get("layout", "split")
-        caption_y = 770 if layout == "split" else 700
+        caption_y = c.get("caption_margin", 770 if layout == "split" else 700)
         ass = f"{OUT}/{cid}.ass"
         with open(ass, "w") as f:
             f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\n\n"
@@ -159,18 +162,25 @@ for c in cfg["clips"]:
             open(hf, "w").write(line)
             hook_filters.append(
                 f"drawtext=fontfile={FONT}:textfile={hf}:fontsize=66:fontcolor=white:borderw=7:"
-                f"bordercolor=black:x=(w-text_w)/2:y={HOOK_Y.get(layout, HOOK_Y_FULL) + i * 86}")
+                f"bordercolor=black:x=(w-text_w)/2:y={c.get('hook_y', HOOK_Y.get(layout, HOOK_Y_FULL)) + i * 86}")
+        for i, n in enumerate(c.get("notes", [])):
+            nf = f"{OUT}/{cid}_note{i}.txt"
+            open(nf, "w").write(n["text"])
+            hook_filters.append(
+                f"drawtext=fontfile={FONT}:textfile={nf}:fontsize={n.get('size', 60)}:fontcolor=white:borderw=5:"
+                f"bordercolor=black:x=(w-text_w)/2:y={n['y']}:enable='between(t,{n['start']},{n['end']})'")
         hooks = ",".join(hook_filters) or "null"
         if layout == "split":
             cam = c.get("facecam", {"x": 0.0, "y": 0.0, "w": 0.28, "h": 0.29})
             game = c.get("game", {"x": 0.30, "w": 0.60})
+            cam_w, game_y = c.get("cam_width", 1080), c.get("game_y", GAME_Y)
             fc = (
                 "[0:v]split=3[a][b][g];"
                 "[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
                 "boxblur=30:5,eq=brightness=-0.25[bg];"
-                f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale=1080:-2[cam];"
-                f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2,crop=1080:'min(ih,{1920 - GAME_Y})':0:'ih-oh'[gm];"
-                f"[bg][cam]overlay=0:{CAM_Y}[v0];[v0][gm]overlay=0:H-h[v1];"
+                f"[b]crop=iw*{cam['w']}:ih*{cam['h']}:iw*{cam['x']}:ih*{cam['y']},scale={cam_w}:-2[cam];"
+                f"[g]crop=iw*{game['w']}:ih:iw*{game['x']}:0,scale=1080:-2,crop=1080:'min(ih,{1920 - game_y})':0:'ih-oh'[gm];"
+                f"[bg][cam]overlay=(W-w)/2:{CAM_Y}[v0];[v0][gm]overlay=0:H-h[v1];"
             )
         elif layout == "wide":
             game = c.get("game", {"x": 0.20, "w": 0.60})
