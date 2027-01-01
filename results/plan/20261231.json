@@ -1,6 +1,6 @@
 {
  "batch": "20261231",
- "notes": "PREP evening 20261231 (automatic run 21:50). Slots 1+2 = Reach (JoshSeki, Jacque), slot 3 = Brett (no new stream, newest still v2961861719; clip from v2961028700). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BUFFER: the metrics run at 21:53 also got HTTP 401 on every post, so BUFFER_API_KEY is still rejected and Instagram will fail until Aleš replaces the GitHub secret; TikTok + YouTube go through Chrome and are not affected. YouTube on for all three (RUN.md 4b). RESERVES (scouted only): Jacque 'the whole time I didn't know I had a gun' v2960995237 7095-7136; Brett 'nobody knows Drizzy is Drake' v2961861719 5773-5823 (slow gameplay). POST slot 1 (00:23 1.1.): JoshSeki posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $2,481 of $4,000 left at 00:25). Instagram FAILED again: Buffer 401 (BUFFER_API_KEY still rejected). POST slot 2 (02:23 1.1.): Jacque posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $3,489 of $4,000 left). Instagram FAILED again: Buffer 401.",
+ "notes": "PREP evening 20261231 (automatic run 21:50). Slots 1+2 = Reach (JoshSeki, Jacque), slot 3 = Brett (no new stream, newest still v2961861719; clip from v2961028700). Campaign budgets could NOT be checked in this run (page fetch needed approval): POST must check the CR page before posting. BUFFER: the metrics run at 21:53 also got HTTP 401 on every post, so BUFFER_API_KEY is still rejected and Instagram will fail until Aleš replaces the GitHub secret; TikTok + YouTube go through Chrome and are not affected. YouTube on for all three (RUN.md 4b). RESERVES (scouted only): Jacque 'the whole time I didn't know I had a gun' v2960995237 7095-7136; Brett 'nobody knows Drizzy is Drake' v2961861719 5773-5823 (slow gameplay). POST slot 1 (00:23 1.1.): JoshSeki posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $2,481 of $4,000 left at 00:25). Instagram FAILED again: Buffer 401 (BUFFER_API_KEY still rejected). POST slot 2 (02:23 1.1.): Jacque posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $3,489 of $4,000 left). Instagram FAILED again: Buffer 401. POST slot 3 (03:23 1.1.): Brett posted on TikTok + YouTube (no YouTube limit message), both submitted on CR (budget $508 of $1,000 left at 03:25). Instagram FAILED again: Buffer 401.",
  "clips": [
   {
    "id": "j1_joshseki_locked",
@@ -138,7 +138,7 @@
     "youtube": "@BrettLiftsXP\nBrett trolls his way to 6-9 down in a Fortnite 1v1, then locks in. What is your biggest comeback?\n#fortnite #brettliftsxp #fortnite1v1 #shorts",
     "youtube_title": "BrettLiftsXP Is Down 6-9, Then Locks In | Fortnite 1v1 Comeback"
    },
-   "status": "ready",
+   "status": "posted",
    "youtube_skip": false,
    "length_s": 15.9,
    "game": "Fortnite",
@@ -172,7 +172,19 @@
       7608.65
      ]
     ]
-   }
+   },
+   "links": {
+    "tiktok": "https://www.tiktok.com/@bestclips.4you/video/7725660805127097603",
+    "youtube": "https://youtube.com/shorts/3dk9iRXJMws"
+   },
+   "submitted": {
+    "tiktok": true,
+    "youtube": true,
+    "instagram": false
+   },
+   "instagram_error": "2027-01-01 03:36: Buffer post workflow returned HTTP 401 Unauthorized again (BUFFER_API_KEY rejected); Instagram not posted.",
+   "tiktok_sound": "Copper Conga Alloy (Woman of the Dunes), -18 dB (~12 %), original audio 100 %",
+   "posted_at": "2027-01-01 ~03:30 CET (TikTok), ~03:41 CET (YouTube)"
   }
  ]
 }
